@@ -6,95 +6,161 @@
   "country_id": "KR",
   "rating": "7",
   "description": "Ha Si-heon adalah seorang investor jenius yang berhasil membangun kekayaan hingga ratusan miliar won di Wall Street. Namun, ketika hidupnya hampir berakhir akibat penyakit langka yang bahkan tidak dapat disembuhkan dengan uang, ia tiba-tiba kembali ke sepuluh tahun yang lalu, tepat saat dirinya masih menjadi pendatang baru di Wall Street. Menyadari bahwa pengembangan obat baru untuk menyembuhkan penyakitnya membutuhkan biaya yang luar biasa besar, Si-heon pun bertekad untuk kembali mengumpulkan kekayaan dalam jumlah fantastis. Namun kali ini, uang bukan sekadar soal kesuksesan. Kelangsungan hidupnya bergantung pada itu…",
-  "total_chapters": 12,
+  "total_chapters": 22,
   "chapters": [
+    {
+      "chapter_id": "9e8dcc3d-cadc-4803-9c13-03f4f220091a",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
     {
       "chapter_id": "021bde35-db84-4e80-81f7-44d6c1fa7744",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "label_image": "",
-      "total_pages": 43
+      "total_pages": 0
     },
     {
       "chapter_id": "263858a7-9612-4882-bdde-2c18462de829",
       "chapter_number": 3,
       "label": "Chapter 3",
       "folder": "cp3",
-      "label_image": "",
-      "total_pages": 12
+      "total_pages": 0
     },
     {
       "chapter_id": "7cb12175-6bc1-4486-a731-c58f31a83b37",
       "chapter_number": 4,
       "label": "Chapter 4",
       "folder": "cp4",
-      "label_image": "",
-      "total_pages": 24
+      "total_pages": 0
     },
     {
       "chapter_id": "ce9078f6-e30a-4b51-8746-87724032e2c5",
       "chapter_number": 5,
       "label": "Chapter 5",
       "folder": "cp5",
-      "label_image": "",
-      "total_pages": 17
+      "total_pages": 0
     },
     {
       "chapter_id": "55a71deb-7b7b-42fb-a3cd-806f81f523f5",
       "chapter_number": 6,
       "label": "Chapter 6",
       "folder": "cp6",
-      "label_image": "",
-      "total_pages": 24
+      "total_pages": 0
     },
     {
       "chapter_id": "eda3200d-144e-4915-b751-b4602c616a68",
       "chapter_number": 7,
       "label": "Chapter 7",
       "folder": "cp7",
-      "label_image": "",
-      "total_pages": 11
+      "total_pages": 0
     },
     {
       "chapter_id": "7c9e4cec-a8d6-4023-bea2-2a91cffbc5af",
       "chapter_number": 8,
       "label": "Chapter 8",
       "folder": "cp8",
-      "label_image": "",
-      "total_pages": 41
+      "total_pages": 0
     },
     {
       "chapter_id": "bb60dab4-f003-4483-81c8-76bdb9e16e15",
       "chapter_number": 9,
       "label": "Chapter 9",
       "folder": "cp9",
-      "label_image": "",
-      "total_pages": 15
+      "total_pages": 0
     },
     {
       "chapter_id": "3c9fbf1c-6591-49be-ae39-c46bf2e0c5f8",
       "chapter_number": 10,
       "label": "Chapter 10",
       "folder": "cp10",
-      "label_image": "",
-      "total_pages": 50
+      "total_pages": 0
     },
     {
       "chapter_id": "385fa05d-49a5-4ee7-b72a-b292a4f5125a",
       "chapter_number": 11,
       "label": "Chapter 11",
       "folder": "cp11",
-      "label_image": "",
-      "total_pages": 49
+      "total_pages": 0
     },
     {
       "chapter_id": "0a1b4aa5-70f6-4622-8f0d-788d2a7a320f",
       "chapter_number": 12,
       "label": "Chapter 12",
       "folder": "cp12",
-      "label_image": "",
-      "total_pages": 42
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6c54bfed-2971-4ec7-aba4-f6fdc96f0c1f",
+      "chapter_number": 13,
+      "label": "Chapter 13",
+      "folder": "cp13",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "62f6110e-6c0c-4338-b41d-19862b72b4c7",
+      "chapter_number": 14,
+      "label": "Chapter 14",
+      "folder": "cp14",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1ace05d4-3800-4852-b4bb-5759c369423d",
+      "chapter_number": 15,
+      "label": "Chapter 15",
+      "folder": "cp15",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "92d976c0-8bcd-48cc-9b80-4a24ce5ebb06",
+      "chapter_number": 16,
+      "label": "Chapter 16",
+      "folder": "cp16",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c61b8dde-b46b-4bc9-9277-f2e6021774db",
+      "chapter_number": 17,
+      "label": "Chapter 17",
+      "folder": "cp17",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4c50ba48-dfcb-4596-adb8-34f9da686dd6",
+      "chapter_number": 18,
+      "label": "Chapter 18",
+      "folder": "cp18",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5ddb32c9-eefa-4a67-8e01-8a8ef3b32f44",
+      "chapter_number": 19,
+      "label": "Chapter 19",
+      "folder": "cp19",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2f2a9af3-08d6-40f5-8717-5b40af06639a",
+      "chapter_number": 20,
+      "label": "Chapter 20",
+      "folder": "cp20",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "94a6753b-1986-4ad0-8969-8fc46d9e3a73",
+      "chapter_number": 21,
+      "label": "Chapter 21",
+      "folder": "cp21",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "27b8f824-7260-4a53-ada5-32a3b0dd278b",
+      "chapter_number": 22,
+      "label": "Chapter 22",
+      "folder": "cp22",
+      "total_pages": 0
     }
   ]
 }
