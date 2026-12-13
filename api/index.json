@@ -103,6 +103,266 @@
   ],
   "komik": [
     {
+      "manga_id": "9986d06b-0225-42d7-85e3-7c29ac7839df",
+      "title": "Release That Witch",
+      "folder": "Release That Witch",
+      "cover": "api/komik/Release That Witch/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 650
+    },
+    {
+      "manga_id": "e4c56a73-cba6-4686-bc3c-00e472e7846e",
+      "title": "Star Ginseng Store",
+      "folder": "Star Ginseng Store",
+      "cover": "api/komik/Star Ginseng Store/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 225
+    },
+    {
+      "manga_id": "d318686b-44be-430f-a853-0b3cc8bda228",
+      "title": "The Yellow-haired Villain in Female Main Character’s Novel wants Happiness",
+      "folder": "The Yellow-haired Villain in Female Main Character’s Novel wants Happiness",
+      "cover": "api/komik/The Yellow-haired Villain in Female Main Character’s Novel wants Happiness/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 100
+    },
+    {
+      "manga_id": "31a469c7-f11e-47a0-ad1f-76a8e33339b2",
+      "title": "How to Live as a Villain",
+      "folder": "How to Live as a Villain",
+      "cover": "api/komik/How to Live as a Villain/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 199
+    },
+    {
+      "manga_id": "7d401ca2-228b-4323-8b9b-3a3fb06f4501",
+      "title": "Tomb Raider King",
+      "folder": "Tomb Raider King",
+      "cover": "api/komik/Tomb Raider King/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 410
+    },
+    {
+      "manga_id": "482d5874-93ba-45d4-a14c-302a5d151e38",
+      "title": "World’s Greatest Senior Disciple",
+      "folder": "World’s Greatest Senior Disciple",
+      "cover": "api/komik/World’s Greatest Senior Disciple/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 140
+    },
+    {
+      "manga_id": "ffad1bc2-8ecd-4736-bbae-2d3ede350f49",
+      "title": "The Demon King Who Lost His Job",
+      "folder": "The Demon King Who Lost His Job",
+      "cover": "api/komik/The Demon King Who Lost His Job/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 473
+    },
+    {
+      "manga_id": "eb144391-253f-48cd-b7a8-411ab74656d4",
+      "title": "Bones",
+      "folder": "Bones",
+      "cover": "api/komik/Bones/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.1",
+      "total_chapters": 30
+    },
+    {
+      "manga_id": "0785e921-252e-492e-bc22-749e0bc39993",
+      "title": "Max Level Player",
+      "folder": "Max Level Player",
+      "cover": "api/komik/Max Level Player/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 113
+    },
+    {
+      "manga_id": "06070d63-78ac-4918-b004-dee77102f294",
+      "title": "I Became The Villain The Hero Is Obsessed With",
+      "folder": "I Became The Villain The Hero Is Obsessed With",
+      "cover": "api/komik/I Became The Villain The Hero Is Obsessed With/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 60
+    },
+    {
+      "manga_id": "df2abd61-d69d-4e7c-bfe4-8e446af8cfc3",
+      "title": "Return of the Devourer",
+      "folder": "Return of the Devourer",
+      "cover": "api/komik/Return of the Devourer/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 54
+    },
+    {
+      "manga_id": "f3431956-bd45-46f4-bf33-76af61e819f4",
+      "title": "Rebirth in the Apocalypse I Reach the Top by Opening Boxes",
+      "folder": "Rebirth in the Apocalypse I Reach the Top by Opening Boxes",
+      "cover": "api/komik/Rebirth in the Apocalypse I Reach the Top by Opening Boxes/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 103
+    },
+    {
+      "manga_id": "183d6205-6532-4395-b379-b2d236bd2512",
+      "title": "My Wife Is The Demonic Cult Leader",
+      "folder": "My Wife Is The Demonic Cult Leader",
+      "cover": "api/komik/My Wife Is The Demonic Cult Leader/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.6",
+      "total_chapters": 65
+    },
+    {
+      "manga_id": "c1893af2-6179-4a76-9633-38dd1555f556",
+      "title": "Mia Has Returned",
+      "folder": "Mia Has Returned",
+      "cover": "api/komik/Mia Has Returned/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.7",
+      "total_chapters": 44
+    },
+    {
+      "manga_id": "aa362ff7-fb0c-445e-8685-7f227a4966ad",
+      "title": "Love Letter From The Future",
+      "folder": "Love Letter From The Future",
+      "cover": "api/komik/Love Letter From The Future/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.1",
+      "total_chapters": 66
+    },
+    {
+      "manga_id": "6b942d3b-32f9-470e-b073-e5bb04497e46",
+      "title": "Tears on a Withered Flower",
+      "folder": "Tears on a Withered Flower",
+      "cover": "api/komik/Tears on a Withered Flower/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 113
+    },
+    {
+      "manga_id": "80a39a03-dc46-43d7-96c4-945fd3d952a0",
+      "title": "Im the Hero but the Main Heroines Are Trying to Kill Me",
+      "folder": "Im the Hero but the Main Heroines Are Trying to Kill Me",
+      "cover": "api/komik/Im the Hero but the Main Heroines Are Trying to Kill Me/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 70
+    },
+    {
+      "manga_id": "9c415bd1-bc00-4b29-9d18-0d5f2f94aa6f",
+      "title": "Shangri-La Frontier ~ Kusoge Hunter, Kamige ni Idoman to su~",
+      "folder": "Shangri-La Frontier ~ Kusoge Hunter, Kamige ni Idoman to su~",
+      "cover": "api/komik/Shangri-La Frontier ~ Kusoge Hunter, Kamige ni Idoman to su~/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 290
+    },
+    {
+      "manga_id": "d650d69f-152a-4444-83e7-93e83bfa5f4f",
+      "title": "Sea of Blood, Mountain of Bones",
+      "folder": "Sea of Blood, Mountain of Bones",
+      "cover": "api/komik/Sea of Blood, Mountain of Bones/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 45
+    },
+    {
+      "manga_id": "523524b4-cc87-4c2d-a91f-3d96b445a72f",
+      "title": "I Transmigrated Into Demon King Of Harem",
+      "folder": "I Transmigrated Into Demon King Of Harem",
+      "cover": "api/komik/I Transmigrated Into Demon King Of Harem/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 132
+    },
+    {
       "manga_id": "f7adc379-9bb4-48d0-8cf5-3b1600fcc2de",
       "title": "The Martial God Who Regressed To Level 2",
       "folder": "The Martial God Who Regressed To Level 2",
@@ -1435,5 +1695,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 108
+  "total_komik": 128
 }
