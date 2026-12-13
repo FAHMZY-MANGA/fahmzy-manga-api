@@ -103,6 +103,136 @@
   ],
   "komik": [
     {
+      "manga_id": "d62e901f-7882-4ca9-9915-4a82f0de971f",
+      "title": "Fated To Be Loved By Villains",
+      "folder": "Fated To Be Loved By Villains",
+      "cover": "api/komik/Fated To Be Loved By Villains/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 56
+    },
+    {
+      "manga_id": "8fab0583-a048-4b07-9188-cb39e3d2eeaa",
+      "title": "Castle Season 2",
+      "folder": "Castle Season 2",
+      "cover": "api/komik/Castle Season 2/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.3",
+      "total_chapters": 135
+    },
+    {
+      "manga_id": "887d8064-1be0-4810-ac92-ce205231d62f",
+      "title": "30 Years Have Passed Since The Prologue",
+      "folder": "30 Years Have Passed Since The Prologue",
+      "cover": "api/komik/30 Years Have Passed Since The Prologue/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.5",
+      "total_chapters": 29
+    },
+    {
+      "manga_id": "11a06a4c-6a3a-4239-852b-a4a2a5aef0dd",
+      "title": "The Second Eunuch Regains His Manhood",
+      "folder": "The Second Eunuch Regains His Manhood",
+      "cover": "api/komik/The Second Eunuch Regains His Manhood/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 117
+    },
+    {
+      "manga_id": "8be4fde1-29aa-4a8b-a599-944c39220704",
+      "title": "Be The Actor",
+      "folder": "Be The Actor",
+      "cover": "api/komik/Be The Actor/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 141
+    },
+    {
+      "manga_id": "977280a5-eb42-474f-86f3-e63e07e468f6",
+      "title": "Job Change Log",
+      "folder": "Job Change Log",
+      "cover": "api/komik/Job Change Log/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.5",
+      "total_chapters": 54
+    },
+    {
+      "manga_id": "debeb8f9-9feb-4c01-bdb3-75dad510a076",
+      "title": "Sakamoto Days",
+      "folder": "Sakamoto Days",
+      "cover": "api/komik/Sakamoto Days/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "9",
+      "total_chapters": 284
+    },
+    {
+      "manga_id": "2aeb3a71-a6f6-4e4b-b463-12df48db80e3",
+      "title": "I’m Trapped in This Day for One Thousand Years",
+      "folder": "I’m Trapped in This Day for One Thousand Years",
+      "cover": "api/komik/I’m Trapped in This Day for One Thousand Years/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 292
+    },
+    {
+      "manga_id": "96d8bafd-c79a-4e40-a5e9-c796ac4ebd94",
+      "title": "My School Life Pretending to Be a Worthless Person",
+      "folder": "My School Life Pretending to Be a Worthless Person",
+      "cover": "api/komik/My School Life Pretending to Be a Worthless Person/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 153
+    },
+    {
+      "manga_id": "a2ba8fcf-f554-4568-95ea-f0cc997ab394",
+      "title": "All Hail the Sect Leaders",
+      "folder": "All Hail the Sect Leaders",
+      "cover": "api/komik/All Hail the Sect Leaders/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 575
+    },
+    {
       "manga_id": "ff55b7a1-3c32-4c60-8172-1127980de3e1",
       "title": "Ending Maker",
       "folder": "Ending Maker",
@@ -471,5 +601,5 @@
       "total_chapters": 100
     }
   ],
-  "total_komik": 32
+  "total_komik": 42
 }
