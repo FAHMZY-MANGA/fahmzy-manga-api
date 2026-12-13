@@ -103,6 +103,266 @@
   ],
   "komik": [
     {
+      "manga_id": "3b082a43-47a8-4159-91d7-31beb40d7371",
+      "title": "Mission Yozakura Family",
+      "folder": "Mission Yozakura Family",
+      "cover": "api/komik/Mission Yozakura Family/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 261
+    },
+    {
+      "manga_id": "c23f9955-eeb8-4092-adb0-873adb669535",
+      "title": "You Like Someone With That Face",
+      "folder": "You Like Someone With That Face",
+      "cover": "api/komik/You Like Someone With That Face/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 52
+    },
+    {
+      "manga_id": "9a355838-8d1e-4158-9b43-1ea62513a29f",
+      "title": "The 100 Curses of Illeston Mansion",
+      "folder": "The 100 Curses of Illeston Mansion",
+      "cover": "api/komik/The 100 Curses of Illeston Mansion/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 59
+    },
+    {
+      "manga_id": "f2f55099-e90a-425f-a0ea-ade1f761ed8f",
+      "title": "I Became the Stepmother of a Terminally Ill Child",
+      "folder": "I Became the Stepmother of a Terminally Ill Child",
+      "cover": "api/komik/I Became the Stepmother of a Terminally Ill Child/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 75
+    },
+    {
+      "manga_id": "f7bdf11c-77b4-4efd-bcce-037284fa9042",
+      "title": "The Strongest Dull Prince’s Secret Battle for the Throne",
+      "folder": "The Strongest Dull Prince’s Secret Battle for the Throne",
+      "cover": "api/komik/The Strongest Dull Prince’s Secret Battle for the Throne/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 93
+    },
+    {
+      "manga_id": "c35812a6-fc63-44ee-a63f-56f830597111",
+      "title": "Kanojo, Okarishimasu",
+      "folder": "Kanojo, Okarishimasu",
+      "cover": "api/komik/Kanojo, Okarishimasu/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 452
+    },
+    {
+      "manga_id": "d79bf910-8a51-4bdc-8ffa-3663d083b25e",
+      "title": "Once an Assassin, Now a Royal Nanny",
+      "folder": "Once an Assassin, Now a Royal Nanny",
+      "cover": "api/komik/Once an Assassin, Now a Royal Nanny/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 40
+    },
+    {
+      "manga_id": "1abd9bc6-afc5-40ea-bd21-13f27d535575",
+      "title": "The Profound Mirror Immortal Clan",
+      "folder": "The Profound Mirror Immortal Clan",
+      "cover": "api/komik/The Profound Mirror Immortal Clan/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 22
+    },
+    {
+      "manga_id": "33564fb4-7b29-4c6c-ac9d-369bde084eab",
+      "title": "The Reincarnated Inferior Magic Swordsman",
+      "folder": "The Reincarnated Inferior Magic Swordsman",
+      "cover": "api/komik/The Reincarnated Inferior Magic Swordsman/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 85
+    },
+    {
+      "manga_id": "ed705e0a-3b5e-4afa-bb05-0d59777ffe84",
+      "title": "The Peaceful Life of a Maid Who Hides Her Power and Enjoys It",
+      "folder": "The Peaceful Life of a Maid Who Hides Her Power and Enjoys It",
+      "cover": "api/komik/The Peaceful Life of a Maid Who Hides Her Power and Enjoys It/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 39
+    },
+    {
+      "manga_id": "9a75fdd5-956d-4cd5-b418-239fb0476e90",
+      "title": "Villager A Wants to Save the Villainess no Matter What!",
+      "folder": "Villager A Wants to Save the Villainess no Matter What!",
+      "cover": "api/komik/Villager A Wants to Save the Villainess no Matter What!/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 63
+    },
+    {
+      "manga_id": "1e9861a2-5ec5-45e9-a5ba-d80229b0c39e",
+      "title": "Time Healer Ceres",
+      "folder": "Time Healer Ceres",
+      "cover": "api/komik/Time Healer Ceres/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 40
+    },
+    {
+      "manga_id": "f63737cb-085d-40ba-adc6-a14759113f25",
+      "title": "44th Period Survival Class",
+      "folder": "44th Period Survival Class",
+      "cover": "api/komik/44th Period Survival Class/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 53
+    },
+    {
+      "manga_id": "d6c5ecbf-240d-4114-837a-e04a23f47c23",
+      "title": "Sister-in-law of the Heroine in a Childcare Novel",
+      "folder": "Sister-in-law of the Heroine in a Childcare Novel",
+      "cover": "api/komik/Sister-in-law of the Heroine in a Childcare Novel/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 40
+    },
+    {
+      "manga_id": "c2049160-e927-4b28-9f4f-9a7ba6aaa5c3",
+      "title": "The New Hire Is the Demon Lord",
+      "folder": "The New Hire Is the Demon Lord",
+      "cover": "api/komik/The New Hire Is the Demon Lord/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 60
+    },
+    {
+      "manga_id": "09f441a9-f366-4cb6-b6c9-371481f90504",
+      "title": "Daytime in the Bunker",
+      "folder": "Daytime in the Bunker",
+      "cover": "api/komik/Daytime in the Bunker/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 40
+    },
+    {
+      "manga_id": "b3885799-f017-4e3d-8b3c-4732264b7065",
+      "title": "Operation Heart-Pounding",
+      "folder": "Operation Heart-Pounding",
+      "cover": "api/komik/Operation Heart-Pounding/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 50
+    },
+    {
+      "manga_id": "76d5e1bd-735a-4dd7-aece-f8b459abdaed",
+      "title": "Buta no Fukushuu",
+      "folder": "Buta no Fukushuu",
+      "cover": "api/komik/Buta no Fukushuu/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 44
+    },
+    {
+      "manga_id": "dff02430-2685-4657-b1fc-2f9916fe85e6",
+      "title": "Grand Duchess’s Constitution",
+      "folder": "Grand Duchess’s Constitution",
+      "cover": "api/komik/Grand Duchess’s Constitution/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 74
+    },
+    {
+      "manga_id": "9889aa4d-ca70-465c-83f4-19316baedabc",
+      "title": "Baby Tyrant",
+      "folder": "Baby Tyrant",
+      "cover": "api/komik/Baby Tyrant/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 106
+    },
+    {
       "manga_id": "30e12cda-cbdd-4c43-8a3b-a2dc53e5953a",
       "title": "Aching",
       "folder": "Aching",
@@ -2475,5 +2735,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 188
+  "total_komik": 208
 }
