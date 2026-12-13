@@ -1,12 +1,9 @@
 {
-  "id": "academy-s-genius-swordmaster",
-  "slug": "academy-s-genius-swordmaster",
+  "manga_id": "academy-s-genius-swordmaster",
   "title": "Academy’s Genius Swordmaster",
   "folder": "Academy’s Genius Swordmaster",
   "cover": "api/komik/Academy’s Genius Swordmaster/Label/cover.jpg",
   "country_id": "KR",
-  "kind": "Manhwa",
-  "status": "Ongoing",
   "rating": "8.7",
   "description": "Baca Academy’s Genius Swordmaster bahasa Indonesia terbaru di FAHMZY.",
   "total_chapters": 3,
@@ -16,6 +13,7 @@
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
+      "label_image": "",
       "total_pages": 19
     },
     {
@@ -23,6 +21,7 @@
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
+      "label_image": "",
       "total_pages": 21
     },
     {
@@ -30,6 +29,7 @@
       "chapter_number": 3,
       "label": "Chapter 3",
       "folder": "cp3",
+      "label_image": "",
       "total_pages": 22
     }
   ]
