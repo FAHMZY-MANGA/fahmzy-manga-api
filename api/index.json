@@ -103,6 +103,266 @@
   ],
   "komik": [
     {
+      "manga_id": "7f3b1f72-c623-4a41-b970-255c3012e272",
+      "title": "My Meddler in Love",
+      "folder": "My Meddler in Love",
+      "cover": "api/komik/My Meddler in Love/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 55
+    },
+    {
+      "manga_id": "5587e9b2-4b5e-46b6-ab72-0bc9bddf0cb5",
+      "title": "War of the Adults",
+      "folder": "War of the Adults",
+      "cover": "api/komik/War of the Adults/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 46
+    },
+    {
+      "manga_id": "11ecc266-ead4-4728-b21a-5ac34afb140c",
+      "title": "She’s Not Our Daughter!",
+      "folder": "She’s Not Our Daughter!",
+      "cover": "api/komik/She’s Not Our Daughter!/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 56
+    },
+    {
+      "manga_id": "1ffc8c36-f2be-4b5c-9c69-0cd4594431c4",
+      "title": "Wasn’t I the Female Lead of a Regret Novel",
+      "folder": "Wasn’t I the Female Lead of a Regret Novel",
+      "cover": "api/komik/Wasn’t I the Female Lead of a Regret Novel/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 33
+    },
+    {
+      "manga_id": "52d488d1-81be-4e16-8ebc-286843e9e1b4",
+      "title": "Everyone Else Became a Romance Fantasy Heroine, But I Became a Closet Monster",
+      "folder": "Everyone Else Became a Romance Fantasy Heroine, But I Became a Closet Monster",
+      "cover": "api/komik/Everyone Else Became a Romance Fantasy Heroine, But I Became a Closet Monster/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 28
+    },
+    {
+      "manga_id": "e5d7a13f-5d60-4b6c-9e0f-4268e540cc68",
+      "title": "Equation Without Error",
+      "folder": "Equation Without Error",
+      "cover": "api/komik/Equation Without Error/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 15
+    },
+    {
+      "manga_id": "bf82dd69-459b-4eb4-be07-708e270d5d0b",
+      "title": "The Emperor Is Annoyed by the Maid",
+      "folder": "The Emperor Is Annoyed by the Maid",
+      "cover": "api/komik/The Emperor Is Annoyed by the Maid/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 64
+    },
+    {
+      "manga_id": "eb955cb5-c699-4ffc-8f39-936307166903",
+      "title": "The Mansion Awaits Spring",
+      "folder": "The Mansion Awaits Spring",
+      "cover": "api/komik/The Mansion Awaits Spring/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 44
+    },
+    {
+      "manga_id": "69b19d2a-4596-4689-b296-71cfa1ac62f9",
+      "title": "Marriage Protection Scandal",
+      "folder": "Marriage Protection Scandal",
+      "cover": "api/komik/Marriage Protection Scandal/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 35
+    },
+    {
+      "manga_id": "fe3c0dfb-3951-4942-8b72-de04fe7ade63",
+      "title": "My Sister Is the Main Character",
+      "folder": "My Sister Is the Main Character",
+      "cover": "api/komik/My Sister Is the Main Character/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 34
+    },
+    {
+      "manga_id": "7928491f-078a-470d-b12c-ebcb85b7ddae",
+      "title": "Husband Thief",
+      "folder": "Husband Thief",
+      "cover": "api/komik/Husband Thief/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 46
+    },
+    {
+      "manga_id": "799718aa-7395-42f9-b643-0ac9580a59fa",
+      "title": "Magic Maker – Isekai Mahou no Tsukurikata",
+      "folder": "Magic Maker – Isekai Mahou no Tsukurikata",
+      "cover": "api/komik/Magic Maker – Isekai Mahou no Tsukurikata/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 18
+    },
+    {
+      "manga_id": "ddfa604f-1a3d-44b2-9418-6436d4b1ba6a",
+      "title": "The Arranged Suitor Was the Kidnapper",
+      "folder": "The Arranged Suitor Was the Kidnapper",
+      "cover": "api/komik/The Arranged Suitor Was the Kidnapper/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 31
+    },
+    {
+      "manga_id": "8a84dc8a-6ca1-4a75-8772-303055ef4511",
+      "title": "Get in My Bed, Supporting Male Leads!",
+      "folder": "Get in My Bed, Supporting Male Leads!",
+      "cover": "api/komik/Get in My Bed, Supporting Male Leads!/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 58
+    },
+    {
+      "manga_id": "276fcf6f-be12-4e38-a0db-2c8d0cc267fd",
+      "title": "En Travesti – I Became a Fake Prince",
+      "folder": "En Travesti – I Became a Fake Prince",
+      "cover": "api/komik/En Travesti – I Became a Fake Prince/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 36
+    },
+    {
+      "manga_id": "1f10a09e-5333-4e76-8244-68c606beb0a2",
+      "title": "Wortenia Senki",
+      "folder": "Wortenia Senki",
+      "cover": "api/komik/Wortenia Senki/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 48
+    },
+    {
+      "manga_id": "95854e71-395e-46c7-bf25-8355aaf3ba11",
+      "title": "Obsessive Love Kills the Saintess Twice",
+      "folder": "Obsessive Love Kills the Saintess Twice",
+      "cover": "api/komik/Obsessive Love Kills the Saintess Twice/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 31
+    },
+    {
+      "manga_id": "be341b42-3a9b-4ea5-9b45-d6bea06c38ec",
+      "title": "When My Pet Became the Villain",
+      "folder": "When My Pet Became the Villain",
+      "cover": "api/komik/When My Pet Became the Villain/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 40
+    },
+    {
+      "manga_id": "aa401d0d-53c7-4ba4-8fa2-cd816ee3f93e",
+      "title": "The Calamity Prince Desires the Fake Princess",
+      "folder": "The Calamity Prince Desires the Fake Princess",
+      "cover": "api/komik/The Calamity Prince Desires the Fake Princess/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 31
+    },
+    {
+      "manga_id": "bf5595d9-0628-45ff-addd-3987c2349ddd",
+      "title": "Shikkoku Tsukai no Saikyo Yusha Nakama Zen’in ni Uragira Retanode Saikyo no Mamono",
+      "folder": "Shikkoku Tsukai no Saikyo Yusha Nakama Zen’in ni Uragira Retanode Saikyo no Mamono",
+      "cover": "",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 104
+    },
+    {
       "manga_id": "1ae79b06-3e72-4883-a43c-901801ee3bf2",
       "title": "The Heavenly Demon Cult’s Strongest Maid",
       "folder": "The Heavenly Demon Cult’s Strongest Maid",
@@ -4564,5 +4824,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 349
+  "total_komik": 369
 }
