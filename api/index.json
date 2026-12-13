@@ -103,6 +103,266 @@
   ],
   "komik": [
     {
+      "manga_id": "30e12cda-cbdd-4c43-8a3b-a2dc53e5953a",
+      "title": "Aching",
+      "folder": "Aching",
+      "cover": "api/komik/Aching/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 37
+    },
+    {
+      "manga_id": "73d10ae7-88c0-4c36-8e52-3d61dd94570c",
+      "title": "Shuumatsu no Valkyrie",
+      "folder": "Shuumatsu no Valkyrie",
+      "cover": "api/komik/Shuumatsu no Valkyrie/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 200
+    },
+    {
+      "manga_id": "fdcd0954-1a74-4dec-9b5b-f7f2c7624482",
+      "title": "Became the youngest Sister-in-Law of the Ruined Harem Male Leads",
+      "folder": "Became the youngest Sister-in-Law of the Ruined Harem Male Leads",
+      "cover": "api/komik/Became the youngest Sister-in-Law of the Ruined Harem Male Leads/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 88
+    },
+    {
+      "manga_id": "4bc52056-7f55-41c2-9001-d5baf439a636",
+      "title": "My Desire Is Not a Sin",
+      "folder": "My Desire Is Not a Sin",
+      "cover": "api/komik/My Desire Is Not a Sin/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 58
+    },
+    {
+      "manga_id": "9c3b5f3d-88ca-4736-9721-327f6fb013bd",
+      "title": "Ouritsu Mahou Gakuen no Saikasei Slum Agari no Saikyou Mahoushi, Kizoku darake no Gakuen de Musou suru",
+      "folder": "Ouritsu Mahou Gakuen no Saikasei Slum Agari no Saikyou Mahoushi, Kizoku darake no Gakuen de Musou suru",
+      "cover": "api/komik/Ouritsu Mahou Gakuen no Saikasei Slum Agari no Saikyou Mahoushi, Kizoku darake no Gakuen de Musou suru/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 147
+    },
+    {
+      "manga_id": "742d9721-7cb4-4cce-8aac-83e1ef3c9ab9",
+      "title": "Zodiac Girl",
+      "folder": "Zodiac Girl",
+      "cover": "api/komik/Zodiac Girl/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 38
+    },
+    {
+      "manga_id": "e59d893e-d051-4e78-9517-5d7de4c11b2f",
+      "title": "Sono Bisque Doll wa Koi wo suru",
+      "folder": "Sono Bisque Doll wa Koi wo suru",
+      "cover": "api/komik/Sono Bisque Doll wa Koi wo suru/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 115
+    },
+    {
+      "manga_id": "4ef0b99b-20d3-4da8-bb73-9c3768f32699",
+      "title": "The Count’s Secret Maid",
+      "folder": "The Count’s Secret Maid",
+      "cover": "api/komik/The Count’s Secret Maid/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 118
+    },
+    {
+      "manga_id": "4fe4914c-2984-4b26-a343-fc26022a5855",
+      "title": "Father, I Won’t Do Anything",
+      "folder": "Father, I Won’t Do Anything",
+      "cover": "api/komik/Father, I Won’t Do Anything/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 95
+    },
+    {
+      "manga_id": "6efcfb5e-7e5e-4883-b01a-758bd81b1134",
+      "title": "Game Obu Familia – Family Senki",
+      "folder": "Game Obu Familia – Family Senki",
+      "cover": "api/komik/Game Obu Familia – Family Senki/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 89
+    },
+    {
+      "manga_id": "19985f03-3559-4dc1-a907-6f05f6c2bce9",
+      "title": "Megami no Kafeterasu",
+      "folder": "Megami no Kafeterasu",
+      "cover": "api/komik/Megami no Kafeterasu/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 216
+    },
+    {
+      "manga_id": "c09e113a-bbf8-423a-b1eb-71613049dcd4",
+      "title": "The Terminally Ill Baby Healer Doesn’t Hide Her Genius",
+      "folder": "The Terminally Ill Baby Healer Doesn’t Hide Her Genius",
+      "cover": "api/komik/The Terminally Ill Baby Healer Doesn’t Hide Her Genius/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 66
+    },
+    {
+      "manga_id": "df5cbdc7-5417-4a3f-922b-1be98b91e366",
+      "title": "My Academic System Is Making Me Date!",
+      "folder": "My Academic System Is Making Me Date!",
+      "cover": "api/komik/My Academic System Is Making Me Date!/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 44
+    },
+    {
+      "manga_id": "57c40a20-fdf0-4813-ad5b-b752e009d6c2",
+      "title": "The Crown I Will Take From You",
+      "folder": "The Crown I Will Take From You",
+      "cover": "api/komik/The Crown I Will Take From You/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 60
+    },
+    {
+      "manga_id": "c12b2ddc-557f-4f2b-afd2-116926129899",
+      "title": "Tomb Raider King End Line",
+      "folder": "Tomb Raider King End Line",
+      "cover": "api/komik/Tomb Raider King End Line/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 36
+    },
+    {
+      "manga_id": "fc8337f8-e668-4ea2-aed1-49e18a3ae837",
+      "title": "You Get Dumb When You’re in Love",
+      "folder": "You Get Dumb When You’re in Love",
+      "cover": "api/komik/You Get Dumb When You’re in Love/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 34
+    },
+    {
+      "manga_id": "42f88e95-c8b0-46ea-8bf4-c7d88167b205",
+      "title": "Lv. 99 Princess of Black Flame",
+      "folder": "Lv. 99 Princess of Black Flame",
+      "cover": "api/komik/Lv. 99 Princess of Black Flame/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 59
+    },
+    {
+      "manga_id": "87c98f0a-f3aa-4f6f-be58-1007c2256ba3",
+      "title": "Otome Game Sekai wa Mob ni Kibishii Sekai Des",
+      "folder": "Otome Game Sekai wa Mob ni Kibishii Sekai Des",
+      "cover": "api/komik/Otome Game Sekai wa Mob ni Kibishii Sekai Des/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 83
+    },
+    {
+      "manga_id": "cec80331-7841-43a9-8bc8-7002f3e237ab",
+      "title": "Rebirth of a Dark Mage Unveiling a Zombie Planet from the Start",
+      "folder": "Rebirth of a Dark Mage Unveiling a Zombie Planet from the Start",
+      "cover": "api/komik/Rebirth of a Dark Mage Unveiling a Zombie Planet from the Start/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 45
+    },
+    {
+      "manga_id": "b8b7822a-c9b7-4e13-839f-0f082d48ff8f",
+      "title": "The Jaegal Clan’s Son-in-Law for a Bowl of Jjajangmyeon",
+      "folder": "The Jaegal Clan’s Son-in-Law for a Bowl of Jjajangmyeon",
+      "cover": "api/komik/The Jaegal Clan’s Son-in-Law for a Bowl of Jjajangmyeon/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 69
+    },
+    {
       "manga_id": "ee702db2-7ebf-4587-99d0-52215842b1b7",
       "title": "Transmigrating To The Otherworld Once More",
       "folder": "Transmigrating To The Otherworld Once More",
@@ -2215,5 +2475,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 168
+  "total_komik": 188
 }
