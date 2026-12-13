@@ -103,6 +103,266 @@
   ],
   "komik": [
     {
+      "manga_id": "03826143-4f20-45d8-8426-af1236324ff1",
+      "title": "Legendary Car-Hailing System",
+      "folder": "Legendary Car-Hailing System",
+      "cover": "api/komik/Legendary Car-Hailing System/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 160
+    },
+    {
+      "manga_id": "dcab6069-1747-49b6-807a-a940add77bf4",
+      "title": "Surviving in a School of Ghost Stories",
+      "folder": "Surviving in a School of Ghost Stories",
+      "cover": "api/komik/Surviving in a School of Ghost Stories/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 78
+    },
+    {
+      "manga_id": "c02444f4-1b59-41e6-8546-fc9a9cd35f42",
+      "title": "This Emperor Runs a Marriage Scam",
+      "folder": "This Emperor Runs a Marriage Scam",
+      "cover": "api/komik/This Emperor Runs a Marriage Scam/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 50
+    },
+    {
+      "manga_id": "0507ae34-5c3f-47f4-bd2b-87ec5112c89c",
+      "title": "Amagami-san Chi no Enmusubi",
+      "folder": "Amagami-san Chi no Enmusubi",
+      "cover": "api/komik/Amagami-san Chi no Enmusubi/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 191
+    },
+    {
+      "manga_id": "87b61bbe-6e93-4588-80b6-cb7a81ddee12",
+      "title": "A Guide to the Right Life for Rankers",
+      "folder": "A Guide to the Right Life for Rankers",
+      "cover": "api/komik/A Guide to the Right Life for Rankers/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 90
+    },
+    {
+      "manga_id": "6391c73f-ef92-4a6a-8997-7d609ed05939",
+      "title": "The Last Master of Jongnam Sect",
+      "folder": "The Last Master of Jongnam Sect",
+      "cover": "api/komik/The Last Master of Jongnam Sect/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 42
+    },
+    {
+      "manga_id": "e5c6c4e5-959e-4de4-9549-db50fa76cacd",
+      "title": "The Baddest Villainess Is Back",
+      "folder": "The Baddest Villainess Is Back",
+      "cover": "api/komik/The Baddest Villainess Is Back/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 35
+    },
+    {
+      "manga_id": "999769c4-a8a0-4bdb-a6f6-52de20972740",
+      "title": "Serim’s Golden Rule",
+      "folder": "Serim’s Golden Rule",
+      "cover": "api/komik/Serim’s Golden Rule/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 26
+    },
+    {
+      "manga_id": "d343e302-b00d-4518-8387-42be2c023f88",
+      "title": "Arelyn Is Sick and Tired",
+      "folder": "Arelyn Is Sick and Tired",
+      "cover": "api/komik/Arelyn Is Sick and Tired/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 89
+    },
+    {
+      "manga_id": "cd277d36-4489-4437-89d9-d6e3e01094c9",
+      "title": "I Became the Contract Mother of the Grim Reaper Duke’s Family, and They Became Obsessed With Me",
+      "folder": "I Became the Contract Mother of the Grim Reaper Duke’s Family, and They Became Obsessed With Me",
+      "cover": "api/komik/I Became the Contract Mother of the Grim Reaper Duke’s Family, and They Became Obsessed With Me/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 83
+    },
+    {
+      "manga_id": "7453321f-c724-459c-bfe0-92d4ea5c1d44",
+      "title": "I’m the Tyrant’s Baby, But My Family Adores Me",
+      "folder": "I’m the Tyrant’s Baby, But My Family Adores Me",
+      "cover": "api/komik/I’m the Tyrant’s Baby, But My Family Adores Me/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 55
+    },
+    {
+      "manga_id": "35ff8bca-6322-4abf-b43c-9e293d7edca8",
+      "title": "Retired Demon King",
+      "folder": "Retired Demon King",
+      "cover": "api/komik/Retired Demon King/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 27
+    },
+    {
+      "manga_id": "819d34f3-28be-47c2-beac-ac5711c431a8",
+      "title": "Girl-Go",
+      "folder": "Girl-Go",
+      "cover": "api/komik/Girl-Go/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 57
+    },
+    {
+      "manga_id": "133b2d12-0988-4163-9076-10a8ca158cf8",
+      "title": "Baby Fairies Are Villains",
+      "folder": "Baby Fairies Are Villains",
+      "cover": "api/komik/Baby Fairies Are Villains/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 80
+    },
+    {
+      "manga_id": "aa01aeec-f55b-4754-9818-6c68ba0015ef",
+      "title": "Unbeknownst to Me, I am Secretly Dating the Emperor",
+      "folder": "Unbeknownst to Me, I am Secretly Dating the Emperor",
+      "cover": "api/komik/Unbeknownst to Me, I am Secretly Dating the Emperor/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 51
+    },
+    {
+      "manga_id": "59912029-b1c2-4ee7-b69a-bfac78a181fc",
+      "title": "The Male Leads Are Trapped in My House",
+      "folder": "The Male Leads Are Trapped in My House",
+      "cover": "api/komik/The Male Leads Are Trapped in My House/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 77
+    },
+    {
+      "manga_id": "01dca732-b60d-4c2b-b4d3-85237667a88a",
+      "title": "Lord of the Mysteries",
+      "folder": "Lord of the Mysteries",
+      "cover": "api/komik/Lord of the Mysteries/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 16
+    },
+    {
+      "manga_id": "8900a6c4-3747-453b-971f-7670f8a0ff26",
+      "title": "The Villainess is a Millionaire Solver",
+      "folder": "The Villainess is a Millionaire Solver",
+      "cover": "api/komik/The Villainess is a Millionaire Solver/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 45
+    },
+    {
+      "manga_id": "e1d19a82-31f2-47c3-8937-0de79bc1bec3",
+      "title": "Though I’m a Homebody, I Found Myself in a Dark Captive Genre",
+      "folder": "Though I’m a Homebody, I Found Myself in a Dark Captive Genre",
+      "cover": "api/komik/Though I’m a Homebody, I Found Myself in a Dark Captive Genre/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 64
+    },
+    {
+      "manga_id": "7d975e4f-6dda-4acb-b4dd-ee20248ca2e1",
+      "title": "Philomel the Fake",
+      "folder": "Philomel the Fake",
+      "cover": "api/komik/Philomel the Fake/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 127
+    },
+    {
       "manga_id": "3b082a43-47a8-4159-91d7-31beb40d7371",
       "title": "Mission Yozakura Family",
       "folder": "Mission Yozakura Family",
@@ -2735,5 +2995,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 208
+  "total_komik": 228
 }
