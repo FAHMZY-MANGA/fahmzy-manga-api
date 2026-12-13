@@ -103,6 +103,266 @@
   ],
   "komik": [
     {
+      "manga_id": "35c3d371-dadf-40b3-83d7-745ad3436477",
+      "title": "The Maid With a Child",
+      "folder": "The Maid With a Child",
+      "cover": "api/komik/The Maid With a Child/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 40
+    },
+    {
+      "manga_id": "4af98cfe-4b03-477b-ab32-f59df3641a40",
+      "title": "The Demon King’s Channel",
+      "folder": "The Demon King’s Channel",
+      "cover": "api/komik/The Demon King’s Channel/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 51
+    },
+    {
+      "manga_id": "02a204f8-41dc-4138-9ed9-c74ef8ab6bed",
+      "title": "The Villainous Duke’s Daughter Hides Her Identity",
+      "folder": "The Villainous Duke’s Daughter Hides Her Identity",
+      "cover": "api/komik/The Villainous Duke’s Daughter Hides Her Identity/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 30
+    },
+    {
+      "manga_id": "26566d44-01bc-404e-bbfa-ce7e5333b58c",
+      "title": "Unofficial Campus Couple",
+      "folder": "Unofficial Campus Couple",
+      "cover": "api/komik/Unofficial Campus Couple/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 28
+    },
+    {
+      "manga_id": "3dd24a33-14bb-426b-a820-d5bed1b7d63f",
+      "title": "My Husband Is The Possessed Main Character",
+      "folder": "My Husband Is The Possessed Main Character",
+      "cover": "api/komik/My Husband Is The Possessed Main Character/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 58
+    },
+    {
+      "manga_id": "ad42e1b8-7195-4660-bf53-e2151256de02",
+      "title": "It’s Annoying Because My Childhood Friend Is An Archmage",
+      "folder": "It’s Annoying Because My Childhood Friend Is An Archmage",
+      "cover": "api/komik/It’s Annoying Because My Childhood Friend Is An Archmage/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 22
+    },
+    {
+      "manga_id": "3ac41255-dfea-4cb2-87ac-ffc82f0327e1",
+      "title": "The Painless Player",
+      "folder": "The Painless Player",
+      "cover": "api/komik/The Painless Player/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 47
+    },
+    {
+      "manga_id": "19cfcf9a-1cb8-46d9-a4aa-4d95fb937247",
+      "title": "Miss Pendleton",
+      "folder": "Miss Pendleton",
+      "cover": "api/komik/Miss Pendleton/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 81
+    },
+    {
+      "manga_id": "ac4df77c-deaa-41d8-bcea-f268106f98cd",
+      "title": "Adopting the Male Protagonist Changed the Genre",
+      "folder": "Adopting the Male Protagonist Changed the Genre",
+      "cover": "api/komik/Adopting the Male Protagonist Changed the Genre/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 40
+    },
+    {
+      "manga_id": "4a9d72fe-a059-4097-bf52-55f8fa88b543",
+      "title": "The Serpent of Paradise",
+      "folder": "The Serpent of Paradise",
+      "cover": "api/komik/The Serpent of Paradise/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 34
+    },
+    {
+      "manga_id": "d198669a-02a4-4308-9af1-a1b2ed4e2058",
+      "title": "Return of the Namgung Clan’s Granddaughter",
+      "folder": "Return of the Namgung Clan’s Granddaughter",
+      "cover": "api/komik/Return of the Namgung Clan’s Granddaughter/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 26
+    },
+    {
+      "manga_id": "870f2c58-ba84-4c81-9d21-71103ad66102",
+      "title": "How to Survive as the Daughter of the Emperor Who Killed Me",
+      "folder": "How to Survive as the Daughter of the Emperor Who Killed Me",
+      "cover": "api/komik/How to Survive as the Daughter of the Emperor Who Killed Me/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 49
+    },
+    {
+      "manga_id": "dfb50275-6f88-449f-9153-2cd39a545437",
+      "title": "Cerberus",
+      "folder": "Cerberus",
+      "cover": "api/komik/Cerberus/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 26
+    },
+    {
+      "manga_id": "7beac381-36ac-40b8-8d1a-911f3a35442b",
+      "title": "The Obsessive Maniac Is Trying to Confine Me",
+      "folder": "The Obsessive Maniac Is Trying to Confine Me",
+      "cover": "api/komik/The Obsessive Maniac Is Trying to Confine Me/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 47
+    },
+    {
+      "manga_id": "8ec69d35-d7de-44bb-9acd-c2bf896b6a1a",
+      "title": "1st in Class Hides Regression",
+      "folder": "1st in Class Hides Regression",
+      "cover": "api/komik/1st in Class Hides Regression/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 26
+    },
+    {
+      "manga_id": "693c1ad3-156b-4cfa-9d6e-464f2f24d47f",
+      "title": "Dangerous Newlyweds",
+      "folder": "Dangerous Newlyweds",
+      "cover": "api/komik/Dangerous Newlyweds/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 56
+    },
+    {
+      "manga_id": "eef02f6b-d69e-4ab0-bf3a-8573f2b90812",
+      "title": "Duchess in Ruins",
+      "folder": "Duchess in Ruins",
+      "cover": "api/komik/Duchess in Ruins/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 77
+    },
+    {
+      "manga_id": "8380dc08-f2dc-442d-8a57-d5e2e11edd0f",
+      "title": "Erica, When a Friend Is Obsessed With Me",
+      "folder": "Erica, When a Friend Is Obsessed With Me",
+      "cover": "api/komik/Erica, When a Friend Is Obsessed With Me/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 34
+    },
+    {
+      "manga_id": "1f326e1b-2f36-4558-9bab-85fc55d44dd2",
+      "title": "Let’s Pretend We Don’t Know Each Other",
+      "folder": "Let’s Pretend We Don’t Know Each Other",
+      "cover": "api/komik/Let’s Pretend We Don’t Know Each Other/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 44
+    },
+    {
+      "manga_id": "a0a7e271-1743-4d2c-a001-a97b78252b5f",
+      "title": "The Search for the Duchess’s Husband",
+      "folder": "The Search for the Duchess’s Husband",
+      "cover": "api/komik/The Search for the Duchess’s Husband/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 40
+    },
+    {
       "manga_id": "b1309e0d-506e-41b8-b119-1c2b39c568dd",
       "title": "Cartel",
       "folder": "Cartel",
@@ -3775,5 +4035,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 288
+  "total_komik": 308
 }
