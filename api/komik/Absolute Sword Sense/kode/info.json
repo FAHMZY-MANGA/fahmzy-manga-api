@@ -1,12 +1,9 @@
 {
-  "id": "absolute-sword-sense",
-  "slug": "absolute-sword-sense",
+  "manga_id": "absolute-sword-sense",
   "title": "Absolute Sword Sense",
   "folder": "Absolute Sword Sense",
   "cover": "api/komik/Absolute Sword Sense/Label/cover.jpg",
   "country_id": "KR",
-  "kind": "Manhwa",
-  "status": "Ongoing",
   "rating": "8.7",
   "description": "Baca Absolute Sword Sense bahasa Indonesia terbaru di FAHMZY.",
   "total_chapters": 3,
@@ -16,6 +13,7 @@
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
+      "label_image": "",
       "total_pages": 27
     },
     {
@@ -23,6 +21,7 @@
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
+      "label_image": "",
       "total_pages": 22
     },
     {
@@ -30,6 +29,7 @@
       "chapter_number": 3,
       "label": "Chapter 3",
       "folder": "cp3",
+      "label_image": "",
       "total_pages": 18
     }
   ]
