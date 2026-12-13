@@ -103,6 +103,266 @@
   ],
   "komik": [
     {
+      "manga_id": "1ae79b06-3e72-4883-a43c-901801ee3bf2",
+      "title": "The Heavenly Demon Cult’s Strongest Maid",
+      "folder": "The Heavenly Demon Cult’s Strongest Maid",
+      "cover": "api/komik/The Heavenly Demon Cult’s Strongest Maid/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 45
+    },
+    {
+      "manga_id": "5208efe2-2cb5-4319-80ad-743f1ad04616",
+      "title": "The Villainess I Possessed Is Raising Hell",
+      "folder": "The Villainess I Possessed Is Raising Hell",
+      "cover": "api/komik/The Villainess I Possessed Is Raising Hell/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 40
+    },
+    {
+      "manga_id": "fb324635-d138-451e-8e24-8feca0bb6380",
+      "title": "The Forgotten Field",
+      "folder": "The Forgotten Field",
+      "cover": "api/komik/The Forgotten Field/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 44
+    },
+    {
+      "manga_id": "0a88988d-7829-44fd-846e-0d5971f0b47e",
+      "title": "Can I Cry Now",
+      "folder": "Can I Cry Now",
+      "cover": "api/komik/Can I Cry Now/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 65
+    },
+    {
+      "manga_id": "36f3a6f7-a3b7-4796-8655-26c067c76775",
+      "title": "I’ll Pay for your Life, Let’s Both Go Crazy Together!",
+      "folder": "I’ll Pay for your Life, Let’s Both Go Crazy Together!",
+      "cover": "api/komik/I’ll Pay for your Life, Let’s Both Go Crazy Together!/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 51
+    },
+    {
+      "manga_id": "58f6d070-2257-4c0a-8467-4852e900df87",
+      "title": "The Cleaners Agent",
+      "folder": "The Cleaners Agent",
+      "cover": "api/komik/The Cleaners Agent/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 37
+    },
+    {
+      "manga_id": "fe55ab5c-15fe-4f8d-82dd-59cbbd7705e4",
+      "title": "Anyone Beats the Original",
+      "folder": "Anyone Beats the Original",
+      "cover": "api/komik/Anyone Beats the Original/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 100
+    },
+    {
+      "manga_id": "6e9adc19-82a3-4235-a29e-d7d9889a1599",
+      "title": "I Hate This Kind Of Reverse Harem",
+      "folder": "I Hate This Kind Of Reverse Harem",
+      "cover": "api/komik/I Hate This Kind Of Reverse Harem/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 54
+    },
+    {
+      "manga_id": "710b1878-9e42-4d18-a523-c6e690a98426",
+      "title": "The Little Sprout Who Bloomed in the Villainous Duke’s Family",
+      "folder": "The Little Sprout Who Bloomed in the Villainous Duke’s Family",
+      "cover": "api/komik/The Little Sprout Who Bloomed in the Villainous Duke’s Family/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 31
+    },
+    {
+      "manga_id": "6802c249-6490-4bc1-8924-d4e22dc15d70",
+      "title": "Black but Pure White",
+      "folder": "Black but Pure White",
+      "cover": "api/komik/Black but Pure White/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 17
+    },
+    {
+      "manga_id": "1619f737-e946-42be-99bd-7e1b047347f2",
+      "title": "Rettou Me no Tensei Majutsushi Shiitage Rareta Moto Yuusha wa Mirai no Sekai o Yoyuu de Ikinuku",
+      "folder": "Rettou Me no Tensei Majutsushi Shiitage Rareta Moto Yuusha wa Mirai no Sekai o Yoyuu de Ikinuku",
+      "cover": "api/komik/Rettou Me no Tensei Majutsushi Shiitage Rareta Moto Yuusha wa Mirai no Sekai o Yoyuu de Ikinuku/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 112
+    },
+    {
+      "manga_id": "114819ed-ad1d-44bf-a93e-74a2d5b6f72d",
+      "title": "I Became a Human Daughter",
+      "folder": "I Became a Human Daughter",
+      "cover": "api/komik/I Became a Human Daughter/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 54
+    },
+    {
+      "manga_id": "cad2eaa0-4255-47fb-9d2b-9151a1818fee",
+      "title": "The Villainess Directs a RoFan",
+      "folder": "The Villainess Directs a RoFan",
+      "cover": "api/komik/The Villainess Directs a RoFan/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 46
+    },
+    {
+      "manga_id": "6507e2b7-6fc8-425a-b8ec-46ca907a3c8f",
+      "title": "Don’t look for the resurrected Villainess",
+      "folder": "Don’t look for the resurrected Villainess",
+      "cover": "api/komik/Don’t look for the resurrected Villainess/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 48
+    },
+    {
+      "manga_id": "125c60ef-f4dc-4e7d-96ed-abea699f8b75",
+      "title": "From Disgraced Lady to Beloved Stepmother",
+      "folder": "From Disgraced Lady to Beloved Stepmother",
+      "cover": "api/komik/From Disgraced Lady to Beloved Stepmother/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 34
+    },
+    {
+      "manga_id": "9e2e7b93-afb1-4ee9-ba3b-8db29f2e5991",
+      "title": "The Butterfly That Swallowed the Fog",
+      "folder": "The Butterfly That Swallowed the Fog",
+      "cover": "api/komik/The Butterfly That Swallowed the Fog/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 43
+    },
+    {
+      "manga_id": "c000ea73-2e66-44d9-bc25-075fa1939cbe",
+      "title": "Marked as the Tyrant’s Daughter-in-law",
+      "folder": "Marked as the Tyrant’s Daughter-in-law",
+      "cover": "api/komik/Marked as the Tyrant’s Daughter-in-law/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 34
+    },
+    {
+      "manga_id": "1370813a-56e6-4992-b824-0e2a2cb4951e",
+      "title": "The Delinquent’s First Love",
+      "folder": "The Delinquent’s First Love",
+      "cover": "api/komik/The Delinquent’s First Love/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 49
+    },
+    {
+      "manga_id": "88d68e24-9f3d-4836-984b-5a567cf661f4",
+      "title": "I’m the Commander of the Second Male Lead’s Knights",
+      "folder": "I’m the Commander of the Second Male Lead’s Knights",
+      "cover": "api/komik/I’m the Commander of the Second Male Lead’s Knights/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 37
+    },
+    {
+      "manga_id": "ebd77a15-f154-425f-9aef-dc45512a1ba3",
+      "title": "I Became the Duke’s Servant in Disguise",
+      "folder": "I Became the Duke’s Servant in Disguise",
+      "cover": "api/komik/I Became the Duke’s Servant in Disguise/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 97
+    },
+    {
       "manga_id": "c81007a9-de9c-4031-8e83-4e834f9380f5",
       "title": "My Empress Disciple Is About to Turn Dark",
       "folder": "My Empress Disciple Is About to Turn Dark",
@@ -4304,5 +4564,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 329
+  "total_komik": 349
 }
