@@ -103,6 +103,266 @@
   ],
   "komik": [
     {
+      "manga_id": "dfc9765d-4047-4dd4-a677-c02aeb315b3e",
+      "title": "I Will Raise the Villain Properly",
+      "folder": "I Will Raise the Villain Properly",
+      "cover": "api/komik/I Will Raise the Villain Properly/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 44
+    },
+    {
+      "manga_id": "a62115a2-74d6-4e5b-b047-b7876385d168",
+      "title": "Miss Ji-Hye, The Uncool Adult",
+      "folder": "Miss Ji-Hye, The Uncool Adult",
+      "cover": "api/komik/Miss Ji-Hye, The Uncool Adult/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 28
+    },
+    {
+      "manga_id": "39479e87-e041-4ba8-91db-6f6a9ec82aa4",
+      "title": "I Will Become the Villain’s Poison Taster",
+      "folder": "I Will Become the Villain’s Poison Taster",
+      "cover": "api/komik/I Will Become the Villain’s Poison Taster/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 124
+    },
+    {
+      "manga_id": "3f44620b-53ed-41ca-adf7-10b500ffb5e7",
+      "title": "The Scandal Maker Has Returned",
+      "folder": "The Scandal Maker Has Returned",
+      "cover": "api/komik/The Scandal Maker Has Returned/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 40
+    },
+    {
+      "manga_id": "8ffc9e44-5211-4057-b92c-9d7040633a2e",
+      "title": "I’m a Contract Stepmother, but the Tyrant Is Way Too Overprotective",
+      "folder": "I’m a Contract Stepmother, but the Tyrant Is Way Too Overprotective",
+      "cover": "api/komik/I’m a Contract Stepmother, but the Tyrant Is Way Too Overprotective/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 61
+    },
+    {
+      "manga_id": "e6675410-75e9-4ea8-a805-033573c05cdc",
+      "title": "The Beloved Incompetent Stepmom",
+      "folder": "The Beloved Incompetent Stepmom",
+      "cover": "api/komik/The Beloved Incompetent Stepmom/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 71
+    },
+    {
+      "manga_id": "f546fb19-b56a-4cee-b046-78808d799641",
+      "title": "Time of the Blind Beast",
+      "folder": "Time of the Blind Beast",
+      "cover": "api/komik/Time of the Blind Beast/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 77
+    },
+    {
+      "manga_id": "ca10ba24-c2c5-47d4-857b-73f02e811b87",
+      "title": "A Villain Consumed by Desire",
+      "folder": "A Villain Consumed by Desire",
+      "cover": "api/komik/A Villain Consumed by Desire/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 34
+    },
+    {
+      "manga_id": "733283af-d98d-4e4f-a89d-fe89608e9dc1",
+      "title": "The Girl Who See It",
+      "folder": "The Girl Who See It",
+      "cover": "api/komik/The Girl Who See It/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 84
+    },
+    {
+      "manga_id": "7105a9e4-e661-4261-abb5-c9bf23275594",
+      "title": "Became the Owner of a Poor Estate",
+      "folder": "Became the Owner of a Poor Estate",
+      "cover": "api/komik/Became the Owner of a Poor Estate/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 24
+    },
+    {
+      "manga_id": "9df66dce-6157-4b1c-b688-b605e205975e",
+      "title": "The Princess Imprints A Traitor",
+      "folder": "The Princess Imprints A Traitor",
+      "cover": "api/komik/The Princess Imprints A Traitor/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 132
+    },
+    {
+      "manga_id": "f69ed4ec-9de8-4c57-99c2-e47d9c00ea23",
+      "title": "The Immoral Duke Needs to Be Homeschooled",
+      "folder": "The Immoral Duke Needs to Be Homeschooled",
+      "cover": "api/komik/The Immoral Duke Needs to Be Homeschooled/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 58
+    },
+    {
+      "manga_id": "29251534-edae-4fa2-bd74-54029f50c7f6",
+      "title": "I’m Going to Become the Dark Duke’s Family",
+      "folder": "I’m Going to Become the Dark Duke’s Family",
+      "cover": "api/komik/I’m Going to Become the Dark Duke’s Family/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 43
+    },
+    {
+      "manga_id": "a25d3480-a903-4ecb-95aa-3928c0552a53",
+      "title": "The White Tiger Clan’s Baby Cotton Ball",
+      "folder": "The White Tiger Clan’s Baby Cotton Ball",
+      "cover": "api/komik/The White Tiger Clan’s Baby Cotton Ball/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 45
+    },
+    {
+      "manga_id": "6d775395-205a-46f1-8fea-64d9da51faa1",
+      "title": "Love Rips Zombie Apart",
+      "folder": "Love Rips Zombie Apart",
+      "cover": "api/komik/Love Rips Zombie Apart/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 14
+    },
+    {
+      "manga_id": "6fb15741-a691-4575-a620-aa5b2cdafaeb",
+      "title": "Welcome to the Rose Mansion",
+      "folder": "Welcome to the Rose Mansion",
+      "cover": "api/komik/Welcome to the Rose Mansion/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 68
+    },
+    {
+      "manga_id": "cb0eb5a8-9984-4eb8-84f1-5fb92438227a",
+      "title": "Purely Delinquent",
+      "folder": "Purely Delinquent",
+      "cover": "api/komik/Purely Delinquent/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 39
+    },
+    {
+      "manga_id": "de04be31-6da1-4795-b5e7-bd580afeaad8",
+      "title": "How to Dial Down a Gangster Male Lead",
+      "folder": "How to Dial Down a Gangster Male Lead",
+      "cover": "api/komik/How to Dial Down a Gangster Male Lead/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 63
+    },
+    {
+      "manga_id": "1bbc48a8-27b9-4389-be1c-30399d666003",
+      "title": "50 Ways to Dump the Psychopathic Mastermind",
+      "folder": "50 Ways to Dump the Psychopathic Mastermind",
+      "cover": "api/komik/50 Ways to Dump the Psychopathic Mastermind/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 35
+    },
+    {
+      "manga_id": "e0792825-04da-4ea3-bece-e410488ead8e",
+      "title": "The Villain's Pure Love",
+      "folder": "The Villain's Pure Love",
+      "cover": "api/komik/The Villain's Pure Love/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 53
+    },
+    {
       "manga_id": "d832b6db-4b8e-43d2-8560-80512811a55c",
       "title": "The Eldest Daughter of the Tang Clan of Sacheon Protects the Family",
       "folder": "The Eldest Daughter of the Tang Clan of Sacheon Protects the Family",
@@ -3255,5 +3515,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 248
+  "total_komik": 268
 }
