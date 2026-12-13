@@ -6,15 +6,87 @@
   "country_id": "KR",
   "rating": "8.8",
   "description": "Jinhyuk, satu-satunya pemain game \\[MENARA UJIAN] yang menyelesaikan sampai akhir meski popularitas game telah menurun. Hingga suatu hari \\[MENARA UJIAN] menjadi kenyataan, Jinhyuk harus menyelesaikannya dengan segala elemen yang ia ketahui tentang game ini!!",
-  "total_chapters": 12,
+  "total_chapters": 100,
   "chapters": [
     {
-      "chapter_id": "61666603-79b3-48c8-a71b-c43292ccb7dd",
-      "chapter_number": 0,
-      "label": "Chapter 0",
-      "folder": "cp0",
+      "chapter_id": "6250d7fe-f66d-4a1d-aea0-66b6c17aca5d",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
       "label_image": "",
-      "total_pages": 32
+      "total_pages": 36
+    },
+    {
+      "chapter_id": "494a8989-2d9e-4fff-ba7f-337cacca3635",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 34
+    },
+    {
+      "chapter_id": "77c22355-2859-4112-b029-0ff46b2c3274",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 60
+    },
+    {
+      "chapter_id": "7d80f2b2-8301-4e6c-83fe-ae0c462ee353",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 40
+    },
+    {
+      "chapter_id": "dd2f3d4d-5b1b-4a83-adf1-558459e8b587",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 33
+    },
+    {
+      "chapter_id": "9391ce08-7aab-4b0f-96b9-933027cbb09f",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 35
+    },
+    {
+      "chapter_id": "7ae0fb22-c796-41ae-9cca-527e05d9150b",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 34
+    },
+    {
+      "chapter_id": "4b08cd0f-c0c0-46c6-b4bc-3c89c896d947",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "5ce262f5-8570-40d7-8da5-4686a89f8444",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 45
+    },
+    {
+      "chapter_id": "196cb93d-1c87-4b12-8cbb-c7990e0e6349",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 48
     }
   ]
 }
