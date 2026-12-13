@@ -103,6 +103,266 @@
   ],
   "komik": [
     {
+      "manga_id": "bed07aec-1c34-4c9c-9879-a844f515b16d",
+      "title": "Academy of Card",
+      "folder": "Academy of Card",
+      "cover": "api/komik/Academy of Card/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 8
+    },
+    {
+      "manga_id": "b0723e3e-f259-4c4a-b343-2bc1eb9953d3",
+      "title": "The Duke of Hermont’s Male Mistress",
+      "folder": "The Duke of Hermont’s Male Mistress",
+      "cover": "api/komik/The Duke of Hermont’s Male Mistress/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 19
+    },
+    {
+      "manga_id": "74cb4887-9176-4759-882d-575d6c62f5b2",
+      "title": "The Obsessive Male Leads Want to Eat Me Alive",
+      "folder": "The Obsessive Male Leads Want to Eat Me Alive",
+      "cover": "api/komik/The Obsessive Male Leads Want to Eat Me Alive/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 32
+    },
+    {
+      "manga_id": "bdf94de9-471d-48b1-ade2-290c0cb629b9",
+      "title": "A Despicable Marriage",
+      "folder": "A Despicable Marriage",
+      "cover": "api/komik/A Despicable Marriage/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 30
+    },
+    {
+      "manga_id": "00c79a1d-647e-4d15-9758-09c1562b3e7b",
+      "title": "One Day, My Sister Died",
+      "folder": "One Day, My Sister Died",
+      "cover": "api/komik/One Day, My Sister Died/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 68
+    },
+    {
+      "manga_id": "8b23310f-b194-43df-878e-96b41037620d",
+      "title": "I Ended Up Raising My Younger Self",
+      "folder": "I Ended Up Raising My Younger Self",
+      "cover": "api/komik/I Ended Up Raising My Younger Self/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 21
+    },
+    {
+      "manga_id": "a2b3340e-201d-4167-965d-9d0eac8135ed",
+      "title": "Abandoned, Is It Really Okay to Be Loved This Much",
+      "folder": "Abandoned, Is It Really Okay to Be Loved This Much",
+      "cover": "api/komik/Abandoned, Is It Really Okay to Be Loved This Much/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 17
+    },
+    {
+      "manga_id": "891c5c09-9c05-4c18-8eea-0e41e18bcc6f",
+      "title": "The Maid Kills Her Master Again Today",
+      "folder": "The Maid Kills Her Master Again Today",
+      "cover": "api/komik/The Maid Kills Her Master Again Today/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 30
+    },
+    {
+      "manga_id": "c7a85652-2438-4513-83d0-d808a1c828a6",
+      "title": "I Became the Adopted Daughter of the Sea Guardian",
+      "folder": "I Became the Adopted Daughter of the Sea Guardian",
+      "cover": "api/komik/I Became the Adopted Daughter of the Sea Guardian/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 33
+    },
+    {
+      "manga_id": "0556c4f5-f85d-448a-8a6a-c7505dfc684c",
+      "title": "I’m Finding a New Husband",
+      "folder": "I’m Finding a New Husband",
+      "cover": "api/komik/I’m Finding a New Husband/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 56
+    },
+    {
+      "manga_id": "0d073f64-c740-4ebb-862f-f45438953645",
+      "title": "The Beauty of Class 8",
+      "folder": "The Beauty of Class 8",
+      "cover": "api/komik/The Beauty of Class 8/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 25
+    },
+    {
+      "manga_id": "7978c2a4-1fd3-4f37-aa18-bd6dcf203159",
+      "title": "Our Ancestors are Watching",
+      "folder": "Our Ancestors are Watching",
+      "cover": "api/komik/Our Ancestors are Watching/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 20
+    },
+    {
+      "manga_id": "4c5f09b6-9ace-4187-b974-bf82959e076c",
+      "title": "Even Madness Strikes Thrice",
+      "folder": "Even Madness Strikes Thrice",
+      "cover": "api/komik/Even Madness Strikes Thrice/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 51
+    },
+    {
+      "manga_id": "1f6df19c-98c6-4dd6-8cd6-c358d33ddae6",
+      "title": "The Male Lead I Raised Is Obsessed With Me",
+      "folder": "The Male Lead I Raised Is Obsessed With Me",
+      "cover": "api/komik/The Male Lead I Raised Is Obsessed With Me/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 12
+    },
+    {
+      "manga_id": "ec550474-f569-4b80-82bd-7014fe4deedb",
+      "title": "Too Much To Call Us Friends",
+      "folder": "Too Much To Call Us Friends",
+      "cover": "api/komik/Too Much To Call Us Friends/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 20
+    },
+    {
+      "manga_id": "61eeff31-5b5a-479a-a4d0-16273313bbc3",
+      "title": "My Killer Neighbor",
+      "folder": "My Killer Neighbor",
+      "cover": "api/komik/My Killer Neighbor/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 30
+    },
+    {
+      "manga_id": "119b16dc-3600-4902-94c3-835a81a2bf25",
+      "title": "Became a Family with the Four Duke Brothers",
+      "folder": "Became a Family with the Four Duke Brothers",
+      "cover": "api/komik/Became a Family with the Four Duke Brothers/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 20
+    },
+    {
+      "manga_id": "d1eb73b0-484c-4424-974e-cd08ceafa83b",
+      "title": "I Married the Impotent Duke and Now I Want to Protect His Child",
+      "folder": "I Married the Impotent Duke and Now I Want to Protect His Child",
+      "cover": "api/komik/I Married the Impotent Duke and Now I Want to Protect His Child/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 22
+    },
+    {
+      "manga_id": "2d1a46c5-ebce-4b68-828f-1ffac08956ec",
+      "title": "Isshou Hatarakitakunai Ore ga Classmate",
+      "folder": "Isshou Hatarakitakunai Ore ga Classmate",
+      "cover": "api/komik/Isshou Hatarakitakunai Ore ga Classmate/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 3
+    },
+    {
+      "manga_id": "c2d1f80e-82da-4cbf-837c-a9adf5f9b679",
+      "title": "The Grand Duke Has Awakened in a Strange Place",
+      "folder": "The Grand Duke Has Awakened in a Strange Place",
+      "cover": "api/komik/The Grand Duke Has Awakened in a Strange Place/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 40
+    },
+    {
       "manga_id": "7d8b15ae-2a31-460f-9931-c9040b852e52",
       "title": "Childcare Diary With the Villain",
       "folder": "Childcare Diary With the Villain",
@@ -5084,5 +5344,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 389
+  "total_komik": 409
 }
