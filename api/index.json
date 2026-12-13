@@ -103,6 +103,136 @@
   ],
   "komik": [
     {
+      "manga_id": "bbc2b327-2a67-4fe0-908d-46b381a40d8b",
+      "title": "Survive As A Barbarian In The Game",
+      "folder": "Survive As A Barbarian In The Game",
+      "cover": "api/komik/Survive As A Barbarian In The Game/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.3",
+      "total_chapters": 172
+    },
+    {
+      "manga_id": "088e0611-f9d9-4732-a030-ede3c6f92a03",
+      "title": "Necromancer Academy’s Genius Summoner",
+      "folder": "Necromancer Academy’s Genius Summoner",
+      "cover": "api/komik/Necromancer Academy’s Genius Summoner/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.4",
+      "total_chapters": 228
+    },
+    {
+      "manga_id": "6691f8d2-c7c5-4b44-8bd7-f05ef66a88b3",
+      "title": "The Third Prince Of The Fallen Kingdom has Regressed",
+      "folder": "The Third Prince Of The Fallen Kingdom has Regressed",
+      "cover": "api/komik/The Third Prince Of The Fallen Kingdom has Regressed/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.5",
+      "total_chapters": 86
+    },
+    {
+      "manga_id": "f3d40191-a9f5-4dfc-b12e-c7a60d7a0a15",
+      "title": "Keep A Low Profile, Sect Leader",
+      "folder": "Keep A Low Profile, Sect Leader",
+      "cover": "api/komik/Keep A Low Profile, Sect Leader/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.4",
+      "total_chapters": 594
+    },
+    {
+      "manga_id": "848437eb-1345-40d1-b7f8-55f371e199f8",
+      "title": "Wind Breaker",
+      "folder": "Wind Breaker",
+      "cover": "api/komik/Wind Breaker/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 556
+    },
+    {
+      "manga_id": "2117a402-4b65-479b-9e2f-400537016127",
+      "title": "Archmage Restaurant",
+      "folder": "Archmage Restaurant",
+      "cover": "api/komik/Archmage Restaurant/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.2",
+      "total_chapters": 164
+    },
+    {
+      "manga_id": "6acc7daa-ba1e-451f-bd04-701477e3ea0b",
+      "title": "Top Tier Providence",
+      "folder": "Top Tier Providence",
+      "cover": "api/komik/Top Tier Providence/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.1",
+      "total_chapters": 293
+    },
+    {
+      "manga_id": "fa126b13-de0a-4cde-a325-5d4df44dc7f3",
+      "title": "Necromancer’s Evolutionary Traits",
+      "folder": "Necromancer’s Evolutionary Traits",
+      "cover": "api/komik/Necromancer’s Evolutionary Traits/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.4",
+      "total_chapters": 120
+    },
+    {
+      "manga_id": "56c552be-3ba1-41b8-975e-d77fd4e1bc2c",
+      "title": "My Bias Gets On The Last Train",
+      "folder": "My Bias Gets On The Last Train",
+      "cover": "api/komik/My Bias Gets On The Last Train/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.5",
+      "total_chapters": 91
+    },
+    {
+      "manga_id": "14423a1b-8d7e-41e2-af00-ba0ba655d5f9",
+      "title": "Regressor Instruction Manual",
+      "folder": "Regressor Instruction Manual",
+      "cover": "api/komik/Regressor Instruction Manual/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 218
+    },
+    {
       "manga_id": "caf1c938-7512-4850-9b60-9c15f9dca173",
       "title": "The Beginning After The End",
       "folder": "The Beginning After The End",
@@ -211,5 +341,5 @@
       "total_chapters": 100
     }
   ],
-  "total_komik": 12
+  "total_komik": 22
 }
