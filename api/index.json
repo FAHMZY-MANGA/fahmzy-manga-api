@@ -103,6 +103,136 @@
   ],
   "komik": [
     {
+      "manga_id": "397b201a-9155-4eb8-9c3e-c5438d004446",
+      "title": "The Baby Raises a Villain",
+      "folder": "The Baby Raises a Villain",
+      "cover": "api/komik/The Baby Raises a Villain/Label/cover.webp",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 66
+    },
+    {
+      "manga_id": "4771811e-a278-44f7-b858-b4fb00741c04",
+      "title": "Heart-Pounding Ghostly Poem",
+      "folder": "Heart-Pounding Ghostly Poem",
+      "cover": "api/komik/Heart-Pounding Ghostly Poem/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 72
+    },
+    {
+      "manga_id": "b1d8ffcb-5685-45c7-b370-fc7f01cd7568",
+      "title": "The Clan’s Failure is the Former Strongest in the Continent",
+      "folder": "The Clan’s Failure is the Former Strongest in the Continent",
+      "cover": "api/komik/The Clan’s Failure is the Former Strongest in the Continent/Label/cover.png",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 70
+    },
+    {
+      "manga_id": "d310bcfa-3b77-4fc5-a1c3-02b539227de8",
+      "title": "Black Killer Whale Baby",
+      "folder": "Black Killer Whale Baby",
+      "cover": "api/komik/Black Killer Whale Baby/Label/cover.webp",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 132
+    },
+    {
+      "manga_id": "4bbd211c-71ee-49ed-a57d-f11ae5feef42",
+      "title": "A Weary Child Looks for His Father",
+      "folder": "A Weary Child Looks for His Father",
+      "cover": "api/komik/A Weary Child Looks for His Father/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 55
+    },
+    {
+      "manga_id": "d7fc197d-ed75-4047-ab73-607e1e118ab0",
+      "title": "I Am With the Music Immortals",
+      "folder": "I Am With the Music Immortals",
+      "cover": "api/komik/I Am With the Music Immortals/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 120
+    },
+    {
+      "manga_id": "c0556c6e-414e-4212-b7de-0f43ff8b5ec9",
+      "title": "My Harem Grew So Large, I Was Forced to Ascend",
+      "folder": "My Harem Grew So Large, I Was Forced to Ascend",
+      "cover": "api/komik/My Harem Grew So Large, I Was Forced to Ascend/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 76
+    },
+    {
+      "manga_id": "72018856-9f3f-4ad5-8a34-9afb559d8446",
+      "title": "Dungeon Defense",
+      "folder": "Dungeon Defense",
+      "cover": "api/komik/Dungeon Defense/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 43
+    },
+    {
+      "manga_id": "43efe5ee-3147-4b6d-b53b-40411fe0ef31",
+      "title": "Blinded By The Setting Sun",
+      "folder": "Blinded By The Setting Sun",
+      "cover": "api/komik/Blinded By The Setting Sun/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 231
+    },
+    {
+      "manga_id": "8a83b805-a44f-4a18-8a8f-659c3951a389",
+      "title": "Judge Lee Han Young",
+      "folder": "Judge Lee Han Young",
+      "cover": "api/komik/Judge Lee Han Young/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 228
+    },
+    {
       "manga_id": "361235a6-c79e-4b28-9675-786b10887be9",
       "title": "The Story of Becoming a Married Man in Another World",
       "folder": "The Story of Becoming a Married Man in Another World",
@@ -1260,5 +1390,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 93
+  "total_komik": 103
 }
