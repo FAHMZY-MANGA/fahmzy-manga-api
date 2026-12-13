@@ -103,6 +103,136 @@
   ],
   "komik": [
     {
+      "manga_id": "9f61db45-0b4f-4cf5-94e7-66df6af0d1b2",
+      "title": "Noble Lady Reformation Guide",
+      "folder": "Noble Lady Reformation Guide",
+      "cover": "api/komik/Noble Lady Reformation Guide/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.6",
+      "total_chapters": 55
+    },
+    {
+      "manga_id": "cd36aacc-23a5-4900-a362-841647151da7",
+      "title": "Blue Lock",
+      "folder": "Blue Lock",
+      "cover": "api/komik/Blue Lock/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 380
+    },
+    {
+      "manga_id": "137f0f4d-c55c-4ee5-9193-49deabb749a6",
+      "title": "God Of Blackfield",
+      "folder": "God Of Blackfield",
+      "cover": "api/komik/God Of Blackfield/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 340
+    },
+    {
+      "manga_id": "44b1c34e-1d54-4a00-8541-d2cc68f0aec5",
+      "title": "Unrivaled Spear Demon",
+      "folder": "Unrivaled Spear Demon",
+      "cover": "api/komik/Unrivaled Spear Demon/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.6",
+      "total_chapters": 64
+    },
+    {
+      "manga_id": "5094aff0-e7b5-4a6c-a703-f72b86c08074",
+      "title": "I’m An Evil God",
+      "folder": "I’m An Evil God",
+      "cover": "api/komik/I’m An Evil God/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 573
+    },
+    {
+      "manga_id": "acfe5d90-ef3d-4be8-80b1-86f706f82c4b",
+      "title": "Duke Pendragon",
+      "folder": "Duke Pendragon",
+      "cover": "api/komik/Duke Pendragon/Label/cover.png",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 131
+    },
+    {
+      "manga_id": "83bcbeb8-0388-4514-a683-c3e28f879be6",
+      "title": "I Became The Master Of The Weakest Demon King",
+      "folder": "I Became The Master Of The Weakest Demon King",
+      "cover": "api/komik/I Became The Master Of The Weakest Demon King/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 48
+    },
+    {
+      "manga_id": "496c3d55-e2b3-42ea-b224-415cd6568ecd",
+      "title": "Heavenly Demon Cultivation Simulation",
+      "folder": "Heavenly Demon Cultivation Simulation",
+      "cover": "api/komik/Heavenly Demon Cultivation Simulation/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 206
+    },
+    {
+      "manga_id": "0bfab11f-0150-454e-ba16-9d7d65c84259",
+      "title": "After Improperly Licking a Dog, I Became a Billionaire",
+      "folder": "After Improperly Licking a Dog, I Became a Billionaire",
+      "cover": "api/komik/After Improperly Licking a Dog, I Became a Billionaire/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 354
+    },
+    {
+      "manga_id": "ffe2c617-2088-40fa-b91b-2777b2c0f9ff",
+      "title": "Invincible at the Start",
+      "folder": "Invincible at the Start",
+      "cover": "api/komik/Invincible at the Start/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 117
+    },
+    {
       "manga_id": "5ddf5f28-d316-4327-9db6-126db7d754fa",
       "title": "The Dark Magician Transmigrates After 66666 Years",
       "folder": "The Dark Magician Transmigrates After 66666 Years",
@@ -740,5 +870,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 53
+  "total_komik": 63
 }
