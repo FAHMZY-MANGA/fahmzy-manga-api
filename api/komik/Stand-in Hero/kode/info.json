@@ -6,301 +6,175 @@
   "country_id": "KR",
   "rating": "7",
   "description": "Untuk menghindari ancaman dari Raja Iblis, penduduk dari dunia lain mulai memanggil para pejuang kuat dari berbagai dunia yang berbeda. Sementara itu, Song Yi-seok, seorang pegawai kantoran biasa, justru dipanggil hanya karena namanya kebetulan sama dengan nama seniman bela diri terkuat di Korea Selatan. Orang-orang dunia lain salah mengira dirinya sebagai sang pahlawan terkuat! Dalam sebuah petualangan yang berawal dari kebohongan, mampukah ia menyembunyikan jati dirinya yang biasa-biasa saja dan mengalahkan Raja Iblis?",
-  "total_chapters": 12,
+  "total_chapters": 24,
   "chapters": [
     {
       "chapter_id": "ac49d05f-5c20-400b-8c44-74dbc1c58b99",
       "chapter_number": 1,
       "label": "Chapter 1",
-      "base_url": "https://cdn.shinigami.gg",
-      "path": "chapter/manga_174ce87c-96ce-4864-8444-33596eec6662/chapter_ac49d05f-5c20-400b-8c44-74dbc1c58b99",
-      "pages": [
-        "2-d9221a.webp",
-        "3-b0708d.webp",
-        "4-7cefde.webp",
-        "5-2a4ccb.webp",
-        "6-ebb162.webp",
-        "7-6d6b00.webp",
-        "8-773070.webp",
-        "9-4cb215.webp",
-        "10-c8aac5.webp",
-        "11-a7ace4.webp",
-        "12-ca3734.webp",
-        "13-a68b66.webp",
-        "14-c56a65.webp",
-        "15-c37e3a.webp",
-        "16-231798.webp"
-      ],
-      "total_pages": 15
+      "folder": "cp1",
+      "total_pages": 17
     },
     {
       "chapter_id": "7b5d3c3d-7fa2-4483-a3a1-591dc1b1639c",
       "chapter_number": 2,
       "label": "Chapter 2",
-      "base_url": "https://cdn.shinigami.gg",
-      "path": "chapter/manga_174ce87c-96ce-4864-8444-33596eec6662/chapter_7b5d3c3d-7fa2-4483-a3a1-591dc1b1639c",
-      "pages": [
-        "2-65d1b5.webp",
-        "3-3be55d.webp",
-        "4-abda33.webp",
-        "5-ed0e40.webp",
-        "6-8d024d.webp",
-        "7-f412ac.webp",
-        "8-33a12d.webp",
-        "9-5286e0.webp",
-        "10-084bcf.webp"
-      ],
-      "total_pages": 9
+      "folder": "cp2",
+      "total_pages": 11
     },
     {
       "chapter_id": "1ebb0af8-8a30-40e8-ab9d-ee3579ac64ad",
       "chapter_number": 3,
       "label": "Chapter 3",
-      "base_url": "https://cdn.shinigami.gg",
-      "path": "chapter/manga_174ce87c-96ce-4864-8444-33596eec6662/chapter_1ebb0af8-8a30-40e8-ab9d-ee3579ac64ad",
-      "pages": [
-        "2-c7ba05.webp",
-        "3-bf7b33.webp",
-        "4-42ef23.webp",
-        "5-647383.webp",
-        "6-95eb5d.webp",
-        "7-66bd96.webp",
-        "8-88ceb3.webp",
-        "9-7a2689.webp",
-        "10-b0f937.webp",
-        "11-26c4e0.webp"
-      ],
-      "total_pages": 10
+      "folder": "cp3",
+      "total_pages": 12
     },
     {
       "chapter_id": "d1f488e7-13d1-4fab-91e4-fe7d57d616de",
       "chapter_number": 4,
       "label": "Chapter 4",
-      "base_url": "https://cdn.shinigami.gg",
-      "path": "chapter/manga_174ce87c-96ce-4864-8444-33596eec6662/chapter_d1f488e7-13d1-4fab-91e4-fe7d57d616de",
-      "pages": [
-        "2-2dac36.webp",
-        "3-cb65a3.webp",
-        "4-85afef.webp",
-        "5-3430c5.webp",
-        "6-6d9dca.webp",
-        "7-0a75bf.webp",
-        "8-0efba5.webp",
-        "9-1847a0.webp",
-        "10-17e499.webp",
-        "11-9b94b9.webp",
-        "12-a6ca47.webp",
-        "13-e50fa8.webp"
-      ],
-      "total_pages": 12
+      "folder": "cp4",
+      "total_pages": 14
     },
     {
       "chapter_id": "38b86ed1-ec77-444b-a03c-5b60cc62de96",
       "chapter_number": 5,
       "label": "Chapter 5",
-      "base_url": "https://cdn.shinigami.gg",
-      "path": "chapter/manga_174ce87c-96ce-4864-8444-33596eec6662/chapter_38b86ed1-ec77-444b-a03c-5b60cc62de96",
-      "pages": [
-        "2-503b13.webp",
-        "3-d686c1.webp",
-        "4-302256.webp",
-        "5-22143f.webp",
-        "6-52bbc2.webp",
-        "7-7d482f.webp",
-        "8-98341f.webp",
-        "9-d90572.webp",
-        "10-bab449.webp",
-        "11-51e0c8.webp",
-        "12-68f129.webp",
-        "13-ba4330.webp",
-        "14-f7f3a5.webp",
-        "15-606854.webp"
-      ],
-      "total_pages": 14
+      "folder": "cp5",
+      "total_pages": 16
     },
     {
       "chapter_id": "5307f0de-6106-4700-98a3-a2d254d6980c",
       "chapter_number": 6,
       "label": "Chapter 6",
-      "base_url": "https://cdn.shinigami.gg",
-      "path": "chapter/manga_174ce87c-96ce-4864-8444-33596eec6662/chapter_5307f0de-6106-4700-98a3-a2d254d6980c",
-      "pages": [
-        "2-e6e715.webp",
-        "3-bbaf02.webp",
-        "4-046b11.webp",
-        "5-1da495.webp",
-        "6-501468.webp",
-        "7-a03e93.webp",
-        "8-1ea7d3.webp",
-        "9-d800c0.webp",
-        "10-e2b8a8.webp",
-        "11-d7553d.webp",
-        "12-ff1fcd.webp",
-        "13-9ede8b.webp",
-        "14-086082.webp",
-        "15-a8463a.webp",
-        "16-b7a0fc.webp",
-        "17-a930d0.webp",
-        "18-cccb04.webp"
-      ],
-      "total_pages": 17
+      "folder": "cp6",
+      "total_pages": 19
     },
     {
       "chapter_id": "80c17ff7-4cba-4c30-a668-020d5fba4852",
       "chapter_number": 7,
       "label": "Chapter 7",
-      "base_url": "https://cdn.shinigami.gg",
-      "path": "chapter/manga_174ce87c-96ce-4864-8444-33596eec6662/chapter_80c17ff7-4cba-4c30-a668-020d5fba4852",
-      "pages": [
-        "2-1b64c6.webp",
-        "3-d4a438.webp",
-        "4-df3f41.webp",
-        "5-e40be0.webp",
-        "6-ce5892.webp",
-        "7-47e13b.webp",
-        "8-a1e2a8.webp",
-        "9-0c8dab.webp",
-        "10-6d97d1.webp",
-        "11-6beca9.webp",
-        "12-6f7c1a.webp",
-        "13-30668f.webp",
-        "14-c32ddd.webp",
-        "15-ffc92e.webp",
-        "16-6aa172.webp",
-        "17-a45993.webp"
-      ],
-      "total_pages": 16
+      "folder": "cp7",
+      "total_pages": 18
     },
     {
       "chapter_id": "67947eb9-c51b-4eef-a442-a16265c0aff7",
       "chapter_number": 8,
       "label": "Chapter 8",
-      "base_url": "https://cdn.shinigami.gg",
-      "path": "chapter/manga_174ce87c-96ce-4864-8444-33596eec6662/chapter_67947eb9-c51b-4eef-a442-a16265c0aff7",
-      "pages": [
-        "2-faaaf6.webp",
-        "3-9d1755.webp",
-        "4-486617.webp",
-        "5-14c563.webp",
-        "6-4ff34c.webp",
-        "7-7d7635.webp",
-        "8-8b05e6.webp",
-        "9-bfecd0.webp",
-        "10-54d814.webp",
-        "11-0ee1fb.webp",
-        "12-668f1b.webp",
-        "13-2dd805.webp",
-        "14-a7adf4.webp",
-        "15-9c0f64.webp",
-        "16-4e040c.webp",
-        "17-1806e9.webp",
-        "18-7d1300.webp"
-      ],
-      "total_pages": 17
+      "folder": "cp8",
+      "total_pages": 19
     },
     {
       "chapter_id": "41239229-c531-43c6-9ec5-058bec213735",
       "chapter_number": 9,
       "label": "Chapter 9",
-      "base_url": "https://cdn.shinigami.gg",
-      "path": "chapter/manga_174ce87c-96ce-4864-8444-33596eec6662/chapter_41239229-c531-43c6-9ec5-058bec213735",
-      "pages": [
-        "2-ff8874.webp",
-        "3-651513.webp",
-        "4-700fbf.webp",
-        "5-24b6f5.webp",
-        "6-3275e3.webp",
-        "7-bcf691.webp",
-        "8-c555ca.webp",
-        "9-edbb49.webp",
-        "10-acff0d.webp",
-        "11-b2ab73.webp",
-        "12-8943ba.webp",
-        "13-f8ce0a.webp",
-        "14-ab130c.webp",
-        "15-5303ca.webp",
-        "16-d7bf44.webp"
-      ],
-      "total_pages": 15
+      "folder": "cp9",
+      "total_pages": 17
     },
     {
       "chapter_id": "31360a59-6b24-4f1d-9783-68fbc168e395",
       "chapter_number": 10,
       "label": "Chapter 10",
-      "base_url": "https://cdn.shinigami.gg",
-      "path": "chapter/manga_174ce87c-96ce-4864-8444-33596eec6662/chapter_31360a59-6b24-4f1d-9783-68fbc168e395",
-      "pages": [
-        "2-042bd9.webp",
-        "3-a9685c.webp",
-        "4-d1d428.webp",
-        "5-4c3583.webp",
-        "6-5a7d42.webp",
-        "7-c9c54b.webp",
-        "8-b1a90c.webp",
-        "9-538c16.webp",
-        "10-33d36a.webp",
-        "11-80b44e.webp",
-        "12-fc4c91.webp",
-        "13-023175.webp",
-        "14-f312f0.webp",
-        "15-295a82.webp",
-        "16-da0135.webp"
-      ],
-      "total_pages": 15
+      "folder": "cp10",
+      "total_pages": 17
     },
     {
       "chapter_id": "50ace848-32c6-413f-a49f-4adf23902072",
       "chapter_number": 11,
       "label": "Chapter 11",
-      "base_url": "https://cdn.shinigami.gg",
-      "path": "chapter/manga_174ce87c-96ce-4864-8444-33596eec6662/chapter_50ace848-32c6-413f-a49f-4adf23902072",
-      "pages": [
-        "2-f2e810.webp",
-        "3-89e201.webp",
-        "4-26211d.webp",
-        "5-1514bb.webp",
-        "6-dd36fd.webp",
-        "7-cc2764.webp",
-        "8-5483c9.webp",
-        "9-523c6f.webp",
-        "10-b555e0.webp",
-        "11-4886c3.webp",
-        "12-6f3493.webp",
-        "13-011ad3.webp",
-        "14-e293f6.webp",
-        "15-d2e09e.webp",
-        "16-ea37e8.webp",
-        "17-f83a64.webp",
-        "18-1d08c8.webp",
-        "19-d9c277.webp"
-      ],
-      "total_pages": 18
+      "folder": "cp11",
+      "total_pages": 20
     },
     {
       "chapter_id": "0b0e8307-8448-41ff-b511-023177f6ba92",
       "chapter_number": 12,
       "label": "Chapter 12",
-      "base_url": "https://cdn.shinigami.gg",
-      "path": "chapter/manga_174ce87c-96ce-4864-8444-33596eec6662/chapter_0b0e8307-8448-41ff-b511-023177f6ba92",
-      "pages": [
-        "2-40fa34.webp",
-        "3-8f8a5c.webp",
-        "4-dcb644.webp",
-        "5-a52221.webp",
-        "6-a22047.webp",
-        "7-340e63.webp",
-        "8-f8e6bd.webp",
-        "9-154bf3.webp",
-        "10-6d851b.webp",
-        "11-955476.webp",
-        "12-de05d2.webp",
-        "13-251c02.webp",
-        "14-bc90aa.webp",
-        "15-775211.webp",
-        "16-e4ef41.webp",
-        "17-7b5adb.webp"
-      ],
-      "total_pages": 16
+      "folder": "cp12",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "40a533b6-2e05-4ae6-8ca4-c6468c388afd",
+      "chapter_number": 13,
+      "label": "Chapter 13",
+      "folder": "cp13",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "53dd441d-d080-4c8e-9d5c-41f75349603b",
+      "chapter_number": 15,
+      "label": "Chapter 15",
+      "folder": "cp15",
+      "total_pages": 33
+    },
+    {
+      "chapter_id": "d4e086fd-81a4-4bd0-a6d9-bad7605887de",
+      "chapter_number": 16,
+      "label": "Chapter 16",
+      "folder": "cp16",
+      "total_pages": 42
+    },
+    {
+      "chapter_id": "8ce32757-bb74-4bcc-90ae-bb52fa616f16",
+      "chapter_number": 17,
+      "label": "Chapter 17",
+      "folder": "cp17",
+      "total_pages": 35
+    },
+    {
+      "chapter_id": "23a3d2fd-c5ba-46b4-8d90-95488dc3b13f",
+      "chapter_number": 18,
+      "label": "Chapter 18",
+      "folder": "cp18",
+      "total_pages": 33
+    },
+    {
+      "chapter_id": "ab3e2a65-81b9-4c12-897a-bbc3f54d1943",
+      "chapter_number": 19,
+      "label": "Chapter 19",
+      "folder": "cp19",
+      "total_pages": 49
+    },
+    {
+      "chapter_id": "7d0b3362-f736-43e0-9127-e9e320ba5822",
+      "chapter_number": 20,
+      "label": "Chapter 20",
+      "folder": "cp20",
+      "total_pages": 51
+    },
+    {
+      "chapter_id": "a65c24c2-2585-4b35-8db9-7abfe2e38fea",
+      "chapter_number": 21,
+      "label": "Chapter 21",
+      "folder": "cp21",
+      "total_pages": 33
+    },
+    {
+      "chapter_id": "fc87f77b-9b5b-440d-a4df-9e6b8002ca26",
+      "chapter_number": 22,
+      "label": "Chapter 22",
+      "folder": "cp22",
+      "total_pages": 29
+    },
+    {
+      "chapter_id": "0bccbc43-10e7-4275-a324-d411bbc289a9",
+      "chapter_number": 23,
+      "label": "Chapter 23",
+      "folder": "cp23",
+      "total_pages": 30
+    },
+    {
+      "chapter_id": "9be21e0b-e1ee-4ea0-b8d6-8516952bde39",
+      "chapter_number": 24,
+      "label": "Chapter 24",
+      "folder": "cp24",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "43e28eec-63f8-479b-8890-06e986990f8c",
+      "chapter_number": 25,
+      "label": "Chapter 25",
+      "folder": "cp25",
+      "total_pages": 27
     }
   ]
 }
