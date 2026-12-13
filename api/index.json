@@ -103,6 +103,136 @@
   ],
   "komik": [
     {
+      "manga_id": "ff55b7a1-3c32-4c60-8172-1127980de3e1",
+      "title": "Ending Maker",
+      "folder": "Ending Maker",
+      "cover": "api/komik/Ending Maker/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 86
+    },
+    {
+      "manga_id": "44d9d71c-70a4-4049-8772-5bca74919cf0",
+      "title": "The Regressed Demon Lord Is Kind",
+      "folder": "The Regressed Demon Lord Is Kind",
+      "cover": "api/komik/The Regressed Demon Lord Is Kind/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.9",
+      "total_chapters": 60
+    },
+    {
+      "manga_id": "13050c20-70b3-4daa-b430-50919611f87b",
+      "title": "Riches Can’t Buy Loyalty",
+      "folder": "Riches Can’t Buy Loyalty",
+      "cover": "api/komik/Riches Can’t Buy Loyalty/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 136
+    },
+    {
+      "manga_id": "bdc51ea0-45f0-4767-9cc2-db47a2e953f6",
+      "title": "Beyond Myriad Peoples",
+      "folder": "Beyond Myriad Peoples",
+      "cover": "api/komik/Beyond Myriad Peoples/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 311
+    },
+    {
+      "manga_id": "24fac077-f988-4805-b028-87383af46d11",
+      "title": "How To Fight",
+      "folder": "How To Fight",
+      "cover": "api/komik/How To Fight/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 215
+    },
+    {
+      "manga_id": "82386d24-1244-44b1-9426-b1c04baa4acb",
+      "title": "I Was Immediately Mistaken for a Monster Genius Actor",
+      "folder": "I Was Immediately Mistaken for a Monster Genius Actor",
+      "cover": "api/komik/I Was Immediately Mistaken for a Monster Genius Actor/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 124
+    },
+    {
+      "manga_id": "c8077427-0ad6-4358-9497-98fd338f6425",
+      "title": "My Dad Is The Strongest Under Heaven",
+      "folder": "My Dad Is The Strongest Under Heaven",
+      "cover": "api/komik/My Dad Is The Strongest Under Heaven/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.5",
+      "total_chapters": 41
+    },
+    {
+      "manga_id": "1eb59f95-f4e4-4488-a935-79dbaa27ddb8",
+      "title": "I’m Really Not The Demon God’s Lackey",
+      "folder": "I’m Really Not The Demon God’s Lackey",
+      "cover": "api/komik/I’m Really Not The Demon God’s Lackey/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 206
+    },
+    {
+      "manga_id": "cfb011d8-43de-401c-8a5e-aab9e255251a",
+      "title": "Lightning Degree",
+      "folder": "Lightning Degree",
+      "cover": "api/komik/Lightning Degree/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 220
+    },
+    {
+      "manga_id": "4c5a6b1c-91c4-4927-af8f-4150747863a0",
+      "title": "Tales Of Demons And Gods",
+      "folder": "Tales Of Demons And Gods",
+      "cover": "api/komik/Tales Of Demons And Gods/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 1004
+    },
+    {
       "manga_id": "bbc2b327-2a67-4fe0-908d-46b381a40d8b",
       "title": "Survive As A Barbarian In The Game",
       "folder": "Survive As A Barbarian In The Game",
@@ -341,5 +471,5 @@
       "total_chapters": 100
     }
   ],
-  "total_komik": 22
+  "total_komik": 32
 }
