@@ -103,6 +103,58 @@
   ],
   "komik": [
     {
+      "manga_id": "91691c60-1a84-44c3-8288-6c651d2dfce9",
+      "title": "100 Days of Nahong",
+      "folder": "100 Days of Nahong",
+      "cover": "api/komik/100 Days of Nahong/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 5
+    },
+    {
+      "manga_id": "c0145c47-439b-437d-bf61-60b214c42d7d",
+      "title": "Hush Now, Saintess!",
+      "folder": "Hush Now, Saintess!",
+      "cover": "api/komik/Hush Now, Saintess!/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 5
+    },
+    {
+      "manga_id": "1a959c1f-aaa0-494f-9563-acc9526af6a4",
+      "title": "A Misunderstood Blind Date",
+      "folder": "A Misunderstood Blind Date",
+      "cover": "api/komik/A Misunderstood Blind Date/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 7
+    },
+    {
+      "manga_id": "06dfa569-1ae5-4baf-a546-74aba42e0812",
+      "title": "Please Help Princess Deokhye",
+      "folder": "Please Help Princess Deokhye",
+      "cover": "api/komik/Please Help Princess Deokhye/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 10
+    },
+    {
       "manga_id": "33cc968a-9769-4561-8dac-1f5f26f1ffe1",
       "title": "Girl x Salvation Agency",
       "folder": "Girl x Salvation Agency",
@@ -5604,5 +5656,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 429
+  "total_komik": 433
 }
