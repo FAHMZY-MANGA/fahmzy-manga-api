@@ -103,6 +103,266 @@
   ],
   "komik": [
     {
+      "manga_id": "33cc968a-9769-4561-8dac-1f5f26f1ffe1",
+      "title": "Girl x Salvation Agency",
+      "folder": "Girl x Salvation Agency",
+      "cover": "api/komik/Girl x Salvation Agency/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 2
+    },
+    {
+      "manga_id": "f5b6cbe9-d397-46a2-86bf-ad42c562d01a",
+      "title": "A Word from Violet",
+      "folder": "A Word from Violet",
+      "cover": "api/komik/A Word from Violet/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 15
+    },
+    {
+      "manga_id": "91a3bba2-a037-4f38-8d51-ac9c0a3e7fa7",
+      "title": "37.5℃ Hidden Love",
+      "folder": "37.5℃ Hidden Love",
+      "cover": "api/komik/37.5℃ Hidden Love/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 55
+    },
+    {
+      "manga_id": "9d346ad5-f356-48ed-b718-2b6d0628b9b1",
+      "title": "Rita and the Oracle",
+      "folder": "Rita and the Oracle",
+      "cover": "api/komik/Rita and the Oracle/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 27
+    },
+    {
+      "manga_id": "8f47b605-dffc-41a9-b893-9e7ccc7173c2",
+      "title": "To My Husband’s New Wife",
+      "folder": "To My Husband’s New Wife",
+      "cover": "api/komik/To My Husband’s New Wife/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 38
+    },
+    {
+      "manga_id": "8d51e7b9-de25-461c-a0b5-939b908eced7",
+      "title": "Shuten Momoko Can’t Be Defeated",
+      "folder": "Shuten Momoko Can’t Be Defeated",
+      "cover": "api/komik/Shuten Momoko Can’t Be Defeated/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 5
+    },
+    {
+      "manga_id": "589de99a-7488-409e-ab31-92c71d0edfe2",
+      "title": "You Are at the End of the Downfall",
+      "folder": "You Are at the End of the Downfall",
+      "cover": "api/komik/You Are at the End of the Downfall/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "008595cf-1669-433e-a598-79090379e74c",
+      "title": "God of Wine (Seong-Hye)",
+      "folder": "God of Wine (Seong-Hye)",
+      "cover": "api/komik/God of Wine (Seong-Hye)/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 5
+    },
+    {
+      "manga_id": "7aded9e3-57e5-4b47-a0bc-94b05ca5dbd8",
+      "title": "The Unrequited Love Obsession Club",
+      "folder": "The Unrequited Love Obsession Club",
+      "cover": "api/komik/The Unrequited Love Obsession Club/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 11
+    },
+    {
+      "manga_id": "b40c5d42-4641-4160-9000-aa9fbec0a1b6",
+      "title": "I’ll Protect My Handsome Older Brother",
+      "folder": "I’ll Protect My Handsome Older Brother",
+      "cover": "api/komik/I’ll Protect My Handsome Older Brother/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 18
+    },
+    {
+      "manga_id": "9dad7acf-dae6-44f9-8e34-1257d76a66bf",
+      "title": "Your Highness, Why Do You Dote on Me So Much",
+      "folder": "Your Highness, Why Do You Dote on Me So Much",
+      "cover": "api/komik/Your Highness, Why Do You Dote on Me So Much/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 12
+    },
+    {
+      "manga_id": "9ca0d879-3c1b-45b2-b15b-b0f6410edd7a",
+      "title": "My Fiancé Won’t Stop Babying Me",
+      "folder": "My Fiancé Won’t Stop Babying Me",
+      "cover": "api/komik/My Fiancé Won’t Stop Babying Me/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 7
+    },
+    {
+      "manga_id": "e7fc1b71-01ec-4c4f-a2e6-b2a8a971c8b6",
+      "title": "My Contract Lover Boss Is Doting on Me",
+      "folder": "My Contract Lover Boss Is Doting on Me",
+      "cover": "api/komik/My Contract Lover Boss Is Doting on Me/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 40
+    },
+    {
+      "manga_id": "f940ee67-bcb3-4466-9087-ab158335981b",
+      "title": "I’m a Condemned Witch, but I’m Being Loved After My Regression!",
+      "folder": "I’m a Condemned Witch, but I’m Being Loved After My Regression!",
+      "cover": "api/komik/I’m a Condemned Witch, but I’m Being Loved After My Regression!/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "65613ac7-5dc1-40f4-985a-bb22678cc021",
+      "title": "The Timing of Falling in Love",
+      "folder": "The Timing of Falling in Love",
+      "cover": "api/komik/The Timing of Falling in Love/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "1fdfa75e-66b1-4fbf-8c78-6f51a2761cc7",
+      "title": "To You Who Killed Me The Villainess’s Final Dance",
+      "folder": "To You Who Killed Me The Villainess’s Final Dance",
+      "cover": "api/komik/To You Who Killed Me The Villainess’s Final Dance/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 20
+    },
+    {
+      "manga_id": "67b8d61a-6780-45c3-b796-f870c8d0f5aa",
+      "title": "How to Love Ma Do-Ae",
+      "folder": "How to Love Ma Do-Ae",
+      "cover": "api/komik/How to Love Ma Do-Ae/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 6
+    },
+    {
+      "manga_id": "564017f5-1ca3-4270-b8ce-29652a7ed003",
+      "title": "My Favorite Idol Is Protected by the Strongest Fiancé",
+      "folder": "My Favorite Idol Is Protected by the Strongest Fiancé",
+      "cover": "api/komik/My Favorite Idol Is Protected by the Strongest Fiancé/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 12
+    },
+    {
+      "manga_id": "2d5531cf-3aae-4ca4-a5cc-5c8d812288aa",
+      "title": "I’m a Romance Major Freshman",
+      "folder": "I’m a Romance Major Freshman",
+      "cover": "api/komik/I’m a Romance Major Freshman/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 12
+    },
+    {
+      "manga_id": "117f2303-cd45-46ed-8dd0-fda8a0e37026",
+      "title": "Perfection Is Everything",
+      "folder": "Perfection Is Everything",
+      "cover": "api/komik/Perfection Is Everything/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 17
+    },
+    {
       "manga_id": "bed07aec-1c34-4c9c-9879-a844f515b16d",
       "title": "Academy of Card",
       "folder": "Academy of Card",
@@ -5344,5 +5604,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 409
+  "total_komik": 429
 }
