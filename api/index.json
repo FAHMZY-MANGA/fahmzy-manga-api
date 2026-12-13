@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 132,
+  "total_komik": 133,
   "komik": [
+    {
+      "manga_id": "daf22638-d5ef-4060-af9a-f7a0b925fcb9",
+      "title": "The World After The Fall",
+      "folder": "The World After The Fall",
+      "cover": "api/komik/The World After The Fall/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.7",
+      "total_chapters": 100
+    },
     {
       "manga_id": "2d31d5d6-ff85-4fc2-8d69-04d63fedf89c",
       "title": "Superhuman Battlefield",
