@@ -103,6 +103,136 @@
   ],
   "komik": [
     {
+      "manga_id": "16ab4e4f-3026-4df1-8593-5c78b3c13f52",
+      "title": "Valhalla Saga",
+      "folder": "Valhalla Saga",
+      "cover": "api/komik/Valhalla Saga/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 75
+    },
+    {
+      "manga_id": "42f99962-7aa3-47e1-81d2-2fe2c047b432",
+      "title": "Office Worker Who Sees Fate",
+      "folder": "Office Worker Who Sees Fate",
+      "cover": "api/komik/Office Worker Who Sees Fate/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 191
+    },
+    {
+      "manga_id": "d424a703-e576-4c45-94cc-1bf71f4818f6",
+      "title": "Overlord of Insects",
+      "folder": "Overlord of Insects",
+      "cover": "api/komik/Overlord of Insects/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 116
+    },
+    {
+      "manga_id": "b88f4433-fa5c-43bc-a218-805d57c339d8",
+      "title": "It’s Over! The Queen’s Soft Rice Husband is Actually Invincible",
+      "folder": "It’s Over! The Queen’s Soft Rice Husband is Actually Invincible",
+      "cover": "api/komik/It’s Over! The Queen’s Soft Rice Husband is Actually Invincible/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 390
+    },
+    {
+      "manga_id": "e3234563-f9ba-4ebe-ad9e-85e341b5be27",
+      "title": "Hero X Demon Queen",
+      "folder": "Hero X Demon Queen",
+      "cover": "api/komik/Hero X Demon Queen/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 176
+    },
+    {
+      "manga_id": "f74fe88a-5228-4f13-bf7d-4168d0c37a83",
+      "title": "My Wife Waited for Me in the Wheat Field",
+      "folder": "My Wife Waited for Me in the Wheat Field",
+      "cover": "api/komik/My Wife Waited for Me in the Wheat Field/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 41
+    },
+    {
+      "manga_id": "3f69cbfe-5eae-4562-bc2e-eb0359c5c8f1",
+      "title": "Copy Skills With Affinity!",
+      "folder": "Copy Skills With Affinity!",
+      "cover": "api/komik/Copy Skills With Affinity!/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.5",
+      "total_chapters": 18
+    },
+    {
+      "manga_id": "93799d56-7611-4de3-be74-05cea259195a",
+      "title": "Invincible After Shocking My Empress Wife",
+      "folder": "Invincible After Shocking My Empress Wife",
+      "cover": "api/komik/Invincible After Shocking My Empress Wife/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 131
+    },
+    {
+      "manga_id": "84d1ef45-21d3-4f1d-9eb6-feee89a72e0f",
+      "title": "Records of the Demonic Path’s Return",
+      "folder": "Records of the Demonic Path’s Return",
+      "cover": "api/komik/Records of the Demonic Path’s Return/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 75
+    },
+    {
+      "manga_id": "f2b5a913-8ea1-4f5b-b37e-a8c4831b1222",
+      "title": "King Account At The Start",
+      "folder": "King Account At The Start",
+      "cover": "api/komik/King Account At The Start/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 483
+    },
+    {
       "manga_id": "9f61db45-0b4f-4cf5-94e7-66df6af0d1b2",
       "title": "Noble Lady Reformation Guide",
       "folder": "Noble Lady Reformation Guide",
@@ -870,5 +1000,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 63
+  "total_komik": 73
 }
