@@ -103,6 +103,136 @@
   ],
   "komik": [
     {
+      "manga_id": "de464194-274e-4155-9e13-4bcec02d7917",
+      "title": "Existence",
+      "folder": "Existence",
+      "cover": "api/komik/Existence/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.7",
+      "total_chapters": 73
+    },
+    {
+      "manga_id": "0e65aff8-2b74-404a-8664-4363d0b9e45e",
+      "title": "I Married The Dragon I Killed",
+      "folder": "I Married The Dragon I Killed",
+      "cover": "api/komik/I Married The Dragon I Killed/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.5",
+      "total_chapters": 27
+    },
+    {
+      "manga_id": "846123dd-ee31-4cb3-b549-d79b88901418",
+      "title": "Got Dropped Into A Ghost Story, Still Gotta Work",
+      "folder": "Got Dropped Into A Ghost Story, Still Gotta Work",
+      "cover": "api/komik/Got Dropped Into A Ghost Story, Still Gotta Work/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 46
+    },
+    {
+      "manga_id": "687615a2-4367-41fe-b456-a24b305c332c",
+      "title": "Cystic Story",
+      "folder": "Cystic Story",
+      "cover": "api/komik/Cystic Story/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 264
+    },
+    {
+      "manga_id": "bbebbe87-dc16-4bcc-88b9-c76c7dbf4afe",
+      "title": "Cosmic Heavenly Demon 3077",
+      "folder": "Cosmic Heavenly Demon 3077",
+      "cover": "api/komik/Cosmic Heavenly Demon 3077/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 116
+    },
+    {
+      "manga_id": "14af3339-8ec1-46e8-9d81-c962674c4aa6",
+      "title": "Entomologist in Sichuan Tang Clan",
+      "folder": "Entomologist in Sichuan Tang Clan",
+      "cover": "api/komik/Entomologist in Sichuan Tang Clan/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.1",
+      "total_chapters": 117
+    },
+    {
+      "manga_id": "1d21befa-09ca-4967-9216-10eaeb94186d",
+      "title": "My Daughter Is The Final Boss",
+      "folder": "My Daughter Is The Final Boss",
+      "cover": "api/komik/My Daughter Is The Final Boss/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 165
+    },
+    {
+      "manga_id": "8ab45a0e-ff69-4e07-b255-aad930578445",
+      "title": "I Became A Part Time Employee For Gods",
+      "folder": "I Became A Part Time Employee For Gods",
+      "cover": "api/komik/I Became A Part Time Employee For Gods/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 79
+    },
+    {
+      "manga_id": "d74d81b8-90ed-4b10-97f3-b4eb3f1088c4",
+      "title": "My Wife Is From a Thousand Years Ago",
+      "folder": "My Wife Is From a Thousand Years Ago",
+      "cover": "api/komik/My Wife Is From a Thousand Years Ago/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 456
+    },
+    {
+      "manga_id": "a280c3fc-69d8-4b1b-b576-8e4904ed9a16",
+      "title": "I Really Don’t Want to Be Reborn",
+      "folder": "I Really Don’t Want to Be Reborn",
+      "cover": "api/komik/I Really Don’t Want to Be Reborn/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 514
+    },
+    {
       "manga_id": "d62e901f-7882-4ca9-9915-4a82f0de971f",
       "title": "Fated To Be Loved By Villains",
       "folder": "Fated To Be Loved By Villains",
@@ -601,5 +731,5 @@
       "total_chapters": 100
     }
   ],
-  "total_komik": 42
+  "total_komik": 52
 }
