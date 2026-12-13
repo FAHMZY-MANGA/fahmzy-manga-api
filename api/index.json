@@ -100,5 +100,17 @@
       "description": "Untuk menghindari ancaman dari Raja Iblis, penduduk dari dunia lain mulai memanggil para pejuang kuat dari berbagai dunia yang berbeda. Sementara itu, Song Yi-seok, seorang pegawai kantoran biasa, justru dipanggil hanya karena namanya kebetulan sama dengan nama seniman bela diri terkuat di Korea Selatan. Orang-orang dunia lain salah mengira dirinya sebagai sang pahlawan terkuat! Dalam sebuah petualangan yang berawal dari kebohongan, mampukah ia menyembunyikan jati dirinya yang biasa-biasa saja dan mengalahkan Raja Iblis?",
       "total_chapters": 12
     }
-  ]
+  ],
+  "komik": [
+    {
+      "manga_id": "66c09939-2ad6-4d9f-860e-5917af28ed8a",
+      "title": "The Bully In-Charge",
+      "folder": "The Bully In-Charge",
+      "cover": "api/komik/The Bully In-Charge/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.4",
+      "total_chapters": 100
+    }
+  ],
+  "total_komik": 1
 }
