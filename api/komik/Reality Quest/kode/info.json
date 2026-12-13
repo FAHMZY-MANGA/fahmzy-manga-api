@@ -1,0 +1,29 @@
+{
+  "id": "reality-quest",
+  "slug": "reality-quest",
+  "title": "Reality Quest",
+  "folder": "Reality Quest",
+  "cover": "api/komik/Reality Quest/Label/cover.jpg",
+  "country_id": "KR",
+  "kind": "Manhwa",
+  "status": "Ongoing",
+  "rating": "8.7",
+  "description": "Baca Reality Quest bahasa Indonesia terbaru di FAHMZY.",
+  "total_chapters": 2,
+  "chapters": [
+    {
+      "chapter_id": "reality-quest-cp1",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 51
+    },
+    {
+      "chapter_id": "reality-quest-cp2",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 46
+    }
+  ]
+}
