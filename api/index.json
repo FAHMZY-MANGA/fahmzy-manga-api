@@ -103,6 +103,266 @@
   ],
   "komik": [
     {
+      "manga_id": "c81007a9-de9c-4031-8e83-4e834f9380f5",
+      "title": "My Empress Disciple Is About to Turn Dark",
+      "folder": "My Empress Disciple Is About to Turn Dark",
+      "cover": "api/komik/My Empress Disciple Is About to Turn Dark/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 75
+    },
+    {
+      "manga_id": "db8dec25-87f8-4d07-b390-1906a7270a0c",
+      "title": "Godeokchun’s Food Truck",
+      "folder": "Godeokchun’s Food Truck",
+      "cover": "api/komik/Godeokchun’s Food Truck/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 58
+    },
+    {
+      "manga_id": "df7f58d4-b29d-4566-87a1-ff6ff2311419",
+      "title": "Juujika no Rokunin",
+      "folder": "Juujika no Rokunin",
+      "cover": "api/komik/Juujika no Rokunin/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 236
+    },
+    {
+      "manga_id": "eac3bd03-52aa-4093-8192-f39876bf3406",
+      "title": "Reborn in the Water Margin World as the Strongest Wu Dalang",
+      "folder": "Reborn in the Water Margin World as the Strongest Wu Dalang",
+      "cover": "api/komik/Reborn in the Water Margin World as the Strongest Wu Dalang/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 101
+    },
+    {
+      "manga_id": "f2d34a9b-09a1-4be7-b61d-66002a464bc2",
+      "title": "Tsue to Tsurugi no Wistoria",
+      "folder": "Tsue to Tsurugi no Wistoria",
+      "cover": "api/komik/Tsue to Tsurugi no Wistoria/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 79
+    },
+    {
+      "manga_id": "d406a040-8b67-4daa-aa5e-e8bd24302094",
+      "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai",
+      "folder": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai",
+      "cover": "api/komik/Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 245
+    },
+    {
+      "manga_id": "96edbdba-1aa9-4c8d-b0bb-3e4100090abf",
+      "title": "Oh! Dangun",
+      "folder": "Oh! Dangun",
+      "cover": "api/komik/Oh! Dangun/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 72
+    },
+    {
+      "manga_id": "ef65f963-878c-4201-bc96-432f8c5d73d2",
+      "title": "You’re the Only One I Can See",
+      "folder": "You’re the Only One I Can See",
+      "cover": "api/komik/You’re the Only One I Can See/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 40
+    },
+    {
+      "manga_id": "38e76ae6-5cbf-4f97-ba8f-508f1e5507bb",
+      "title": "The Eight Empresses Betrayed Me, Only to Deeply Regret It After Being Reborn",
+      "folder": "The Eight Empresses Betrayed Me, Only to Deeply Regret It After Being Reborn",
+      "cover": "api/komik/The Eight Empresses Betrayed Me, Only to Deeply Regret It After Being Reborn/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 52
+    },
+    {
+      "manga_id": "1430f1de-797a-42c6-9cb8-fbe6981a4f4a",
+      "title": "Yuan Zun",
+      "folder": "Yuan Zun",
+      "cover": "api/komik/Yuan Zun/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 695
+    },
+    {
+      "manga_id": "e308d00b-5fd7-45fd-99a3-d0596c8de3c8",
+      "title": "A Court Magician",
+      "folder": "A Court Magician",
+      "cover": "api/komik/A Court Magician/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 220
+    },
+    {
+      "manga_id": "90c7bae3-19ea-4817-b417-37e7bdbef6f6",
+      "title": "My Death Flags Show No Sign of Ending",
+      "folder": "My Death Flags Show No Sign of Ending",
+      "cover": "api/komik/My Death Flags Show No Sign of Ending/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.3",
+      "total_chapters": 97
+    },
+    {
+      "manga_id": "9cc7ecb6-b11b-4dea-8bdb-5901599fb5cd",
+      "title": "The Villainess’s Blind Date Is Too Perfect",
+      "folder": "The Villainess’s Blind Date Is Too Perfect",
+      "cover": "api/komik/The Villainess’s Blind Date Is Too Perfect/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 152
+    },
+    {
+      "manga_id": "6e6a4ae9-0f77-4e53-be4d-ff091a9967fa",
+      "title": "Giantess Buddy An Infinite Link With a World-Destroying Beauty",
+      "folder": "Giantess Buddy An Infinite Link With a World-Destroying Beauty",
+      "cover": "api/komik/Giantess Buddy An Infinite Link With a World-Destroying Beauty/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 31
+    },
+    {
+      "manga_id": "50877684-359c-4f87-8df6-2c924d540692",
+      "title": "Kidnapped The Youngest Daughter of The Sichuan Tang Family",
+      "folder": "Kidnapped The Youngest Daughter of The Sichuan Tang Family",
+      "cover": "api/komik/Kidnapped The Youngest Daughter of The Sichuan Tang Family/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 32
+    },
+    {
+      "manga_id": "3d5b4d4e-0793-41dc-9d41-96e390a57aa7",
+      "title": "Teto X Egen",
+      "folder": "Teto X Egen",
+      "cover": "api/komik/Teto X Egen/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 31
+    },
+    {
+      "manga_id": "3b7c4052-7566-4754-a0e4-cc7683a9fceb",
+      "title": "I Don’t Want to Play Matchmaker!",
+      "folder": "I Don’t Want to Play Matchmaker!",
+      "cover": "api/komik/I Don’t Want to Play Matchmaker!/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 125
+    },
+    {
+      "manga_id": "4cbde138-34a4-4710-b377-7a6888dc1247",
+      "title": "Kaoru Hana wa Rin to Saku",
+      "folder": "Kaoru Hana wa Rin to Saku",
+      "cover": "api/komik/Kaoru Hana wa Rin to Saku/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 214
+    },
+    {
+      "manga_id": "a7ae307b-b11e-4640-b77b-0947e5041587",
+      "title": "I Became A Knight With A Time Limit",
+      "folder": "I Became A Knight With A Time Limit",
+      "cover": "api/komik/I Became A Knight With A Time Limit/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 31
+    },
+    {
+      "manga_id": "e2fd7ee5-0820-4673-bef2-fa69becc7d32",
+      "title": "I’m Really Not The Villain",
+      "folder": "I’m Really Not The Villain",
+      "cover": "api/komik/I’m Really Not The Villain/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 164
+    },
+    {
       "manga_id": "0cfb4c3d-c7fc-4c9d-82ab-31222ecea6ba",
       "title": "Talent Swallowing Magician",
       "folder": "Talent Swallowing Magician",
@@ -4044,5 +4304,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 309
+  "total_komik": 329
 }
