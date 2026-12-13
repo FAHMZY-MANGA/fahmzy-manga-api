@@ -103,6 +103,15 @@
   ],
   "komik": [
     {
+      "manga_id": "bd6e8536-6af4-4bf1-b159-8b79284799d0",
+      "title": "The Extra’s Academy Survival Guide",
+      "folder": "The Extra’s Academy Survival Guide",
+      "cover": "api/komik/The Extra’s Academy Survival Guide/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "9.4",
+      "total_chapters": 100
+    },
+    {
       "manga_id": "b5f07831-f952-4919-af7c-aae4cadeb607",
       "title": "The Regressed Son Of A Duke Is An Assassin",
       "folder": "The Regressed Son Of A Duke Is An Assassin",
@@ -1408,5 +1417,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 105
+  "total_komik": 106
 }
