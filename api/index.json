@@ -103,6 +103,266 @@
   ],
   "komik": [
     {
+      "manga_id": "d832b6db-4b8e-43d2-8560-80512811a55c",
+      "title": "The Eldest Daughter of the Tang Clan of Sacheon Protects the Family",
+      "folder": "The Eldest Daughter of the Tang Clan of Sacheon Protects the Family",
+      "cover": "api/komik/The Eldest Daughter of the Tang Clan of Sacheon Protects the Family/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 28
+    },
+    {
+      "manga_id": "4c8a7525-5382-4193-8482-b439352a4dd9",
+      "title": "I Only Need the Duke’s Child",
+      "folder": "I Only Need the Duke’s Child",
+      "cover": "api/komik/I Only Need the Duke’s Child/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 40
+    },
+    {
+      "manga_id": "2af7e12f-dd09-4a30-b445-630df43e670c",
+      "title": "Date With Tia",
+      "folder": "Date With Tia",
+      "cover": "api/komik/Date With Tia/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 8
+    },
+    {
+      "manga_id": "afb92800-02ef-4669-be40-fd9eedf64a3c",
+      "title": "The Father and the Daughter",
+      "folder": "The Father and the Daughter",
+      "cover": "api/komik/The Father and the Daughter/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 85
+    },
+    {
+      "manga_id": "2e65f4d4-cc6c-402b-a0dc-5e300d421c8c",
+      "title": "Tomb Raider King Side Story",
+      "folder": "Tomb Raider King Side Story",
+      "cover": "api/komik/Tomb Raider King Side Story/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 14
+    },
+    {
+      "manga_id": "3a77b638-407c-44ac-a842-3722ce664126",
+      "title": "The Villain’s Daughter in law is Inherently Powerful",
+      "folder": "The Villain’s Daughter in law is Inherently Powerful",
+      "cover": "api/komik/The Villain’s Daughter in law is Inherently Powerful/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 78
+    },
+    {
+      "manga_id": "a6053ad2-808c-4690-b4af-62308bd2bbf8",
+      "title": "The Grand Duke’s New Daughter-in-Law Is a Little Fierce",
+      "folder": "The Grand Duke’s New Daughter-in-Law Is a Little Fierce",
+      "cover": "api/komik/The Grand Duke’s New Daughter-in-Law Is a Little Fierce/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 31
+    },
+    {
+      "manga_id": "a038e647-00f8-43bd-8558-4cd562cbde62",
+      "title": "Looking for the Villainess’s Contract Husband",
+      "folder": "Looking for the Villainess’s Contract Husband",
+      "cover": "api/komik/Looking for the Villainess’s Contract Husband/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 35
+    },
+    {
+      "manga_id": "4f9bfa2f-ab32-475d-be7c-83c804ae4bea",
+      "title": "First Time as a Loved Youngest Child",
+      "folder": "First Time as a Loved Youngest Child",
+      "cover": "api/komik/First Time as a Loved Youngest Child/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 107
+    },
+    {
+      "manga_id": "b190df65-d0f4-4ecb-81ca-9253d72c1c8f",
+      "title": "Love Starts with Parenting",
+      "folder": "Love Starts with Parenting",
+      "cover": "api/komik/Love Starts with Parenting/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 39
+    },
+    {
+      "manga_id": "1fec8ceb-cb84-4207-ae65-c688ce7aae9a",
+      "title": "Everyone Was Obsessed With Me After I Became the Youngest Princess Favorite",
+      "folder": "Everyone Was Obsessed With Me After I Became the Youngest Princess Favorite",
+      "cover": "api/komik/Everyone Was Obsessed With Me After I Became the Youngest Princess Favorite/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 73
+    },
+    {
+      "manga_id": "7216922e-1902-4b57-922f-aa7730aa3671",
+      "title": "Dawn of Vengeance",
+      "folder": "Dawn of Vengeance",
+      "cover": "api/komik/Dawn of Vengeance/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 76
+    },
+    {
+      "manga_id": "bdd58afa-f548-4825-a892-0490883a1d21",
+      "title": "I Became the Most Terrifying Stepmother in History!",
+      "folder": "I Became the Most Terrifying Stepmother in History!",
+      "cover": "api/komik/I Became the Most Terrifying Stepmother in History!/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 43
+    },
+    {
+      "manga_id": "086aa590-f301-4b7a-acee-57392e85f498",
+      "title": "The Perfect Senior’s Secret!",
+      "folder": "The Perfect Senior’s Secret!",
+      "cover": "api/komik/The Perfect Senior’s Secret!/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 40
+    },
+    {
+      "manga_id": "a97b5ec1-a9ce-4ea2-aca4-b880b784fd54",
+      "title": "The Oracle of the Villainous Baby",
+      "folder": "The Oracle of the Villainous Baby",
+      "cover": "api/komik/The Oracle of the Villainous Baby/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 38
+    },
+    {
+      "manga_id": "ee3f319c-41b0-49ae-b113-206394ce3915",
+      "title": "Marquis of Marron",
+      "folder": "Marquis of Marron",
+      "cover": "api/komik/Marquis of Marron/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 58
+    },
+    {
+      "manga_id": "43374cc9-4a60-4daf-999d-2cb17222d8cf",
+      "title": "The Supreme Prodigy",
+      "folder": "The Supreme Prodigy",
+      "cover": "api/komik/The Supreme Prodigy/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 25
+    },
+    {
+      "manga_id": "463114a8-3d2c-455b-aa29-a2afa1026445",
+      "title": "I Will Try to Save My Dad",
+      "folder": "I Will Try to Save My Dad",
+      "cover": "api/komik/I Will Try to Save My Dad/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 40
+    },
+    {
+      "manga_id": "96b418d0-dee4-4ef7-bde0-ec9faa913729",
+      "title": "The Beloved Gardener of the World Tree",
+      "folder": "The Beloved Gardener of the World Tree",
+      "cover": "api/komik/The Beloved Gardener of the World Tree/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 66
+    },
+    {
+      "manga_id": "3857c0df-8b26-46db-98d5-e6d1ad3c57b6",
+      "title": "The Wrong Way to use Healing Magic",
+      "folder": "The Wrong Way to use Healing Magic",
+      "cover": "api/komik/The Wrong Way to use Healing Magic/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 100
+    },
+    {
       "manga_id": "03826143-4f20-45d8-8426-af1236324ff1",
       "title": "Legendary Car-Hailing System",
       "folder": "Legendary Car-Hailing System",
@@ -2995,5 +3255,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 228
+  "total_komik": 248
 }
