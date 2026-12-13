@@ -103,6 +103,266 @@
   ],
   "komik": [
     {
+      "manga_id": "b1309e0d-506e-41b8-b119-1c2b39c568dd",
+      "title": "Cartel",
+      "folder": "Cartel",
+      "cover": "api/komik/Cartel/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 19
+    },
+    {
+      "manga_id": "438cbe03-fded-48f2-9905-aeb3ba40ce99",
+      "title": "I Was Just Having Fun With The Time Limit",
+      "folder": "I Was Just Having Fun With The Time Limit",
+      "cover": "api/komik/I Was Just Having Fun With The Time Limit/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 67
+    },
+    {
+      "manga_id": "d31aaaf2-6e2c-47a8-8c64-ac9c08e3583a",
+      "title": "How to Get On the Main Character’s Flower Path",
+      "folder": "How to Get On the Main Character’s Flower Path",
+      "cover": "api/komik/How to Get On the Main Character’s Flower Path/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 44
+    },
+    {
+      "manga_id": "b94d5724-f5b0-40c1-933c-29c00353199a",
+      "title": "I Live With My Villain Uncle",
+      "folder": "I Live With My Villain Uncle",
+      "cover": "api/komik/I Live With My Villain Uncle/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 64
+    },
+    {
+      "manga_id": "bdfa64ce-9e83-4118-a472-7ea8e12bca7f",
+      "title": "I Faked a Pregnancy, but My Husband Returned",
+      "folder": "I Faked a Pregnancy, but My Husband Returned",
+      "cover": "api/komik/I Faked a Pregnancy, but My Husband Returned/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 48
+    },
+    {
+      "manga_id": "cc788ba5-dc41-4d95-82d1-5da1b17ed825",
+      "title": "The 101st Confession",
+      "folder": "The 101st Confession",
+      "cover": "api/komik/The 101st Confession/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 70
+    },
+    {
+      "manga_id": "43a6db6e-e96c-47fc-afdf-ff5cac039ab0",
+      "title": "I’m the Brave Puppy That Will Save the Villainess",
+      "folder": "I’m the Brave Puppy That Will Save the Villainess",
+      "cover": "api/komik/I’m the Brave Puppy That Will Save the Villainess/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 54
+    },
+    {
+      "manga_id": "49638e8a-fe1f-43fe-883a-182cf7859ce1",
+      "title": "The Eldest Daughter Walks Down The Flower Path",
+      "folder": "The Eldest Daughter Walks Down The Flower Path",
+      "cover": "api/komik/The Eldest Daughter Walks Down The Flower Path/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 49
+    },
+    {
+      "manga_id": "484f0f6e-3ed6-4162-be6a-fd3428725231",
+      "title": "Aisha",
+      "folder": "Aisha",
+      "cover": "api/komik/Aisha/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 50
+    },
+    {
+      "manga_id": "d7ea5d9c-a643-4fa6-8dbd-794070ba6b2d",
+      "title": "The High Energy Attack",
+      "folder": "The High Energy Attack",
+      "cover": "api/komik/The High Energy Attack/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 81
+    },
+    {
+      "manga_id": "ae7ed314-6d33-432e-8712-b3702eb3e590",
+      "title": "The Family’s Youngest Is This Household’s Savior",
+      "folder": "The Family’s Youngest Is This Household’s Savior",
+      "cover": "api/komik/The Family’s Youngest Is This Household’s Savior/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 40
+    },
+    {
+      "manga_id": "bb7c6a5c-e494-4bd8-b306-52635b515abc",
+      "title": "The Delinquent’s Pure Love",
+      "folder": "The Delinquent’s Pure Love",
+      "cover": "api/komik/The Delinquent’s Pure Love/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 45
+    },
+    {
+      "manga_id": "e4039b43-57ac-4342-b1f9-e81feb138477",
+      "title": "Yaksha",
+      "folder": "Yaksha",
+      "cover": "api/komik/Yaksha/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 18
+    },
+    {
+      "manga_id": "f33095cb-4bae-42f3-bad0-a80106f2962b",
+      "title": "Marriage with a Suspiciously Demure Husband",
+      "folder": "Marriage with a Suspiciously Demure Husband",
+      "cover": "api/komik/Marriage with a Suspiciously Demure Husband/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 36
+    },
+    {
+      "manga_id": "9ff7ccad-4978-4532-a775-eaa1558c0d97",
+      "title": "Genjitsu Shugi Yuusha no Oukoku",
+      "folder": "Genjitsu Shugi Yuusha no Oukoku",
+      "cover": "api/komik/Genjitsu Shugi Yuusha no Oukoku/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 81
+    },
+    {
+      "manga_id": "b804b871-8882-4063-aec5-9faca3d88faa",
+      "title": "The Tyrant Brother is a Bonus",
+      "folder": "The Tyrant Brother is a Bonus",
+      "cover": "api/komik/The Tyrant Brother is a Bonus/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 41
+    },
+    {
+      "manga_id": "02f9cc77-f044-4ca7-a707-9a9bb6c4f898",
+      "title": "Forced Summon",
+      "folder": "Forced Summon",
+      "cover": "api/komik/Forced Summon/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 20
+    },
+    {
+      "manga_id": "76608376-06ca-44d1-8ed9-204cb8f6de38",
+      "title": "Exorcist wo Otosenai",
+      "folder": "Exorcist wo Otosenai",
+      "cover": "api/komik/Exorcist wo Otosenai/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 95
+    },
+    {
+      "manga_id": "87a629a5-07ad-4ef5-8504-7f46cb15aa31",
+      "title": "Endless Yearning",
+      "folder": "Endless Yearning",
+      "cover": "api/komik/Endless Yearning/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 39
+    },
+    {
+      "manga_id": "04d3dbca-9dab-47df-8ab5-dcfeac1e132f",
+      "title": "The Abandoned Prince’s Ghost Bride",
+      "folder": "The Abandoned Prince’s Ghost Bride",
+      "cover": "api/komik/The Abandoned Prince’s Ghost Bride/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 38
+    },
+    {
       "manga_id": "dfc9765d-4047-4dd4-a677-c02aeb315b3e",
       "title": "I Will Raise the Villain Properly",
       "folder": "I Will Raise the Villain Properly",
@@ -3515,5 +3775,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 268
+  "total_komik": 288
 }
