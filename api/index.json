@@ -103,6 +103,15 @@
   ],
   "komik": [
     {
+      "manga_id": "caf1c938-7512-4850-9b60-9c15f9dca173",
+      "title": "The Beginning After The End",
+      "folder": "The Beginning After The End",
+      "cover": "api/komik/The Beginning After The End/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "7.5",
+      "total_chapters": 100
+    },
+    {
       "manga_id": "c1b09df6-001d-4eec-ba58-d74d97ca3a36",
       "title": "The Heavenly Demon Can’t Live A Normal Life",
       "folder": "The Heavenly Demon Can’t Live A Normal Life",
@@ -202,5 +211,5 @@
       "total_chapters": 100
     }
   ],
-  "total_komik": 11
+  "total_komik": 12
 }
