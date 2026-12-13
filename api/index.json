@@ -103,6 +103,136 @@
   ],
   "komik": [
     {
+      "manga_id": "b06a5d18-a991-4867-8af8-eae43a9312ba",
+      "title": "Jujutsu Kaisen",
+      "folder": "Jujutsu Kaisen",
+      "cover": "api/komik/Jujutsu Kaisen/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "9",
+      "total_chapters": 61
+    },
+    {
+      "manga_id": "34fb4347-728f-4463-b68a-3796ca2ef48a",
+      "title": "I Love the Demon Lord So Much That Even My Female Disciples Want to Kill Me",
+      "folder": "I Love the Demon Lord So Much That Even My Female Disciples Want to Kill Me",
+      "cover": "api/komik/I Love the Demon Lord So Much That Even My Female Disciples Want to Kill Me/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 146
+    },
+    {
+      "manga_id": "75776a81-4095-4ee6-9313-4e98245fb2fa",
+      "title": "Shadow Slave",
+      "folder": "Shadow Slave",
+      "cover": "api/komik/Shadow Slave/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.7",
+      "total_chapters": 18
+    },
+    {
+      "manga_id": "4a971905-5fe5-4c34-adb6-4edbe975714a",
+      "title": "DANDADAN",
+      "folder": "DANDADAN",
+      "cover": "api/komik/DANDADAN/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 258
+    },
+    {
+      "manga_id": "d4b5c290-19b8-4073-b9e9-18066ad007ae",
+      "title": "Drawing Saikyou Mangaka Wa Oekaki Skill De Isekai Musou Suru!",
+      "folder": "Drawing Saikyou Mangaka Wa Oekaki Skill De Isekai Musou Suru!",
+      "cover": "api/komik/Drawing Saikyou Mangaka Wa Oekaki Skill De Isekai Musou Suru!/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 211
+    },
+    {
+      "manga_id": "b23ba32f-b086-47ff-acca-18cef10620b0",
+      "title": "I’m a Super Rich Guy, So It’s Reasonable For Me to Be a Scumbag",
+      "folder": "I’m a Super Rich Guy, So It’s Reasonable For Me to Be a Scumbag",
+      "cover": "api/komik/I’m a Super Rich Guy, So It’s Reasonable For Me to Be a Scumbag/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 54
+    },
+    {
+      "manga_id": "0699b49e-e432-4592-992e-c19d2be3990c",
+      "title": "Rooftop Sword Master",
+      "folder": "Rooftop Sword Master",
+      "cover": "api/komik/Rooftop Sword Master/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 101
+    },
+    {
+      "manga_id": "59f662a9-6fb2-45ac-9d24-387b128e2d91",
+      "title": "Dungeons & Artifacts",
+      "folder": "Dungeons & Artifacts",
+      "cover": "api/komik/Dungeons & Artifacts/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 148
+    },
+    {
+      "manga_id": "511c2409-b313-4258-bf7b-22e35b51b27a",
+      "title": "The Ultimate Wantless Godly Rich System",
+      "folder": "The Ultimate Wantless Godly Rich System",
+      "cover": "api/komik/The Ultimate Wantless Godly Rich System/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 79
+    },
+    {
+      "manga_id": "293d11e3-cd50-444d-82e2-b248f84284d8",
+      "title": "Kingdom",
+      "folder": "Kingdom",
+      "cover": "api/komik/Kingdom/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 893
+    },
+    {
       "manga_id": "16ab4e4f-3026-4df1-8593-5c78b3c13f52",
       "title": "Valhalla Saga",
       "folder": "Valhalla Saga",
@@ -1000,5 +1130,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 73
+  "total_komik": 83
 }
