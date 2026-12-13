@@ -103,6 +103,136 @@
   ],
   "komik": [
     {
+      "manga_id": "361235a6-c79e-4b28-9675-786b10887be9",
+      "title": "The Story of Becoming a Married Man in Another World",
+      "folder": "The Story of Becoming a Married Man in Another World",
+      "cover": "api/komik/The Story of Becoming a Married Man in Another World/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 38
+    },
+    {
+      "manga_id": "17bf4405-fc8e-4573-8140-c708f3d1937b",
+      "title": "Got A Gallery In The Wild",
+      "folder": "Got A Gallery In The Wild",
+      "cover": "api/komik/Got A Gallery In The Wild/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.5",
+      "total_chapters": 18
+    },
+    {
+      "manga_id": "7d9ed930-ebb4-436e-91e3-5b130cff7b73",
+      "title": "Chronicle of Runes",
+      "folder": "Chronicle of Runes",
+      "cover": "api/komik/Chronicle of Runes/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 73
+    },
+    {
+      "manga_id": "18bca7dc-f463-40bf-b4fb-75d3d45f315e",
+      "title": "Genius Hitter Hits Fastball",
+      "folder": "Genius Hitter Hits Fastball",
+      "cover": "api/komik/Genius Hitter Hits Fastball/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 148
+    },
+    {
+      "manga_id": "55eba43c-dd6f-40bc-88eb-56d954bd5ec7",
+      "title": "Legend of Asura – The Venom Dragon",
+      "folder": "Legend of Asura – The Venom Dragon",
+      "cover": "api/komik/Legend of Asura – The Venom Dragon/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 133
+    },
+    {
+      "manga_id": "ca940720-93ac-4c05-97c4-93efce095fc9",
+      "title": "The Butcher Blade That Pierces All Realms",
+      "folder": "The Butcher Blade That Pierces All Realms",
+      "cover": "api/komik/The Butcher Blade That Pierces All Realms/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 64
+    },
+    {
+      "manga_id": "3d7cb9bd-9ecf-44ed-9ad0-1c714b06d218",
+      "title": "Tensei Shitara dai Nana Ouji datta node, Kimama ni Majutsu o Kiwamemasu",
+      "folder": "Tensei Shitara dai Nana Ouji datta node, Kimama ni Majutsu o Kiwamemasu",
+      "cover": "api/komik/Tensei Shitara dai Nana Ouji datta node, Kimama ni Majutsu o Kiwamemasu/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 244
+    },
+    {
+      "manga_id": "53e97c67-a1af-4c15-a60c-5577aa0f5a4d",
+      "title": "The Great Villain Senior Brother and All of His Yandere Junior Sisters",
+      "folder": "The Great Villain Senior Brother and All of His Yandere Junior Sisters",
+      "cover": "api/komik/The Great Villain Senior Brother and All of His Yandere Junior Sisters/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 170
+    },
+    {
+      "manga_id": "162ab027-3987-4397-b286-51341391de69",
+      "title": "Return Of The Dragon Girlfriend",
+      "folder": "Return Of The Dragon Girlfriend",
+      "cover": "api/komik/Return Of The Dragon Girlfriend/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.5",
+      "total_chapters": 17
+    },
+    {
+      "manga_id": "aaa1bcc1-ccbe-4289-bd86-8badc575976f",
+      "title": "To Be The Castellan King",
+      "folder": "To Be The Castellan King",
+      "cover": "api/komik/To Be The Castellan King/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 556
+    },
+    {
       "manga_id": "b06a5d18-a991-4867-8af8-eae43a9312ba",
       "title": "Jujutsu Kaisen",
       "folder": "Jujutsu Kaisen",
@@ -1130,5 +1260,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 83
+  "total_komik": 93
 }
