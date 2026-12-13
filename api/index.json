@@ -103,6 +103,15 @@
   ],
   "komik": [
     {
+      "manga_id": "4751525f-359c-423a-9fdb-44d40ac8105d",
+      "title": "The Return Of the Crazy Demon",
+      "folder": "The Return Of the Crazy Demon",
+      "cover": "api/komik/The Return Of the Crazy Demon/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "9.5",
+      "total_chapters": 100
+    },
+    {
       "manga_id": "5c612573-fe38-42df-8618-dc3de1c9d04a",
       "title": "Solo Leveling",
       "folder": "Solo Leveling",
@@ -121,5 +130,5 @@
       "total_chapters": 100
     }
   ],
-  "total_komik": 2
+  "total_komik": 3
 }
