@@ -103,6 +103,15 @@
   ],
   "komik": [
     {
+      "manga_id": "5ddf5f28-d316-4327-9db6-126db7d754fa",
+      "title": "The Dark Magician Transmigrates After 66666 Years",
+      "folder": "The Dark Magician Transmigrates After 66666 Years",
+      "cover": "api/komik/The Dark Magician Transmigrates After 66666 Years/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.8",
+      "total_chapters": 100
+    },
+    {
       "manga_id": "de464194-274e-4155-9e13-4bcec02d7917",
       "title": "Existence",
       "folder": "Existence",
@@ -731,5 +740,5 @@
       "total_chapters": 100
     }
   ],
-  "total_komik": 52
+  "total_komik": 53
 }
