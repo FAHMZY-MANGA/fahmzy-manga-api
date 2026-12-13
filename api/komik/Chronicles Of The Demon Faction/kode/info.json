@@ -1,12 +1,9 @@
 {
-  "id": "chronicles-of-the-demon-faction",
-  "slug": "chronicles-of-the-demon-faction",
+  "manga_id": "chronicles-of-the-demon-faction",
   "title": "Chronicles Of The Demon Faction",
   "folder": "Chronicles Of The Demon Faction",
   "cover": "api/komik/Chronicles Of The Demon Faction/Label/cover.jpg",
   "country_id": "KR",
-  "kind": "Manhwa",
-  "status": "Ongoing",
   "rating": "8.7",
   "description": "Baca Chronicles Of The Demon Faction bahasa Indonesia terbaru di FAHMZY.",
   "total_chapters": 2,
@@ -16,6 +13,7 @@
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
+      "label_image": "",
       "total_pages": 56
     },
     {
@@ -23,6 +21,7 @@
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
+      "label_image": "",
       "total_pages": 48
     }
   ]
