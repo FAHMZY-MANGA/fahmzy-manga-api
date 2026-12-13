@@ -103,6 +103,266 @@
   ],
   "komik": [
     {
+      "manga_id": "ee702db2-7ebf-4587-99d0-52215842b1b7",
+      "title": "Transmigrating To The Otherworld Once More",
+      "folder": "Transmigrating To The Otherworld Once More",
+      "cover": "api/komik/Transmigrating To The Otherworld Once More/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 90
+    },
+    {
+      "manga_id": "cf23cfe6-78a4-4ed4-b6ae-abc166af03f0",
+      "title": "Rust",
+      "folder": "Rust",
+      "cover": "api/komik/Rust/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 44
+    },
+    {
+      "manga_id": "5cad4980-5761-4ccb-baf6-743f64b66cae",
+      "title": "Gods of All People I Sacrificed Hundreds of Millions of Living Beings To Become a God",
+      "folder": "Gods of All People I Sacrificed Hundreds of Millions of Living Beings To Become a God",
+      "cover": "api/komik/Gods of All People I Sacrificed Hundreds of Millions of Living Beings To Become a God/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 95
+    },
+    {
+      "manga_id": "991e78d6-943d-4c91-860e-9d52054f3af3",
+      "title": "A Transmigrator’s Privilege",
+      "folder": "A Transmigrator’s Privilege",
+      "cover": "api/komik/A Transmigrator’s Privilege/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 148
+    },
+    {
+      "manga_id": "7ab6de94-db4a-44b0-a243-13bed74c5164",
+      "title": "The Laws of Cultivation",
+      "folder": "The Laws of Cultivation",
+      "cover": "api/komik/The Laws of Cultivation/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 56
+    },
+    {
+      "manga_id": "fe622ba7-780a-4ad7-9a7a-e997479aa740",
+      "title": "John X Killer",
+      "folder": "John X Killer",
+      "cover": "api/komik/John X Killer/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 47
+    },
+    {
+      "manga_id": "3c5e6929-a0eb-4b18-aff3-ea808fd9ef27",
+      "title": "Lord Baby Runs A Romance Fantasy With Cash",
+      "folder": "Lord Baby Runs A Romance Fantasy With Cash",
+      "cover": "api/komik/Lord Baby Runs A Romance Fantasy With Cash/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 137
+    },
+    {
+      "manga_id": "51553cec-af3a-4238-a802-5c0dda995d68",
+      "title": "The Classmate",
+      "folder": "The Classmate",
+      "cover": "api/komik/The Classmate/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 61
+    },
+    {
+      "manga_id": "9ca99b94-0852-444a-916b-3e06d97ca0d3",
+      "title": "Yuusha Party wo Oida Sareta Kiyou Binbou",
+      "folder": "Yuusha Party wo Oida Sareta Kiyou Binbou",
+      "cover": "api/komik/Yuusha Party wo Oida Sareta Kiyou Binbou/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 63
+    },
+    {
+      "manga_id": "e244efb4-a443-45a6-a211-9301fd8fa9ec",
+      "title": "The Immortal as a Slave, the God as a Servant, the Emperor’s Watchdog",
+      "folder": "The Immortal as a Slave, the God as a Servant, the Emperor’s Watchdog",
+      "cover": "api/komik/The Immortal as a Slave, the God as a Servant, the Emperor’s Watchdog/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 87
+    },
+    {
+      "manga_id": "bbc375cf-0de8-42f6-a889-833d9e872e39",
+      "title": "Unveiling the Emperor’s Secret",
+      "folder": "Unveiling the Emperor’s Secret",
+      "cover": "api/komik/Unveiling the Emperor’s Secret/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 96
+    },
+    {
+      "manga_id": "ff19dc2e-fc57-489d-853c-bec2465fa87d",
+      "title": "Life, Once Again!",
+      "folder": "Life, Once Again!",
+      "cover": "api/komik/Life, Once Again!/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 49
+    },
+    {
+      "manga_id": "8768eca6-630a-4b53-9aa5-3d66b2c452f4",
+      "title": "The Princess Goes to School",
+      "folder": "The Princess Goes to School",
+      "cover": "api/komik/The Princess Goes to School/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 35
+    },
+    {
+      "manga_id": "0789be04-e787-48e2-9c16-edd4523bf4d8",
+      "title": "My Wife Comes From the Thousand-Year-Old Underworld",
+      "folder": "My Wife Comes From the Thousand-Year-Old Underworld",
+      "cover": "api/komik/My Wife Comes From the Thousand-Year-Old Underworld/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7.5",
+      "total_chapters": 154
+    },
+    {
+      "manga_id": "663a860f-a115-49ae-bb92-ec0e6fb47272",
+      "title": "Spy X Family",
+      "folder": "Spy X Family",
+      "cover": "api/komik/Spy X Family/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 179
+    },
+    {
+      "manga_id": "2d66ca3d-37a8-44f3-b785-64ba38401440",
+      "title": "I was Thrown into an Unfamiliar Manga",
+      "folder": "I was Thrown into an Unfamiliar Manga",
+      "cover": "api/komik/I was Thrown into an Unfamiliar Manga/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 41
+    },
+    {
+      "manga_id": "23fc27b2-aa1e-4975-a278-447a29c9a06c",
+      "title": "Movies Are Real",
+      "folder": "Movies Are Real",
+      "cover": "api/komik/Movies Are Real/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 48
+    },
+    {
+      "manga_id": "69ee297a-19c2-493d-90af-c32ba562f83e",
+      "title": "Darling, Why Can’t We Divorce",
+      "folder": "Darling, Why Can’t We Divorce",
+      "cover": "api/komik/Darling, Why Can’t We Divorce/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 112
+    },
+    {
+      "manga_id": "8aa2c632-78c1-4ab0-a9ec-f58bb3a201a3",
+      "title": "Student Jo-Eun",
+      "folder": "Student Jo-Eun",
+      "cover": "api/komik/Student Jo-Eun/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 66
+    },
+    {
+      "manga_id": "2c9df56a-2139-489b-a57f-3643d9861407",
+      "title": "I Became A Childhood Friend of A Mid Level Boss",
+      "folder": "I Became A Childhood Friend of A Mid Level Boss",
+      "cover": "api/komik/I Became A Childhood Friend of A Mid Level Boss/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 31
+    },
+    {
       "manga_id": "93594f25-e4f4-4d87-8dc5-10bbbbd11589",
       "title": "All People Scramble for the Tower, I Cleared 999 Floors in Advance",
       "folder": "All People Scramble for the Tower, I Cleared 999 Floors in Advance",
@@ -1955,5 +2215,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 148
+  "total_komik": 168
 }
