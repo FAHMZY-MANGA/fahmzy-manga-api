@@ -103,6 +103,266 @@
   ],
   "komik": [
     {
+      "manga_id": "7d8b15ae-2a31-460f-9931-c9040b852e52",
+      "title": "Childcare Diary With the Villain",
+      "folder": "Childcare Diary With the Villain",
+      "cover": "api/komik/Childcare Diary With the Villain/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 93
+    },
+    {
+      "manga_id": "270ec17b-367a-4ace-8cae-4e562b7863d5",
+      "title": "The Hashtag is First Love",
+      "folder": "The Hashtag is First Love",
+      "cover": "api/komik/The Hashtag is First Love/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 51
+    },
+    {
+      "manga_id": "ca39359e-3359-4d20-a050-7361e9fd39c8",
+      "title": "The Nerd Next Door Turned Out to Be the Magic Tower Master",
+      "folder": "The Nerd Next Door Turned Out to Be the Magic Tower Master",
+      "cover": "api/komik/The Nerd Next Door Turned Out to Be the Magic Tower Master/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 34
+    },
+    {
+      "manga_id": "ade3367d-f2ac-48f4-85d9-cb8e0f5bf476",
+      "title": "Let’s Make Saving a Habit",
+      "folder": "Let’s Make Saving a Habit",
+      "cover": "api/komik/Let’s Make Saving a Habit/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 43
+    },
+    {
+      "manga_id": "5aa6919c-c563-40cc-9bbc-7656a935d1bb",
+      "title": "Older Women’s Club",
+      "folder": "Older Women’s Club",
+      "cover": "api/komik/Older Women’s Club/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 18
+    },
+    {
+      "manga_id": "0a4e0cc4-f49e-41f6-ab36-5ba905108b8d",
+      "title": "Asha of the Borderlands",
+      "folder": "Asha of the Borderlands",
+      "cover": "api/komik/Asha of the Borderlands/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 27
+    },
+    {
+      "manga_id": "87b55afe-d249-4375-a4b5-0914707e35d8",
+      "title": "How to Survive in the Horror Novel I Wrote",
+      "folder": "How to Survive in the Horror Novel I Wrote",
+      "cover": "api/komik/How to Survive in the Horror Novel I Wrote/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 17
+    },
+    {
+      "manga_id": "e206bab8-1964-4e83-b3e4-6c832b3cc301",
+      "title": "I Became the Terminally Ill Princess With No Tomorrow",
+      "folder": "I Became the Terminally Ill Princess With No Tomorrow",
+      "cover": "api/komik/I Became the Terminally Ill Princess With No Tomorrow/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 42
+    },
+    {
+      "manga_id": "97f8fe35-4616-4abc-a6c7-b3596b6af727",
+      "title": "The Youngest Child of the Family Is Preventing the World From Ending",
+      "folder": "The Youngest Child of the Family Is Preventing the World From Ending",
+      "cover": "api/komik/The Youngest Child of the Family Is Preventing the World From Ending/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 17
+    },
+    {
+      "manga_id": "ac5e783e-02fa-4bdb-829b-ed396b42150f",
+      "title": "Ancestor is beautiful and elegant",
+      "folder": "Ancestor is beautiful and elegant",
+      "cover": "api/komik/Ancestor is beautiful and elegant/Label/cover.jpg",
+      "country_id": "CN",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 74
+    },
+    {
+      "manga_id": "1f3f9ba6-e784-4145-b99d-50422709b70f",
+      "title": "Get Out of My Romance Fantasy",
+      "folder": "Get Out of My Romance Fantasy",
+      "cover": "api/komik/Get Out of My Romance Fantasy/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 34
+    },
+    {
+      "manga_id": "e0cdd115-4fba-4cdc-afbb-e2702c2b933a",
+      "title": "The Pearl of Albrechtrecht",
+      "folder": "The Pearl of Albrechtrecht",
+      "cover": "api/komik/The Pearl of Albrechtrecht/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 48
+    },
+    {
+      "manga_id": "ca94ec8a-7652-4b67-ba65-7f6dfb96b72d",
+      "title": "I Can See Their Titles",
+      "folder": "I Can See Their Titles",
+      "cover": "api/komik/I Can See Their Titles/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 21
+    },
+    {
+      "manga_id": "d7b17d1b-d34e-4ff3-9515-4f9238ff0e22",
+      "title": "Forget That Night, Your Majesty",
+      "folder": "Forget That Night, Your Majesty",
+      "cover": "api/komik/Forget That Night, Your Majesty/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 26
+    },
+    {
+      "manga_id": "e81358e5-8b24-425a-803b-ace1e023df0e",
+      "title": "Blind Devotion",
+      "folder": "Blind Devotion",
+      "cover": "api/komik/Blind Devotion/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 21
+    },
+    {
+      "manga_id": "5cf1dc6c-cf7f-43a0-a4e2-b3d7a3bb5d1f",
+      "title": "Tate No Yuusha No Nariagari",
+      "folder": "Tate No Yuusha No Nariagari",
+      "cover": "api/komik/Tate No Yuusha No Nariagari/Label/cover.jpg",
+      "country_id": "JP",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "8.8",
+      "total_chapters": 88
+    },
+    {
+      "manga_id": "c387d9d1-1724-4573-86e5-e92433ac95b4",
+      "title": "Vote for Your Knight!",
+      "folder": "Vote for Your Knight!",
+      "cover": "api/komik/Vote for Your Knight!/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 25
+    },
+    {
+      "manga_id": "53d9418c-acac-4332-8539-aa0685b56415",
+      "title": "Lemon Tree Forest",
+      "folder": "Lemon Tree Forest",
+      "cover": "api/komik/Lemon Tree Forest/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 32
+    },
+    {
+      "manga_id": "f56aacb4-282f-4f39-88b9-ab9acea3e3a5",
+      "title": "Revenge of Reborn Villainess",
+      "folder": "Revenge of Reborn Villainess",
+      "cover": "api/komik/Revenge of Reborn Villainess/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 24
+    },
+    {
+      "manga_id": "8a41d7aa-b84b-4ebf-8d6d-691ba7caad10",
+      "title": "I’m a Phantom Thief But I Faked A Marriage With An Investigator",
+      "folder": "I’m a Phantom Thief But I Faked A Marriage With An Investigator",
+      "cover": "api/komik/I’m a Phantom Thief But I Faked A Marriage With An Investigator/Label/cover.jpg",
+      "country_id": "KR",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "rating": "7",
+      "total_chapters": 48
+    },
+    {
       "manga_id": "7f3b1f72-c623-4a41-b970-255c3012e272",
       "title": "My Meddler in Love",
       "folder": "My Meddler in Love",
@@ -4824,5 +5084,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 369
+  "total_komik": 389
 }
