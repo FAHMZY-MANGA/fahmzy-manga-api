@@ -10,5 +10,91 @@
   ],
   "rating": "8.8",
   "description": "Louis Croyde seorang pria yang menjalani kehidupan dengan meniru waktu Untuk tetap hidup dia harus membunuh orang lain Dia menerima satu kesempatan lagi Dan untuk hidup dia rela melakukan apa saja",
-  "total_chapters": 31
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "de1038e4-537a-4ea7-b73f-3fa61eeab2ab",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f0d848bc-8b0d-4fbf-8c12-d607d2d2a866",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c659eed9-b8a6-43f3-b1e5-b84349ccf3de",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e953bb55-2b42-4e0b-a21b-a0bc04ed9ae4",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2b3b1aca-d749-463a-b60f-7dd2c8272c31",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "77fbd6da-132d-4657-b888-6a593d2c2028",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4f44b5ea-520e-420d-9fc4-f35c77b175d9",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9bf2bc3f-9f3d-46b2-a7a5-abc869fe2cb5",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "29a541b5-c237-4f6e-892a-04d4e111173e",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "13901e4e-a58b-4031-a706-ad6366d04566",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1a6bb001-f4ac-45c2-92e7-89f1923fe73a",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "95f8d0ee-0fc2-4d7c-84c2-1682e2396a23",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    }
+  ]
 }
