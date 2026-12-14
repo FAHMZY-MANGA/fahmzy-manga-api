@@ -103,6 +103,15 @@
   ],
   "komik": [
     {
+      "manga_id": "684788e1-8835-43aa-b134-de23e196b6f6",
+      "title": "The Ultimate of All Ages",
+      "folder": "The Ultimate of All Ages",
+      "cover": "api/komik/The Ultimate of All Ages/Label/cover.jpg",
+      "country_id": "CN",
+      "rating": "8.8",
+      "total_chapters": 100
+    },
+    {
       "manga_id": "0e4ccd4c-8f98-41d5-aefd-3f50fd4a141b",
       "title": "The Max Level Hero has Returned!",
       "folder": "The Max Level Hero has Returned!",
@@ -5719,5 +5728,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 440
+  "total_komik": 441
 }
