@@ -103,6 +103,15 @@
   ],
   "komik": [
     {
+      "manga_id": "f9b2bafd-64d6-4eb7-86df-0cc9684ffc56",
+      "title": "The Player Hides His Past",
+      "folder": "The Player Hides His Past",
+      "cover": "api/komik/The Player Hides His Past/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.6",
+      "total_chapters": 100
+    },
+    {
       "manga_id": "bf8499f7-fa87-43b3-9a57-b278febff898",
       "title": "Regressing With The King’s Power",
       "folder": "Regressing With The King’s Power",
@@ -5800,5 +5809,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 449
+  "total_komik": 450
 }
