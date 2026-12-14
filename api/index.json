@@ -103,6 +103,15 @@
   ],
   "komik": [
     {
+      "manga_id": "294e2b53-bd51-416e-9831-4b2832363ec5",
+      "title": "Boundless Necromancer",
+      "folder": "Boundless Necromancer",
+      "cover": "api/komik/Boundless Necromancer/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.2",
+      "total_chapters": 100
+    },
+    {
       "manga_id": "978d1c2c-a3ca-41aa-ae32-72cb5ea79a02",
       "title": "The Indomitable Martial King",
       "folder": "The Indomitable Martial King",
@@ -5764,5 +5773,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 445
+  "total_komik": 446
 }
