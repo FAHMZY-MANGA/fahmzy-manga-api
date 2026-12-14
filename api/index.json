@@ -103,6 +103,15 @@
   ],
   "komik": [
     {
+      "manga_id": "c96d8977-b202-4bc1-8855-5d39d60b6402",
+      "title": "Heavenly Inquisition Sword",
+      "folder": "Heavenly Inquisition Sword",
+      "cover": "api/komik/Heavenly Inquisition Sword/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.4",
+      "total_chapters": 100
+    },
+    {
       "manga_id": "aec5b7bf-63ca-4ed7-a7da-eea78f227036",
       "title": "Villain to Kill",
       "folder": "Villain to Kill",
@@ -5818,5 +5827,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 451
+  "total_komik": 452
 }
