@@ -103,6 +103,15 @@
   ],
   "komik": [
     {
+      "manga_id": "aec5b7bf-63ca-4ed7-a7da-eea78f227036",
+      "title": "Villain to Kill",
+      "folder": "Villain to Kill",
+      "cover": "api/komik/Villain to Kill/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "7.7",
+      "total_chapters": 100
+    },
+    {
       "manga_id": "f9b2bafd-64d6-4eb7-86df-0cc9684ffc56",
       "title": "The Player Hides His Past",
       "folder": "The Player Hides His Past",
@@ -5809,5 +5818,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 450
+  "total_komik": 451
 }
