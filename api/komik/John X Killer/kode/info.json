@@ -10,5 +10,91 @@
   ],
   "rating": "7.5",
   "description": "Jin, pembunuh paling sempurna di dunia dengan tingkat keberhasilan misi 100%! Tapi dia punya satu kelemahan fatal: yaitu… wajahnya yang begitu jelek sampai-sampai akan tercatat dalam sejarah!!!",
-  "total_chapters": 47
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "485e066c-539d-475b-9c4f-71e05a899ce8",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c148e919-4116-4d22-9a76-097205c801e2",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "867479e5-1590-4c79-9a88-b921194adbe3",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "21e03e1f-d120-40bc-9dc2-3e981c8f43eb",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "74a4d8ab-f6ec-4412-bc21-85d9cd151ec5",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2a2156ff-15a8-4bc6-9069-d3046beb4271",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "262e101a-dbc3-497f-a2f7-65c941d95ef4",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "33f4c4c3-2ef3-44c8-9708-0bfc714f43ea",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "916b57e8-35ec-4f35-9701-66d8347a61e4",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "971037c7-7a3a-4ca5-855a-671cbe6f2afe",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "90698036-bc14-47db-b638-055fe87c7af1",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "868f7d5b-51df-4101-a455-0364d8e877cf",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    }
+  ]
 }
