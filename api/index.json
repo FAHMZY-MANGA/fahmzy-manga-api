@@ -103,6 +103,15 @@
   ],
   "komik": [
     {
+      "manga_id": "5b4a479f-37ed-41b3-8cb0-0358f4b8fdfc",
+      "title": "Trash Of The Count’s Family",
+      "folder": "Trash Of The Count’s Family",
+      "cover": "api/komik/Trash Of The Count’s Family/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.8",
+      "total_chapters": 100
+    },
+    {
       "manga_id": "ea32dfb4-08cf-4d21-b470-d2ac6b2219a2",
       "title": "Disastrous Necromancer",
       "folder": "Disastrous Necromancer",
@@ -5881,5 +5890,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 458
+  "total_komik": 459
 }
