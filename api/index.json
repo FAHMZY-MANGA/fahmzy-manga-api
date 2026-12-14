@@ -103,6 +103,15 @@
   ],
   "komik": [
     {
+      "manga_id": "c44dc1b4-898d-404c-855e-910940c0496b",
+      "title": "The Novel Extra (Remake)",
+      "folder": "The Novel Extra (Remake)",
+      "cover": "api/komik/The Novel Extra (Remake)/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "9.4",
+      "total_chapters": 100
+    },
+    {
       "manga_id": "382c9001-1710-4bfa-83fc-0636142df6ec",
       "title": "The Great Mage Return After 4000 Years",
       "folder": "The Great Mage Return After 4000 Years",
@@ -5674,5 +5683,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 435
+  "total_komik": 436
 }
