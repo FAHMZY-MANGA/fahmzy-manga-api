@@ -103,6 +103,15 @@
   ],
   "komik": [
     {
+      "manga_id": "ea32dfb4-08cf-4d21-b470-d2ac6b2219a2",
+      "title": "Disastrous Necromancer",
+      "folder": "Disastrous Necromancer",
+      "cover": "api/komik/Disastrous Necromancer/Label/cover.jpg",
+      "country_id": "CN",
+      "rating": "7.5",
+      "total_chapters": 100
+    },
+    {
       "manga_id": "7dbb2002-2bc7-4d75-bb48-584f1a8f278d",
       "title": "Surviving As A Genius On Borrowed Time",
       "folder": "Surviving As A Genius On Borrowed Time",
@@ -5872,5 +5881,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 457
+  "total_komik": 458
 }
