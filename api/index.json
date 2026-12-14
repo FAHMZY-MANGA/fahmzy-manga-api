@@ -103,6 +103,15 @@
   ],
   "komik": [
     {
+      "manga_id": "aaa84f12-811b-4433-a9d7-c71ba0700302",
+      "title": "The 100th Regression Of The Max-Level Player",
+      "folder": "The 100th Regression Of The Max-Level Player",
+      "cover": "api/komik/The 100th Regression Of The Max-Level Player/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.2",
+      "total_chapters": 90
+    },
+    {
       "manga_id": "2d31d5d6-ff85-4fc2-8d69-04d63fedf89c",
       "title": "Superhuman Battlefield",
       "folder": "Superhuman Battlefield",
@@ -5746,5 +5755,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 443
+  "total_komik": 444
 }
