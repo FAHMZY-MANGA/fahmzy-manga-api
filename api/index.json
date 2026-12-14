@@ -103,6 +103,15 @@
   ],
   "komik": [
     {
+      "manga_id": "3c996ae0-dbe9-45ab-9796-7b70cd73116f",
+      "title": "Transcension Academy",
+      "folder": "Transcension Academy",
+      "cover": "api/komik/Transcension Academy/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.6",
+      "total_chapters": 100
+    },
+    {
       "manga_id": "c5dcf101-4bbb-4381-b711-0ac99cc058c7",
       "title": "Return of the Legendary Spear Knight",
       "folder": "Return of the Legendary Spear Knight",
@@ -5845,5 +5854,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 454
+  "total_komik": 455
 }
