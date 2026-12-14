@@ -10,5 +10,91 @@
   ],
   "rating": "8.8",
   "description": "Permainan realitas virtual Olympus Sebuah sarana untuk mendukung realita setelah semua pengetahuan dan catatan yang dikumpulkan oleh umat manusia menghilang dalam semalam Kehidupan realitaku dimulai sekarang",
-  "total_chapters": 113
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "801e1419-611c-4650-a609-eb43aa9e8c9d",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "430259c9-d5d9-455f-9952-98dde477e3c8",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0eff164b-d3ea-4d17-9952-eed65ce322f4",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d936c46e-ad16-49a6-8d7e-914464d57874",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "884fb535-38b4-4b53-9bf4-d7c3388e576d",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1c2428e2-68a7-46cf-870d-9d981047c35a",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "82d64c1b-8990-4f1c-a7d2-a2efd5f6f91d",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "8ffa20fb-96cb-4d9f-bc7d-ae4e5ab454e2",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "80debf3c-e104-4460-9da0-aad459b5523e",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "42fde23e-cc04-4e88-8875-2ca98e49740d",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "46f9dc71-966f-43ff-8cc4-cbbb8811417e",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b98052fa-6946-45de-9883-ba3c235c8501",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    }
+  ]
 }

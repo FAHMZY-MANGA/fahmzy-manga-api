@@ -10,5 +10,91 @@
   ],
   "rating": "7",
   "description": "Laura Pendleton adalah seorang “matchmaker” yang terkenal seantero kalangan elit London, namun dia sendiri tak pernah punya pasangan sepanjang hidupnya. Suatu hari, Laura menerima permintaan untuk mencarikan pasangan bagi seorang pria bernama Ian Dalton. Namun ternyata… Ian Dalton malah tertarik padanya?!",
-  "total_chapters": 81
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "7c3e85a1-b4dc-4c07-bab0-be4a3f0ce7a4",
+      "chapter_number": 0.1,
+      "label": "Chapter 0.1",
+      "folder": "cp0_1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7ea7a14b-1fe6-4e81-9de5-05c35489a581",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "68eaf80a-62d9-46c0-9f10-bedd28e12d29",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4ad77816-78aa-4239-9c51-5728163c0d5c",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1b88eb40-b63a-4646-aa97-fad47694d919",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e756acfe-c63e-4b6a-aaca-ef622012f66b",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5da4479d-2403-4721-aaed-f6aeda4faa12",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "cb6ef225-0247-4166-ba78-e5fa940ffc08",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "75378824-ce72-48dc-a7e6-8c06a18bce4e",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ecac4d09-af6d-45a1-b79f-45b2f4380aac",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "317eecac-b0c7-42e0-bd77-a9c20cc774e4",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "19bcc222-1537-42ea-a432-19ef674fe9a1",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    }
+  ]
 }
