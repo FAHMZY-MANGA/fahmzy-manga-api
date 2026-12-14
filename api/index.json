@@ -103,6 +103,15 @@
   ],
   "komik": [
     {
+      "manga_id": "978d1c2c-a3ca-41aa-ae32-72cb5ea79a02",
+      "title": "The Indomitable Martial King",
+      "folder": "The Indomitable Martial King",
+      "cover": "api/komik/The Indomitable Martial King/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.5",
+      "total_chapters": 100
+    },
+    {
       "manga_id": "aaa84f12-811b-4433-a9d7-c71ba0700302",
       "title": "The 100th Regression Of The Max-Level Player",
       "folder": "The 100th Regression Of The Max-Level Player",
@@ -5755,5 +5764,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 444
+  "total_komik": 445
 }
