@@ -10,5 +10,91 @@
   ],
   "rating": "7",
   "description": "Bereinkarnasi ke dalam sebuah novel, dia mencoba melindungi saudara perempuannya agar tidak dipenjara dengan menggantikan tempatnya. Namun, sang adipati yang obsesif malah terobsesi padanya, merayu dan bahkan mengancam akan mengurungnya. Anehnya, dia merasa tertarik padanya meskipun dia menolak.",
-  "total_chapters": 34
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "314d47b2-dd07-47c8-86b7-59d4b6988dfc",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6dd39926-92b8-4c25-beea-35da084e7a25",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "68e7b20c-8d92-4a12-a30b-3e668227e18b",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1ff167cc-9b6d-497b-af63-2a8fb066960f",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9744ffa9-c299-406f-9724-a2ab923d6423",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a5b5389c-c61d-454d-886f-e084bb02683f",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "cd6307e2-4936-4912-aaf0-ff92a652073e",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c97794ae-516a-4c9b-8cc1-16246ad04ca6",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "bfe0330e-22bd-416c-bba7-7cb6d38b5672",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "bbbd9bba-d198-4f06-82e9-507f596c2bd0",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "227be4fe-4cf8-4397-a376-545c54349d9b",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f388a64c-376d-442a-a728-03d1bebdc371",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    }
+  ]
 }
