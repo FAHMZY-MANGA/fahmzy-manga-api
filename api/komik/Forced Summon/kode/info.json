@@ -10,5 +10,91 @@
   ],
   "rating": "7.5",
   "description": "Dari author yang sama dengan Manager Kim Di ujung masa remajanya Park Yoonjung diseret paksa ke tempat yang tak dikenal Tak ada yang tahu siapa yang memulai permainan survival ini dan untuk apa Tapi satu hal yang pasti kalau tidak bertahan hidup semuanya berakhir",
-  "total_chapters": 20
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "0d21d8e8-8108-4cce-845a-59c4fbcd0cd5",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "44f87c57-d8e8-414f-b43f-cacd8750b1d7",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f83171a8-1dd6-4204-ade8-2ce15efb67de",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e68b3430-9b7e-4599-a983-15429c047452",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "90538ddb-7964-4b1e-ae91-ff7c780379d4",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "810b2d2e-a3d9-4f47-9c6e-a7ca1da158f4",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d941b4ca-1379-45aa-961c-ff7283fb79ab",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e759103b-238a-4320-8c3c-ec18b6896254",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "da393f01-9281-4233-8493-d62e06066e29",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b1ea3838-55b5-433c-8fea-797489e03095",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "107dddae-39c4-41db-9f2f-fc7596543fa7",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "901e5fe3-b476-4e51-8e21-078771f041fe",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    }
+  ]
 }
