@@ -103,6 +103,15 @@
   ],
   "komik": [
     {
+      "manga_id": "7dbb2002-2bc7-4d75-bb48-584f1a8f278d",
+      "title": "Surviving As A Genius On Borrowed Time",
+      "folder": "Surviving As A Genius On Borrowed Time",
+      "cover": "api/komik/Surviving As A Genius On Borrowed Time/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.7",
+      "total_chapters": 100
+    },
+    {
       "manga_id": "f7971864-3583-409c-8112-fd1fe458213e",
       "title": "Reincarnator’s Stream",
       "folder": "Reincarnator’s Stream",
@@ -5863,5 +5872,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 456
+  "total_komik": 457
 }
