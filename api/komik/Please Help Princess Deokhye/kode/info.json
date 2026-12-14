@@ -10,5 +10,77 @@
   ],
   "rating": "7",
   "description": "Seorang siswi SMA tiba-tiba dibawa ke sekolah bangsawan perempuan dari 100 tahun yang lalu. Di dunia yang penuh konflik politik dan diskriminasi terbuka, dia hanya memiliki satu misi: melindungi martabat dan hati seorang gadis.",
-  "total_chapters": 10
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "3b4ef2d5-34d7-454b-9c37-9b19f8dd4430",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9cdb2803-e26f-4c42-a4ea-a05747f0f22f",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ef8e9e75-1c15-4f9b-824c-4f8572097183",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c9043488-1f23-4cdb-bbab-f598849bad5a",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5992b221-c380-4414-82de-d046b22cc7c1",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4d66bc1e-11cf-4b68-8cbd-01dd3888692e",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6c2927cd-70e3-4ebd-91f7-5c78617504bb",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "424f7988-ddcd-42b1-b517-f1a193722692",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6f5e064b-c6fe-4bc5-b848-ce8898ee4135",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "37b83d14-b450-450b-bfa5-2bb1724b30c4",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    }
+  ]
 }

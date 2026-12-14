@@ -10,5 +10,91 @@
   ],
   "rating": "7",
   "description": "Setelah menemukan sebuah buku misterius di taman kerajaan, Putri Philomel tidak hanya menyadari bahwa tokoh jahat dalam buku itu memiliki nama yang sama dengannya, tetapi juga bahwa peristiwa-peristiwa lain dalam cerita itu mulai menjadi kenyataan. Kini, ia yakin bahwa dirinya hanyalah seorang penipu dan bahwa putri yang asli akan mengambil tempatnya yang semestinya, yang berujung pada eksekusi Philomel si Penipu! Jadi, untuk menghindari kematian tragis, ia harus memastikan bahwa sisa cerita dalam buku itu tidak menjadi kenyataan. Bisakah putri palsu ini mengubah apa yang sudah tertulis?",
-  "total_chapters": 127
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "ee7e3466-f784-4d06-bb77-6c7e7b9ee272",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d96ff416-c91e-46f4-8bf5-9a6eea16a808",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "18407941-6d6a-46d2-af80-4f3f0b9bdb53",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6a004a6f-3b11-4eed-ac45-a192ec400e16",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6aed2f9c-5fa5-42b1-b50b-5cfa7d42a79a",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "85249afa-66bd-477d-84ca-05fbac7dacd1",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a8ec391f-5799-4c51-a1e6-eef813b2feb4",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "95349bd0-fe09-4365-a1f5-b96d97ea7815",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6415f206-31f2-4de1-8a07-f77f8d34f6f5",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ae8ae2b2-540f-44df-a232-a0e82127f1eb",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e32f6f60-f5c8-4428-b0fc-be8d9885997c",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3214ad18-6664-4c6b-ab3f-1d38ee5a5dde",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    }
+  ]
 }
