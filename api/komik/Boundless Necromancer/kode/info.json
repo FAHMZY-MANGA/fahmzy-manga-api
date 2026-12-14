@@ -1,0 +1,92 @@
+{
+  "manga_id": "294e2b53-bd51-416e-9831-4b2832363ec5",
+  "title": "Boundless Necromancer",
+  "folder": "Boundless Necromancer",
+  "cover": "api/komik/Boundless Necromancer/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.2",
+  "description": "Dari Studio Solo Leveling Aku tak pernah berpikir aku bisa menjadi seorang hunter Aku tak pernah berpikir aku mampu Tapi bukan itu masalahnya Tower of Trials telah memilih semua kandidat yang cocok dari Bumi Silakan pilih tingkat kesulitan Anda Hadiah yang Anda dapatkan akan berbanding lurus dengan tingkat kesulitan yang Anda pilih Aku baru saja diberi kesempatan Kesempatan yang spesial.",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "9520e709-b8da-4ee0-82ff-7d59ad94bb23",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "a5b3bdeb-0ce3-42fe-acb7-8665aed5d2bd",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "202ab7f2-0997-4664-895a-9f1fd3ca0c22",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "4c6e1d12-8046-4a25-b964-2e907c29569b",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "60de53d3-1f6c-4f86-8050-7cfe8a427e6b",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "58eac932-cde7-4242-a811-5ec0818b52e2",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "b00ba2b2-ac71-44b1-b1df-18b660c7977f",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "1c96adff-690c-4067-9b7b-44234a190ac3",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "ad8e83ef-6334-46b3-934a-8675ee6d64b2",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "3cb3e971-bef7-481c-be1c-5a0d63abd1ba",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 18
+    }
+  ]
+}
