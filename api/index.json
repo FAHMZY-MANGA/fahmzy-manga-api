@@ -103,6 +103,15 @@
   ],
   "komik": [
     {
+      "manga_id": "bf8499f7-fa87-43b3-9a57-b278febff898",
+      "title": "Regressing With The King’s Power",
+      "folder": "Regressing With The King’s Power",
+      "cover": "api/komik/Regressing With The King’s Power/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8",
+      "total_chapters": 100
+    },
+    {
       "manga_id": "e92cae9f-32c2-4d9a-a655-5e60eeb337eb",
       "title": "Return of the SSS-Class Ranker",
       "folder": "Return of the SSS-Class Ranker",
@@ -5791,5 +5800,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 448
+  "total_komik": 449
 }
