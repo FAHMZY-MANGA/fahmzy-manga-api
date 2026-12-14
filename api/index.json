@@ -103,6 +103,15 @@
   ],
   "komik": [
     {
+      "manga_id": "3c495f42-03d3-4264-948d-4b0d0c093f6a",
+      "title": "Martial Peak",
+      "folder": "Martial Peak",
+      "cover": "api/komik/Martial Peak/Label/cover.jpg",
+      "country_id": "CN",
+      "rating": "8.8",
+      "total_chapters": 100
+    },
+    {
       "manga_id": "c96d8977-b202-4bc1-8855-5d39d60b6402",
       "title": "Heavenly Inquisition Sword",
       "folder": "Heavenly Inquisition Sword",
@@ -5827,5 +5836,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 452
+  "total_komik": 453
 }
