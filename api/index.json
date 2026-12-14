@@ -103,6 +103,15 @@
   ],
   "komik": [
     {
+      "manga_id": "eea477df-e92a-46e3-9cb0-d846ce7c158a",
+      "title": "The Unbeatable Dungeon’s Lazy Boss Monster",
+      "folder": "The Unbeatable Dungeon’s Lazy Boss Monster",
+      "cover": "api/komik/The Unbeatable Dungeon’s Lazy Boss Monster/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "7.9",
+      "total_chapters": 100
+    },
+    {
       "manga_id": "bbac53f5-fe33-4e28-a0dd-bebebf98bc41",
       "title": "Reincarnation Of The Fist King",
       "folder": "Reincarnation Of The Fist King",
@@ -5899,5 +5908,5 @@
       "total_chapters": 211
     }
   ],
-  "total_komik": 460
+  "total_komik": 461
 }
