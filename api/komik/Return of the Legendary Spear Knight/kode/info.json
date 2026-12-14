@@ -1,0 +1,92 @@
+{
+  "manga_id": "c5dcf101-4bbb-4381-b711-0ac99cc058c7",
+  "title": "Return of the Legendary Spear Knight",
+  "folder": "Return of the Legendary Spear Knight",
+  "cover": "api/komik/Return of the Legendary Spear Knight/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.2",
+  "description": "Ksatria tombak yang tak terkalahkan Bintang yang bersinar dari rumah sang Duke yang menghancurkan stigma bahwa seorang kesatria harus menggunakan pedang Pahlawan hebat yang mengakhiri perang saudara panjang kekaisaran Namanya adalah Joshua Sanders.",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "7398d8cf-7035-423a-831f-1ffdb2296c8a",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 38
+    },
+    {
+      "chapter_id": "b60520ba-61bc-420c-9241-72e0774e22df",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 29
+    },
+    {
+      "chapter_id": "6aac9e11-2633-4a7a-9a25-8e4496a849c5",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 35
+    },
+    {
+      "chapter_id": "9962bb02-f47b-44bd-98d7-6b5ac58cc3b9",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 46
+    },
+    {
+      "chapter_id": "8e93ed9c-bd70-4cb8-93cb-8b8cb5d3259f",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 28
+    },
+    {
+      "chapter_id": "cff6c5c6-b1ce-4bd4-a949-fbf4bcdfd95e",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 31
+    },
+    {
+      "chapter_id": "d034ca5c-50d3-488a-b40d-e95f06715e6d",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 28
+    },
+    {
+      "chapter_id": "054e1150-0471-488b-94c8-bc89a8468dae",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 30
+    },
+    {
+      "chapter_id": "b8d1b657-b47f-4cb4-8631-935244cfd1a3",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 29
+    },
+    {
+      "chapter_id": "9bee711b-af8a-400f-9dab-d047ad567835",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 32
+    }
+  ]
+}
