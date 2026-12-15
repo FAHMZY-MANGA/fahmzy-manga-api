@@ -1,0 +1,47 @@
+{
+  "manga_id": "f4551ca9-0e0a-4937-b91b-e672e705c6a0",
+  "title": "Dangerous Dungeon Escape",
+  "folder": "Dangerous Dungeon Escape",
+  "cover": "api/komik/Dangerous Dungeon Escape/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "action",
+    "adventure",
+    "fantasy",
+    "drama",
+    "supernatural"
+  ],
+  "rating": "7",
+  "description": "Go Insung tidak masuk surga maupun neraka setelah mendadak mati tapi malah masuk ke dungeon Suatu tempat antara akhirat dan dunia Dan ini bukanlah dungeon biasa melainkan dungeon yang memiliki sistem Sambil dinonton oleh ribuan makhluk yang sudah mati di akhirat Go Insung harus menyelesaikan dungeonnya dengan para penantang lain agar dapat melarikan diri",
+  "total_chapters": 4,
+  "chapters": [
+    {
+      "chapter_id": "8ed52347-6b22-4321-99e0-5922efd86d9b",
+      "chapter_number": 0,
+      "label": "Chapter 0",
+      "folder": "cp0",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c3305f67-f980-481e-b393-e3940afec035",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9d707a5f-f430-48d9-b11d-ff57c8ce4261",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "90999efb-2e4d-4331-af94-e996a44c9c90",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    }
+  ]
+}
