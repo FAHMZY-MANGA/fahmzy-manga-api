@@ -1,0 +1,103 @@
+{
+  "manga_id": "aad4b676-192d-4a4b-a102-c21635c24aa5",
+  "title": "NamgoongSe Is a Little Prince",
+  "folder": "NamgoongSe Is a Little Prince",
+  "cover": "api/komik/NamgoongSe Is a Little Prince/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "action",
+    "adventure",
+    "martial arts",
+    "drama",
+    "shounen"
+  ],
+  "rating": "7",
+  "description": "Setelah memadamkan pemberontakan dan menertibkan dunia lain, Namgun So Hwi kembali ke dunia Murim. Ia melangkah melintasi dunia sembari menyembunyikan kekuatannya yang mampu mengguncang jagat Murim.",
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "98a14170-cfc4-4a58-a6d0-4c472741b706",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "11a263bd-3fd3-49fc-9222-b4c2fad2f75d",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "32aaafa3-b824-407b-ada7-dfb9133f8ff8",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7fe41180-a1e0-4a9e-aed7-03f21031a1db",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "21c9ada3-39e3-43a2-8cd3-762d51272387",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1f4cfc69-4f14-4cfb-9a9b-6f810f87bdf6",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "84adacd1-92be-41bf-b631-27c151276cb5",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5311c0f3-5a53-4ff5-94b9-c8e33c924878",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a9128c0e-cae7-4818-bcc8-7b6ed4dca041",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "98cb6f25-25fd-410b-9c72-245afccf9b15",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "fba84a5a-33d2-4692-ae95-d37276da8439",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e027b7db-ba75-4538-96bc-fb389489f85e",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    }
+  ]
+}
