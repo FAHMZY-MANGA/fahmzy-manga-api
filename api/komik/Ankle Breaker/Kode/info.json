@@ -1,0 +1,73 @@
+{
+  "manga_id": "1b4ecf75-3ff1-4359-b977-8f1f34a7085c",
+  "title": "Ankle Breaker",
+  "folder": "Ankle Breaker",
+  "cover": "api/komik/Ankle Breaker/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "sports",
+    "action",
+    "school life"
+  ],
+  "rating": "7.5",
+  "description": "Kini hadir seorang guard ‘pendek’ dengan tinggi 167,8 cm! “Basket itu mustahil kalau pendek? Suruh saja mereka bawa pemain setinggi dua meter, atau bahkan tiga meter. Tak peduli setinggi apa pun mereka, sekali kujatuhkan, mereka semua akan berada di bawahku. ” Mampukah sang protagonis, Kang-hwi, menjadi kepingan terakhir yang dibutuhkan oleh tim basket SMA Jeongwang untuk meraih gelar juara dengan gaya bermain ‘run-and-gun’ mereka?",
+  "total_chapters": 8,
+  "chapters": [
+    {
+      "chapter_id": "71b64946-03cb-490d-9c5c-f0450c0eaa1f",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1ba6ad22-4c6a-4092-8dd2-3b82815bb089",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c13c7709-df3e-4423-8ce9-33bbee6430b8",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "cbdb8789-56fc-483d-bf70-04aba3da568c",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6039457b-d18d-419b-8139-659f08cfef3f",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d110d2d3-c823-4dfc-a289-be37581b22e5",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "07221f78-52e0-4d82-a195-dd8312e5a7d0",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d5ddbac7-af71-402c-ae77-4a1d43433cb1",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    }
+  ]
+}
