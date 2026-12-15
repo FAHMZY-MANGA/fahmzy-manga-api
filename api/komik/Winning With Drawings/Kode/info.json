@@ -1,0 +1,80 @@
+{
+  "manga_id": "7eb42ad4-35d8-4eaf-8c9a-fb0901ebd760",
+  "title": "Winning With Drawings",
+  "folder": "Winning With Drawings",
+  "cover": "api/komik/Winning With Drawings/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "action",
+    "fantasy",
+    "shounen"
+  ],
+  "rating": "7.5",
+  "description": "Di tengah dunia yang diserbu oleh dimensi lain dan dipertahankan oleh para pahlawan, Kim yang lemah dan hanya pandai menggambar berhasil memanggil “Martin”, sosok pahlawan imajiner gambarannya sejak kecil, ke dunia nyata. Kisah aksi fantasi ini mengikuti perjalanan pendewasaan seorang pemuda yang melindungi dunianya bukan dengan kekuatan fisik semata, melainkan lewat kreativitas dan hasrat seninya.",
+  "total_chapters": 9,
+  "chapters": [
+    {
+      "chapter_id": "e365b6f8-cd23-4401-9437-10fe5a834296",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "97459042-d8e6-478f-be21-b8da56f2bea5",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c9c298ef-b2b4-4e4b-8faf-789657ee3388",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d345b704-9d5e-431c-9097-4182cd0a0a15",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "8e7e2f9f-2981-4060-9266-6c4548adc9b3",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b62eb414-6f83-4321-abe7-742ba0607d86",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e9a538a3-7dfd-4803-920a-f088e0bdac28",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5c224d10-e75f-478a-baf2-3a27e08d6cb4",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ed120428-f727-44ff-935a-a445e0d70e8a",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    }
+  ]
+}
