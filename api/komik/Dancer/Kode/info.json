@@ -1,0 +1,101 @@
+{
+  "manga_id": "f5ed7079-b179-4605-8d78-d199afbb8c38",
+  "title": "Dancer",
+  "folder": "Dancer",
+  "cover": "api/komik/Dancer/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "sports",
+    "action",
+    "shounen"
+  ],
+  "rating": "7",
+  "description": "Cerita tentang seorang anak yang ingin menjadi pemain basket tapi selalu diremehkan, tetapi itu bukan alasan dia untuk menyerah karena dia yakin dia bisa menggapai apa yang dia inginkan dan membuktikan bahwa mereka yang meremehkannya tidak tahu siapa dirinya.",
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "6f73eeb9-2a4d-4a54-8731-d1b88798e07e",
+      "chapter_number": 0.1,
+      "label": "Chapter 0.1",
+      "folder": "cp0_1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "69a06295-ab83-4e6e-9f29-08d382bcffde",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b58d3262-e374-4567-8e62-457c8d8c3128",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f8e2ef4e-c0b9-4fd2-81f3-61a4f02b8603",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9823b6af-a9f3-4912-b4db-8e548f574793",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7d7b1ecb-0c9d-4586-8b6f-0364b6f304d7",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "95ccbad4-f8ad-4cc9-b6a5-150072cc1ad3",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "593a7d0c-fe7d-46b4-b0f8-35f12a90e745",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "49ac7de3-3d0e-4261-9433-e1c5705c7663",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "fc68b222-69b7-47c8-91d9-3cd4503e0eda",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6f6d25fa-704a-4bb3-bff3-92ea691516be",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "018a6ede-a087-4d61-89e8-c83211e50a31",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    }
+  ]
+}
