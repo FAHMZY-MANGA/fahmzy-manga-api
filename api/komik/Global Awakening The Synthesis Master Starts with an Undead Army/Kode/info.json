@@ -1,0 +1,47 @@
+{
+  "manga_id": "cc1fdede-378a-4cb3-9f84-8f84f034ee2a",
+  "title": "Global Awakening The Synthesis Master Starts with an Undead Army",
+  "folder": "Global Awakening The Synthesis Master Starts with an Undead Army",
+  "cover": "api/komik/Global Awakening The Synthesis Master Starts with an Undead Army/Label/cover.jpg",
+  "country_id": "CN",
+  "genres": [
+    "action",
+    "adventure",
+    "fantasy",
+    "supernatural",
+    "shounen"
+  ],
+  "rating": "7",
+  "description": "Di dunia tempat setiap orang membangkitkan sebuah profesi, Chen Mo membangkitkan satu-satunya \\*hidden class\\* (kelas tersembunyi): \\*Synthesist\\*. Ia mampu menggabungkan berbagai makhluk untuk mengembangkan mereka tanpa batas, serta menciptakan pasukan \\*undead\\* yang tangguh. Di tengah hamparan tulang-belulang dan bencana yang melanda benua, ia seorang diri menyapu bersih semua musuh yang kuat.",
+  "total_chapters": 4,
+  "chapters": [
+    {
+      "chapter_id": "704ba963-f029-4052-a7c0-25e7e4ce71e1",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5f31caf7-b67b-431d-8669-150f7a0a1866",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7a1290e7-ed9a-40fc-b955-972271444df5",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1d41bd23-dde4-415e-a941-e42d0190d052",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    }
+  ]
+}
