@@ -1,0 +1,215 @@
+{
+  "manga_id": "ba0a0b99-135f-4cc0-a9cc-4ed6de511615",
+  "title": "The Invincible Escort",
+  "folder": "The Invincible Escort",
+  "cover": "api/komik/The Invincible Escort/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "comedy",
+    "action",
+    "martial arts",
+    "shounen",
+    "historical"
+  ],
+  "rating": "7",
+  "description": "Setelah menyelamatkan seorang pendekar tua misterius, Jang Cheoneun memperoleh kekuatan bela diri melalui mimpi-mimpi aneh. Takdir membawanya menjadi pengawal pribadi Tuan Muda Gucheon Fortress, tetapi tugasnya jauh lebih berbahaya dari sekadar melindungi nyawa. Di tengah konspirasi, pengkhianatan, dan upaya pembunuhan, Cheoneun bersumpah untuk menjadi tidak terkalahkan demi melindungi tuannya dan menentukan takdirnya sendiri!",
+  "total_chapters": 28,
+  "chapters": [
+    {
+      "chapter_id": "64593b93-020e-4dcc-9382-aa1fe9a21975",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4b65a28f-5a2c-4d6a-ab20-29db7de0ba4f",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "627b039e-1791-4779-8b12-e8788d10ddf2",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3d4c8f1c-1ee5-48fe-9707-7c5d9055836b",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "41b34294-9c76-4b8d-a4d8-95a43bd3a2e5",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a274e879-b231-4eda-a845-81942c90dbb2",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "67ba0d52-cc57-40da-91f7-e65c15212df2",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f2b139f9-199d-48c1-b53f-babba1d130d2",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f9baf610-d034-4e5d-a17d-49819b128195",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5ff8381e-8037-40f2-93a1-75277a7d0802",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "dce05a73-cd1a-4fa8-9118-5759026e86e9",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "bf1c4c03-d45e-49a4-a692-8f2d859cb7dc",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "497d6385-a1b0-468d-a311-165e2e690d6f",
+      "chapter_number": 13,
+      "label": "Chapter 13",
+      "folder": "cp13",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f7ea9982-7e8f-4056-ae26-0796e071c972",
+      "chapter_number": 14,
+      "label": "Chapter 14",
+      "folder": "cp14",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9a16fd9e-8ec7-48d0-8af8-e4603a6d58d8",
+      "chapter_number": 15,
+      "label": "Chapter 15",
+      "folder": "cp15",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6b6a758b-33db-4e84-a016-b26fc3b81480",
+      "chapter_number": 16,
+      "label": "Chapter 16",
+      "folder": "cp16",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1ef50c4f-f27a-4c85-b443-1e626f369b6e",
+      "chapter_number": 17,
+      "label": "Chapter 17",
+      "folder": "cp17",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e2d87989-ad0a-4b64-8cba-72d2bb9b7bf4",
+      "chapter_number": 18,
+      "label": "Chapter 18",
+      "folder": "cp18",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "49092fe6-74a7-40cf-baec-676249a17e07",
+      "chapter_number": 19,
+      "label": "Chapter 19",
+      "folder": "cp19",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e0a3700b-6df0-44b6-b5be-68c7adced2bf",
+      "chapter_number": 20,
+      "label": "Chapter 20",
+      "folder": "cp20",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "372beeae-1577-4168-9c0d-966d244b04e8",
+      "chapter_number": 22,
+      "label": "Chapter 22",
+      "folder": "cp22",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "53f7e2a7-8340-4dc4-97a9-6a7bdccf88ec",
+      "chapter_number": 23,
+      "label": "Chapter 23",
+      "folder": "cp23",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "03eb6449-edce-4293-9cea-d945dfa033d9",
+      "chapter_number": 24,
+      "label": "Chapter 24",
+      "folder": "cp24",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a2a35c04-a857-4ee6-ba28-953fb97f056a",
+      "chapter_number": 25,
+      "label": "Chapter 25",
+      "folder": "cp25",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3da2b2bd-b08a-4378-8a59-e468342e7c25",
+      "chapter_number": 26,
+      "label": "Chapter 26",
+      "folder": "cp26",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5707d195-bbe3-4937-b704-1b760f712f03",
+      "chapter_number": 27,
+      "label": "Chapter 27",
+      "folder": "cp27",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ed54add9-b780-45bb-8327-5ce823ca5786",
+      "chapter_number": 28,
+      "label": "Chapter 28",
+      "folder": "cp28",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4a8fff26-f29c-4391-b81a-3322d662ac0f",
+      "chapter_number": 29,
+      "label": "Chapter 29",
+      "folder": "cp29",
+      "total_pages": 0
+    }
+  ]
+}
