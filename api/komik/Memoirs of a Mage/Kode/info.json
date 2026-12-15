@@ -1,0 +1,81 @@
+{
+  "manga_id": "8f7962fb-f188-4fcf-afa0-603914e02215",
+  "title": "Memoirs of a Mage",
+  "folder": "Memoirs of a Mage",
+  "cover": "api/komik/Memoirs of a Mage/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "action",
+    "adventure",
+    "fantasy",
+    "shounen"
+  ],
+  "rating": "7.5",
+  "description": "Di dunia tempat petualangan telah diakui sebagai sebuah profesi dan guild beroperasi layaknya perusahaan raksasa, banyak kota berkembang pesat berkat aktivitas penjelajahan wilayah misterius. Di tengah kehidupan yang sibuk ini, seorang penyihir berbakat bernama Etrang siap mengukir namanya sendiri. Menyadari bahwa tak seorang pun bisa bertahan hidup di kedalaman labirin sendirian, Etrang membentuk sebuah party petualang yang bisa diandalkan bersama Olivia, seorang tank tangguh, dan Dahlia, seorang pengintai Halfling yang lincah. Bersama-sama, ketiganya memulai petualangan untuk menaklukkan labirin misterius yang belum pernah dipetakan! Kisah klasik tentang sihir, kerja sama tim, dan petualangan epik di dunia abad pertengahan pun dimulai!",
+  "total_chapters": 9,
+  "chapters": [
+    {
+      "chapter_id": "b9046890-bca4-4114-a705-fd9d8504aa0a",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f834b5b9-b441-4e80-a452-c94b575c010c",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "cf3aebf2-6c27-464c-9acf-a129cad55d3c",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "34d92360-cd23-49bc-a6ea-d51d1a066a07",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4c1d0492-4266-48d8-bb68-06abb08b449c",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7d8b029e-74c3-4aa2-9ba7-75535dee02de",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c045205d-3e9b-4ec0-818d-84eb1c0b03c3",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "44381050-1b62-4c9a-b8a0-43fd449b2ed7",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4228d277-8341-4196-83fe-7accb9b2fe61",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    }
+  ]
+}
