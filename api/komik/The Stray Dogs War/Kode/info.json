@@ -1,0 +1,50 @@
+{
+  "manga_id": "c3c65070-c39f-4d04-bc40-ca82b180e6e0",
+  "title": "The Stray Dogs War",
+  "folder": "The Stray Dogs War",
+  "cover": "api/komik/The Stray Dogs War/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "action"
+  ],
+  "rating": "7",
+  "description": "Buktikan kekuatanmu di Showdown!",
+  "total_chapters": 5,
+  "chapters": [
+    {
+      "chapter_id": "030948b2-c427-465a-8080-a4e4693bad44",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ca83f990-1e7f-4432-8b20-4b9093690cd8",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ce87835a-3151-4b7f-99c1-a89bc0c2ef3b",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "40f3e8de-5dae-49ec-acc8-5816375ded3e",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c223fc1d-835c-42cf-bc6a-14472239e876",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    }
+  ]
+}
