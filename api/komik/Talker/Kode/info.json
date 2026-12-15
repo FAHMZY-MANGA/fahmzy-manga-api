@@ -1,0 +1,87 @@
+{
+  "manga_id": "4b704ce2-4fab-4991-ab15-8bc9aa00e3c4",
+  "title": "Talker",
+  "folder": "Talker",
+  "cover": "api/komik/Talker/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "action",
+    "adventure",
+    "fantasy"
+  ],
+  "rating": "7.5",
+  "description": "\"Talker\" adalah individu yang memiliki kemampuan linguistik untuk berbicara dengan subjek tertentu dan secara bebas memanfaatkan kekuatan yang terkandung di dalamnya. Lawan mereka adalah \"Rumors\" pengguna bahasa yang mampu mewujudkan konstruksi palsu menjadi kenyataan. Para Rumors ini berupaya menjerumuskan dunia ke dalam kekacauan dengan mengeksploitasi kekuatan kebohongan. Priscilla, seorang Talker yang dihormati sebagai pahlawan, mendapati bahwa putranya yang masih kecil, Leon, memiliki bakat untuk menjadi seorang Rumor. Pada akhirnya, ia menanggalkan status dan kehormatannya, lalu bertolak menuju sebuah desa terpencil yang tidak dikenal, satu-satunya tempat yang menyimpan rahasia untuk mengubah potensi seorang anak sebagai Rumor menjadi kekuatan seorang Talker...",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "70d4734a-68af-4d8b-8ed0-bd060ca1500c",
+      "chapter_number": 0.1,
+      "label": "Chapter 0.1",
+      "folder": "cp0_1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "07781f95-0019-4071-ad1d-6072ad53d182",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "045f7093-1a91-406b-9495-4cd37156eea7",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4edd7214-be7a-4045-830c-52fcb1b99f82",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4c56ebe5-97a0-4e98-9671-443701d8765d",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b79d8e27-ca7b-46b1-8283-7e32fcfe5556",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "35079633-2cf7-4f4a-8aa1-b2277700a5e2",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b53b1b27-60ad-43bd-92e3-33a092f6727e",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "28fee8de-eaa5-45bd-8bbd-2613c8690012",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ee154265-a539-446d-a404-2329173f8764",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    }
+  ]
+}
