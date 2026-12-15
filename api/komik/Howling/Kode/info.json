@@ -1,0 +1,115 @@
+{
+  "manga_id": "9c9a8ee0-84d2-472f-aa60-ba7b2c88dfb1",
+  "title": "Howling",
+  "folder": "Howling",
+  "cover": "api/komik/Howling/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "action",
+    "fantasy",
+    "shounen"
+  ],
+  "rating": "7.5",
+  "description": "Seoul porak-poranda akibat “Wabah Binatang”—sebuah bencana yang mengubah manusia menjadi monster. Lir, seorang pemuda dengan naluri tajam, berjuang untuk bertahan hidup sembari merawat adiknya yang sakit. Suatu hari, sebuah peristiwa misterius terjadi di rumah sakit. Demi melindungi satu-satunya keluarga yang ia miliki, Lir terbangun di ambang batas antara manusia dan binatang. “Aku berjanji padamu—aku akan mengembalikanmu, apa pun yang terjadi.” “Bahkan jika aku harus menjadi binatang untuk mewujudkannya.”",
+  "total_chapters": 14,
+  "chapters": [
+    {
+      "chapter_id": "561de56f-0310-47a7-a601-a03767215b51",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2370d47c-766b-44e3-9e9e-0fd1cc28ee8d",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "cf80ad5d-02cf-4788-8f2d-9457e65cfc7f",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2ff5019c-8d8d-4a90-a6d5-56710ed65ee5",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9d236f06-b84e-40fd-91ae-87588d61d49f",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6521124d-9790-4014-8ab6-701cac207eea",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "359e71a6-e511-4623-9e74-4332d5d66aae",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "819a944a-e0ef-43cd-9e49-e3fd1e71da4c",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "82d43090-1b33-4c9d-b84c-797901bcd169",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1d56e396-3289-443c-b2ea-e84aaf59eebf",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3603fcbe-515d-49cb-836c-b71664997ce1",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a451f6ac-182c-46e6-a1ca-1749ba201421",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1e8ad189-37e7-46c5-aaa3-babb6fca31c7",
+      "chapter_number": 13,
+      "label": "Chapter 13",
+      "folder": "cp13",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d0902f85-0dad-49b8-92b2-4be4bae7bd7f",
+      "chapter_number": 14,
+      "label": "Chapter 14",
+      "folder": "cp14",
+      "total_pages": 0
+    }
+  ]
+}
