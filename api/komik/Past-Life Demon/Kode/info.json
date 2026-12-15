@@ -1,0 +1,68 @@
+{
+  "manga_id": "17345b2a-a2a2-4f6e-8f7e-791ed3b77bc1",
+  "title": "Past-Life Demon",
+  "folder": "Past-Life Demon",
+  "cover": "api/komik/Past-Life Demon/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "action",
+    "fantasy",
+    "martial arts",
+    "drama",
+    "seinen"
+  ],
+  "rating": "7",
+  "description": "Para “Shadow” dari Sekte Iblis Surgawi menjalani pelatihan ekstrem yang melampaui batas kemampuan manusia demi melindungi pemimpin muda sekte tersebut. Sepanjang sejarah mereka yang mengerikan, tak satu pun Shadow yang pernah berhasil naik pangkat menjadi Tetua Sekte. Namun, sebuah anomali bersejarah terjadi ketika seorang Shadow mencapai puncak penguasaan seni bela diri iblis untuk pertama kalinya.",
+  "total_chapters": 7,
+  "chapters": [
+    {
+      "chapter_id": "1fbdebe9-7973-4047-806f-66d4386f60ca",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6cb0a647-81f5-4444-bb24-236a6be28e2f",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a2d5447d-a532-4a39-8b03-6e28ba53ec46",
+      "chapter_number": 3.40225,
+      "label": "Chapter 3.40225",
+      "folder": "cp3_40225",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c76234b3-b2ff-4d2b-8fb6-302306a77d46",
+      "chapter_number": 4.40226,
+      "label": "Chapter 4.40226",
+      "folder": "cp4_40226",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "60c587d8-6098-4a67-9bec-c1292eb0970a",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "cc15dd76-7740-41f4-a3e4-9fd54785d551",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f80ff2c2-a752-439d-aa24-dd8b3735cc95",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    }
+  ]
+}
