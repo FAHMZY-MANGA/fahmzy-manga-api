@@ -1,0 +1,60 @@
+{
+  "manga_id": "c12501d2-5563-49ad-af10-b43172b397c5",
+  "title": "The Ten Thousandth Rebirth",
+  "folder": "The Ten Thousandth Rebirth",
+  "cover": "api/komik/The Ten Thousandth Rebirth/Label/cover.jpg",
+  "country_id": "CN",
+  "genres": [
+    "action",
+    "fantasy",
+    "drama",
+    "shounen"
+  ],
+  "rating": "7",
+  "description": "Chen Luo, seorang pria yang dikutuk untuk mengulang siklus kehidupan tiga bulan yang sama selama sepuluh ribu kali, memberinya pengetahuan luas tentang masa depan dan berbagai keterampilan. Dalam siklus terbarunya, alih-alih terlahir kembali di rumah sakit, ia kembali ke masa kuliahnya di tahun 2008 untuk mencegah bunuh diri satu-satunya temannya, Gu Qinghuan. Berbekal pengetahuannya, Chen Luo dengan cepat mengonfrontasi dan memeras guru korup, Wang Aihua, yang menerima suap dan terlibat dalam kejahatan, sebagai langkah awal untuk membersihkan masa lalunya dan, yang paling penting, menyelamatkan Gu Qinghuan.",
+  "total_chapters": 6,
+  "chapters": [
+    {
+      "chapter_id": "51009ba7-a671-43ea-8bc5-627e15b50f6a",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1a63d1fc-973f-44c6-9253-39f9ad731f38",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "66a673ce-3459-40b7-b969-18ae14f19348",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6025ba02-7ad2-405f-a662-196340ac1eec",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5ec7e497-3682-400f-bb22-3c5c25546ea3",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ca104542-3902-497d-a118-0ea8da91844e",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    }
+  ]
+}
