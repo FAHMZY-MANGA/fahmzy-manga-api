@@ -1,0 +1,52 @@
+{
+  "manga_id": "5c357a6a-9bf1-4b70-a2aa-f0afe97d0219",
+  "title": "Dark Moon Two Moons",
+  "folder": "Dark Moon Two Moons",
+  "cover": "api/komik/Dark Moon Two Moons/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "romance",
+    "supernatural",
+    "shoujo"
+  ],
+  "rating": "7",
+  "description": "\"Ah... Jadi, kau orangnya. Yang telah mengambil tempatku.\" Sambil menyembunyikan identitas asli mereka, Sooha dan Heli kembali bersekolah sebagai pasangan resmi. Tetapi, ketenangan itu runtuh ketika seorang gadis misterius muncul dengan wajah yang sama persis seperti Sooha, Selen. Di satu sisi ada Sooha, tempat menenun kenangan tak terhitung di masa kini. Di sisi lain, ada Selen, bayangan masa lalu yang menyimpan kenangan mendalam dan penuh kehangatan. Dua keberadaan yang seharusnya tak pernah bertemu kini bertabrakan. Dan dari pertemuan yang keliru itu, sebuah kisah cinta yang berbahaya sekaligus memilukan kembali terlahir dengan perlahan, namun tak terelakkan.",
+  "total_chapters": 5,
+  "chapters": [
+    {
+      "chapter_id": "9d72a750-50f3-4915-a949-a33abccafec0",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a42b704f-4efd-48bd-88cf-ca952af1f6f3",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ad0543d2-d14b-42f0-b8f5-329b5bef3f68",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "8a492c35-3432-4b68-9f40-0e0358c1fdcd",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ebc0a0c1-564a-44e3-94fe-ecac2c616347",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    }
+  ]
+}
