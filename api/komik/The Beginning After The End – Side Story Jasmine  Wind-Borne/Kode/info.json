@@ -1,0 +1,94 @@
+{
+  "manga_id": "71d754a9-c28b-4da9-bfc6-5a7bac9cba57",
+  "title": "The Beginning After The End – Side Story Jasmine  Wind-Borne",
+  "folder": "The Beginning After The End – Side Story Jasmine  Wind-Borne",
+  "cover": "api/komik/The Beginning After The End – Side Story Jasmine  Wind-Borne/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "action",
+    "adventure",
+    "fantasy"
+  ],
+  "rating": "7",
+  "description": "Side story tentang Jasmine Flamesworth sebelum dia bergabung dengan Twin Horns",
+  "total_chapters": 11,
+  "chapters": [
+    {
+      "chapter_id": "59f1ed51-5006-4eab-9c3f-a80e7e6e1cd8",
+      "chapter_number": 0,
+      "label": "Chapter 0",
+      "folder": "cp0",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f65d9dea-ea6f-45c0-b713-052a42707a7e",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "653203e8-4280-4ade-9cce-b7df16aafdd8",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2ce59859-12b1-452d-b32e-2ff924d35867",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "81ce11cc-b032-4fc3-bb2e-6a2a565cfddd",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5d23921b-c953-4d2a-afef-5cf935409705",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "57250c12-2472-4526-ab43-53ca71ab0eb3",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4d25954e-0ceb-4447-bd09-242f3b0aab1d",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "53479c7a-03d9-41e1-a1fa-3ba5d7362eb4",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "994f17c3-74f4-4b8e-9cd4-36239f687e0c",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ad6149af-d83d-4182-930c-48683f544e9d",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    }
+  ]
+}
