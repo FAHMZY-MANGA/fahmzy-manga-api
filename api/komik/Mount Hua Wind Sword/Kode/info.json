@@ -1,0 +1,159 @@
+{
+  "manga_id": "afb7a5f4-3e30-4703-afa3-602aa61c16d7",
+  "title": "Mount Hua Wind Sword",
+  "folder": "Mount Hua Wind Sword",
+  "cover": "api/komik/Mount Hua Wind Sword/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "action",
+    "fantasy",
+    "martial arts",
+    "drama",
+    "historical"
+  ],
+  "rating": "7",
+  "description": "Seberkas angin biru bertiup di Gunung Hua dikenal sebagai Chung Pung Chung Pung seorang murid dari faksi Gunung Hua mengalami kesedihan yang luar biasa setelah kehilangan gurunya Shun Hyun Namun selama misi untuk mengambil Empat Pedang Ilahi dia bertemu dengan orangorang yang menjadi sekutu dan rekannya Langkah kaki Chung Pung seperti badai yang mengamuk di seluruh dunia dan mengikutinya angin baru bertiup di Gunung Hua seperti embusan angin",
+  "total_chapters": 20,
+  "chapters": [
+    {
+      "chapter_id": "001b9424-9d31-425d-8e3c-35f59bb599c8",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6bb95631-aae0-4250-864b-0f06c97bf364",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "59615013-6342-4412-b40e-b37a761dcc02",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3ffed19b-768d-4e11-bbb1-faf88e0b366a",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a5bb381c-9cb6-4807-b209-b620378cb216",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "477145dc-153d-4cc8-ae2a-01a4fe2e66c8",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a4a9bc9a-2560-4b32-bc17-1a1fb088df6a",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "cad387d3-66d5-4707-9f62-eaa7c0faf387",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1ac410ca-728c-4f3e-bdae-33b271129b3a",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ddd3d953-bb5b-4945-8dab-b20bdbe0d0bb",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6fe77ade-5155-41f5-9cbb-7a4224ec34ca",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2f8d2115-1164-4ad7-b1e5-f654f416ff09",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "cb28bdcc-c983-45ca-8a04-1c37de61ee8d",
+      "chapter_number": 13,
+      "label": "Chapter 13",
+      "folder": "cp13",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d1febb28-66a1-42a2-b37b-6b330465c9c8",
+      "chapter_number": 14,
+      "label": "Chapter 14",
+      "folder": "cp14",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "535d6f16-08c0-47d5-8daf-203ce3e1788a",
+      "chapter_number": 15,
+      "label": "Chapter 15",
+      "folder": "cp15",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "277cca50-62ec-45f1-98c7-81a9c9d1009c",
+      "chapter_number": 16,
+      "label": "Chapter 16",
+      "folder": "cp16",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "cffa704f-0099-4d91-a5fd-e2e3679c9e38",
+      "chapter_number": 17,
+      "label": "Chapter 17",
+      "folder": "cp17",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "df662e99-dc47-4194-b4cd-aebf2e54aca5",
+      "chapter_number": 18,
+      "label": "Chapter 18",
+      "folder": "cp18",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "bded6364-b406-4c76-9be9-a560642b1f45",
+      "chapter_number": 19,
+      "label": "Chapter 19",
+      "folder": "cp19",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "762efbc8-a3e5-42b5-a42e-5835e479c07a",
+      "chapter_number": 20,
+      "label": "Chapter 20",
+      "folder": "cp20",
+      "total_pages": 0
+    }
+  ]
+}
