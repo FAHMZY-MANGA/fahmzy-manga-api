@@ -1,0 +1,86 @@
+{
+  "manga_id": "8bbccd51-b98a-4e69-9718-5ff5e505973c",
+  "title": "Craftsman’s Street",
+  "folder": "Craftsman’s Street",
+  "cover": "api/komik/Craftsman’s Street/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "fantasy",
+    "seinen"
+  ],
+  "rating": "7",
+  "description": "Setelah alam iblis dan alam surga mencapai gencatan senjata, dunia manusia kembali memasuki era kedamaian. Jeon Minchul menjalani kehidupan sebagai mahasiswa biasa, hingga suatu hari ia menemukan artefak dari masa perang dan mengingat kebenaran tentang dirinya. Di kehidupan sebelumnya, ia adalah Raja Iblis yang pernah membuat dunia bertekuk lutut. Setelah ingatan itu kembali, Minchul membangkitkan kekuatan lamanya, bersama beberapa kemampuan baru. Kini, mampukah sang Raja Iblis menggunakan kekuatan kebaikan dan kejahatan untuk melindungi perdamaian?",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "e043a323-8ed9-4247-8f76-c504b0bb3067",
+      "chapter_number": 0.1,
+      "label": "Chapter 0.1",
+      "folder": "cp0_1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c1914c73-cd41-4356-b84b-49b0e7f6d84f",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b9756ced-9f70-4cf4-8b83-d89d354b8264",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4f4d5247-ec0b-4e76-b621-53bd25f11ffe",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "025b0f0a-4b04-46fb-a5f7-18a514a09d03",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b1dff1da-4d85-4164-994c-3a30b9eb27f6",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f8f3fbf0-3dc9-4d58-b0da-99325b7b726e",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7f4bb9d6-8b89-45db-9da2-4c7ed0a3b86c",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a6f3a7ec-df95-4490-a5e8-6d633a6cc16d",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "925419e7-0a8b-45c4-ad35-02a771ed26d1",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    }
+  ]
+}
