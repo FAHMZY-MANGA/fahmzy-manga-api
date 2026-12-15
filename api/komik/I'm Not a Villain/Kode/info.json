@@ -1,0 +1,809 @@
+{
+  "manga_id": "de8839e4-7fd1-4f56-8fa3-a3d5414a0ca8",
+  "title": "I'm Not a Villain",
+  "folder": "I'm Not a Villain",
+  "cover": "api/komik/I'm Not a Villain/Label/cover.jpg",
+  "country_id": "CN",
+  "genres": [
+    "action",
+    "adventure",
+    "fantasy",
+    "drama"
+  ],
+  "rating": "7.5",
+  "description": "Dunia manusia diselimuti ketakutan akan hal yang tidak diketahui. Untuk bertahan hidup, beberapa orang yang terbangun bangkit untuk bertarung. Yilin, seorang pria sial yang tidak bisa menjadi pahlawan tepat waktu, secara tragis dibunuh ketika dia membunuh bosnya. Tanpa diduga, ia dilahirkan kembali dan memperoleh kemampuan sebagai pemimpin penjahat. Dia awalnya adalah orang biasa tetapi dia menjadi musuh seumur hidup dari dewa dan iblis yang tak terhitung jumlahnya. Hei, kalian, sudah terlambat untuk berlutut sekarang…",
+  "total_chapters": 113,
+  "chapters": [
+    {
+      "chapter_id": "3a89ed46-f530-45cf-9bb2-38b6052bac5a",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9fc29db3-3c9c-4696-8237-4c0bddb96d6e",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7e4ca1e8-55fb-4208-94e9-3ef7e70d6a2c",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ceeed400-bfc4-427d-a67c-a80582cda57c",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "262c15a5-735e-4ad2-90c1-254989af1f13",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "07381eac-52c0-44da-abd6-314fb609620b",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "fc6b875e-1759-4ec4-998a-359decbaa628",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0f5e00dd-0110-4743-902b-c5e8ce07f8c7",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "55fd2a5f-e003-4e1d-9b88-089025b3dc13",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "313641ce-2d04-420c-b4f9-37de6fea15e0",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ff0b1ad0-7ca1-4b13-9733-d1edf75f6a98",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "81f629f9-389d-49dc-b318-d360d0b6f0a3",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "37f62983-b3ca-48e8-af4d-153a5afa182c",
+      "chapter_number": 13,
+      "label": "Chapter 13",
+      "folder": "cp13",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4b02eedf-e286-4c77-a651-0a79d59e3dc1",
+      "chapter_number": 14,
+      "label": "Chapter 14",
+      "folder": "cp14",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "8b5ce183-2645-441e-b290-c183f4ba970a",
+      "chapter_number": 15,
+      "label": "Chapter 15",
+      "folder": "cp15",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b58c6a71-3eda-4800-9bc6-b6f7d68300c1",
+      "chapter_number": 16,
+      "label": "Chapter 16",
+      "folder": "cp16",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "733c1f53-f053-472d-b4a4-460a9db0e6cd",
+      "chapter_number": 17,
+      "label": "Chapter 17",
+      "folder": "cp17",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3c67d0ec-33d9-4271-b84e-4dae3db97080",
+      "chapter_number": 18,
+      "label": "Chapter 18",
+      "folder": "cp18",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a7e8a1ab-ef3e-4f34-b283-b2443c65ae19",
+      "chapter_number": 19,
+      "label": "Chapter 19",
+      "folder": "cp19",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "95224aa0-5afd-481c-9328-5246aca39cc3",
+      "chapter_number": 20,
+      "label": "Chapter 20",
+      "folder": "cp20",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0b804830-ed50-4695-a96b-bf601c0ab6c5",
+      "chapter_number": 21,
+      "label": "Chapter 21",
+      "folder": "cp21",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "df1ab017-b88a-4fa9-90fc-e6d129c595c0",
+      "chapter_number": 22,
+      "label": "Chapter 22",
+      "folder": "cp22",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "328ec7a8-bb4d-4b7a-ba26-ea5be42c4843",
+      "chapter_number": 23,
+      "label": "Chapter 23",
+      "folder": "cp23",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f8d97032-147b-4fec-9ca3-35065612d085",
+      "chapter_number": 24,
+      "label": "Chapter 24",
+      "folder": "cp24",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2611502a-86fc-4223-a6dd-a4feea5e565f",
+      "chapter_number": 25,
+      "label": "Chapter 25",
+      "folder": "cp25",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2c09e95c-3cbd-4304-a3ed-52d4e15e79d7",
+      "chapter_number": 26,
+      "label": "Chapter 26",
+      "folder": "cp26",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "92810837-fa7b-425a-a4f9-a8981545099f",
+      "chapter_number": 27,
+      "label": "Chapter 27",
+      "folder": "cp27",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6fe20f56-b985-41aa-ba55-f868b78e4ffb",
+      "chapter_number": 28,
+      "label": "Chapter 28",
+      "folder": "cp28",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "16bceeb3-e833-4d46-a6d2-3713358ddae5",
+      "chapter_number": 29,
+      "label": "Chapter 29",
+      "folder": "cp29",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "80100117-62a2-46c4-9239-40aac670b0b1",
+      "chapter_number": 30,
+      "label": "Chapter 30",
+      "folder": "cp30",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "368ee451-e290-41de-bb6e-1971ee1a9626",
+      "chapter_number": 31,
+      "label": "Chapter 31",
+      "folder": "cp31",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0bfc2203-9811-449a-943e-fd71f5029622",
+      "chapter_number": 32,
+      "label": "Chapter 32",
+      "folder": "cp32",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "dded30f4-bc6a-41b4-83de-adcc8d9ecdd4",
+      "chapter_number": 33,
+      "label": "Chapter 33",
+      "folder": "cp33",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "403c97d3-b403-4439-92e9-218900cab09e",
+      "chapter_number": 34,
+      "label": "Chapter 34",
+      "folder": "cp34",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5aec9d81-3033-4b5c-8c24-c4db1faaa772",
+      "chapter_number": 35,
+      "label": "Chapter 35",
+      "folder": "cp35",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "74816a9d-de78-4e60-8eae-69136c17f248",
+      "chapter_number": 36,
+      "label": "Chapter 36",
+      "folder": "cp36",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2efa7d79-cd07-43f3-9d52-9a918d9240ec",
+      "chapter_number": 37,
+      "label": "Chapter 37",
+      "folder": "cp37",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ba3ffd91-0d94-4875-94c6-87a7356c15f1",
+      "chapter_number": 38,
+      "label": "Chapter 38",
+      "folder": "cp38",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6c412954-b32f-45bb-bc4d-cd098b03e832",
+      "chapter_number": 39,
+      "label": "Chapter 39",
+      "folder": "cp39",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5a043c84-fa6f-4077-9309-edc4c33a419e",
+      "chapter_number": 40,
+      "label": "Chapter 40",
+      "folder": "cp40",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1ebf383a-6718-41cd-9158-45d5f0db5a61",
+      "chapter_number": 41,
+      "label": "Chapter 41",
+      "folder": "cp41",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "13fd22cd-a1c4-4d5a-8d2b-97a3d6c6733d",
+      "chapter_number": 42,
+      "label": "Chapter 42",
+      "folder": "cp42",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b3cac3a9-fc09-4232-89cf-165250f14da5",
+      "chapter_number": 43,
+      "label": "Chapter 43",
+      "folder": "cp43",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c9590abf-41f4-456f-8ec3-8a77f14e6bba",
+      "chapter_number": 44,
+      "label": "Chapter 44",
+      "folder": "cp44",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1abb3ae2-8403-46ff-a751-05381baec68d",
+      "chapter_number": 45,
+      "label": "Chapter 45",
+      "folder": "cp45",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d9edbc4c-eab1-4fd1-90a0-5515b00d3cde",
+      "chapter_number": 46,
+      "label": "Chapter 46",
+      "folder": "cp46",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b51b33a4-d44c-4133-a06c-ac9591c17c9a",
+      "chapter_number": 47,
+      "label": "Chapter 47",
+      "folder": "cp47",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "49ca2dbc-0903-4e61-ac02-45dff48671d3",
+      "chapter_number": 48,
+      "label": "Chapter 48",
+      "folder": "cp48",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f090edb0-4cb2-454e-b0c8-d3e3cebd59da",
+      "chapter_number": 49,
+      "label": "Chapter 49",
+      "folder": "cp49",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ad55bbc6-4db7-448e-9612-9a7a2d710dcb",
+      "chapter_number": 50,
+      "label": "Chapter 50",
+      "folder": "cp50",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f38ae64b-2eaa-45da-abf6-bdcbe1231be8",
+      "chapter_number": 51,
+      "label": "Chapter 51",
+      "folder": "cp51",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "61ffac9e-1b6c-4bcc-ad9a-7ed65fff59e6",
+      "chapter_number": 52,
+      "label": "Chapter 52",
+      "folder": "cp52",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "18be7f03-ecc9-47fa-84b9-f22615aa968f",
+      "chapter_number": 53,
+      "label": "Chapter 53",
+      "folder": "cp53",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "578e72cb-a37f-4106-9a86-3954bf586c7c",
+      "chapter_number": 54,
+      "label": "Chapter 54",
+      "folder": "cp54",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "18716802-b143-48ca-815c-39bea82d68ff",
+      "chapter_number": 55,
+      "label": "Chapter 55",
+      "folder": "cp55",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "8289b9e3-54e4-40c7-9ea2-59a76daf6340",
+      "chapter_number": 56,
+      "label": "Chapter 56",
+      "folder": "cp56",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "42d1ebde-6773-4689-a1f0-1bd5770ad10b",
+      "chapter_number": 57,
+      "label": "Chapter 57",
+      "folder": "cp57",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6ea62e46-00c3-423f-b990-6ddb005cb535",
+      "chapter_number": 58,
+      "label": "Chapter 58",
+      "folder": "cp58",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a817eae6-abce-40c4-8638-377dd407be48",
+      "chapter_number": 59,
+      "label": "Chapter 59",
+      "folder": "cp59",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "381bf15f-719c-488d-b525-cf628e864d45",
+      "chapter_number": 60,
+      "label": "Chapter 60",
+      "folder": "cp60",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "525652df-4f7f-47a9-8942-221e1a5c0c48",
+      "chapter_number": 61,
+      "label": "Chapter 61",
+      "folder": "cp61",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3177fdc9-6501-4535-b49c-e22b2de053b4",
+      "chapter_number": 62,
+      "label": "Chapter 62",
+      "folder": "cp62",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4eb6c722-98eb-4c89-acf1-a4957dff36a1",
+      "chapter_number": 63,
+      "label": "Chapter 63",
+      "folder": "cp63",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3c5e3104-1d6f-483d-8883-365f768d208f",
+      "chapter_number": 64,
+      "label": "Chapter 64",
+      "folder": "cp64",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2d9abdc4-e30e-4720-8ca0-ed416cb3d175",
+      "chapter_number": 65,
+      "label": "Chapter 65",
+      "folder": "cp65",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "8c6b6a47-bf85-4adc-a91a-10a1175d9c0f",
+      "chapter_number": 66,
+      "label": "Chapter 66",
+      "folder": "cp66",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b705eb9b-cac7-4c69-bf83-186f678cddae",
+      "chapter_number": 67,
+      "label": "Chapter 67",
+      "folder": "cp67",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7d78e122-275c-4a78-8216-115543f32c43",
+      "chapter_number": 68,
+      "label": "Chapter 68",
+      "folder": "cp68",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "90393330-060c-4478-9be8-84ea9280c4c2",
+      "chapter_number": 69,
+      "label": "Chapter 69",
+      "folder": "cp69",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e2f52f32-fd31-4603-91e5-154322d46479",
+      "chapter_number": 70,
+      "label": "Chapter 70",
+      "folder": "cp70",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "8678e783-533d-4421-8384-4c9384f497d1",
+      "chapter_number": 71,
+      "label": "Chapter 71",
+      "folder": "cp71",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e02c1283-6ace-40e1-9340-32400de1b742",
+      "chapter_number": 72,
+      "label": "Chapter 72",
+      "folder": "cp72",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "79d73608-07ba-4044-afc8-d1ad648ff2b8",
+      "chapter_number": 73,
+      "label": "Chapter 73",
+      "folder": "cp73",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "87aeea27-0386-4d2e-8fbe-f2ac0ee99fde",
+      "chapter_number": 74,
+      "label": "Chapter 74",
+      "folder": "cp74",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "fcdb542e-e9a3-44e2-bb40-e1bb9fc79b84",
+      "chapter_number": 75,
+      "label": "Chapter 75",
+      "folder": "cp75",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "24a9701a-3a16-49fe-a860-87c22e8ee12f",
+      "chapter_number": 76,
+      "label": "Chapter 76",
+      "folder": "cp76",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9595ceeb-74ed-48f9-91c3-93b3f3c5de52",
+      "chapter_number": 77,
+      "label": "Chapter 77",
+      "folder": "cp77",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "fcb021a6-06f2-4fb6-b539-90b94fd26170",
+      "chapter_number": 78,
+      "label": "Chapter 78",
+      "folder": "cp78",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "621f1b7a-f561-457e-abdb-031cae8db585",
+      "chapter_number": 79,
+      "label": "Chapter 79",
+      "folder": "cp79",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "00681a95-c758-4f47-b141-bf69026734b0",
+      "chapter_number": 80,
+      "label": "Chapter 80",
+      "folder": "cp80",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "11f5eeb4-de8c-4b0b-8a84-b2b9e7f96a5f",
+      "chapter_number": 81,
+      "label": "Chapter 81",
+      "folder": "cp81",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a48cbdea-7d88-4d02-a98a-27440c08b484",
+      "chapter_number": 82,
+      "label": "Chapter 82",
+      "folder": "cp82",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c905e507-183e-4129-9167-6a806e03697d",
+      "chapter_number": 83,
+      "label": "Chapter 83",
+      "folder": "cp83",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9ff3c569-c1d1-4086-bc2e-fec31181e618",
+      "chapter_number": 84,
+      "label": "Chapter 84",
+      "folder": "cp84",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "42f2abc2-d222-4213-accc-b7f14fd4cc75",
+      "chapter_number": 85,
+      "label": "Chapter 85",
+      "folder": "cp85",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "df75cc6d-a48a-4f82-9920-763fb0983eaf",
+      "chapter_number": 86,
+      "label": "Chapter 86",
+      "folder": "cp86",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4e167495-61f9-4b4b-a022-060408a70ce6",
+      "chapter_number": 87,
+      "label": "Chapter 87",
+      "folder": "cp87",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b7a4c7b8-9c3b-4a2b-8c53-9eae831b6e4a",
+      "chapter_number": 88,
+      "label": "Chapter 88",
+      "folder": "cp88",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "535732f9-ef64-410e-8f89-a79d1159b5b8",
+      "chapter_number": 89,
+      "label": "Chapter 89",
+      "folder": "cp89",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7435e8f5-f4f8-4e78-b04d-b7233395edb4",
+      "chapter_number": 90,
+      "label": "Chapter 90",
+      "folder": "cp90",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "78ea86f8-7842-46e9-9666-281ae3d780c8",
+      "chapter_number": 91,
+      "label": "Chapter 91",
+      "folder": "cp91",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "093c8be6-1a79-4289-b69a-ddba622ed01d",
+      "chapter_number": 92,
+      "label": "Chapter 92",
+      "folder": "cp92",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e04ff9f8-f9e9-489e-8e61-356642c9c430",
+      "chapter_number": 93,
+      "label": "Chapter 93",
+      "folder": "cp93",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0edfce44-a837-4dde-90ca-868074a5c82c",
+      "chapter_number": 94,
+      "label": "Chapter 94",
+      "folder": "cp94",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0d103178-bcac-446d-b506-7ab2d53255ac",
+      "chapter_number": 95,
+      "label": "Chapter 95",
+      "folder": "cp95",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "539cb084-a9de-43bf-85f5-a72167189b4c",
+      "chapter_number": 96,
+      "label": "Chapter 96",
+      "folder": "cp96",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e72afb67-eb44-4dff-94e7-28c6ec1b6327",
+      "chapter_number": 97,
+      "label": "Chapter 97",
+      "folder": "cp97",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2471ad86-e279-4bfc-a17d-841116f8c525",
+      "chapter_number": 98,
+      "label": "Chapter 98",
+      "folder": "cp98",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4b5c2280-f972-4343-b272-9626b16e437b",
+      "chapter_number": 99,
+      "label": "Chapter 99",
+      "folder": "cp99",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a83cefb7-4f7f-475c-ae8f-592f74d163ca",
+      "chapter_number": 100,
+      "label": "Chapter 100",
+      "folder": "cp100",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "26e3b6f4-8214-4175-9f03-05017f53199e",
+      "chapter_number": 101,
+      "label": "Chapter 101",
+      "folder": "cp101",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "51d67f0d-c4fa-4049-86e1-26483cca81c3",
+      "chapter_number": 102,
+      "label": "Chapter 102",
+      "folder": "cp102",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0aa998e0-950e-4ada-a1b7-d7c7a4a97570",
+      "chapter_number": 103,
+      "label": "Chapter 103",
+      "folder": "cp103",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "409ecfa0-b308-4981-b77d-85ddfacd6b0f",
+      "chapter_number": 104,
+      "label": "Chapter 104",
+      "folder": "cp104",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7f0d1f87-6e56-478b-a01b-7d1ad21ef1c9",
+      "chapter_number": 105,
+      "label": "Chapter 105",
+      "folder": "cp105",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "8f6d0d9c-fd09-448b-9189-ad1fac8aa417",
+      "chapter_number": 106,
+      "label": "Chapter 106",
+      "folder": "cp106",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ea1a248d-60a4-4c80-b2cc-42e847ccd96a",
+      "chapter_number": 107,
+      "label": "Chapter 107",
+      "folder": "cp107",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "66547013-a64c-45a4-9404-fc2c30cb458d",
+      "chapter_number": 108,
+      "label": "Chapter 108",
+      "folder": "cp108",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "38c864cd-2c07-4ddb-b9c6-f97b5bce201d",
+      "chapter_number": 109,
+      "label": "Chapter 109",
+      "folder": "cp109",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "89f3a0ce-807b-4483-9c14-1b0bea3952fb",
+      "chapter_number": 110,
+      "label": "Chapter 110",
+      "folder": "cp110",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "92719621-0d0a-4fa4-a0b7-70365fab1168",
+      "chapter_number": 111,
+      "label": "Chapter 111",
+      "folder": "cp111",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f3e74559-f580-43ea-a34e-a6c218a42581",
+      "chapter_number": 112,
+      "label": "Chapter 112",
+      "folder": "cp112",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "cd052ef7-0652-48e6-a9d2-978322412b8f",
+      "chapter_number": 113,
+      "label": "Chapter 113",
+      "folder": "cp113",
+      "total_pages": 0
+    }
+  ]
+}
