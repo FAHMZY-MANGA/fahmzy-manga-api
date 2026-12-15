@@ -1,0 +1,64 @@
+{
+  "manga_id": "0781b5fd-0fc4-4aed-b135-0ec00c9d48bb",
+  "title": "MEMORY DIVER",
+  "folder": "MEMORY DIVER",
+  "cover": "api/komik/MEMORY DIVER/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "fantasy"
+  ],
+  "rating": "7.5",
+  "description": "Setiap orang mulai melahirkan monster bernama Memorian setelah ditelan oleh trauma yang mereka miliki, hingga akhirnya dunia pun hancur. Suatu hari, tokoh utama bernama Hae-on berjuang mati-matian untuk menyelamatkan ibunya yang telah menjadi Memorian. Namun, di bawah tindakan tegas para Memory Diver, tim penyelamat yang mengawasi kejadian tersebut, ibunya akhirnya jatuh ke dalam keadaan koma. Haeon kemudian mengetahui bahwa orang yang menjadi dalang kehancuran dunia dan penderitaan ibunya ternyata adalah ayahnya sendiri, yang telah berpisah dengannya sejak kecil. Pada akhirnya, Hae-on memutuskan untuk menjadi seorang Memory Diver dan terjun ke Lautan Ingatan atas kemauannya sendiri demi menyelamatkan dunia dan ibunya.",
+  "total_chapters": 7,
+  "chapters": [
+    {
+      "chapter_id": "5afa4d23-8dcc-4056-91b5-a1dca8d27656",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5468b000-5809-44cd-8cb8-e4898f3bd553",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4273f2ce-12c8-40d6-9fa0-ae75fd4fa61b",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "73e08980-4792-4fb4-988f-c8a2e9173409",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f9ece46d-0a6a-42ba-b5e6-b3fea257a50c",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6d081a27-804e-4e56-9ddd-55b1c09d6518",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "eef40d08-ed3c-445f-be14-606365577a8d",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    }
+  ]
+}
