@@ -1,0 +1,179 @@
+{
+  "manga_id": "0c9ce489-621f-4d7c-ae7c-06202102fcfb",
+  "title": "Bill The Blacksmith",
+  "folder": "Bill The Blacksmith",
+  "cover": "api/komik/Bill The Blacksmith/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "action",
+    "adventure",
+    "fantasy",
+    "shounen"
+  ],
+  "rating": "7",
+  "description": "Bill Back, blacksmith yang menempa pedang sang hero, ia merasa puas menjalani kehidupan yang biasa. Namun, meningkatnya keresahan di seluruh kerajaan yang mulai mengancam keberadaannya, hingga akhirnya ia terseret ke dalam spiral peristiwa yang tak terkendali saat situasi memburuk dengan cepat.",
+  "total_chapters": 23,
+  "chapters": [
+    {
+      "chapter_id": "c75cf225-6c47-48ed-8d77-b113ea49ef24",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "addb9d78-cd11-42a6-9f7e-8373e6da2550",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9ab870ff-2a33-4827-a13f-a3403664b2b0",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3b0e8c27-7473-4a84-a54d-c9ca9d5d1282",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "118b5389-2cfc-4b95-afe5-4f2b13e71b47",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e8f8e88c-c45b-47e9-ad0e-106e0a33500f",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0445cf05-245c-4349-8209-39ad11a126ab",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "8c3e7c59-898d-4c1d-b3ac-5834296236be",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a063a667-bb28-4333-a1f4-a78f776d1bf2",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "850642a2-4637-4ab7-8845-bab7e9dd9703",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b411e1d9-6e8e-4ddd-b01b-f3b830c622b1",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "48773073-1353-48fb-b2ae-b5696e233f5c",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "054fe61f-a3ad-4ab3-b1e8-b44f2a08709b",
+      "chapter_number": 13,
+      "label": "Chapter 13",
+      "folder": "cp13",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "22b25639-368d-4b56-86e3-4291ab012717",
+      "chapter_number": 14,
+      "label": "Chapter 14",
+      "folder": "cp14",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a797cb0b-b289-4b27-b4e8-4ecd3493f765",
+      "chapter_number": 15,
+      "label": "Chapter 15",
+      "folder": "cp15",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0510f9ed-7309-4498-b7b4-26c53864a7b5",
+      "chapter_number": 16,
+      "label": "Chapter 16",
+      "folder": "cp16",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "66010d5a-a4b1-4254-bb28-c7dd4cdac8b3",
+      "chapter_number": 17,
+      "label": "Chapter 17",
+      "folder": "cp17",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a5703779-f0b5-46d9-9566-ef81596c7509",
+      "chapter_number": 18,
+      "label": "Chapter 18",
+      "folder": "cp18",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "250fd524-589d-40ba-8d87-c692cb1a062c",
+      "chapter_number": 19,
+      "label": "Chapter 19",
+      "folder": "cp19",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7c9c3a28-ecad-4745-a72b-0726a46626bb",
+      "chapter_number": 20,
+      "label": "Chapter 20",
+      "folder": "cp20",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d8f012b4-b4ac-41af-9e6b-9a9f34edb0e4",
+      "chapter_number": 21,
+      "label": "Chapter 21",
+      "folder": "cp21",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "512d5004-de59-4c8c-8a82-07b0a7ca4b57",
+      "chapter_number": 22,
+      "label": "Chapter 22",
+      "folder": "cp22",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a188c543-3b74-4f69-a259-fa7ce06454ed",
+      "chapter_number": 23,
+      "label": "Chapter 23",
+      "folder": "cp23",
+      "total_pages": 0
+    }
+  ]
+}
