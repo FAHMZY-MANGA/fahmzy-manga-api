@@ -1,0 +1,68 @@
+{
+  "manga_id": "91d5a43a-6924-4166-bc17-26cef5c51a35",
+  "title": "Nito no Taidana Isekai Shoukougun",
+  "folder": "Nito no Taidana Isekai Shoukougun",
+  "cover": "api/komik/Nito no Taidana Isekai Shoukougun/Label/cover.jpg",
+  "country_id": "JP",
+  "genres": [
+    "action",
+    "adventure",
+    "fantasy",
+    "drama",
+    "isekai"
+  ],
+  "rating": "7",
+  "description": "Kisah satu kelas di kirim ke isekai dan Masamune yang memiliki kekuatan terkuat bersumpah untuk membalas dendam pada temanteman sekelasnya dan orangorang yang memandang rendah dirinya",
+  "total_chapters": 7,
+  "chapters": [
+    {
+      "chapter_id": "2211eaf1-8561-45a9-aafb-671305ba7dca",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2cf1af42-8298-4e7e-b4ab-c605db09cc1e",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "95e4e18b-ba0b-41cc-8ee9-e4817b5201e0",
+      "chapter_number": 2.2,
+      "label": "Chapter 2.2",
+      "folder": "cp2_2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5f42d7d5-336a-472d-818d-361be29df05a",
+      "chapter_number": 3.1,
+      "label": "Chapter 3.1",
+      "folder": "cp3_1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "892de965-0b19-46c7-8eb5-a7984502ccd1",
+      "chapter_number": 3.2,
+      "label": "Chapter 3.2",
+      "folder": "cp3_2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6a3e4289-11f9-4167-83de-73fd5fd49a50",
+      "chapter_number": 4.1,
+      "label": "Chapter 4.1",
+      "folder": "cp4_1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "27346913-ffd5-45a3-99e3-6515755d14d8",
+      "chapter_number": 4.2,
+      "label": "Chapter 4.2",
+      "folder": "cp4_2",
+      "total_pages": 0
+    }
+  ]
+}
