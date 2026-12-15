@@ -1,0 +1,44 @@
+{
+  "manga_id": "3131d4ab-24ae-4326-a549-6c0ea9472d85",
+  "title": "The Subcontractor’s Blueprint",
+  "folder": "The Subcontractor’s Blueprint",
+  "cover": "api/komik/The Subcontractor’s Blueprint/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "drama",
+    "seinen"
+  ],
+  "rating": "7.5",
+  "description": "Seorang pria yang dulunya bertugas menekan harga vendor subkontraktor di perusahaan besar, terbangun dalam tubuh seorang investigator Komisi Pengawas Persaingan Usaha (KPPU) setelah mengalami kecelakaan. Menghadapi perusahaan utama yang merampas teknologi perusahaan menengah menggunakan metode persis yang dulu ia gunakan sendiri, ia mulai melacak pemilik asli dari cetak biru tersebut di antara para korban yang memilih bungkam dan para pelapor yang berani bersuara. Konten ini merupakan webtoon merek dari Komisi Pengawas Persaingan Usaha, sebuah kampanye untuk memberantas penyalahgunaan teknologi yang dipersembahkan oleh kreator taibogi.",
+  "total_chapters": 4,
+  "chapters": [
+    {
+      "chapter_id": "e334a0f3-5d82-46c6-8319-d2c9fffe79a5",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "cad22b9b-ab27-41fb-a9ee-dfd771fd3e03",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "95843014-1f31-473f-bd69-fe51e3d8383f",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "38869802-7f1a-45cd-aca8-e3edba440277",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    }
+  ]
+}
