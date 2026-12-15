@@ -1,0 +1,101 @@
+{
+  "manga_id": "44678c69-fb0d-4653-b0be-f751b4d33b59",
+  "title": "The Knight of Balance",
+  "folder": "The Knight of Balance",
+  "cover": "api/komik/The Knight of Balance/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "action",
+    "fantasy",
+    "shounen"
+  ],
+  "rating": "7",
+  "description": "Di dunia kacau di mana keseimbangan antara dewi, penyihir, dan manusia telah runtuh, makhluk-makhluk mengerikan yang disebut Doom meneror negeri tersebut. Demi memenuhi keinginan terakhir gurunya, Amos Taylor—seorang kontraktor penyihir—pergi ke sebuah desa terpencil dan bertemu dengan Ivelin Dale, gadis muda yang memiliki kemampuan unik untuk membedakan Doom dari manusia biasa. Bersama ksatria tangguh Blade Walker, ketiganya memulai perjalanan berbahaya untuk mengambil relik suci kuno, dengan tujuan melenyapkan ancaman Doom, mengungkap jaringan pengkhianatan mematikan, serta memulihkan kedamaian di dunia mereka yang telah hancur.",
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "a29bb6b9-1127-4452-ba21-2d7ceb62cdef",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "173c7f57-9476-4b37-8c96-0c9541dccbe5",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c0c8f9ca-6b15-4869-8ff6-b626e75c37fd",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "68cdc87a-5b37-499d-beeb-9c1759c5adbc",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7f67fab1-c20f-4c7b-8ab0-b407006a767e",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "95d7d11e-77da-4d02-b018-9d28c895a105",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "081e6204-5af0-480a-a610-1df1df5644bc",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "950073c1-96ed-44ff-9100-1c0c48a5039f",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "fc200ce7-4d0f-4a74-999e-8c613d402b39",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b1686e5a-6cef-457a-adf7-d24acd0b1e73",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0183ffc2-2f9b-480b-a490-7d039b6bcb6a",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "caa18253-4e6a-4332-b324-94b590ac6f61",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    }
+  ]
+}
