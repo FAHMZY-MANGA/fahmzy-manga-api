@@ -1,0 +1,70 @@
+{
+  "manga_id": "be86ce89-7d90-4401-aa45-47a5c836b85d",
+  "title": "The Possessed Grappler",
+  "folder": "The Possessed Grappler",
+  "cover": "api/komik/The Possessed Grappler/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "action",
+    "fantasy",
+    "martial arts",
+    "school life",
+    "supernatural",
+    "shounen",
+    "mystery"
+  ],
+  "rating": "7",
+  "description": "Ji Chul Min, sosok yang selalu bernasib sial, tiba-tiba memiliki kemampuan untuk melihat hantu. Karena mengungkap kemampuan ini akan membuat arwah-arwah terus mengganggunya, ia berusaha keras berpura-pura tidak bisa melihat mereka. Namun, sesosok hantu yang gigih akhirnya mengetahui rahasianya dan mulai membuntutinya ke mana pun ia pergi. Ternyata, hantu yang terus mengikutinya itu adalah mantan jagoan Jiu-Jitsu yang tangguh.",
+  "total_chapters": 7,
+  "chapters": [
+    {
+      "chapter_id": "4013d0d6-e07f-44c1-ab1a-3908608bed0d",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "df79c1d0-7962-4410-8710-18b2502340c4",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "05acf1af-38f4-49cf-8078-f32fbf5c3d1c",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "910d18e5-97ab-4021-aba6-f4108389efd2",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "34ddede1-f577-4426-8c1c-6a2162a77185",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "005ac7a3-569d-4343-a6a3-65236ebb7235",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "676dfe5b-40ef-44a8-98f4-fccd466f3157",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    }
+  ]
+}
