@@ -1,0 +1,26 @@
+{
+  "manga_id": "90e3765c-8111-4d81-a987-2c4d6bad9ab4",
+  "title": "Assassin’s Creed",
+  "folder": "Assassin’s Creed",
+  "cover": "api/komik/Assassin’s Creed/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "action",
+    "adventure",
+    "fantasy",
+    "drama",
+    "historical"
+  ],
+  "rating": "7",
+  "description": "WebToon korea yang akan mengisahkan Tentang Edward Kenway Dalam Sekuel Assassin Creed Black Flag",
+  "total_chapters": 1,
+  "chapters": [
+    {
+      "chapter_id": "6ee88c78-47b0-42c7-bcdd-a40d30f45bcd",
+      "chapter_number": 0,
+      "label": "Chapter 0",
+      "folder": "cp0",
+      "total_pages": 0
+    }
+  ]
+}
