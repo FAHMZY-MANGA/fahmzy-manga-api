@@ -1,0 +1,88 @@
+{
+  "manga_id": "cd265582-e1fc-44c7-b798-384f19214ee9",
+  "title": "Stone Age",
+  "folder": "Stone Age",
+  "cover": "api/komik/Stone Age/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "action",
+    "fantasy",
+    "drama",
+    "supernatural"
+  ],
+  "rating": "7",
+  "description": "Kapan tepatnya aku terseret ke dalam permainan yang memicu kejatuhan ini? Kepada sang pemuda jenius yang tak tertandingi, berbagai kejanggalan pun mulai menghampiri.",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "a6aac5d6-d0f4-4704-a4b9-0230d58b025a",
+      "chapter_number": 0.1,
+      "label": "Chapter 0.1",
+      "folder": "cp0_1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5e2673bf-ba59-4cd6-8f90-73410feb9bb9",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a9e2d929-0fb1-4d9c-adcc-33ab49bdd4ef",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f021172a-7ef2-4613-9134-9360a8f95ee5",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d23630d5-60fd-4ea6-b6e7-dc5906ce427b",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0963bf27-86d4-40f9-bc77-05d53288fe20",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "eeaac81e-7094-4568-808d-cf9ea1de642c",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "03aeab42-a37e-4711-a63d-1830ae05c409",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "be381b6e-da9e-439b-afbb-7608e698ef79",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d9bbbe63-a5ad-499d-97b7-29611e5afda1",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    }
+  ]
+}
