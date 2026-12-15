@@ -1,0 +1,55 @@
+{
+  "manga_id": "1dd9c8ad-9b26-4d8e-8cfc-85724d3fc421",
+  "title": "Human Table",
+  "folder": "Human Table",
+  "cover": "api/komik/Human Table/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "action",
+    "drama",
+    "seinen",
+    "horror",
+    "psychological",
+    "mystery"
+  ],
+  "rating": "7",
+  "description": "Leviathan’, sebuah pembangkit listrik tenaga nuklir lepas pantai yang mengapung, terapung sendirian di lautan luas. Yun-ho dan rekan-rekannya, yang sedang mengunjungi lokasi tersebut untuk inspeksi keselamatan, terisolasi setelah ledakan misterius memutus semua komunikasi dengan dunia luar. Namun, ledakan itu hanyalah permulaan. Seekor raksasa tak dikenal muncul dari asap reaktor dan mulai menyerang serta melahap para penyintas. Para penyintas yang terisolasi itu berjuang mati-matian untuk bertahan hidup di tengah pembangkit listrik lepas pantai yang tenggelam dan pengejaran raksasa pemakan manusia. Kepemilikan Leviathan ada di tangan siapa,…",
+  "total_chapters": 5,
+  "chapters": [
+    {
+      "chapter_id": "06f3100d-e87c-47da-b097-6eae2e7feff1",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "aa82c8f1-48e3-4d19-a047-841765c405cb",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b1d9e079-69dd-489a-9bc3-d13975132796",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "76b744df-4b2f-4781-9dfb-29f3ff76888c",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d18a4947-b365-4dc9-b7ed-65f9b7500d46",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    }
+  ]
+}
