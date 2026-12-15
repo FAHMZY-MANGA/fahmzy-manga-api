@@ -1,0 +1,71 @@
+{
+  "manga_id": "9d9e65e2-fa55-4ddd-a48e-1934fb0850e7",
+  "title": "Man Of The Aftermath",
+  "folder": "Man Of The Aftermath",
+  "cover": "api/komik/Man Of The Aftermath/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "action"
+  ],
+  "rating": "8.5",
+  "description": "15 tahun yang lalu, Kemunculan \"Tower\" membawa umat manusia ke ambang kehancuran. \"Gitak\", salah satu \"Awakener\" yang muncul bersamaan dengan Tower, akhirnya berhasil menaklukkan Tower dan menjadi pahlawan umat manusia. Kini, di era setelah Tower lenyap, Gitak hidup sebagai anjing pemburu pemerintah yang bertugas membereskan para Awakener yang telah berubah menjadi \"villain\". Sang pahlawan telah dilupakan. Lalu, suatu hari, ketika sisa-sisa kemanusiaannya pun perlahan terkikis, sosok yang dulu pernah ia bunuh kembali muncul di hadapannya. \"Kau ingin memutar kembali masa lalu?\"",
+  "total_chapters": 8,
+  "chapters": [
+    {
+      "chapter_id": "bbda0d5e-ccf4-4cdc-b478-638790e52e6e",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "66d48089-7931-4340-9659-219718c117c1",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f8cc2c11-e6ab-4033-9fc5-c3ad7ef3a395",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a8df67c8-8ae6-4787-9b02-358eba1b8111",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c16bb338-a38d-4d23-954a-c7ec104f2722",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c9a6f2b4-219a-4d7d-b2db-6b4333b3c3a6",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "02cc612a-9e69-4356-acd6-bf2dda990567",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d38df6d2-91c4-4df4-be25-9e28304a8cb0",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    }
+  ]
+}
