@@ -1,0 +1,94 @@
+{
+  "manga_id": "9b9a542a-f3ef-480c-b707-f29a914ac3f9",
+  "title": "The Hero Directed by The Demon King",
+  "folder": "The Hero Directed by The Demon King",
+  "cover": "api/komik/The Hero Directed by The Demon King/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "comedy",
+    "fantasy",
+    "shounen"
+  ],
+  "rating": "7",
+  "description": "Krad, Raja Iblis yang mengancam Benua Dominion, duduk tanpa henti di kastil iblisnya, memimpikan pertempuran klimaks melawan saingan yang sepadan—menunggu, menunggu para pahlawan tiba. Setelah ribuan tahun menunggu lawan yang ditakdirkan, Krad yang kelelahan dan bosan secara tidak sengaja menemukan budaya pop dan hiburan manusia.",
+  "total_chapters": 11,
+  "chapters": [
+    {
+      "chapter_id": "aa896e18-3b07-4050-9cce-917e12bce8b9",
+      "chapter_number": 0.1,
+      "label": "Chapter 0.1",
+      "folder": "cp0_1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "97bdac15-dd24-4351-be42-dce96887af0f",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "29c60726-bc91-470d-8176-9a1b51def038",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4ed3da34-fcab-422d-9d56-25f910114963",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1c627347-16e6-4cde-969c-20f28ca995a1",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c686f19b-43c8-414b-93a4-92f2de8424bd",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3b239d06-e5da-45a5-a274-b887e82b01e3",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4588afdb-6d8b-46c9-b6c4-d61eba46685d",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ff484a00-b203-4543-90ac-e3c06b632d90",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "15909a27-3267-4f50-ae8e-857513dd2e6c",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0f5e6581-4d0d-4e52-a8a8-fa60a7cecf16",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    }
+  ]
+}
