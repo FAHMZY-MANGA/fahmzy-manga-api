@@ -1,0 +1,88 @@
+{
+  "manga_id": "00e89c30-cf10-475c-8369-f44ab90f0673",
+  "title": "Invincible Mumu",
+  "folder": "Invincible Mumu",
+  "cover": "api/komik/Invincible Mumu/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "action",
+    "adventure",
+    "martial arts",
+    "murim"
+  ],
+  "rating": "8.5",
+  "description": "Dari author yang mengerjakan \\<Nano Machine> dan .Absolute Sword Sense. Mumu, seorang pemuda yang dibesarkan di pegunungan dengan kekuatan luar biasa, memasuki Akademi Seni Bela Diri yang bergengsi.&#x20; Ia sama sekali tidak mengerti tentang seni bela diri, politik, ataupun intrik mematikan dari klan-klan bangsawan. Namun, jika seseorang mampu menghancurkan batu besar dengan tangan kosong, seberapa pentingkah teknik sebenarnya?",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "203ca5e7-f694-4efd-8082-509a7c5a5b7d",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d0191576-72b1-42d0-9eed-f6920b894a3c",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0b549566-a12d-47d7-9387-d52f91c1f0b1",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e34af4ea-1d3e-4774-8313-022ece4a81e8",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "20512d30-0dd5-4317-a152-15f5de013f0a",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a7dd33f3-62d9-4fbd-8be9-6880cf057381",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "af47639f-379c-4f68-a46d-882e17a3913f",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0a334a7e-c06e-4c88-91fe-95dfefa867b4",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "30b21eee-5d11-4ce8-8160-10c6e072ebc1",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "14a72c3f-7bcd-4d70-8d0c-f25811dc4397",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    }
+  ]
+}
