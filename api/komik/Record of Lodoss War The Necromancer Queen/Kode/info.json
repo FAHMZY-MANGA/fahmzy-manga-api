@@ -1,0 +1,74 @@
+{
+  "manga_id": "1ed6dbc1-aa49-4dce-9dd8-7791419ec1b5",
+  "title": "Record of Lodoss War The Necromancer Queen",
+  "folder": "Record of Lodoss War The Necromancer Queen",
+  "cover": "api/komik/Record of Lodoss War The Necromancer Queen/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "action",
+    "adventure",
+    "fantasy",
+    "drama"
+  ],
+  "rating": "7",
+  "description": "Nectrella, seorang ahli sihir necromancer keturunan dari darah Kastul. Untuk merebut kembali kekasihnya yang ditawan olehnya, Tain si berserker terjun ke dalam pertempuran hidup dan mati.",
+  "total_chapters": 8,
+  "chapters": [
+    {
+      "chapter_id": "5076757d-2e84-41df-9be9-25c63e1f2e48",
+      "chapter_number": 0.1,
+      "label": "Chapter 0.1",
+      "folder": "cp0_1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e09a2fb6-8eff-47a6-a27e-65c6a3f41e1f",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6ad37b60-3138-4b23-9430-11654d76db92",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "eaeae8bd-fbad-466b-869e-ed7006accafc",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "287b1adf-ceda-4f92-bf42-2971656851ab",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a2c9591b-143c-4fec-9023-07e6faa0557e",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "06aa5aed-9bbf-4610-ac95-9f5c21a8a077",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0ddd5f8b-77ac-4055-af63-d61a36dbcb0a",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    }
+  ]
+}
