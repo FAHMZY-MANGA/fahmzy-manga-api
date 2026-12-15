@@ -1,0 +1,59 @@
+{
+  "manga_id": "fda82ad7-f982-4b25-8577-c467c0ab67a8",
+  "title": "King MU",
+  "folder": "King MU",
+  "cover": "api/komik/King MU/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "sports",
+    "action",
+    "drama"
+  ],
+  "rating": "8.5",
+  "description": "Dari Author yang mengerjakan The Heavenly Demon Can’t Live A Normal Life. Harapan Manchester, Kang Hyunwoo! Di kehidupan pertamanya, ia tenggelam dalam hura-hura dan hanya merasakan masa jaya yang singkat. Di kehidupan keduanya setelah regresi, ia mencurahkan seluruh hidupnya untuk sepak bola dan meraih kesuksesan. Namun, yang ia dapatkan justru kanker yang diderita ayahnya. Saat ia memilih regresi terakhir demi keluarganya, tim yang telah ia bela sepenuh hati malah melepasnya. Meski begitu, Hyunwoo tidak menyerah. Bersama klub barunya, ia bertekad mengalahkan Manchester dan merebut trofi juara dari tangan mereka. Akankah tantangan terakhirnya berhasil? KING MU !!!",
+  "total_chapters": 6,
+  "chapters": [
+    {
+      "chapter_id": "2d4f9096-2507-494d-a951-5f8b3648f367",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e231862c-5757-417c-b2be-0ed9a062e192",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "499a2854-e200-499f-a4b6-fce601a495e0",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f8494686-4e6c-4d0c-9e19-5a7df334189e",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1ac66842-1430-4bc3-9ab1-6c4d75d73f70",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4b348023-d23e-4e43-a3e1-e59acab1fd43",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    }
+  ]
+}
