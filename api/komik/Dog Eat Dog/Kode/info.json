@@ -1,0 +1,88 @@
+{
+  "manga_id": "cc0c06f5-c8a3-47cc-ae62-196650b5245b",
+  "title": "Dog Eat Dog",
+  "folder": "Dog Eat Dog",
+  "cover": "api/komik/Dog Eat Dog/Label/cover.jpg",
+  "country_id": "CN",
+  "genres": [
+    "action",
+    "drama",
+    "psychological",
+    "mystery"
+  ],
+  "rating": "7",
+  "description": "Bertahun-tahun yang lalu, seorang pria dijebloskan ke penjara setelah dipaksa menjadi pemeran pengganti dan menanggung kesalahan demi seorang taipan kaya raya. Kini, ia kembali dengan wajah yang sama persis untuk membalas dendam kepada Kim Myungwoo—sosok yang mengira bisa membuangnya begitu saja layaknya anjing liar. Saat sang mantan pemeran pengganti mengambil alih identitas majikannya, ia bertransformasi menjadi pemburu mematikan yang siap membalikkan keadaan dalam permainan balas dendam yang berbahaya.",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "1571c412-65fc-48a2-9f1f-2a946aace175",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c9c92b62-e4ff-4797-a681-236284960e04",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0fcfbe1e-2611-4dfc-81c1-b97a63839f0b",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "8b258fd8-44ba-4443-8085-6a2897e11a9a",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b16d044d-3aa5-4399-8c6e-041fec87d6f6",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "cfd1395b-d732-4dad-9e5b-3b19202dd6e8",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4c6caed6-1d20-411a-9aa3-e3415774c6a9",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3f876cf9-570c-4897-beb8-0389b5fff476",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9499aa48-8764-49a7-96d4-5d02cab09e95",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5a2dab33-a312-49f4-a65f-60fac04e3771",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    }
+  ]
+}
