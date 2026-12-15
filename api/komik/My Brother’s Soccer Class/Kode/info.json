@@ -1,0 +1,54 @@
+{
+  "manga_id": "e8d6535e-344e-48f0-843d-5066e3980e38",
+  "title": "My Brother’s Soccer Class",
+  "folder": "My Brother’s Soccer Class",
+  "cover": "api/komik/My Brother’s Soccer Class/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "comedy",
+    "sports",
+    "fantasy",
+    "drama",
+    "seinen"
+  ],
+  "rating": "7",
+  "description": "Seorang pemain sepak bola payah… tiba-tiba bereinkarnasi sebagai anak bungsu dari legenda sepak bola, “Cha Seong-gye”?!",
+  "total_chapters": 5,
+  "chapters": [
+    {
+      "chapter_id": "54d64585-8414-4daa-823a-f247668e0a1c",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0d82dd97-26a4-49e5-bdae-fddf581d2ce9",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9390e9a4-647c-43f6-a2aa-94fc116883f8",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "8eeb2247-268a-4a77-85b7-691619199179",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "46334fd7-9ceb-46ee-8655-154967e85814",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    }
+  ]
+}
