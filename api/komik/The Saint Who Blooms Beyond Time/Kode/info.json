@@ -1,0 +1,58 @@
+{
+  "manga_id": "35dcb627-47d9-4c2d-8df9-2cf78984ad17",
+  "title": "The Saint Who Blooms Beyond Time",
+  "folder": "The Saint Who Blooms Beyond Time",
+  "cover": "api/komik/The Saint Who Blooms Beyond Time/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "fantasy",
+    "shoujo"
+  ],
+  "rating": "7",
+  "description": "Negeri Franchera diguncang oleh perang yang panjang dan tak berujung. Dipandu oleh suara-suara ramalan ilahi, Jeanne, seorang gadis desa, telah berulang kali mencegah kematian dirinya dan orang-orang yang dicintainya agar tak terjadi. Namun, ia menyimpan rahasia lain: setiap kali ia atau seseorang yang berharga baginya meninggal, waktu akan mundur, sehingga ia dapat mengubah takdir itu sendiri. Dihantui penyesalan karena gagal menyelamatkan teman-temannya serta siklus kematian dan pertempuran yang tak berujung, Jeanne akhirnya mengangkat pedang setelah berkali-kali kembali ke masa lalu, bertekad untuk mewujudkan “masa depan yang harus ia lindungi.” Dapatkah ia mengalahkan sosok-sosok berjubah yang menghalangi jalannya dan menjadi makhluk yang benar-benar layak disebut “santo”…?",
+  "total_chapters": 6,
+  "chapters": [
+    {
+      "chapter_id": "af7013cc-d8bc-443a-932d-4d756d023740",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "815084f6-7458-400a-ab68-5f4b7b5c5c01",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2ef5d474-4277-4739-95f7-7eef8d5271ac",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2d42173e-5ab6-4e10-99d1-e0d88d45f35c",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "8e4dcbed-9256-4ee4-b917-b1f2a90ccdac",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2982d20b-90f9-44e6-9b10-c7b8e3b7dbf1",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    }
+  ]
+}
