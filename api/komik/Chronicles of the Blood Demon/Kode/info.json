@@ -1,0 +1,69 @@
+{
+  "manga_id": "a4170818-0a79-4124-9413-3baa666cee00",
+  "title": "Chronicles of the Blood Demon",
+  "folder": "Chronicles of the Blood Demon",
+  "cover": "api/komik/Chronicles of the Blood Demon/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "action",
+    "fantasy",
+    "martial arts",
+    "drama",
+    "shounen",
+    "historical"
+  ],
+  "rating": "7",
+  "description": "Setelah sebuah pertemuan menentukan mengubahnya menjadi vampir haus darah, Mok Yeon kehilangan adik tercintanya akibat kemunafikan seorang pendekar dari kubu “benar” yang korup. Dikuasai amarah dan didorong semata-mata oleh dendam, ia menanggalkan sisi kemanusiaannya dan merangkul kegelapan. Berbekal kemampuan vampir yang mematikan serta kekuatan yang bersumber dari darah, Mok Yeon memulai misi kejam untuk menghancurkan dunia persilatan yang penuh kemunafikan itu sedikit demi sedikit.",
+  "total_chapters": 7,
+  "chapters": [
+    {
+      "chapter_id": "67fb9952-55cf-46a1-b9b3-c28e262a64a6",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1d017580-c274-4692-bde2-b016cd80f468",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3a31eb79-ef05-4349-8070-f7d69f120314",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c619ff02-4e85-456e-9f6d-68a764a97dd2",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f661e6bb-4e29-412a-81bc-773cd004dfd9",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "07486598-402e-45b8-8f61-7399da7fcf27",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "15b79749-0d67-43dc-896f-303e7c8f41ac",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    }
+  ]
+}
