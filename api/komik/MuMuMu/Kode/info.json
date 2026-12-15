@@ -1,0 +1,39 @@
+{
+  "manga_id": "ea0dc018-03e6-471f-a080-c41d8aa8e494",
+  "title": "MuMuMu",
+  "folder": "MuMuMu",
+  "cover": "api/komik/MuMuMu/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "action",
+    "martial arts",
+    "shounen",
+    "historical"
+  ],
+  "rating": "7",
+  "description": "Tiap sepuluh ribu tahun sekali, lahir seorang “Heavenly Demon”. Di era ini, telah lahir dua orang jenius secara bersamaan. Manakah dari mereka yang merupakan Heavenly Demon sesungguhnya? Dan akankah mereka menjadi teman—atau lawan? Sebuah saga Wuxia klasik skala penuh dimulai! Murni bela diri, bela diri, bela diri!",
+  "total_chapters": 3,
+  "chapters": [
+    {
+      "chapter_id": "9f699623-01d3-4ed0-915f-95250127dded",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "abf1c75d-ce8e-4398-b87e-f0b8399e4599",
+      "chapter_number": 2.1,
+      "label": "Chapter 2.1",
+      "folder": "cp2_1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d87e6d72-4fd9-4e99-9562-4c215925583f",
+      "chapter_number": 2.2,
+      "label": "Chapter 2.2",
+      "folder": "cp2_2",
+      "total_pages": 0
+    }
+  ]
+}
