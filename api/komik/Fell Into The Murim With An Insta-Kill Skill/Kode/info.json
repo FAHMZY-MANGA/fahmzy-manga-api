@@ -1,0 +1,61 @@
+{
+  "manga_id": "b99d0037-0dae-4022-a1c6-dee6327598f5",
+  "title": "Fell Into The Murim With An Insta-Kill Skill",
+  "folder": "Fell Into The Murim With An Insta-Kill Skill",
+  "cover": "api/komik/Fell Into The Murim With An Insta-Kill Skill/Label/cover.jpg",
+  "country_id": "KR",
+  "genres": [
+    "comedy",
+    "action",
+    "adventure",
+    "fantasy",
+    "martial arts"
+  ],
+  "rating": "8.5",
+  "description": "Yeon Sowol, seorang siswi tingkat akhir SMA asal Korea Selatan, sangat percaya diri dalam satu hal: belajar. Pada hari pelaksanaan ujian masuk universitas (CSAT) yang telah lama dinanti, bus yang membawa Sowol menuju lokasi ujian terperosok keluar dari jalan raya, membuat segalanya berakhir secara tiba-tiba dan sia-sia… …atau setidaknya, itulah yang dipikirkan Sowol. \"Sepertinya aku terdampar di dunia murim.\"",
+  "total_chapters": 6,
+  "chapters": [
+    {
+      "chapter_id": "6e620b5b-34cd-45f6-9f3b-2e73c82c9e84",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f58cab43-11fd-4900-b194-bc6de9b15ff6",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "29fb447b-1ce0-41e4-8ae3-98c49b03691e",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f2015974-8cfd-4c5d-a630-43a74cc6b102",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a273a0f5-3253-4f70-8059-3d942b908793",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "38b275d8-f178-4297-8c04-eb38d6bc2434",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    }
+  ]
+}
