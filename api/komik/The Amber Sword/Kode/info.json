@@ -1,0 +1,222 @@
+{
+  "manga_id": "16e4afec-49db-4ea0-bb7d-938ac6a8a66d",
+  "title": "The Amber Sword",
+  "folder": "The Amber Sword",
+  "cover": "api/komik/The Amber Sword/Label/cover.jpg",
+  "country_id": "CN",
+  "genres": [
+    "action",
+    "adventure",
+    "fantasy",
+    "shounen",
+    "isekai"
+  ],
+  "rating": "7",
+  "description": "Su Fei bereinkarnasi menjadi bangsawan melarat bernama Brando, membawa ingatan lamanya sebagai prajurit veteran dan kembali ke dunia game “Amber Sword”, tempat dia dulu berjuang hingga mati. Di tengah kerajaan yang hampir musnah dan banyaknya penderitaan rakyat, dia menggunakan pengetahuan masa depannya untuk menerobos segala rintangan. Dia mulai merekrut para knight, memperluas wilayah kekuasaan, membalikkan alur sejarah, hingga akhirnya naik takhta menjadi raja dan mengukir kisah epik legendarisnya sendiri.",
+  "total_chapters": 29,
+  "chapters": [
+    {
+      "chapter_id": "4f15c7cd-4ef8-4b90-9ba0-18fbd338d817",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c762bddd-c57f-4bfc-8ff9-181bde8ddd25",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4a1aae98-cccd-4942-bb08-f31ae2204c49",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ec0b1393-2543-4c20-8610-23ac35c089aa",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a34dea98-232f-4ad9-898f-8b9e129457fe",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4bb76546-decc-4113-9ad8-30df0262b708",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "cbbb9fba-8a1a-4689-8a22-f7cba849b372",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "778d45bb-de1a-4b78-86dd-677c52bce91c",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "060d096e-58b4-4cb2-aa40-90a0d8233547",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b584e5e6-6598-48a0-9993-be9adc8d9ea4",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "725ae147-73fc-4bdf-bf25-0c350efb8ab8",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a6d05464-0936-46f1-b32e-394466d71ff8",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "15cf54f0-54eb-4535-b67a-3af571618434",
+      "chapter_number": 13,
+      "label": "Chapter 13",
+      "folder": "cp13",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "76b2bd2c-9651-4d21-a9a9-d7014624a842",
+      "chapter_number": 14,
+      "label": "Chapter 14",
+      "folder": "cp14",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7917c6f3-94e5-43a2-a7a1-e8d8ae85d2ba",
+      "chapter_number": 15,
+      "label": "Chapter 15",
+      "folder": "cp15",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "47c7b6e6-20fd-4ee5-9a7f-50e0a9fe48bb",
+      "chapter_number": 16,
+      "label": "Chapter 16",
+      "folder": "cp16",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a59c2bc6-25b8-4253-92bc-67adb4e46f3f",
+      "chapter_number": 17,
+      "label": "Chapter 17",
+      "folder": "cp17",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2d74b62d-b3ea-4e48-b2e7-a60554812fe5",
+      "chapter_number": 18,
+      "label": "Chapter 18",
+      "folder": "cp18",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1c2f1569-e704-483a-948b-a33e8c7d9631",
+      "chapter_number": 19,
+      "label": "Chapter 19",
+      "folder": "cp19",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "fb969114-8622-46c0-a12d-ab4182ae1cf8",
+      "chapter_number": 20,
+      "label": "Chapter 20",
+      "folder": "cp20",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6092a59b-a492-4a57-bf77-e1bb65a8a769",
+      "chapter_number": 21,
+      "label": "Chapter 21",
+      "folder": "cp21",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3b21d553-2a75-48cf-b41d-f61e01473f14",
+      "chapter_number": 22,
+      "label": "Chapter 22",
+      "folder": "cp22",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3478241f-ad4b-4c17-a722-2969f3c66522",
+      "chapter_number": 23,
+      "label": "Chapter 23",
+      "folder": "cp23",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6b2955b1-e5be-44ee-8892-70833bb352d0",
+      "chapter_number": 24,
+      "label": "Chapter 24",
+      "folder": "cp24",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0eaebce8-a230-4fe2-82d0-5d6b43b290ca",
+      "chapter_number": 25,
+      "label": "Chapter 25",
+      "folder": "cp25",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5c21bd54-43c8-43a8-b15c-1335be2c0c0b",
+      "chapter_number": 26,
+      "label": "Chapter 26",
+      "folder": "cp26",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "8129ca6d-0865-4189-96f1-b28c28db5799",
+      "chapter_number": 27,
+      "label": "Chapter 27",
+      "folder": "cp27",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "99cdf274-15a1-4777-84ad-d4625621e3ff",
+      "chapter_number": 28,
+      "label": "Chapter 28",
+      "folder": "cp28",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7d4c8bfc-077b-4f99-943c-1592aae164d2",
+      "chapter_number": 29,
+      "label": "Chapter 29",
+      "folder": "cp29",
+      "total_pages": 0
+    }
+  ]
+}
