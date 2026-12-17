@@ -12,7 +12,7 @@
   ],
   "rating": "7.5",
   "description": "Di dunia tempat petualangan telah diakui sebagai sebuah profesi dan guild beroperasi layaknya perusahaan raksasa, banyak kota berkembang pesat berkat aktivitas penjelajahan wilayah misterius. Di tengah kehidupan yang sibuk ini, seorang penyihir berbakat bernama Etrang siap mengukir namanya sendiri. Menyadari bahwa tak seorang pun bisa bertahan hidup di kedalaman labirin sendirian, Etrang membentuk sebuah party petualang yang bisa diandalkan bersama Olivia, seorang tank tangguh, dan Dahlia, seorang pengintai Halfling yang lincah. Bersama-sama, ketiganya memulai petualangan untuk menaklukkan labirin misterius yang belum pernah dipetakan! Kisah klasik tentang sihir, kerja sama tim, dan petualangan epik di dunia abad pertengahan pun dimulai!",
-  "total_chapters": 9,
+  "total_chapters": 12,
   "chapters": [
     {
       "chapter_id": "b9046890-bca4-4114-a705-fd9d8504aa0a",
@@ -75,6 +75,27 @@
       "chapter_number": 9,
       "label": "Chapter 9",
       "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b7fcfd8b-0bf0-40fc-8f1d-afe4b8f7b3d8",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "bdc77181-65dd-4f0d-a0a4-30d3a5e615b6",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "98f05ea0-69fb-4988-8d4d-9fa81845470b",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
       "total_pages": 0
     }
   ]
