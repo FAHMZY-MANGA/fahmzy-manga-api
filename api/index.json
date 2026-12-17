@@ -10492,57 +10492,90 @@
     {
       "title": "Guilty Axe",
       "folder": "Guilty Axe",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "198c39aa-9b43-42c5-83e9-82eaff928b22",
+      "cover": "api/komik/Guilty Axe/Label/cover.jpg",
+      "total_chapters": 20
     },
     {
       "title": "Gwichonri",
       "folder": "Gwichonri",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "823a7313-540c-4857-a5c4-3330e68d40c6",
+      "cover": "api/komik/Gwichonri/Label/cover.jpg",
+      "total_chapters": 120
     },
     {
       "title": "Ha Buk Paeng’s Youngest Son",
       "folder": "Ha Buk Paeng’s Youngest Son",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "e6ead2f2-1258-4e96-a033-14cb80045adc",
+      "cover": "api/komik/Ha Buk Paeng’s Youngest Son/Label/cover.jpg",
+      "total_chapters": 201
     },
     {
       "title": "Half blood",
       "folder": "Half blood",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "f75ffbb5-523b-4af9-8ed9-8b68f0a9e321",
+      "cover": "api/komik/Half blood/Label/cover.jpg",
+      "total_chapters": 55
     },
     {
       "title": "Hallym Gymnasium",
       "folder": "Hallym Gymnasium",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "c58ae175-ba55-409c-976c-345d25b9b3bd",
+      "cover": "api/komik/Hallym Gymnasium/Label/cover.jpg",
+      "total_chapters": 247
     },
     {
       "title": "Han Dae Sung Returned From Hell",
       "folder": "Han Dae Sung Returned From Hell",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "6724a959-0528-47a6-8ec8-0da7fda0a99c",
+      "cover": "api/komik/Han Dae Sung Returned From Hell/Label/cover.jpg",
+      "total_chapters": 143
     },
     {
       "title": "Hand Over The Money!",
       "folder": "Hand Over The Money!",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "64904f22-7848-46fa-b0fe-ab2a0d0f11e4",
+      "cover": "api/komik/Hand Over The Money!/Label/cover.jpg",
+      "total_chapters": 26
     },
     {
       "title": "Hard Carry Support",
       "folder": "Hard Carry Support",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "8804aca6-6b04-4135-b0b6-0a9fc5095091",
+      "cover": "api/komik/Hard Carry Support/Label/cover.jpg",
+      "total_chapters": 86
     },
     {
       "title": "Healing Agency",
       "folder": "Healing Agency",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "f802f7f7-79bc-4255-863f-7e81e047bcfb",
+      "cover": "api/komik/Healing Agency/Label/cover.jpg",
+      "total_chapters": 23
     },
     {
       "title": "Healing at the Academy Convenience Store",
       "folder": "Healing at the Academy Convenience Store",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "879a3e03-80bd-4389-88a8-0d3619743454",
+      "cover": "api/komik/Healing at the Academy Convenience Store/Label/cover.jpg",
+      "total_chapters": 27
     },
     {
       "title": "Healing Life Through Camping in Another World",
       "folder": "Healing Life Through Camping in Another World",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "fcb01247-83a3-4c75-9418-d68d59f3c047",
+      "cover": "api/komik/Healing Life Through Camping in Another World/Label/cover.jpg",
+      "total_chapters": 124
     },
     {
       "manga_id": "4771811e-a278-44f7-b858-b4fb00741c04",
@@ -10561,17 +10594,26 @@
     {
       "title": "Heavenly Blood Star",
       "folder": "Heavenly Blood Star",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "ade0f38d-aefb-46f8-9378-a79ba3e5ebcc",
+      "cover": "api/komik/Heavenly Blood Star/Label/cover.jpg",
+      "total_chapters": 30
     },
     {
       "title": "Heavenly Deliveryman",
       "folder": "Heavenly Deliveryman",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "17ac9367-1add-47a2-8cfa-8dc450955a57",
+      "cover": "api/komik/Heavenly Deliveryman/Label/cover.jpg",
+      "total_chapters": 88
     },
     {
       "title": "Heavenly Demon Apocalypse",
       "folder": "Heavenly Demon Apocalypse",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "c16930e0-484c-4b75-8905-ee5e9e72541d",
+      "cover": "api/komik/Heavenly Demon Apocalypse/Label/cover.jpg",
+      "total_chapters": 13
     },
     {
       "manga_id": "496c3d55-e2b3-42ea-b224-415cd6568ecd",
@@ -10590,27 +10632,42 @@
     {
       "title": "Heavenly Demon Goes to High School",
       "folder": "Heavenly Demon Goes to High School",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "30a55edb-d018-458c-8ed5-525dca0cc6e0",
+      "cover": "api/komik/Heavenly Demon Goes to High School/Label/cover.jpg",
+      "total_chapters": 31
     },
     {
       "title": "Heavenly Demon Instructor",
       "folder": "Heavenly Demon Instructor",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "bfd64eb0-c36c-4c78-b350-843d9451c9c6",
+      "cover": "api/komik/Heavenly Demon Instructor/Label/cover.jpg",
+      "total_chapters": 105
     },
     {
       "title": "Heavenly Demon Tavern",
       "folder": "Heavenly Demon Tavern",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "1ca26d70-5736-446f-b542-271950459092",
+      "cover": "api/komik/Heavenly Demon Tavern/Label/cover.jpg",
+      "total_chapters": 80
     },
     {
       "title": "Heavenly Demon Wants to Be a Chef",
       "folder": "Heavenly Demon Wants to Be a Chef",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "975ea691-5ca1-4ea6-a057-c7e2ce3a6876",
+      "cover": "api/komik/Heavenly Demon Wants to Be a Chef/Label/cover.jpg",
+      "total_chapters": 83
     },
     {
       "title": "Heavenly Grand Archive’s Young Master",
       "folder": "Heavenly Grand Archive’s Young Master",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "7ec0f4be-8f74-4bc0-b5bd-95148cf39b4e",
+      "cover": "api/komik/Heavenly Grand Archive’s Young Master/Label/cover.jpg",
+      "total_chapters": 196
     },
     {
       "manga_id": "c96d8977-b202-4bc1-8855-5d39d60b6402",
@@ -10625,47 +10682,74 @@
     {
       "title": "Heavenly Martial God",
       "folder": "Heavenly Martial God",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "c21ccb52-e01f-4f4b-95fb-32a5ee570537",
+      "cover": "api/komik/Heavenly Martial God/Label/cover.jpg",
+      "total_chapters": 96
     },
     {
       "title": "Heir Of Mythical Heroes",
       "folder": "Heir Of Mythical Heroes",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "aa4f84fa-44b5-41e9-82f4-04e2e29ca500",
+      "cover": "api/komik/Heir Of Mythical Heroes/Label/cover.jpg",
+      "total_chapters": 64
     },
     {
       "title": "Hell Login",
       "folder": "Hell Login",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "b47c7528-d1ae-439f-8b7c-d08d87647151",
+      "cover": "api/komik/Hell Login/Label/cover.jpg",
+      "total_chapters": 23
     },
     {
       "title": "Hello, Fluffy Griffin!",
       "folder": "Hello, Fluffy Griffin!",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "e060d787-489c-4fa7-8e1b-d9ce6a4a8fb5",
+      "cover": "api/komik/Hello, Fluffy Griffin!/Label/cover.jpg",
+      "total_chapters": 43
     },
     {
       "title": "Helmut The Forsaken Child",
       "folder": "Helmut The Forsaken Child",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "4f2f2720-15ed-460e-aa2b-45d6353de3b7",
+      "cover": "api/komik/Helmut The Forsaken Child/Label/cover.jpg",
+      "total_chapters": 144
     },
     {
       "title": "Hero Has Returned",
       "folder": "Hero Has Returned",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "827eb048-27b8-4ecd-ab01-a836b52655d8",
+      "cover": "api/komik/Hero Has Returned/Label/cover.jpg",
+      "total_chapters": 137
     },
     {
       "title": "Hero Kariel",
       "folder": "Hero Kariel",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "1e10c282-0f53-4ea4-9eda-03e6d5c3046d",
+      "cover": "api/komik/Hero Kariel/Label/cover.jpg",
+      "total_chapters": 51
     },
     {
       "title": "Hero Killer",
       "folder": "Hero Killer",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "46ec4b71-5b9a-4199-b11e-5a570450ad65",
+      "cover": "api/komik/Hero Killer/Label/cover.jpg",
+      "total_chapters": 18
     },
     {
       "title": "Hero the Maximum",
       "folder": "Hero the Maximum",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "be749b2e-3c60-4a54-82f1-16c7a784d32e",
+      "cover": "api/komik/Hero the Maximum/Label/cover.jpg",
+      "total_chapters": 36
     },
     {
       "manga_id": "e3234563-f9ba-4ebe-ad9e-85e341b5be27",
@@ -10684,22 +10768,34 @@
     {
       "title": "Heroes, Demons & Villains",
       "folder": "Heroes, Demons & Villains",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "f9373657-375a-44fa-8603-2fb399b81d50",
+      "cover": "api/komik/Heroes, Demons & Villains/Label/cover.jpg",
+      "total_chapters": 141
     },
     {
       "title": "Hiding a Logistics Center in the Apocalypse",
       "folder": "Hiding a Logistics Center in the Apocalypse",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "9a2d8b69-a356-4dc5-81f4-7a9482c38f3a",
+      "cover": "api/komik/Hiding a Logistics Center in the Apocalypse/Label/cover.jpg",
+      "total_chapters": 97
     },
     {
       "title": "High Class",
       "folder": "High Class",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "20d6509c-dc24-4b8d-ae70-d04fdf9e6de5",
+      "cover": "api/komik/High Class/Label/cover.jpg",
+      "total_chapters": 100
     },
     {
       "title": "High Martial Arts My Cells Can Evolve Infinitely",
       "folder": "High Martial Arts My Cells Can Evolve Infinitely",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "a57cf303-3e35-4b31-a239-51dfab9cb7af",
+      "cover": "api/komik/High Martial Arts My Cells Can Evolve Infinitely/Label/cover.jpg",
+      "total_chapters": 12
     },
     {
       "title": "High Martial Arts: Genius Is Only the Threshold to Meeting Me!",
@@ -10711,52 +10807,82 @@
     {
       "title": "High School Conquest War Against the Bullies",
       "folder": "High School Conquest War Against the Bullies",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "3f1c4f35-aa8e-4ee5-bbd9-f0917d2c1497",
+      "cover": "api/komik/High School Conquest War Against the Bullies/Label/cover.jpg",
+      "total_chapters": 74
     },
     {
       "title": "High School Gangsters",
       "folder": "High School Gangsters",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "284722b0-1b2f-4e94-bc09-3bcfac719c17",
+      "cover": "api/komik/High School Gangsters/Label/cover.jpg",
+      "total_chapters": 50
     },
     {
       "title": "High School Musical Genius Is Paganini Reincarnated",
       "folder": "High School Musical Genius Is Paganini Reincarnated",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "059096f7-2a22-4d73-b16b-2df4ab5209a7",
+      "cover": "api/komik/High School Musical Genius Is Paganini Reincarnated/Label/cover.jpg",
+      "total_chapters": 123
     },
     {
       "title": "High-Martial World One Hand to Overwhelm Three Thousand Emperors!",
       "folder": "High-Martial World One Hand to Overwhelm Three Thousand Emperors!",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "4b292687-57d6-4946-8046-6ce72313cecf",
+      "cover": "api/komik/High-Martial World One Hand to Overwhelm Three Thousand Emperors!/Label/cover.jpg",
+      "total_chapters": 93
     },
     {
       "title": "Highest Level Returnee",
       "folder": "Highest Level Returnee",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "3c4dd22c-1b32-4f0a-96f0-3d8c2997862c",
+      "cover": "api/komik/Highest Level Returnee/Label/cover.jpg",
+      "total_chapters": 195
     },
     {
       "title": "History Of The Three States",
       "folder": "History Of The Three States",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "7f2941a3-d00d-46f4-bef1-cffcd06e4134",
+      "cover": "api/komik/History Of The Three States/Label/cover.jpg",
+      "total_chapters": 78
     },
     {
       "title": "Hoarding in Hell",
       "folder": "Hoarding in Hell",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "289f2544-0d27-4f42-8ec9-c4f1233c7686",
+      "cover": "api/komik/Hoarding in Hell/Label/cover.jpg",
+      "total_chapters": 58
     },
     {
       "title": "Holy Emperor’s Grandson Is A Necromancer",
       "folder": "Holy Emperor’s Grandson Is A Necromancer",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "3761a5ed-f4d7-4bf3-9112-fd32a23c873e",
+      "cover": "api/komik/Holy Emperor’s Grandson Is A Necromancer/Label/cover.jpg",
+      "total_chapters": 130
     },
     {
       "title": "Holy Night The Zero",
       "folder": "Holy Night The Zero",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "c424c7b7-d7de-403b-b57f-2f0c1ceb22dc",
+      "cover": "api/komik/Holy Night The Zero/Label/cover.jpg",
+      "total_chapters": 42
     },
     {
       "title": "Home Plate Villain",
       "folder": "Home Plate Villain",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "7c1e4fe1-654c-40b5-826a-76cae981fad5",
+      "cover": "api/komik/Home Plate Villain/Label/cover.jpg",
+      "total_chapters": 141
     },
     {
       "title": "Houkago Kitaku Biyori",
@@ -10768,17 +10894,26 @@
     {
       "title": "How a Catastrophic Necromancer Retires",
       "folder": "How a Catastrophic Necromancer Retires",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "a24e17ec-fd05-4e2e-8e5c-c2c9d89d28e6",
+      "cover": "api/komik/How a Catastrophic Necromancer Retires/Label/cover.jpg",
+      "total_chapters": 24
     },
     {
       "title": "How a Former Pro Takes Advantage By Doing An Easy Job",
       "folder": "How a Former Pro Takes Advantage By Doing An Easy Job",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "cb974e3a-4700-4fd5-83ff-5b0547f667d5",
+      "cover": "api/komik/How a Former Pro Takes Advantage By Doing An Easy Job/Label/cover.jpg",
+      "total_chapters": 98
     },
     {
       "title": "How Can You Pay Back The Kindness I Raised With Obsession",
       "folder": "How Can You Pay Back The Kindness I Raised With Obsession",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "d72198e1-b1ed-493a-a664-28f916a2e376",
+      "cover": "api/komik/How Can You Pay Back The Kindness I Raised With Obsession/Label/cover.jpg",
+      "total_chapters": 73
     },
     {
       "manga_id": "de04be31-6da1-4795-b5e7-bd580afeaad8",
@@ -10825,7 +10960,10 @@
     {
       "title": "How to Live as a Civil Servant in Murim",
       "folder": "How to Live as a Civil Servant in Murim",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "8670332c-a7b6-4673-94b8-295159de2a39",
+      "cover": "api/komik/How to Live as a Civil Servant in Murim/Label/cover.jpg",
+      "total_chapters": 78
     },
     {
       "manga_id": "31a469c7-f11e-47a0-ad1f-76a8e33339b2",
@@ -10844,12 +10982,18 @@
     {
       "title": "How To Live As An Illegal Healer",
       "folder": "How To Live As An Illegal Healer",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "b6f48ddc-c864-4339-a180-aede5264a7d2",
+      "cover": "api/komik/How To Live As An Illegal Healer/Label/cover.jpg",
+      "total_chapters": 145
     },
     {
       "title": "How To Live As The Vampire Lord",
       "folder": "How To Live As The Vampire Lord",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "fe8d0f33-5e33-4025-bfd6-2746f1588bb0",
+      "cover": "api/komik/How To Live As The Vampire Lord/Label/cover.jpg",
+      "total_chapters": 72
     },
     {
       "manga_id": "67b8d61a-6780-45c3-b796-f870c8d0f5aa",
@@ -10868,7 +11012,10 @@
     {
       "title": "How To Survive As A Terminally Ill Dragon",
       "folder": "How To Survive As A Terminally Ill Dragon",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "a560ed32-ca5d-4bfa-9bf7-91d6c863d758",
+      "cover": "api/komik/How To Survive As A Terminally Ill Dragon/Label/cover.jpg",
+      "total_chapters": 50
     },
     {
       "manga_id": "870f2c58-ba84-4c81-9d21-71103ad66102",
@@ -10901,7 +11048,10 @@
     {
       "title": "Howling",
       "folder": "Howling",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "9c9a8ee0-84d2-472f-aa60-ba7b2c88dfb1",
+      "cover": "api/komik/Howling/Label/cover.jpg",
+      "total_chapters": 14
     },
     {
       "title": "Howling Dragon",
