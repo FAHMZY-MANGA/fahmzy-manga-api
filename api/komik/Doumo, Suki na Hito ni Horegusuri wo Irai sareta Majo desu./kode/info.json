@@ -1,43 +1,119 @@
 {
   "title": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
   "cover": "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/1.webp",
-  "source": "komiknesia.web.id",
+  "source": "komiknesia",
   "chapters": [
     {
-      "id": "cp12",
-      "no": 12,
-      "title": "Chapter 12",
-      "date": "2026-12-11",
-      "thumb": "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/1.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/2.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/3.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/4.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/5.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/6.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/7.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/8.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/9.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/10.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/11.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/12.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/13.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/14.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/15.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/16.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/17.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/18.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/19.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/20.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/21.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/22.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/23.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/24.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/25.webp",
-        "https://img.mangaku.top/upload5/doumo-suki-na-hito-ni-horegusuri-wo/12/2026-12-11/26.webp"
-      ]
+      "chapter_id": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-1/",
+      "chapter_url": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-1/",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "source": "komiknesia",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-2/",
+      "chapter_url": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-2/",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "source": "komiknesia",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-3/",
+      "chapter_url": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-3/",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "source": "komiknesia",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-4/",
+      "chapter_url": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-4/",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "source": "komiknesia",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-5/",
+      "chapter_url": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-5/",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "source": "komiknesia",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-6/",
+      "chapter_url": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-6/",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "source": "komiknesia",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-7/",
+      "chapter_url": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-7/",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "source": "komiknesia",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-8/",
+      "chapter_url": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-8/",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "source": "komiknesia",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-9/",
+      "chapter_url": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-9/",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "source": "komiknesia",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-10-5/",
+      "chapter_url": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-10-5/",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "source": "komiknesia",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-11/",
+      "chapter_url": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-11/",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "source": "komiknesia",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-12/",
+      "chapter_url": "https://komiknesia.web.id/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-chapter-12/",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "source": "komiknesia",
+      "total_pages": 0
     }
   ],
-  "total_chapters": 1
+  "total_chapters": 12,
+  "folder": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
+  "source_url": "https://komiknesia.web.id/manga/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu/",
+  "updated_at": "2026-12-17T17:35:29Z"
 }
