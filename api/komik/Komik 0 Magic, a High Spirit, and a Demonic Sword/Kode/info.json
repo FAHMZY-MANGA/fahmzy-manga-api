@@ -1,0 +1,37 @@
+{
+  "manga_id": "0-magic-a-high-spirit-and-a-demonic-sword",
+  "slug": "0-magic-a-high-spirit-and-a-demonic-sword",
+  "source": "komiku",
+  "title": "Komik 0 Magic, a High Spirit, and a Demonic Sword",
+  "folder": "Komik 0 Magic, a High Spirit, and a Demonic Sword",
+  "base": "komik",
+  "cover": "api/komik/Komik 0 Magic, a High Spirit, and a Demonic Sword/Label/cover.jpg",
+  "total_chapters": 3,
+  "updated_at": "2026-12-17T21:50:37Z",
+  "chapters": [
+    {
+      "chapter_id": "0-magic-a-high-spirit-and-a-demonic-sword-chapter-01",
+      "chapter_url": "https://komiku.org/0-magic-a-high-spirit-and-a-demonic-sword-chapter-01/",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0-magic-a-high-spirit-and-a-demonic-sword-chapter-2",
+      "chapter_url": "https://komiku.org/0-magic-a-high-spirit-and-a-demonic-sword-chapter-2/",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0-magic-a-high-spirit-and-a-demonic-sword-chapter-5",
+      "chapter_url": "https://komiku.org/0-magic-a-high-spirit-and-a-demonic-sword-chapter-5/",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    }
+  ]
+}
