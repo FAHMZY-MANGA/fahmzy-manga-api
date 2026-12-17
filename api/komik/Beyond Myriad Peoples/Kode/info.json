@@ -7,5 +7,94 @@
   "genres": [
     "thriller",
     "romance"
-  ]
+  ],
+  "manga_id": "bdc51ea0-45f0-4767-9cc2-db47a2e953f6",
+  "folder": "Beyond Myriad Peoples",
+  "chapters": [
+    {
+      "chapter_id": "c1b76f9c-e1b2-4427-907b-6ad63ac8cfd3",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9b8c80d0-cdc8-4b26-945e-cea58137af9d",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "913fab9a-3281-460c-87c8-1c404ebe0c8c",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "78b6d334-0f99-46bd-9bd0-121a8310a851",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b43c699c-ef20-4959-a9a7-f77b0e48103b",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f9a386d1-ce60-41aa-ac8d-2d33be62025c",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6065e294-7bec-447f-9a9c-045adea43356",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "34c1bd1c-89ed-4073-b158-ccdc37bf5789",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f1d02283-c892-4ed0-9c81-98d36536cb77",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2b571c3c-ccfd-4581-89ee-cfef1ffdf874",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b6e25ec3-a0d7-4341-9041-f2f151e28823",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e91fdcc0-38ff-4830-84e8-6339d2401023",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    }
+  ],
+  "total_chapters": 12
 }
