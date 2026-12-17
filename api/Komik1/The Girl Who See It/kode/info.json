@@ -10,5 +10,91 @@
   ],
   "rating": "8.8",
   "description": "Kisah horror dari gadis yang tautau bisa melihat mahkluk gaib disekitarnya",
-  "total_chapters": 84
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "b2c757c3-335b-422f-9c7c-e5ea688b0e5c",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6ac1c017-fdc4-4e77-bb20-f9c8684768db",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a91924ec-4178-4c83-9034-f8b94def01f7",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "bf0355ab-4c6b-4f75-b8ef-2edf65997ed3",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "204b9c6a-d5eb-4ff2-995d-cd2125ad1b68",
+      "chapter_number": 4.5,
+      "label": "Chapter 4.5",
+      "folder": "cp4_5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1b24d1a6-2607-425f-a3de-555f2e8c5d22",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "eb492bbf-3e7f-4631-8379-4fda5ebe3d20",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b835ea2a-3bdc-4395-99ff-b87a47ef7a5d",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a74c4e26-a2b5-4e1d-9910-a778b1bc85e3",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "fc36c4b9-5399-43a8-883b-ece8dac7e4a1",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e093908c-b0a7-46d4-a5bf-bdf68eb0534e",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e9200680-b42d-4592-b181-f39a4322827f",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    }
+  ]
 }
