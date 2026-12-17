@@ -6,7 +6,7 @@
   "country_id": "CN",
   "rating": "8.4",
   "description": "Bepergian ke dunia Tian Xuan aku tidak percaya telah menjadi pemimpin sekte yang tidak berguna Membayar uang di kota untuk dilahirkan kembali di dunia game Menjadikan para pemain sebagai pekerjaku mengumpulkan karakter utama dari dunia sebagai bawahanku Jika kita berbicara tentang menjadi seorang yang ambisius maka aku hanya akan mengambil tempat nomor satu",
-  "total_chapters": 100,
+  "total_chapters": 12,
   "chapters": [
     {
       "chapter_id": "5083d88c-9071-4fae-b41f-535148aaba44",
@@ -87,6 +87,20 @@
       "folder": "cp10",
       "label_image": "",
       "total_pages": 44
+    },
+    {
+      "chapter_id": "50c3ca2f-726e-4cf6-a6c7-4db9dca63437",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "fefff882-233b-4c37-9092-e5cfb5b39e39",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
     }
   ]
 }
