@@ -6,7 +6,7 @@
   "country_id": "KR",
   "rating": "8",
   "description": "Rokan Sang King of Violence Orang yang terkuat di game virtual reality The Lord. Sayangnya dia harus berhadapan Dengan Guild Ragnarök, guild yang dipimpin Karakter Overpower yang tiba-tiba muncul. Dengan penghinaan Seperti itu Dia Tidak akan menyerah sebelum memenggal kepala Odin. \"Bajingan sialan tunggu saja Aku akan membantai kalian semua!\" Sebuah cerita baru dimulai ketika Rokan yang mati Kesekian Kalinya Tibatiba terbangun 3 Tahun yang Lalu Sebelum The Lord Di terbitkan!!",
-  "total_chapters": 100,
+  "total_chapters": 12,
   "chapters": [
     {
       "chapter_id": "e86c9ecd-fec7-40a4-a94e-713b5a581f88",
@@ -87,6 +87,20 @@
       "folder": "cp10",
       "label_image": "",
       "total_pages": 20
+    },
+    {
+      "chapter_id": "ced715da-8016-4268-93cb-b5e5e7c87683",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "00fc6553-3b55-4e25-915d-f30ad5a9889a",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
     }
   ]
 }
