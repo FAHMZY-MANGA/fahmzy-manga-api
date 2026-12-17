@@ -7,5 +7,94 @@
   "genres": [
     "thriller",
     "romance"
-  ]
+  ],
+  "manga_id": "3a67527b-c217-4ff6-b7ef-300c98230801",
+  "folder": "Apprentices Are All Female Devil",
+  "chapters": [
+    {
+      "chapter_id": "9fb1c2a4-9ad3-4047-be04-7eb95482b2a1",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6bf561f3-ee62-475b-b6b7-ff764a03ab55",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "fe5390c3-3c77-4607-91ce-6116bee0b266",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9f95b4e1-c982-4bb5-b209-6b4aa89adba1",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "858b26a0-b615-4b6b-a829-b47978fdbb0a",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "dcaf27e6-1de9-4166-893f-65003b8d0a9b",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9b773d1b-63db-427b-bdc5-0714b4e71876",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f417ce6f-1be0-496a-a468-d018039f274d",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "18a07ac8-df58-4239-aeb8-bc38a27cd1db",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ff4ff4c7-d315-4322-9721-dc68a0e97c41",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1451f470-f415-4b50-ae2f-b4340d26dee3",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b6858f10-99a0-440e-b078-4a6e30f4d9d7",
+      "chapter_number": 0,
+      "label": "Chapter 0",
+      "folder": "cp0",
+      "total_pages": 0
+    }
+  ],
+  "total_chapters": 12
 }
