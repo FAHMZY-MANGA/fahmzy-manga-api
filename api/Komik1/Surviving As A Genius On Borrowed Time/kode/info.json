@@ -6,7 +6,7 @@
   "country_id": "KR",
   "rating": "8.7",
   "description": "Jung Yeonshin terlahir dengan takdir yang singkat Tidak dapat hidup lebih dari usia 20 tahun Meskipun semua orang di keluarga meremehkan dirinya Namun kemampuannya cukup luar biasa sampai bisa menciptakan seni bela dirinya sendiri Suatu hari Yeonshin sadar jika sisa hidupnya tidak banyak lagi Pada saat itulah Jung Yeonshin seorang Jenius yang sakit parah akan memulai perjuangannya untuk bertahan hidup",
-  "total_chapters": 100,
+  "total_chapters": 12,
   "chapters": [
     {
       "chapter_id": "38f09697-792a-446f-9bd5-cf7763ad692e",
@@ -87,6 +87,20 @@
       "folder": "cp10",
       "label_image": "",
       "total_pages": 22
+    },
+    {
+      "chapter_id": "031ac6c4-fe15-4794-b32c-1ecd7e5afebe",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "272fe35e-ec82-49bf-8ebd-3bfc1224241c",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
     }
   ]
 }
