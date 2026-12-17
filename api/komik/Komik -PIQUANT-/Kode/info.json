@@ -1,0 +1,29 @@
+{
+  "manga_id": "piquant",
+  "slug": "piquant",
+  "source": "komiku",
+  "title": "Komik -PIQUANT-",
+  "folder": "Komik -PIQUANT-",
+  "base": "komik",
+  "cover": "api/komik/Komik -PIQUANT-/Label/cover.jpg",
+  "total_chapters": 2,
+  "updated_at": "2026-12-17T21:50:37Z",
+  "chapters": [
+    {
+      "chapter_id": "piquant-chapter-1",
+      "chapter_url": "https://komiku.org/piquant-chapter-1/",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "piquant-chapter-2",
+      "chapter_url": "https://komiku.org/piquant-chapter-2/",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    }
+  ]
+}
