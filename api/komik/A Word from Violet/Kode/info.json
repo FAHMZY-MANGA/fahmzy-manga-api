@@ -94,7 +94,28 @@
       "label": "Chapter 12",
       "folder": "cp12",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "f6b5475f-8919-4362-8a37-2e83c4214c86",
+      "chapter_number": 13,
+      "label": "Chapter 13",
+      "folder": "cp13",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "bccad6b1-1664-469f-9f6f-d58b7d4edfb0",
+      "chapter_number": 14,
+      "label": "Chapter 14",
+      "folder": "cp14",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5bd2cb40-352c-46b9-82b7-60cf2ea8fb29",
+      "chapter_number": 15,
+      "label": "Chapter 15",
+      "folder": "cp15",
+      "total_pages": 0
     }
   ],
-  "total_chapters": 12
+  "total_chapters": 15
 }
