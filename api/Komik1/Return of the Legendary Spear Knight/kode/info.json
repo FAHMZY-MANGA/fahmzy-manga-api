@@ -6,8 +6,22 @@
   "country_id": "KR",
   "rating": "8.2",
   "description": "Ksatria tombak yang tak terkalahkan Bintang yang bersinar dari rumah sang Duke yang menghancurkan stigma bahwa seorang kesatria harus menggunakan pedang Pahlawan hebat yang mengakhiri perang saudara panjang kekaisaran Namanya adalah Joshua Sanders.",
-  "total_chapters": 100,
+  "total_chapters": 12,
   "chapters": [
+    {
+      "chapter_id": "a7c9b503-1008-4a21-bcd6-54b8e8bc56c0",
+      "chapter_number": 0,
+      "label": "Chapter 0",
+      "folder": "cp0",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "839ec712-0ba5-46c6-8f12-14341711482d",
+      "chapter_number": 0.1,
+      "label": "Chapter 0.1",
+      "folder": "cp0_1",
+      "total_pages": 0
+    },
     {
       "chapter_id": "7398d8cf-7035-423a-831f-1ffdb2296c8a",
       "chapter_number": 1,
