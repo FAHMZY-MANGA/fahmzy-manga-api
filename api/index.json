@@ -11056,32 +11056,50 @@
     {
       "title": "Howling Dragon",
       "folder": "Howling Dragon",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "99527b38-72f6-4c24-85eb-477b2b9bf0d1",
+      "cover": "api/komik/Howling Dragon/Label/cover.jpg",
+      "total_chapters": 83
     },
     {
       "title": "Hu Tao Becomes a Surgeon",
       "folder": "Hu Tao Becomes a Surgeon",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "5cf3bd51-2966-4a61-b604-e04424db7a58",
+      "cover": "api/komik/Hu Tao Becomes a Surgeon/Label/cover.jpg",
+      "total_chapters": 68
     },
     {
       "title": "Human Table",
       "folder": "Human Table",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "1dd9c8ad-9b26-4d8e-8cfc-85724d3fc421",
+      "cover": "api/komik/Human Table/Label/cover.jpg",
+      "total_chapters": 5
     },
     {
       "title": "Humble System, Kneel and Beg Me to Be Invincible",
       "folder": "Humble System, Kneel and Beg Me to Be Invincible",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "e2bf82f6-e254-4d26-8290-b838c03e52e8",
+      "cover": "api/komik/Humble System, Kneel and Beg Me to Be Invincible/Label/cover.jpg",
+      "total_chapters": 62
     },
     {
       "title": "Hunter Academy’s Strongest Battle God",
       "folder": "Hunter Academy’s Strongest Battle God",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "abb013a6-9755-48d7-b9c0-667adf890f5e",
+      "cover": "api/komik/Hunter Academy’s Strongest Battle God/Label/cover.jpg",
+      "total_chapters": 40
     },
     {
       "title": "Hunter World’s Gardener",
       "folder": "Hunter World’s Gardener",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "d7a7bc65-f481-496c-bbf3-ca172bb1c039",
+      "cover": "api/komik/Hunter World’s Gardener/Label/cover.jpg",
+      "total_chapters": 106
     },
     {
       "manga_id": "7928491f-078a-470d-b12c-ebcb85b7ddae",
@@ -11114,17 +11132,26 @@
     {
       "title": "Hyper Luck",
       "folder": "Hyper Luck",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "c66dcfb6-4bbb-4691-bad1-1015c295aa12",
+      "cover": "api/komik/Hyper Luck/Label/cover.jpg",
+      "total_chapters": 46
     },
     {
       "title": "I Alone Am the True Chaebol",
       "folder": "I Alone Am the True Chaebol",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "48e456b3-7f3a-472f-86e6-2b84405e2364",
+      "cover": "api/komik/I Alone Am the True Chaebol/Label/cover.jpg",
+      "total_chapters": 35
     },
     {
       "title": "I Am Player Who Suck Alone",
       "folder": "I Am Player Who Suck Alone",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "9d0ec5d4-321d-4914-a692-250f64553f9c",
+      "cover": "api/komik/I Am Player Who Suck Alone/Label/cover.jpg",
+      "total_chapters": 205
     },
     {
       "manga_id": "a381c3fa-1155-40f8-84af-f90fe51264f3",
@@ -11143,17 +11170,26 @@
     {
       "title": "I Am the Strongest Awakeners, Recognized by All of the World’s Cheat Masters",
       "folder": "I Am the Strongest Awakeners, Recognized by All of the World’s Cheat Masters",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "69b87d95-cffb-4d31-b655-d502deaff063",
+      "cover": "api/komik/I Am the Strongest Awakeners, Recognized by All of the World’s Cheat Masters/Label/cover.jpg",
+      "total_chapters": 91
     },
     {
       "title": "I Am The Strongest Boss",
       "folder": "I Am The Strongest Boss",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "c785f237-cc04-4258-91de-86cf6dc8b21c",
+      "cover": "api/komik/I Am The Strongest Boss/Label/cover.jpg",
+      "total_chapters": 38
     },
     {
       "title": "I Am the Virus Monarch",
       "folder": "I Am the Virus Monarch",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "3b1cbf24-4648-4b1d-9f5b-c92238e701a7",
+      "cover": "api/komik/I Am the Virus Monarch/Label/cover.jpg",
+      "total_chapters": 115
     },
     {
       "manga_id": "d7fc197d-ed75-4047-ab73-607e1e118ab0",
@@ -11172,12 +11208,18 @@
     {
       "title": "I Beat Up My Boss",
       "folder": "I Beat Up My Boss",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "f7746c21-5bf2-4e71-a9e2-bbb7891a9bdb",
+      "cover": "api/komik/I Beat Up My Boss/Label/cover.jpg",
+      "total_chapters": 39
     },
     {
       "title": "I Became a Big-Shot on the Heavenly Leaderboard",
       "folder": "I Became a Big-Shot on the Heavenly Leaderboard",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "5daf1521-9f73-4dac-b7cc-d1a0d72a4c77",
+      "cover": "api/komik/I Became a Big-Shot on the Heavenly Leaderboard/Label/cover.jpg",
+      "total_chapters": 51
     },
     {
       "manga_id": "2c9df56a-2139-489b-a57f-3643d9861407",
@@ -11196,7 +11238,10 @@
     {
       "title": "I Became a God Devouring Souls at the Crematorium",
       "folder": "I Became a God Devouring Souls at the Crematorium",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "50550a2b-9ff3-421c-83c5-39ef6d1dc467",
+      "cover": "api/komik/I Became a God Devouring Souls at the Crematorium/Label/cover.jpg",
+      "total_chapters": 31
     },
     {
       "manga_id": "ec50bcfd-9430-415e-855c-fe333a47dfcc",
@@ -11243,7 +11288,10 @@
     {
       "title": "I Became a Munchkin Skill Thief",
       "folder": "I Became a Munchkin Skill Thief",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "3dbdf431-218f-492a-ae7e-85b8b885ac1b",
+      "cover": "api/komik/I Became a Munchkin Skill Thief/Label/cover.jpg",
+      "total_chapters": 54
     },
     {
       "manga_id": "8ab45a0e-ff69-4e07-b255-aad930578445",
@@ -11262,37 +11310,58 @@
     {
       "title": "I Became a Renowned Family’s Sword Prodigy",
       "folder": "I Became a Renowned Family’s Sword Prodigy",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "981e4de6-f997-4d0f-83df-91c3452ec454",
+      "cover": "api/komik/I Became a Renowned Family’s Sword Prodigy/Label/cover.jpg",
+      "total_chapters": 130
     },
     {
       "title": "I Became a Sales Prodigy",
       "folder": "I Became a Sales Prodigy",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "35b9527f-ac8e-4a75-a8ee-eda62cb7a315",
+      "cover": "api/komik/I Became a Sales Prodigy/Label/cover.jpg",
+      "total_chapters": 127
     },
     {
       "title": "I Became a Swordsmanship Instructor at the Academy",
       "folder": "I Became a Swordsmanship Instructor at the Academy",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "0f4e5eea-20e3-4eb7-9a58-c0d90ad5e100",
+      "cover": "api/komik/I Became a Swordsmanship Instructor at the Academy/Label/cover.jpg",
+      "total_chapters": 50
     },
     {
       "title": "I Became a Top Actor Just by Reading Book",
       "folder": "I Became a Top Actor Just by Reading Book",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "174ef107-1bc7-441e-a502-2a35cf928128",
+      "cover": "api/komik/I Became a Top Actor Just by Reading Book/Label/cover.jpg",
+      "total_chapters": 67
     },
     {
       "title": "I Became a Wizard in a Medieval Fantasy World",
       "folder": "I Became a Wizard in a Medieval Fantasy World",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "e0935469-df12-4c64-ac21-b551be2725e2",
+      "cover": "api/komik/I Became a Wizard in a Medieval Fantasy World/Label/cover.jpg",
+      "total_chapters": 48
     },
     {
       "title": "I Became an Evolving Space Monster",
       "folder": "I Became an Evolving Space Monster",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "14174a84-b359-46a8-ac5c-f4f9cbf56b5d",
+      "cover": "api/komik/I Became an Evolving Space Monster/Label/cover.jpg",
+      "total_chapters": 62
     },
     {
       "title": "I Became an S-Rank Hunter With the Demon Lord App",
       "folder": "I Became an S-Rank Hunter With the Demon Lord App",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "e0a8bb8a-f2a7-4386-a206-20e353dc7f5c",
+      "cover": "api/komik/I Became an S-Rank Hunter With the Demon Lord App/Label/cover.jpg",
+      "total_chapters": 114
     },
     {
       "manga_id": "c7a85652-2438-4513-83d0-d808a1c828a6",
@@ -11311,7 +11380,10 @@
     {
       "title": "I Became the Berserker of the World I Created",
       "folder": "I Became the Berserker of the World I Created",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "2207fca6-d156-423b-a95d-16153bb6a1bf",
+      "cover": "api/komik/I Became the Berserker of the World I Created/Label/cover.jpg",
+      "total_chapters": 16
     },
     {
       "manga_id": "cd277d36-4489-4437-89d9-d6e3e01094c9",
@@ -11344,27 +11416,42 @@
     {
       "title": "I Became The First Prince",
       "folder": "I Became The First Prince",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "2bae604f-a7da-41a1-9fca-588d699b5507",
+      "cover": "api/komik/I Became The First Prince/Label/cover.jpg",
+      "total_chapters": 66
     },
     {
       "title": "I Became The Game’s Biggest Villain",
       "folder": "I Became The Game’s Biggest Villain",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "211e6d98-af56-459a-b715-6b1dff1fa000",
+      "cover": "api/komik/I Became The Game’s Biggest Villain/Label/cover.jpg",
+      "total_chapters": 117
     },
     {
       "title": "I Became The Genius Bastard Of A Noble Dark Clan",
       "folder": "I Became The Genius Bastard Of A Noble Dark Clan",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "729ad430-8087-47c0-963d-84a40939efe2",
+      "cover": "api/komik/I Became The Genius Bastard Of A Noble Dark Clan/Label/cover.jpg",
+      "total_chapters": 76
     },
     {
       "title": "I Became The King by Scavenging",
       "folder": "I Became The King by Scavenging",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "59703541-9ba2-41af-8cb1-d1daedcbf280",
+      "cover": "api/komik/I Became The King by Scavenging/Label/cover.jpg",
+      "total_chapters": 80
     },
     {
       "title": "I Became the Mad Emperor",
       "folder": "I Became the Mad Emperor",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "38c6dbe7-05ff-4081-a38d-d94817b87992",
+      "cover": "api/komik/I Became the Mad Emperor/Label/cover.jpg",
+      "total_chapters": 45
     },
     {
       "manga_id": "83bcbeb8-0388-4514-a683-c3e28f879be6",
@@ -11411,7 +11498,10 @@
     {
       "title": "I Became the Successor of the Martial God",
       "folder": "I Became the Successor of the Martial God",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "eacd3d78-81d3-4f12-9efb-c52cc0f4dc46",
+      "cover": "api/komik/I Became the Successor of the Martial God/Label/cover.jpg",
+      "total_chapters": 43
     },
     {
       "manga_id": "e206bab8-1964-4e83-b3e4-6c832b3cc301",
@@ -11430,17 +11520,26 @@
     {
       "title": "I Became the Tutor to the Wolf Duke",
       "folder": "I Became the Tutor to the Wolf Duke",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "766e17ac-566f-4842-ae34-ce0d56f75800",
+      "cover": "api/komik/I Became the Tutor to the Wolf Duke/Label/cover.jpg",
+      "total_chapters": 14
     },
     {
       "title": "I Became The Tyrant Of A Defense Game",
       "folder": "I Became The Tyrant Of A Defense Game",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "dbc2c8b5-11c3-49ce-a04d-b458f1d2c326",
+      "cover": "api/komik/I Became The Tyrant Of A Defense Game/Label/cover.jpg",
+      "total_chapters": 195
     },
     {
       "title": "I Became the Ultimate Necromancer Through the Cursed Skill Undeadification",
       "folder": "I Became the Ultimate Necromancer Through the Cursed Skill Undeadification",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "66884c19-4758-4ca8-bbaa-9c6214171642",
+      "cover": "api/komik/I Became the Ultimate Necromancer Through the Cursed Skill Undeadification/Label/cover.jpg",
+      "total_chapters": 12
     },
     {
       "manga_id": "06070d63-78ac-4918-b004-dee77102f294",
@@ -11459,37 +11558,58 @@
     {
       "title": "I Became The Youngest Martial God",
       "folder": "I Became The Youngest Martial God",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "4f4db2f2-4e93-4c96-a992-86565da2cf0c",
+      "cover": "api/komik/I Became The Youngest Martial God/Label/cover.jpg",
+      "total_chapters": 19
     },
     {
       "title": "I Became The Youngest Prince in The Novel",
       "folder": "I Became The Youngest Prince in The Novel",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "82d34a75-0d7a-4964-8e1a-d6a04a79a2f6",
+      "cover": "api/komik/I Became The Youngest Prince in The Novel/Label/cover.jpg",
+      "total_chapters": 51
     },
     {
       "title": "I Become a Legendary Arch Mage by Reading a Book",
       "folder": "I Become a Legendary Arch Mage by Reading a Book",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "60c9ede7-932b-41fe-8c56-2605887c0ae1",
+      "cover": "api/komik/I Become a Legendary Arch Mage by Reading a Book/Label/cover.jpg",
+      "total_chapters": 75
     },
     {
       "title": "I Become Invincible Black Dragon Boss At The Start",
       "folder": "I Become Invincible Black Dragon Boss At The Start",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "abd72743-b076-4672-8f6c-2fabd294acb6",
+      "cover": "api/komik/I Become Invincible Black Dragon Boss At The Start/Label/cover.jpg",
+      "total_chapters": 100
     },
     {
       "title": "I Become The Youngest Disciple of The Martial Arts Leader",
       "folder": "I Become The Youngest Disciple of The Martial Arts Leader",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "8c947d9a-8aed-45a5-99f9-fba17bba66db",
+      "cover": "api/komik/I Become The Youngest Disciple of The Martial Arts Leader/Label/cover.jpg",
+      "total_chapters": 6
     },
     {
       "title": "I Build an Industrial Empire on the Magic Continent",
       "folder": "I Build an Industrial Empire on the Magic Continent",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "968fc353-8b9f-4a2d-9eef-55f6d2c6e4a8",
+      "cover": "api/komik/I Build an Industrial Empire on the Magic Continent/Label/cover.jpg",
+      "total_chapters": 81
     },
     {
       "title": "I Can Evolve Everything (Remake)",
       "folder": "I Can Evolve Everything (Remake)",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "e5ad5a94-489a-4ad6-bca3-e50ba61722f8",
+      "cover": "api/komik/I Can Evolve Everything (Remake)/Label/cover.jpg",
+      "total_chapters": 15
     },
     {
       "manga_id": "ca94ec8a-7652-4b67-ba65-7f6dfb96b72d",
@@ -11508,32 +11628,50 @@
     {
       "title": "I Can Summon God",
       "folder": "I Can Summon God",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "79791fb0-f158-481b-a7dc-a49a63e83642",
+      "cover": "api/komik/I Can Summon God/Label/cover.jpg",
+      "total_chapters": 150
     },
     {
       "title": "I Contracted Myself",
       "folder": "I Contracted Myself",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "8570a563-da40-412f-89d3-8d5689893350",
+      "cover": "api/komik/I Contracted Myself/Label/cover.jpg",
+      "total_chapters": 84
     },
     {
       "title": "I Copy Talents",
       "folder": "I Copy Talents",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "68794eef-e05a-4665-89a6-0c5d3c43da9f",
+      "cover": "api/komik/I Copy Talents/Label/cover.jpg",
+      "total_chapters": 107
     },
     {
       "title": "I Created an Urban Legend!",
       "folder": "I Created an Urban Legend!",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "112bb558-235e-4603-b3fa-b52a28dbe1da",
+      "cover": "api/komik/I Created an Urban Legend!/Label/cover.jpg",
+      "total_chapters": 103
     },
     {
       "title": "I Debuted as an Exorcist Instead of an Idol",
       "folder": "I Debuted as an Exorcist Instead of an Idol",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "599c34f6-73b4-43a9-9b1b-8ea368d5eb44",
+      "cover": "api/komik/I Debuted as an Exorcist Instead of an Idol/Label/cover.jpg",
+      "total_chapters": 39
     },
     {
       "title": "I Defeat Countless Tycoons With My Title System",
       "folder": "I Defeat Countless Tycoons With My Title System",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "955d2636-2072-46c9-bcda-2875d3012ed5",
+      "cover": "api/komik/I Defeat Countless Tycoons With My Title System/Label/cover.jpg",
+      "total_chapters": 73
     },
     {
       "manga_id": "3b7c4052-7566-4754-a0e4-cc7683a9fceb",
@@ -11580,12 +11718,18 @@
     {
       "title": "I Got Lucky And Pulled A 10th Rank Summon",
       "folder": "I Got Lucky And Pulled A 10th Rank Summon",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "b0c0ef0f-3634-46d6-a1b5-cb8563369751",
+      "cover": "api/komik/I Got Lucky And Pulled A 10th Rank Summon/Label/cover.jpg",
+      "total_chapters": 39
     },
     {
       "title": "I Grow Stronger By Eating!",
       "folder": "I Grow Stronger By Eating!",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "276f55dd-2087-4abf-be06-2a76921cee1f",
+      "cover": "api/komik/I Grow Stronger By Eating!/Label/cover.jpg",
+      "total_chapters": 100
     },
     {
       "manga_id": "6e9adc19-82a3-4235-a29e-d7d9889a1599",
@@ -11604,12 +11748,18 @@
     {
       "title": "I have An SSS-rank Trait",
       "folder": "I have An SSS-rank Trait",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "320082df-5eab-42d2-bab8-461b4ed085f8",
+      "cover": "api/komik/I have An SSS-rank Trait/Label/cover.jpg",
+      "total_chapters": 130
     },
     {
       "title": "I Have Countless Legendary Swords",
       "folder": "I Have Countless Legendary Swords",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "a2da2752-6ff0-4ce6-ba05-c966d5072e54",
+      "cover": "api/komik/I Have Countless Legendary Swords/Label/cover.jpg",
+      "total_chapters": 132
     },
     {
       "title": "I Have Infinite Golden Traits",
