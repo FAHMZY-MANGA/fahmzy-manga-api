@@ -7,5 +7,94 @@
   "genres": [
     "thriller",
     "romance"
-  ]
+  ],
+  "manga_id": "a2ba8fcf-f554-4568-95ea-f0cc997ab394",
+  "folder": "All Hail the Sect Leaders",
+  "chapters": [
+    {
+      "chapter_id": "527992ff-e42a-407f-82aa-7d8fb590ee2e",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6efc5d48-171b-45ed-aaa9-6442eb72da98",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "82fa23c6-543f-4704-8cc0-24377e0a3621",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "797f648b-e1f9-478e-9340-1647519f7e55",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "8c8ba009-c334-4d3b-962a-378f68dea5fc",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4fe531ab-62f8-4a17-8c53-19736464792b",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "536e3c49-f590-44a9-a91f-d4a05f8d7018",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "aa8349e8-1357-4347-9569-283700e95a37",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d899e3a6-d34d-43f3-8396-5e3c786c7ac9",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "faff2e5d-a33b-403e-9558-fe233de09e03",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "86acca4c-570f-4604-aa81-2f0d91a4ba8c",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ecaa4d77-cc23-41bb-bc58-168f2e4bd2e3",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    }
+  ],
+  "total_chapters": 12
 }
