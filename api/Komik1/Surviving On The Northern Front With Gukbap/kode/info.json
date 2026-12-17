@@ -6,7 +6,7 @@
   "country_id": "KR",
   "rating": "8.5",
   "description": "Lee Hanchul (Ian), pemain veteran yang telah menamatkan kesepuluh ending game \"Belkazium\". Suatu hari, saat membuka mata, ia mendapati dirinya terdampar di \"Garis Depan Utara\", wilayah paling kejam dan barbar di dalam game itu. Satu-satunya yang ia miliki hanyalah \"Jendela Toko\" yang tak berdaya, yang cuma bisa dipakai untuk membeli bahan makanan.\n\n\n\nDi ambang mati kedinginan, ia diselamatkan oleh Bert, pemilik penginapan \"Jembatan Peri\". Namun, kegembiraannya tak bertahan lama. Bert ternyata penjahat kejam yang memperbudak lalu membunuh orang asing, dan demi bertahan hidup, Ian terpaksa membunuhnya. Sialnya, kejadian itu justru dipergoki oleh Zeros, seorang anggota pasukan penjaga!\n\n\n\nSebagai imbalan untuk menutupi pembunuhan itu, Zeros menuntut setoran dari pendapatan penginapan, dan Ian terpaksa menerima tawaran tersebut. Ian, putra pemilik warung gukbap, dengan berani meninggalkan menu ala Barat abad pertengahan dan menyajikan \"gukbap\", makanan jiwa orang Korea. Mampukah ia bertahan hidup di tengah para barbar yang kasar hanya dengan semangkuk gukbap?",
-  "total_chapters": 8,
+  "total_chapters": 10,
   "chapters": [
     {
       "chapter_id": "36e80362-e633-46aa-b75d-29a9347e4669",
@@ -63,6 +63,20 @@
       "label": "Chapter 8",
       "folder": "cp8",
       "total_pages": 21
+    },
+    {
+      "chapter_id": "19a64be5-79ed-4fe4-ad85-c25667a6ac8d",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d51ac11f-11d3-4c6f-a82f-67cb19d2eb78",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
     }
   ]
 }
