@@ -6379,17 +6379,32 @@
     {
       "title": "+99 Wooden Reinforced Stick",
       "folder": "+99 Wooden Reinforced Stick",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "3ce6f8ce-b3fe-4bbe-aedf-f9c0811798bf",
+      "cover": "api/komik/+99 Wooden Reinforced Stick/Label/cover.jpg",
+      "total_chapters": 103,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "1 Million Times Attack Speed",
       "folder": "1 Million Times Attack Speed",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "914a94e5-5ef7-45e9-939d-14bd7e735ff0",
+      "cover": "api/komik/1 Million Times Attack Speed/Label/cover.jpg",
+      "total_chapters": 105,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "10,000-Fold Amplification All My Skills Are Forbidden Spells",
       "folder": "10,000-Fold Amplification All My Skills Are Forbidden Spells",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "49a10b64-3e62-4c8d-817a-d6d0be026371",
+      "cover": "api/komik/10,000-Fold Amplification All My Skills Are Forbidden Spells/Label/cover.jpg",
+      "total_chapters": 13,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "manga_id": "91691c60-1a84-44c3-8288-6c651d2dfce9",
@@ -6408,12 +6423,22 @@
     {
       "title": "100 Years Old Top Chef",
       "folder": "100 Years Old Top Chef",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "254aae2a-42c0-40f2-996d-3a10f950cefb",
+      "cover": "api/komik/100 Years Old Top Chef/Label/cover.jpg",
+      "total_chapters": 70,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "100.000 Layers Of Body Refining I Raise All Emperor",
       "folder": "100.000 Layers Of Body Refining I Raise All Emperor",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "101ca634-6f0b-4c17-ad1d-3f0e8dc86e0c",
+      "cover": "api/komik/100.000 Layers Of Body Refining I Raise All Emperor/Label/cover.jpg",
+      "total_chapters": 366,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "manga_id": "8ec69d35-d7de-44bb-9acd-c2bf896b6a1a",
@@ -6432,12 +6457,22 @@
     {
       "title": "1st Year Max Level Manager",
       "folder": "1st Year Max Level Manager",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "0091799b-fe52-4127-a175-7a1c3bfc70e0",
+      "cover": "api/komik/1st Year Max Level Manager/Label/cover.jpg",
+      "total_chapters": 150,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "21st Century Retrogression",
       "folder": "21st Century Retrogression",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "82fc3e53-d059-43b1-a030-3a733d0dd195",
+      "cover": "api/komik/21st Century Retrogression/Label/cover.jpg",
+      "total_chapters": 53,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "manga_id": "887d8064-1be0-4810-ac92-ce205231d62f",
@@ -6498,42 +6533,80 @@
     {
       "title": "60 Frames My Own Time",
       "folder": "60 Frames My Own Time",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "ec3ec3b2-46a5-4d44-9361-6dc869f66cbf",
+      "cover": "api/komik/60 Frames My Own Time/Label/cover.jpg",
+      "total_chapters": 6,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "8Kaijuu",
       "folder": "8Kaijuu",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "328acfa0-8345-45c7-b641-3e046945cd00",
+      "cover": "api/komik/8Kaijuu/Label/cover.jpg",
+      "total_chapters": 129,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "990k Ex-Life Hunter",
       "folder": "990k Ex-Life Hunter",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "183f4b7f-4562-448c-b779-6de4040abf9d",
+      "cover": "api/komik/990k Ex-Life Hunter/Label/cover.jpg",
+      "total_chapters": 108,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "9th Class Sword Master",
       "folder": "9th Class Sword Master",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "22a62379-d33a-4edd-a51b-175967736efb",
+      "cover": "api/komik/9th Class Sword Master/Label/cover.jpg",
+      "total_chapters": 60,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "A Bad Person",
       "folder": "A Bad Person",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "965b599c-54d5-4f91-820a-750d8f252a04",
+      "cover": "api/komik/A Bad Person/Label/cover.webp",
+      "total_chapters": 349
     },
     {
       "title": "A Barbarian From the Medieval Era",
       "folder": "A Barbarian From the Medieval Era",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "36ea6a32-6bb2-4a9a-8198-b56e9643936e",
+      "cover": "api/komik/A Barbarian From the Medieval Era/Label/cover.jpg",
+      "total_chapters": 22,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "A Beast Hunter's Way Of Life",
       "folder": "A Beast Hunter's Way Of Life",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "854d243b-a912-4ce6-9a48-507911b55085",
+      "cover": "api/komik/A Beast Hunter's Way Of Life/Label/cover.jpg",
+      "total_chapters": 47,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "A Cadet Becomes A Prophet!",
       "folder": "A Cadet Becomes A Prophet!",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "57d46f11-b4e8-447d-9103-4291c6867b99",
+      "cover": "api/komik/A Cadet Becomes A Prophet!/Label/cover.jpg",
+      "total_chapters": 71,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "manga_id": "e308d00b-5fd7-45fd-99a3-d0596c8de3c8",
@@ -6566,22 +6639,38 @@
     {
       "title": "A Dragonslayer’s Peerless Regression",
       "folder": "A Dragonslayer’s Peerless Regression",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "fa2897c2-9805-409e-a952-e5e25329b44f",
+      "cover": "api/komik/A Dragonslayer’s Peerless Regression/Label/cover.jpg",
+      "total_chapters": 115
     },
     {
       "title": "A Former Pastor In Another World",
       "folder": "A Former Pastor In Another World",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "2614fde2-3390-4823-9c58-cf381792c07e",
+      "cover": "api/komik/A Former Pastor In Another World/Label/cover.jpg",
+      "total_chapters": 8
     },
     {
       "title": "A Genius Writer’s Random Workplace",
       "folder": "A Genius Writer’s Random Workplace",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "552832db-78db-4ce5-a984-5c0bf3badb27",
+      "cover": "api/komik/A Genius Writer’s Random Workplace/Label/cover.jpg",
+      "total_chapters": 100,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "A Glimpse Into Jianghu",
       "folder": "A Glimpse Into Jianghu",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "c1716577-1ef6-4fd5-a92f-2bd61383ba06",
+      "cover": "api/komik/A Glimpse Into Jianghu/Label/cover.jpg",
+      "total_chapters": 20,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "manga_id": "87b61bbe-6e93-4588-80b6-cb7a81ddee12",
@@ -6600,22 +6689,42 @@
     {
       "title": "A Hero Who Does Everything Well",
       "folder": "A Hero Who Does Everything Well",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "daf864d0-b031-47eb-9d42-8bfed276311a",
+      "cover": "api/komik/A Hero Who Does Everything Well/Label/cover.jpg",
+      "total_chapters": 89,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "A Match with Me",
       "folder": "A Match with Me",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "aebc5807-0b1b-4458-9e13-0743392f7700",
+      "cover": "api/komik/A Match with Me/Label/cover.jpg",
+      "total_chapters": 24,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "A Mercenary’s Rebirth Among Nobles",
       "folder": "A Mercenary’s Rebirth Among Nobles",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "a5d0bb1f-bfe4-4a5a-a72d-b7fa3695b202",
+      "cover": "api/komik/A Mercenary’s Rebirth Among Nobles/Label/cover.jpg",
+      "total_chapters": 61,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "A Million-Sub Gym Influencer Becomes a Webtoon Loser",
       "folder": "A Million-Sub Gym Influencer Becomes a Webtoon Loser",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "a5ece021-6fdc-48e8-b378-1917ba3f4f59",
+      "cover": "api/komik/A Million-Sub Gym Influencer Becomes a Webtoon Loser/Label/cover.jpg",
+      "total_chapters": 10,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "manga_id": "1a959c1f-aaa0-494f-9563-acc9526af6a4",
@@ -6634,37 +6743,70 @@
     {
       "title": "A Painter Who Draws Dungeons",
       "folder": "A Painter Who Draws Dungeons",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "f5bf954a-0978-4408-83a7-12143c8cf683",
+      "cover": "api/komik/A Painter Who Draws Dungeons/Label/cover.jpg",
+      "total_chapters": 35,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "A Regressor’s Tale of Cultivation",
       "folder": "A Regressor’s Tale of Cultivation",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "2b614e49-fbc3-49a7-b9c0-0c35fc4caa07",
+      "cover": "api/komik/A Regressor’s Tale of Cultivation/Label/cover.jpg",
+      "total_chapters": 42
     },
     {
       "title": "A Returner’s Magic Should be Special",
       "folder": "A Returner’s Magic Should be Special",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "a0c1a899-4669-4a66-8963-661f318c4c49",
+      "cover": "api/komik/A Returner’s Magic Should be Special/Label/cover.jpg",
+      "total_chapters": 268,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "A Small World Full Of Fun",
       "folder": "A Small World Full Of Fun",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "e642a7f7-003b-4e14-9bec-8fe125f5db65",
+      "cover": "api/komik/A Small World Full Of Fun/Label/cover.jpg",
+      "total_chapters": 43,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "A Spy’s Survival In The Demonic Cult",
       "folder": "A Spy’s Survival In The Demonic Cult",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "28a86926-eb37-4eb2-8296-74db90299f19",
+      "cover": "api/komik/A Spy’s Survival In The Demonic Cult/Label/cover.jpg",
+      "total_chapters": 31,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "A Thousand Faces",
       "folder": "A Thousand Faces",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "dd103e31-dfb6-4cc3-b5b0-0774633656e4",
+      "cover": "api/komik/A Thousand Faces/Label/cover.jpg",
+      "total_chapters": 68,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "A Tidal Wave of Glory",
       "folder": "A Tidal Wave of Glory",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "73bf3d64-13dc-4528-ab1b-98a7bd142e92",
+      "cover": "api/komik/A Tidal Wave of Glory/Label/cover.jpg",
+      "total_chapters": 60,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "manga_id": "991e78d6-943d-4c91-860e-9d52054f3af3",
@@ -6683,7 +6825,12 @@
     {
       "title": "A Veteran Player Is Needed In The Apocalypse",
       "folder": "A Veteran Player Is Needed In The Apocalypse",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "ae79b0d9-8af2-458d-a313-0849cb4f1c54",
+      "cover": "api/komik/A Veteran Player Is Needed In The Apocalypse/Label/cover.jpg",
+      "total_chapters": 45,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "manga_id": "ca10ba24-c2c5-47d4-857b-73f02e811b87",
@@ -6716,7 +6863,12 @@
     {
       "title": "A Wimp’s Strategy Guide to Conquer the Tower",
       "folder": "A Wimp’s Strategy Guide to Conquer the Tower",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "d5956702-dfb4-475b-8689-ebc84d8b8fa9",
+      "cover": "api/komik/A Wimp’s Strategy Guide to Conquer the Tower/Label/cover.jpg",
+      "total_chapters": 59,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "manga_id": "f5b6cbe9-d397-46a2-86bf-ad42c562d01a",
@@ -6735,7 +6887,12 @@
     {
       "title": "A.I. Doctor",
       "folder": "A.I. Doctor",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "b715f603-9ba0-401d-91ea-c00592c4351f",
+      "cover": "api/komik/A.I. Doctor/Label/cover.jpg",
+      "total_chapters": 90,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "manga_id": "a2b3340e-201d-4167-965d-9d0eac8135ed",
@@ -6754,12 +6911,22 @@
     {
       "title": "About Perfect Revenge",
       "folder": "About Perfect Revenge",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "431a2339-eb2c-4840-82c1-c00529fe9c3a",
+      "cover": "api/komik/About Perfect Revenge/Label/cover.jpg",
+      "total_chapters": 36,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "Absolute Domination at Level 0 with My Analysis Skill",
       "folder": "Absolute Domination at Level 0 with My Analysis Skill",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "97777beb-5ced-43c5-a977-8f810b3698a4",
+      "cover": "api/komik/Absolute Domination at Level 0 with My Analysis Skill/Label/cover.jpg",
+      "total_chapters": 54,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "manga_id": "0ee5001f-242f-439a-838b-1505a1a49cb7",
@@ -6774,22 +6941,38 @@
     {
       "title": "Absolute Necromancer",
       "folder": "Absolute Necromancer",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "c32d4021-0332-4629-9819-1ee8751cc49c",
+      "cover": "api/komik/Absolute Necromancer/Label/cover.jpg",
+      "total_chapters": 97,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "Absolute Obedience",
       "folder": "Absolute Obedience",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "c71d413c-a7b8-4aae-9a04-acf89d8d5fe4",
+      "cover": "api/komik/Absolute Obedience/Label/cover.jpg",
+      "total_chapters": 76,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "Absolute Regression",
       "folder": "Absolute Regression",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "2a6bd6e1-9afe-4242-8a77-58da7cb77b4f",
+      "cover": "api/komik/Absolute Regression/Label/cover.jpg",
+      "total_chapters": 131
     },
     {
       "title": "Absolute Sword Sense",
       "folder": "Absolute Sword Sense",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "absolute-sword-sense",
+      "cover": "api/komik/Absolute Sword Sense/Label/cover.jpg",
+      "total_chapters": 3
     },
     {
       "manga_id": "bed07aec-1c34-4c9c-9879-a844f515b16d",
@@ -6808,7 +6991,10 @@
     {
       "title": "Academy’s Genius Swordmaster",
       "folder": "Academy’s Genius Swordmaster",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "academy-s-genius-swordmaster",
+      "cover": "api/komik/Academy’s Genius Swordmaster/Label/cover.jpg",
+      "total_chapters": 3
     },
     {
       "manga_id": "c85e5761-6cc4-4fde-98e4-98a01a414f45",
@@ -6827,7 +7013,10 @@
     {
       "title": "Academy’s Undercover Professor",
       "folder": "Academy’s Undercover Professor",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "5b785cc3-edb0-489e-8c78-d199e6543413",
+      "cover": "api/komik/Academy’s Undercover Professor/Label/cover.jpg",
+      "total_chapters": 168
     },
     {
       "manga_id": "30e12cda-cbdd-4c43-8a3b-a2dc53e5953a",
@@ -6846,7 +7035,12 @@
     {
       "title": "Admission is a Waste of Time",
       "folder": "Admission is a Waste of Time",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "b052c8a5-b0f8-4aba-a2ca-330eb11538e2",
+      "cover": "api/komik/Admission is a Waste of Time/Label/cover.jpg",
+      "total_chapters": 55,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "manga_id": "ac4df77c-deaa-41d8-bcea-f268106f98cd",
@@ -6865,7 +7059,12 @@
     {
       "title": "After Breaking off the Relationship, All my Summoned Beasts Were Dark Creatures",
       "folder": "After Breaking off the Relationship, All my Summoned Beasts Were Dark Creatures",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "18d51f9c-d849-4f22-9d68-ee36e3696119",
+      "cover": "api/komik/After Breaking off the Relationship, All my Summoned Beasts Were Dark Creatures/Label/cover.jpg",
+      "total_chapters": 22,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "manga_id": "0bfab11f-0150-454e-ba16-9d7d65c84259",
@@ -6884,37 +7083,70 @@
     {
       "title": "After Rebirth, I Used Mirror Reversal For Vengeance",
       "folder": "After Rebirth, I Used Mirror Reversal For Vengeance",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "73f1ddd8-5206-4e3b-8b7a-365573ab5136",
+      "cover": "api/komik/After Rebirth, I Used Mirror Reversal For Vengeance/Label/cover.jpg",
+      "total_chapters": 67,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "After Resignation, I Refuse the Obsession from the Male Leads",
       "folder": "After Resignation, I Refuse the Obsession from the Male Leads",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "4f10dbdf-9b10-4eaf-b42c-d3a34f8f5d9d",
+      "cover": "api/komik/After Resignation, I Refuse the Obsession from the Male Leads/Label/cover.jpg",
+      "total_chapters": 33,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "After Ten Years of Chopping Wood, Immortals Begged To Become My Disciples",
       "folder": "After Ten Years of Chopping Wood, Immortals Begged To Become My Disciples",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "d4f6bf70-1d2e-47fd-a66f-eb9fd350b7f6",
+      "cover": "api/komik/After Ten Years of Chopping Wood, Immortals Begged To Become My Disciples/Label/cover.jpg",
+      "total_chapters": 102,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "After the High School Goddess Dumped Me, I Became a Martial Arts God",
       "folder": "After the High School Goddess Dumped Me, I Became a Martial Arts God",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "5c871693-d229-486b-a9dc-a75b02208ad4",
+      "cover": "api/komik/After the High School Goddess Dumped Me, I Became a Martial Arts God/Label/cover.jpg",
+      "total_chapters": 134
     },
     {
       "title": "After Transmigrating into the Cyberpunk Game, I Defeated the BOSS and Successfully Rose to the Top",
       "folder": "After Transmigrating into the Cyberpunk Game, I Defeated the BOSS and Successfully Rose to the Top",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "374080bd-53a6-49cd-b762-e3c983d1162e",
+      "cover": "api/komik/After Transmigrating into the Cyberpunk Game, I Defeated the BOSS and Successfully Rose to the Top/Label/cover.jpg",
+      "total_chapters": 69,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "Against the Gods",
       "folder": "Against the Gods",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "de9d3b05-0c30-4c4e-8f93-b0624a7738c1",
+      "cover": "api/komik/Against the Gods/Label/cover.jpg",
+      "total_chapters": 811,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "title": "Agent Reborn",
       "folder": "Agent Reborn",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "6d7ee25d-83c0-417d-aae4-6800cc839214",
+      "cover": "api/komik/Agent Reborn/Label/cover.jpg",
+      "total_chapters": 19,
+      "status": "Ongoing",
+      "type": "Manhwa"
     },
     {
       "manga_id": "484f0f6e-3ed6-4162-be6a-fd3428725231",
