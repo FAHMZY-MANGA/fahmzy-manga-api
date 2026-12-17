@@ -6,7 +6,7 @@
   "country_id": "KR",
   "rating": "8.5",
   "description": "[ Dari penulis yang menghadirkanmu The Return of the Crazy Demon! ] Dan Woosung, seorang pria yang pernah menjelajahi dunia murim hanya mengandalkan tinjunya, menemui ajal mendadak di tangan faksi iblis. Namun, ia terbangun kembali dalam tubuh putra sulung dari keluarga pedagang kaya bernama Eunha. \"Aku tidak mencari kebebasan dari utang atau dendam. Utang harus dibayar. Dan dendam harus dibalas.\" Meski tubuh barunya hanya menawarkan kekayaan, Dan Woosung bangkit kembali. Dia didukung oleh harta melimpah dan kemampuan bela diri dari kehidupan sebelumnya. Dan saat ini dia kembali menapaki jalan balas dendam.",
-  "total_chapters": 81,
+  "total_chapters": 12,
   "chapters": [
     {
       "chapter_id": "2d1dd545-18ab-427a-839a-85b9faa22beb",
@@ -87,6 +87,20 @@
       "folder": "cp10",
       "label_image": "",
       "total_pages": 21
+    },
+    {
+      "chapter_id": "a235aa5a-2e02-4331-9b0d-512766e62002",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "78f2a05f-1124-4101-8b5d-c635cb3951bf",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
     }
   ]
 }
