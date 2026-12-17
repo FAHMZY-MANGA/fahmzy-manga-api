@@ -6,7 +6,7 @@
   "country_id": "KR",
   "rating": "7",
   "description": "Yeonwoo memiliki saudara kembar yang menghilang lima tahun lalu. Suatu hari sebuah jam saku yang ditinggalkan oleh saudaranya kembali menjadi miliknya. Di dalam dia menemukan buku harian tersembunyi yang di dalamnya tertulis saat kau membaca ini kurasa aku sudah mati.",
-  "total_chapters": 100,
+  "total_chapters": 12,
   "chapters": [
     {
       "chapter_id": "e6f55a0c-ef8f-4195-8884-661e71cc3229",
@@ -87,6 +87,20 @@
       "folder": "cp10",
       "label_image": "",
       "total_pages": 11
+    },
+    {
+      "chapter_id": "d67d6c25-7e8f-4d03-8327-09033c5f5b33",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1fc45fd4-8f62-4e13-9f8d-0c60197a8752",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
     }
   ]
 }
