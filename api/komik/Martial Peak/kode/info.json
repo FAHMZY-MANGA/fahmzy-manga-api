@@ -6,7 +6,7 @@
   "country_id": "CN",
   "rating": "8.8",
   "description": "Perjalanan ke puncak bela diri adalah yang sepi soliter dan panjang Dalam menghadapi kesulitan Anda harus bertahan dan tetap pantang menyerah Hanya dengan begitu Anda dapat menerobos dan dan melanjutkan perjalanan Anda untuk menjadi yang terkuat Sky Tower menguji muridmuridnya dengan cara yang paling keras untuk mempersiapkan mereka untuk perjalanan ini Suatu hari penyapu rendahan Yang Kai berhasil mendapatkan sebuah buku hitam menempatkannya di jalan menuju puncak dunia persilatan",
-  "total_chapters": 100,
+  "total_chapters": 12,
   "chapters": [
     {
       "chapter_id": "950d0115-79aa-4386-9d48-effc1a680c5c",
@@ -87,6 +87,20 @@
       "folder": "cp10",
       "label_image": "",
       "total_pages": 10
+    },
+    {
+      "chapter_id": "b353385d-1093-4323-b6bc-313e420dab80",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b1bbad3a-3a52-4a89-89d0-629df6831c6d",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
     }
   ]
 }
