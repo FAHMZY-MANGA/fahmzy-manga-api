@@ -1,0 +1,69 @@
+{
+  "manga_id": "my-princess-you-must-die-said-the-female-knight",
+  "slug": "my-princess-you-must-die-said-the-female-knight",
+  "source": "komiku",
+  "title": "Komik “My Princess You Must Die!” Said the Female Knight",
+  "folder": "Komik “My Princess You Must Die!” Said the Female Knight",
+  "base": "komik",
+  "cover": "api/komik/Komik “My Princess You Must Die!” Said the Female Knight/Label/cover.jpg",
+  "total_chapters": 7,
+  "updated_at": "2026-12-17T21:50:37Z",
+  "chapters": [
+    {
+      "chapter_id": "my-princess-you-must-die-said-the-female-knight-chapter-1",
+      "chapter_url": "https://komiku.org/my-princess-you-must-die-said-the-female-knight-chapter-1/",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "my-princess-you-must-die-said-the-female-knight-chapter-2",
+      "chapter_url": "https://komiku.org/my-princess-you-must-die-said-the-female-knight-chapter-2/",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "my-princess-you-must-die-said-the-female-knight-chapter-3",
+      "chapter_url": "https://komiku.org/my-princess-you-must-die-said-the-female-knight-chapter-3/",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "my-princess-you-must-die-said-the-female-knight-chapter-4-1",
+      "chapter_url": "https://komiku.org/my-princess-you-must-die-said-the-female-knight-chapter-4-1/",
+      "chapter_number": 4.1,
+      "label": "Chapter 4.1",
+      "folder": "cp4_1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "my-princess-you-must-die-said-the-female-knight-chapter-4-2",
+      "chapter_url": "https://komiku.org/my-princess-you-must-die-said-the-female-knight-chapter-4-2/",
+      "chapter_number": 4.2,
+      "label": "Chapter 4.2",
+      "folder": "cp4_2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "my-princess-you-must-die-said-the-female-knight-chapter-5-1",
+      "chapter_url": "https://komiku.org/my-princess-you-must-die-said-the-female-knight-chapter-5-1/",
+      "chapter_number": 5.1,
+      "label": "Chapter 5.1",
+      "folder": "cp5_1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "my-princess-you-must-die-said-the-female-knight-chapter-5-2",
+      "chapter_url": "https://komiku.org/my-princess-you-must-die-said-the-female-knight-chapter-5-2/",
+      "chapter_number": 5.2,
+      "label": "Chapter 5.2",
+      "folder": "cp5_2",
+      "total_pages": 0
+    }
+  ]
+}
