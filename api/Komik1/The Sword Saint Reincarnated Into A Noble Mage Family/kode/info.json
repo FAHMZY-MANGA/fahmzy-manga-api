@@ -6,7 +6,7 @@
   "country_id": "JP",
   "rating": "8.5",
   "description": "Dalam kehidupan sebelumnya, sang protagonis dipuja sebagai \"Sword Saint\". Puncak absolut ilmu pedang yang mencapai ketinggian tertinggi dalam kemampuan bela diri. Setelah kematiannya, ia bereinkarnasi ke dunia baru sebagai bayi yang baru lahir dari keluarga bangsawan terkemuka dan terkenal karena penguasaan sihirnya yang mutlak. Di dunia ini, sihir dianggap sebagai bentuk kekuatan tertinggi, sementara pertarungan fisik dan ilmu pedang dipandang rendah sebagai seni yang inferior. Meskipun dibesarkan dalam lingkungan yang mengharapkannya untuk unggul murni dalam sihir, ia mempertahankan ingatan dan penguasaan dari kehidupan masa lalunya.&#x20; Berbekal keterampilan tak tertandingi dari pendekar pedang terhebat dan menggabungkannya dengan mekanisme sihir yang halus, ia memulai perjalanan untuk menempa jalan baru—membuktikan kepada dunia yang terobsesi dengan sihir bahwa pedang paling tajam, yang dipegang oleh seorang master sejati, tetap tak tersentuh.",
-  "total_chapters": 10,
+  "total_chapters": 12,
   "chapters": [
     {
       "chapter_id": "bb6c42dc-7379-4c02-bf7d-f6cb7b7ec05b",
@@ -77,6 +77,20 @@
       "label": "Chapter 10",
       "folder": "cp10",
       "total_pages": 18
+    },
+    {
+      "chapter_id": "d026eaf5-abae-42ea-ad30-807c7abf57f3",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d0968565-183b-47da-a9a8-545426c4ea5f",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
     }
   ]
 }
