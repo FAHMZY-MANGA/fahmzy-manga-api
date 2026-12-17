@@ -6,7 +6,7 @@
   "country_id": "KR",
   "rating": "8.4",
   "description": "Para Necromancer telah menjadikan nama mereka terkenal sebagai praktisi Magic menakutkan yang mampu membuat seluruh kerajaan bertekuk lutut Simon Follentia adalah seorang Necromancer dengan bakat terpendam yang luar biasa Setelah direkrut oleh akademi Necromancer si jenius ini siap untuk dibina dan dibawa ke level berikutnya Tapi bakat gila yang dimiliki Simon rupanya memicu berbagai konsekuensi yang tidak terduga.",
-  "total_chapters": 100,
+  "total_chapters": 12,
   "chapters": [
     {
       "chapter_id": "2a57677f-e7b3-4804-a656-b34b10626f4e",
@@ -87,6 +87,20 @@
       "folder": "cp10",
       "label_image": "",
       "total_pages": 19
+    },
+    {
+      "chapter_id": "b7dea80a-9834-42d7-b559-bda3f071ae22",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "37610017-9c6f-4fcf-8a23-e6f6f25f58d5",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
     }
   ]
 }
