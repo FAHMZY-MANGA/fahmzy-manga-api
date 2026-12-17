@@ -7,5 +7,94 @@
   "genres": [
     "thriller",
     "romance"
-  ]
+  ],
+  "manga_id": "c85e5761-6cc4-4fde-98e4-98a01a414f45",
+  "folder": "Academy’s Genius Tamer",
+  "chapters": [
+    {
+      "chapter_id": "265617ed-70bd-4a15-8182-4daf14d059ab",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "581d65d8-328c-4d0a-8fb5-36b375254415",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "497e4166-37e6-4f9d-b232-8c1833cb48fb",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "933b5d43-f6da-4dc9-b7c0-401b4014e71b",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "bceb5eb4-1e9c-40ae-8f69-9e576048a5d6",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6d995e80-9a68-4c14-afb9-628ef8dbeb8e",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e1353875-5b10-408c-a688-3c48aa10c08d",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6dbf7200-04b0-4fa5-a231-02000a0e7dc2",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3b7422b2-6952-4913-90a2-b5e3a1aadb68",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "55e716b0-fddb-4f78-ae34-e547a76492aa",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f34b2f48-3ff3-43e5-a44c-198f7606e3ec",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "80556b19-a86a-4156-bb3a-349a199cb273",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    }
+  ],
+  "total_chapters": 12
 }
