@@ -7,5 +7,94 @@
   "genres": [
     "thriller",
     "romance"
-  ]
+  ],
+  "manga_id": "0bfab11f-0150-454e-ba16-9d7d65c84259",
+  "folder": "After Improperly Licking a Dog, I Became a Billionaire",
+  "chapters": [
+    {
+      "chapter_id": "550c8f30-94b8-4240-8586-eb166748dd8f",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c729ecef-9dcb-496b-aaab-c41f9d4a403f",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1f8aa8bf-189e-48c5-9113-a9ce1dc411ac",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0df4589b-bac2-4750-a9ba-44dcbd4b4ce9",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2b0fe953-d697-4644-b977-4fb218f0e736",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9848728e-5a30-44c8-b96b-54f3c66d15c0",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6b2fdacb-725c-40a4-a2b9-8df4a35922cd",
+      "chapter_number": 6.5,
+      "label": "Chapter 6.5",
+      "folder": "cp6_5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "49f044c3-d7d7-4ee1-81a8-c3244472b179",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b9df43a4-146d-495a-a70a-aaccede112b5",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d13c0875-f703-4fb9-bc72-0091a7753253",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3e7dcf5f-3d02-4cb1-84fb-e39c42f2aa47",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a2288092-fb59-4dff-b6a9-8373cebb683b",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    }
+  ],
+  "total_chapters": 12
 }
