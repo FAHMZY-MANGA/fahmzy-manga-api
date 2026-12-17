@@ -13233,37 +13233,58 @@
     {
       "title": "Kill Blue",
       "folder": "Kill Blue",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "f294630e-755e-4ea8-bb5e-2a1f3d0c020d",
+      "cover": "api/komik/Kill Blue/Label/cover.jpg",
+      "total_chapters": 115
     },
     {
       "title": "Kill The Dragon",
       "folder": "Kill The Dragon",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "171dbddc-2dbf-4610-add6-fbbfd8fd2eec",
+      "cover": "api/komik/Kill The Dragon/Label/cover.jpg",
+      "total_chapters": 172
     },
     {
       "title": "Kill The Hero",
       "folder": "Kill The Hero",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "fe8b4b5a-d417-4650-9d43-c3bb5930afcc",
+      "cover": "api/komik/Kill The Hero/Label/cover.jpg",
+      "total_chapters": 153
     },
     {
       "title": "Killer Peter",
       "folder": "Killer Peter",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "9397481d-89f0-468b-a60e-01ee5eec1d59",
+      "cover": "api/komik/Killer Peter/Label/cover.jpg",
+      "total_chapters": 163
     },
     {
       "title": "Killing Guard",
       "folder": "Killing Guard",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "5cea8af8-90a1-4dca-89da-89bbeac10281",
+      "cover": "api/komik/Killing Guard/Label/cover.jpg",
+      "total_chapters": 13
     },
     {
       "title": "Killing Killer",
       "folder": "Killing Killer",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "61260fa8-c933-4dc6-9602-b694e95d22a5",
+      "cover": "api/komik/Killing Killer/Label/cover.jpg",
+      "total_chapters": 141
     },
     {
       "title": "Kim Ohjin’s Adventures With Strange Animals",
       "folder": "Kim Ohjin’s Adventures With Strange Animals",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "cc17b3a0-66dc-4cd5-854c-376d8c546c15",
+      "cover": "api/komik/Kim Ohjin’s Adventures With Strange Animals/Label/cover.jpg",
+      "total_chapters": 73
     },
     {
       "title": "Kimi no Koto ga Dai Dai Dai Dai Daisuki na 100-nin no Kanojo",
@@ -13296,27 +13317,42 @@
     {
       "title": "King MMA",
       "folder": "King MMA",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "d23a65d5-0a63-4f15-904a-879480880e72",
+      "cover": "api/komik/King MMA/Label/cover.jpg",
+      "total_chapters": 87
     },
     {
       "title": "King MU",
       "folder": "King MU",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "fda82ad7-f982-4b25-8577-c467c0ab67a8",
+      "cover": "api/komik/King MU/Label/cover.jpg",
+      "total_chapters": 6
     },
     {
       "title": "King Of Snow",
       "folder": "King Of Snow",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "4aec64ad-9e98-4596-86e3-439a61bdc63e",
+      "cover": "api/komik/King Of Snow/Label/cover.jpg",
+      "total_chapters": 72
     },
     {
       "title": "King of The Mound",
       "folder": "King of The Mound",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "c3d24671-a4a7-4196-a3d0-8383d3ee6b4d",
+      "cover": "api/komik/King of The Mound/Label/cover.jpg",
+      "total_chapters": 77
     },
     {
       "title": "King Of Violence",
       "folder": "King Of Violence",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "6592d419-fa6e-432a-9d5f-aab1ca71ee4a",
+      "cover": "api/komik/King Of Violence/Label/cover.jpg",
+      "total_chapters": 63
     },
     {
       "manga_id": "293d11e3-cd50-444d-82e2-b248f84284d8",
@@ -13342,7 +13378,10 @@
     {
       "title": "Konjiki no Moji Tsukai",
       "folder": "Konjiki no Moji Tsukai",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "3ff815b5-e0ab-4a2f-b8f7-41624dc78ea4",
+      "cover": "api/komik/Konjiki no Moji Tsukai/Label/cover.jpg",
+      "total_chapters": 109
     },
     {
       "title": "Koori no Jouheki",
@@ -13361,7 +13400,10 @@
     {
       "title": "Kowloon Saroka",
       "folder": "Kowloon Saroka",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "32a1e501-015e-4c4d-8d81-c477a7186d9c",
+      "cover": "api/komik/Kowloon Saroka/Label/cover.jpg",
+      "total_chapters": 62
     },
     {
       "title": "Kujibiki Tokushou: Musou Harem-ken",
@@ -13373,7 +13415,10 @@
     {
       "title": "Kuro no Shoukanshi",
       "folder": "Kuro no Shoukanshi",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "5b4b4108-5815-488a-a19f-838725271b42",
+      "cover": "api/komik/Kuro no Shoukanshi/Label/cover.jpg",
+      "total_chapters": 200
     },
     {
       "manga_id": "d406a040-8b67-4daa-aa5e-e8bd24302094",
@@ -13399,12 +13444,18 @@
     {
       "title": "Lady Hides Zombies",
       "folder": "Lady Hides Zombies",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "c99a9242-90f8-4d8b-824b-55fee8ca8b52",
+      "cover": "api/komik/Lady Hides Zombies/Label/cover.jpg",
+      "total_chapters": 53
     },
     {
       "title": "Lanke Special Destiny",
       "folder": "Lanke Special Destiny",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "f91cca66-0fd5-4954-8548-bd34b88e5835",
+      "cover": "api/komik/Lanke Special Destiny/Label/cover.jpg",
+      "total_chapters": 301
     },
     {
       "title": "Last Boss Toubatsugo ni Hajimeru Nishuume Boukensha Life – Hajimari no Machi de Wakeari Bishoujo-tachi ga Mechakucha Natsuite kimasu",
@@ -13416,12 +13467,18 @@
     {
       "title": "Laws Of The Good Child",
       "folder": "Laws Of The Good Child",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "48930586-8fa3-4163-8d52-772ba15f3eea",
+      "cover": "api/komik/Laws Of The Good Child/Label/cover.jpg",
+      "total_chapters": 52
     },
     {
       "title": "Lazy Prince Becomes A Genius",
       "folder": "Lazy Prince Becomes A Genius",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "37e72b5f-6a11-4603-9b35-738e4a1d9997",
+      "cover": "api/komik/Lazy Prince Becomes A Genius/Label/cover.jpg",
+      "total_chapters": 173
     },
     {
       "manga_id": "55eba43c-dd6f-40bc-88eb-56d954bd5ec7",
@@ -13440,32 +13497,50 @@
     {
       "title": "Legend Of Heavenly Chaos Demon",
       "folder": "Legend Of Heavenly Chaos Demon",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "4b42395f-8cb2-4e42-bddd-662f4d6683bd",
+      "cover": "api/komik/Legend Of Heavenly Chaos Demon/Label/cover.jpg",
+      "total_chapters": 130
     },
     {
       "title": "Legend of Northern Blade",
       "folder": "Legend of Northern Blade",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "57e1ddf3-50c4-4baa-9685-85cb53c7f5fb",
+      "cover": "api/komik/Legend of Northern Blade/Label/cover.jpg",
+      "total_chapters": 202
     },
     {
       "title": "Legend of Star General",
       "folder": "Legend of Star General",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "6073d705-cd8b-4b71-a806-7c6ce6501ed3",
+      "cover": "api/komik/Legend of Star General/Label/cover.jpg",
+      "total_chapters": 420
     },
     {
       "title": "Legend of the Emperor",
       "folder": "Legend of the Emperor",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "9cfdfd8b-e95e-4d0e-a525-be04f514aa46",
+      "cover": "api/komik/Legend of the Emperor/Label/cover.jpg",
+      "total_chapters": 55
     },
     {
       "title": "Legend of the Low-Level Martial Artist",
       "folder": "Legend of the Low-Level Martial Artist",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "4aacf644-c493-4e3f-bdf3-60d465c55967",
+      "cover": "api/komik/Legend of the Low-Level Martial Artist/Label/cover.jpg",
+      "total_chapters": 21
     },
     {
       "title": "Legendary Blacksmith’s Vengeance",
       "folder": "Legendary Blacksmith’s Vengeance",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "89c7adba-a03c-4e7c-a212-e558aeeddf1c",
+      "cover": "api/komik/Legendary Blacksmith’s Vengeance/Label/cover.jpg",
+      "total_chapters": 67
     },
     {
       "manga_id": "03826143-4f20-45d8-8426-af1236324ff1",
@@ -13484,12 +13559,18 @@
     {
       "title": "Legendary Ranker’s Comeback",
       "folder": "Legendary Ranker’s Comeback",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "f6cb9dfc-e052-4c67-8a41-d7acafea2165",
+      "cover": "api/komik/Legendary Ranker’s Comeback/Label/cover.jpg",
+      "total_chapters": 52
     },
     {
       "title": "Legendary Youngest Son Of The Marquis House",
       "folder": "Legendary Youngest Son Of The Marquis House",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "e2477ced-4af6-48f8-9a35-b0d6bd55dc36",
+      "cover": "api/komik/Legendary Youngest Son Of The Marquis House/Label/cover.jpg",
+      "total_chapters": 187
     },
     {
       "manga_id": "53d9418c-acac-4332-8539-aa0685b56415",
@@ -13508,7 +13589,10 @@
     {
       "title": "Let Me Game In Peace",
       "folder": "Let Me Game In Peace",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "5704ec67-f600-4f27-8c1b-82e4d725f954",
+      "cover": "api/komik/Let Me Game In Peace/Label/cover.jpg",
+      "total_chapters": 46
     },
     {
       "manga_id": "ade3367d-f2ac-48f4-85d9-cb8e0f5bf476",
@@ -13541,47 +13625,74 @@
     {
       "title": "Leu Leu Leu",
       "folder": "Leu Leu Leu",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "bf1ca1b5-0aac-4f44-b042-ad2928994d32",
+      "cover": "api/komik/Leu Leu Leu/Label/cover.jpg",
+      "total_chapters": 41
     },
     {
       "title": "Level 1 Player",
       "folder": "Level 1 Player",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "53d2affa-fb41-4cf2-b7d1-e1de3e1aeff6",
+      "cover": "api/komik/Level 1 Player/Label/cover.jpg",
+      "total_chapters": 160
     },
     {
       "title": "Level 999 Goblin",
       "folder": "Level 999 Goblin",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "8209fc49-d5ff-4631-a6c5-a1ca26af9f81",
+      "cover": "api/komik/Level 999 Goblin/Label/cover.jpg",
+      "total_chapters": 59
     },
     {
       "title": "Level-Up Doctor",
       "folder": "Level-Up Doctor",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "eef09c14-2864-4b22-876a-4be00c90384e",
+      "cover": "api/komik/Level-Up Doctor/Label/cover.jpg",
+      "total_chapters": 87
     },
     {
       "title": "Leveling In The Future",
       "folder": "Leveling In The Future",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "27eaf36a-fb72-4a73-b5f9-d53c03f88dd0",
+      "cover": "api/komik/Leveling In The Future/Label/cover.jpg",
+      "total_chapters": 375
     },
     {
       "title": "Leveling Up with Skills",
       "folder": "Leveling Up with Skills",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "1c37f25f-3e42-4bdf-9dff-cb75bb1e5baf",
+      "cover": "api/komik/Leveling Up with Skills/Label/cover.jpg",
+      "total_chapters": 168
     },
     {
       "title": "Leveling Up, By Only Eating!",
       "folder": "Leveling Up, By Only Eating!",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "dc6a68e7-ada3-4558-9448-bf806e359791",
+      "cover": "api/komik/Leveling Up, By Only Eating!/Label/cover.jpg",
+      "total_chapters": 207
     },
     {
       "title": "Leveling With God",
       "folder": "Leveling With God",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "67f305ac-d1d7-428a-bb43-67a43f657b59",
+      "cover": "api/komik/Leveling With God/Label/cover.jpg",
+      "total_chapters": 170
     },
     {
       "title": "Levelling Up In An Exclusive Dungeon",
       "folder": "Levelling Up In An Exclusive Dungeon",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "eb6189ee-d93f-43b8-a8f3-39235fcf25e6",
+      "cover": "api/komik/Levelling Up In An Exclusive Dungeon/Label/cover.jpg",
+      "total_chapters": 22
     },
     {
       "manga_id": "ff19dc2e-fc57-489d-853c-bec2465fa87d",
@@ -13600,7 +13711,10 @@
     {
       "title": "Light Of Arad Forerunner",
       "folder": "Light Of Arad Forerunner",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "584f43ab-84d2-4da8-8420-76b0cea8391f",
+      "cover": "api/komik/Light Of Arad Forerunner/Label/cover.jpg",
+      "total_chapters": 35
     },
     {
       "manga_id": "cfb011d8-43de-401c-8a5e-aab9e255251a",
@@ -13619,37 +13733,58 @@
     {
       "title": "Like a Chilling Flame",
       "folder": "Like a Chilling Flame",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "f5bf6148-073f-46d2-aadb-98d0b478c9bf",
+      "cover": "api/komik/Like a Chilling Flame/Label/cover.jpg",
+      "total_chapters": 102
     },
     {
       "title": "Like Father, Like Son",
       "folder": "Like Father, Like Son",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "326225a3-ea2e-463b-8870-88e37a86b874",
+      "cover": "api/komik/Like Father, Like Son/Label/cover.jpg",
+      "total_chapters": 30
     },
     {
       "title": "Limit Breaker",
       "folder": "Limit Breaker",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "d1ab0cca-52e6-46a0-b29a-72d97251a395",
+      "cover": "api/komik/Limit Breaker/Label/cover.jpg",
+      "total_chapters": 166
     },
     {
       "title": "Limit-Breaking Genius Mage",
       "folder": "Limit-Breaking Genius Mage",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "d8efab60-cada-4d99-be3a-e813f75ba72f",
+      "cover": "api/komik/Limit-Breaking Genius Mage/Label/cover.jpg",
+      "total_chapters": 64
     },
     {
       "title": "Limitless",
       "folder": "Limitless",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "ead88b4d-756d-48b1-9c8d-93663c0f24b8",
+      "cover": "api/komik/Limitless/Label/cover.jpg",
+      "total_chapters": 60
     },
     {
       "title": "Logging Out Is Too Hard",
       "folder": "Logging Out Is Too Hard",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "9ace3ce6-6461-4b9f-a463-d82038c257bf",
+      "cover": "api/komik/Logging Out Is Too Hard/Label/cover.jpg",
+      "total_chapters": 25
     },
     {
       "title": "Looking for a Top-Tier Combat Coach",
       "folder": "Looking for a Top-Tier Combat Coach",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "526d4a85-0a45-4c4f-b95a-07fa533dda18",
+      "cover": "api/komik/Looking for a Top-Tier Combat Coach/Label/cover.jpg",
+      "total_chapters": 26
     },
     {
       "manga_id": "a038e647-00f8-43bd-8558-4cd562cbde62",
@@ -13668,7 +13803,10 @@
     {
       "title": "Lookism",
       "folder": "Lookism",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "a1529ab1-5e71-43d6-bb77-754cb6338b67",
+      "cover": "api/komik/Lookism/Label/cover.jpg",
+      "total_chapters": 12
     },
     {
       "manga_id": "3c5e6929-a0eb-4b18-aff3-ea808fd9ef27",
@@ -13687,7 +13825,10 @@
     {
       "title": "Lord of Summons! Sudden Mutation",
       "folder": "Lord of Summons! Sudden Mutation",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "34ffe330-1ce5-4e53-afb0-ebf3d8f15dfc",
+      "cover": "api/komik/Lord of Summons! Sudden Mutation/Label/cover.jpg",
+      "total_chapters": 168
     },
     {
       "manga_id": "01dca732-b60d-4c2b-b4d3-85237667a88a",
@@ -13706,12 +13847,18 @@
     {
       "title": "Lord Preston’s Secret Tutor",
       "folder": "Lord Preston’s Secret Tutor",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "b1557505-ba97-4a4d-9be5-d1cb35eed1e8",
+      "cover": "api/komik/Lord Preston’s Secret Tutor/Label/cover.webp",
+      "total_chapters": 41
     },
     {
       "title": "Losing Money to Be a Tycoon",
       "folder": "Losing Money to Be a Tycoon",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "92365f30-8dc9-4be0-a9e1-a6f0aaa89b3a",
+      "cover": "api/komik/Losing Money to Be a Tycoon/Label/cover.jpg",
+      "total_chapters": 151
     },
     {
       "manga_id": "aa362ff7-fb0c-445e-8685-7f227a4966ad",
@@ -13758,7 +13905,10 @@
     {
       "title": "Lu Bu’s Life Simulator",
       "folder": "Lu Bu’s Life Simulator",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "f01801fa-c570-49cb-83b6-dfb83ba42d6b",
+      "cover": "api/komik/Lu Bu’s Life Simulator/Label/cover.jpg",
+      "total_chapters": 154
     },
     {
       "manga_id": "42f88e95-c8b0-46ea-8bf4-c7d88167b205",
