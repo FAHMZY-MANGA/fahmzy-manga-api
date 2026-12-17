@@ -1,0 +1,93 @@
+{
+  "manga_id": "50kg-cinderella",
+  "slug": "50kg-cinderella",
+  "source": "komiku",
+  "title": "Komik -50kg Cinderella",
+  "folder": "Komik -50kg Cinderella",
+  "base": "komik",
+  "cover": "api/komik/Komik -50kg Cinderella/Label/cover.jpg",
+  "total_chapters": 10,
+  "updated_at": "2026-12-17T21:50:37Z",
+  "chapters": [
+    {
+      "chapter_id": "50kg-cinderella-chapter-1-1",
+      "chapter_url": "https://komiku.org/50kg-cinderella-chapter-1-1/",
+      "chapter_number": 1.1,
+      "label": "Chapter 1.1",
+      "folder": "cp1_1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "50kg-cinderella-chapter-1-2",
+      "chapter_url": "https://komiku.org/50kg-cinderella-chapter-1-2/",
+      "chapter_number": 1.2,
+      "label": "Chapter 1.2",
+      "folder": "cp1_2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "50kg-cinderella-chapter-2-1",
+      "chapter_url": "https://komiku.org/50kg-cinderella-chapter-2-1/",
+      "chapter_number": 2.1,
+      "label": "Chapter 2.1",
+      "folder": "cp2_1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "50kg-cinderella-chapter-2-2",
+      "chapter_url": "https://komiku.org/50kg-cinderella-chapter-2-2/",
+      "chapter_number": 2.2,
+      "label": "Chapter 2.2",
+      "folder": "cp2_2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "50kg-cinderella-chapter-3",
+      "chapter_url": "https://komiku.org/50kg-cinderella-chapter-3/",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "50kg-cinderella-chapter-4",
+      "chapter_url": "https://komiku.org/50kg-cinderella-chapter-4/",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "50kg-cinderella-chapter-5",
+      "chapter_url": "https://komiku.org/50kg-cinderella-chapter-5/",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "50kg-cinderella-chapter-6",
+      "chapter_url": "https://komiku.org/50kg-cinderella-chapter-6/",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "50kg-cinderella-chapter-7",
+      "chapter_url": "https://komiku.org/50kg-cinderella-chapter-7/",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "50kg-cinderella-chapter-8",
+      "chapter_url": "https://komiku.org/50kg-cinderella-chapter-8/",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    }
+  ]
+}
