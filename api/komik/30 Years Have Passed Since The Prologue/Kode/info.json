@@ -7,5 +7,94 @@
   "genres": [
     "thriller",
     "romance"
-  ]
+  ],
+  "manga_id": "887d8064-1be0-4810-ac92-ce205231d62f",
+  "folder": "30 Years Have Passed Since The Prologue",
+  "chapters": [
+    {
+      "chapter_id": "02b549d7-355e-44eb-b37c-05764d109ccb",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e6f121d5-f157-4929-a6d4-37672eb2f6e0",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9985cffb-49e3-4481-89fb-04540acc9efc",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2e9e442f-2f4d-4c2b-b48b-2e8ceed0a610",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4387496f-04e3-499e-ba24-6b5192906bed",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3683af9a-a188-451e-a2a5-c2b5ed19a44a",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d849cfd9-884b-45f1-b4ff-0516c2de596f",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a07173d1-e29c-4a96-8a62-2b683a3b8388",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "97386f52-a3c4-4163-8a45-6a4a985509da",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ddceeb42-6d0b-42ab-ade4-52e7abbb35a9",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "006ad963-b3c0-4195-968a-9ee71cfd37cf",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "8a8b32d6-4d4e-4199-a38e-1d5f379a3e9d",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    }
+  ],
+  "total_chapters": 12
 }
