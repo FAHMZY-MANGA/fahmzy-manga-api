@@ -7,5 +7,94 @@
   "genres": [
     "thriller",
     "romance"
-  ]
+  ],
+  "manga_id": "6802c249-6490-4bc1-8924-d4e22dc15d70",
+  "folder": "Black but Pure White",
+  "chapters": [
+    {
+      "chapter_id": "0663dc43-a1ad-4557-a331-403a160e61f5",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "29ff992a-efd4-40c1-8dac-bb7e85c234e8",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ef55064d-4dbc-498b-a499-15c36bf54137",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c5cc9260-62ff-480a-bf9a-dad8d259e9a7",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "79982ed0-4c30-4973-9283-ec9143f1ce11",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7971eb93-21ad-4756-97ca-e70a53f04baa",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "fca9cd27-46ad-4e22-ae17-718532e8db40",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7f49a60c-5b0e-4a24-ae4e-ae6eff835545",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "33ede8ff-108b-44ac-9066-ccd3377cc029",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b5fb3316-657b-4698-8d3c-4e7403727847",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "fb4eac46-b58f-464e-aec6-62a5f3e98ced",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "eea17fc3-0f4a-44ce-8083-0cd8bf10bcdf",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    }
+  ],
+  "total_chapters": 12
 }
