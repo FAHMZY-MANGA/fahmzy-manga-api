@@ -1,41 +1,65 @@
 {
   "title": "Yami Sute Ana",
   "cover": "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/1_7b4342.webp",
-  "source": "komiknesia.web.id",
+  "source": "komiknesia",
   "chapters": [
     {
-      "id": "cp6",
-      "no": 6,
-      "title": "Chapter 6",
-      "date": "2026-12-07",
-      "thumb": "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/1_7b4342.webp",
-      "pages": [
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/1_7b4342.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/2_5933e3.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/3_740eef.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/4_3b641b.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/5_a9ff70.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/6_7a86f7.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/7_f71eb2.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/8_4422d1.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/9_ec3f94.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/10_56a9d7.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/11_404f1d.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/12_2ed1c6.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/13_7b1ced.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/14_3a3f77.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/15_ef2cc1.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/16_9389c5.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/17_634cee.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/18_cd7186.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/19_b91f1e.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/20_077f07.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/21_a684be.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/22_44ce0b.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/23_part1_4ac994.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/23_part2_c01c90.webp"
-      ]
+      "chapter_id": "https://komiknesia.web.id/yami-sute-ana-chapter-1/",
+      "chapter_url": "https://komiknesia.web.id/yami-sute-ana-chapter-1/",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "source": "komiknesia",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "https://komiknesia.web.id/yami-sute-ana-chapter-2/",
+      "chapter_url": "https://komiknesia.web.id/yami-sute-ana-chapter-2/",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "source": "komiknesia",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "https://komiknesia.web.id/yami-sute-ana-chapter-3/",
+      "chapter_url": "https://komiknesia.web.id/yami-sute-ana-chapter-3/",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "source": "komiknesia",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "https://komiknesia.web.id/yami-sute-ana-chapter-4/",
+      "chapter_url": "https://komiknesia.web.id/yami-sute-ana-chapter-4/",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "source": "komiknesia",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "https://komiknesia.web.id/yami-sute-ana-chapter-5/",
+      "chapter_url": "https://komiknesia.web.id/yami-sute-ana-chapter-5/",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "source": "komiknesia",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "https://komiknesia.web.id/yami-sute-ana-chapter-6/",
+      "chapter_url": "https://komiknesia.web.id/yami-sute-ana-chapter-6/",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "source": "komiknesia",
+      "total_pages": 0
     }
   ],
-  "total_chapters": 1
+  "total_chapters": 6,
+  "folder": "Yami Sute Ana",
+  "source_url": "https://komiknesia.web.id/manga/yami-sute-ana/",
+  "updated_at": "2026-12-17T17:35:29Z"
 }
