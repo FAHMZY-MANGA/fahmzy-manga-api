@@ -7,5 +7,94 @@
   "genres": [
     "thriller",
     "romance"
-  ]
+  ],
+  "manga_id": "4bbd211c-71ee-49ed-a57d-f11ae5feef42",
+  "folder": "A Weary Child Looks for His Father",
+  "chapters": [
+    {
+      "chapter_id": "c40e7bd8-5db3-4a26-8007-e3293cfdc53a",
+      "chapter_number": 0.1,
+      "label": "Chapter 0.1",
+      "folder": "cp0_1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "cb45241e-61ff-4faa-9cad-cca6cf9f94e9",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3d6b7d87-fc1b-4b0f-87bd-2df3c359a2d5",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "45176278-5cc9-424f-ac0d-ab5378f56ed9",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "de5de52b-813b-4e26-9ef8-b6384427bbd6",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0b37f130-0949-476f-a4da-5248c9003a06",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "698387f9-c0ec-472e-9487-ba3947d7d635",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "66eab2ec-d549-4be6-abde-9ec756e64c77",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c2380726-8710-4d27-9906-cc1bda04fa4a",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "59c6c648-f1e5-4623-8ba7-eabb9a304381",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "54a348d0-b59d-4706-ab43-fcf5b7f15728",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "342121ed-9ea4-4f7e-b4af-4be0429744fb",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    }
+  ],
+  "total_chapters": 12
 }
