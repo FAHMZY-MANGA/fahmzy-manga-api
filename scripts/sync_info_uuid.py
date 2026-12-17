@@ -1,7 +1,7 @@
-import json, os, re, time, urllib.request
+import json, re, time, urllib.request
 from pathlib import Path
 
-SHINI_API = "https://api.shngm.io/v1"
+BASES = ["https://api.shngm.io/v1", "https://api.shinigami.io/v1"]
 TEST_MID = "3ce6f8ce-b3fe-4bbe-aedf-f9c0811798bf"
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36",
@@ -10,30 +10,23 @@ HEADERS = {
     "Referer": "https://shinigami.asia/",
 }
 
-def check_alive():
-    url = f"{SHINI_API}/chapter/{TEST_MID}/list?page=1&page_size=1"
-    try:
-        req = urllib.request.Request(url, headers=HEADERS)
-        with urllib.request.urlopen(req, timeout=15) as r:
-            txt = r.read().decode("utf-8", errors="ignore")
-            return r.status == 200 and '"data"' in txt
-    except Exception:
-        return False
+def fetch_json(path):
+    for base in BASES:
+        for _ in range(2):
+            try:
+                req = urllib.request.Request(base + path, headers=HEADERS)
+                with urllib.request.urlopen(req, timeout=20) as r:
+                    if r.status == 200:
+                        return json.loads(r.read().decode("utf-8"))
+            except Exception:
+                time.sleep(1.0)
+    return None
 
-def get_shini_chapters(manga_id):
+def get_all_chapters(manga_id):
     all_ch = []
     page = 1
     while True:
-        url = f"{SHINI_API}/chapter/{manga_id}/list?page={page}&page_size=100&sort_by=chapter_number&sort_order=asc"
-        res = None
-        for _ in range(3):
-            try:
-                req = urllib.request.Request(url, headers=HEADERS)
-                with urllib.request.urlopen(req, timeout=20) as r:
-                    res = json.loads(r.read().decode("utf-8"))
-                    break
-            except Exception:
-                time.sleep(1.5)
+        res = fetch_json(f"/chapter/{manga_id}/list?page={page}&page_size=100&sort_by=chapter_number&sort_order=asc")
         if not res:
             break
         data = res.get("data") or []
@@ -43,7 +36,7 @@ def get_shini_chapters(manga_id):
         if len(data) < 100:
             break
         page += 1
-        time.sleep(0.25)
+        time.sleep(0.2)
     return all_ch
 
 def is_uuid(v):
@@ -53,11 +46,11 @@ def ch_num(v):
     m = re.search(r"(\d+(?:\.\d+)?)", str(v or ""))
     return float(m.group(1)) if m else 999999
 
-if not check_alive():
-    print("[WAIT] api.shngm.io masih down / 502. Skip run ini.")
+if not fetch_json(f"/chapter/{TEST_MID}/list?page=1&page_size=1"):
+    print("[WAIT] API Shinigami masih down / 502. Skip run ini.")
     raise SystemExit(0)
 
-print("[OK] api.shngm.io ONLINE! Memulai full sync kode/info.json...")
+print("[OK] API ONLINE! Melengkapi semua kode/info.json...")
 
 idx_map = {}
 idx_path = Path("api/index.json")
@@ -74,12 +67,11 @@ for base_name in ("komik", "Komik1"):
     base_dir = Path("api") / base_name
     if not base_dir.exists():
         continue
-    folders = sorted([p for p in base_dir.iterdir() if p.is_dir()])
-    for i, folder in enumerate(folders, 1):
+    for folder in sorted([p for p in base_dir.iterdir() if p.is_dir()]):
         name = folder.name
         kode_dir = folder / "kode"
-        upper_info = folder / "Kode" / "info.json"
         info_path = kode_dir / "info.json"
+        upper_info = folder / "Kode" / "info.json"
 
         info = {}
         if info_path.exists():
@@ -99,8 +91,7 @@ for base_name in ("komik", "Komik1"):
 
         manga_id = str(info.get("manga_id") or "").strip()
         old_chs = info.get("chapters") if isinstance(info.get("chapters"), list) else []
-        shini_chs = get_shini_chapters(manga_id) if is_uuid(manga_id) else []
-
+        shini_chs = get_all_chapters(manga_id) if is_uuid(manga_id) else []
         if not shini_chs:
             continue
 
@@ -127,6 +118,6 @@ for base_name in ("komik", "Komik1"):
             kode_dir.mkdir(parents=True, exist_ok=True)
             info_path.write_text(json.dumps(info, ensure_ascii=False, indent=2), encoding="utf-8")
             updated_total += 1
-            print(f"[{base_name}] UPDATE {name}: {len(old_chs)} -> {len(new_chs)} ch")
+            print(f"[{base_name}] FULL {name}: {len(old_chs)} -> {len(new_chs)} ch")
 
-print(f"SELESAI! Total info.json diperbarui: {updated_total}")
+print(f"SELESAI! Total kode/info.json dilengkapi: {updated_total}")
