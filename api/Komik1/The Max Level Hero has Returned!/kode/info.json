@@ -6,7 +6,7 @@
   "country_id": "KR",
   "rating": "8.5",
   "description": "Pangeran lemah dari sebuah negara kecil Davey.&#x20; Setelah dalam keadaan koma jiwanya pergi ke sebuah kuil di mana para jiwa pahlawan berkumpul. Dia berlatih selama ribuan tahun dan sekarang telah kembali sebagai pahlawan level tertinggi&#x20; Tunggu saja aku akan menghadapi kalian secara langsung Cerita tentang kehidupan. Davey sebagai bangsawan dan pembalasan dendamnya telah dimulai!!",
-  "total_chapters": 100,
+  "total_chapters": 12,
   "chapters": [
     {
       "chapter_id": "49f2d5dc-eb2c-41bc-8171-a525a00e9917",
@@ -87,6 +87,20 @@
       "folder": "cp10",
       "label_image": "",
       "total_pages": 5
+    },
+    {
+      "chapter_id": "3122df1f-0e28-46ed-86b0-f2652d07a89d",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "52927c35-d488-43c3-b75a-8b0764d0a7af",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
     }
   ]
 }
