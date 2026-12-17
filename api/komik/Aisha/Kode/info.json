@@ -7,5 +7,94 @@
   "genres": [
     "thriller",
     "romance"
-  ]
+  ],
+  "manga_id": "484f0f6e-3ed6-4162-be6a-fd3428725231",
+  "folder": "Aisha",
+  "chapters": [
+    {
+      "chapter_id": "792650f6-f1c4-44f1-ba4d-b8d2530176e5",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "af08f528-661c-40a0-8247-98d0baad2913",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "97eef96b-789b-47f5-a405-a85ac60f39a4",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5595520f-0f54-461e-b4b9-db3cb133888a",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "cae129d4-c7ce-42a6-9765-24208e29c51d",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f9ac7848-78a7-4d10-9e36-c68d56fdfec8",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "61132496-53db-4b2e-b8b0-8b4e3778af20",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3aee0b53-32e6-4d8a-b0e8-ff6794733500",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1d998fae-f77a-4882-904e-352348abbc60",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "eae3a506-b09a-48f1-b63c-a9b405645e43",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3655f76a-1b84-4704-b4bb-b0439c0f2f05",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "527322b6-65c1-44bb-ba42-4837d8311165",
+      "chapter_number": 0,
+      "label": "Chapter 0",
+      "folder": "cp0",
+      "total_pages": 0
+    }
+  ],
+  "total_chapters": 12
 }
