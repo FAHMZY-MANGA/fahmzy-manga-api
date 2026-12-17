@@ -7,5 +7,94 @@
   "genres": [
     "thriller",
     "romance"
-  ]
+  ],
+  "manga_id": "91a3bba2-a037-4f38-8d51-ac9c0a3e7fa7",
+  "folder": "37.5℃ Hidden Love",
+  "chapters": [
+    {
+      "chapter_id": "8bfa17b9-5476-4b62-9029-9748a1398b15",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "cf5ee3e0-c17b-400f-90b7-07ad715a64df",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "bac76f78-7a9b-46c1-b681-930da8e5a8fa",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "86fe6f79-8b26-4238-a534-61b1e7dd556e",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "8c5b8b31-d428-4b92-b53c-45c6b2f5608e",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6316a9d0-3296-46e8-97d4-2394a99f5420",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "63a894c3-db50-4c89-a7fe-4b48096aba8b",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3094385d-baf2-4359-98a8-389a8b54092c",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "02ffa53d-6f60-40fc-bd80-96f043d5ef1c",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "8712c161-2884-4165-ad70-6516a08c2ab5",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3a0228e7-eabe-4f15-b6ce-6ec0bfb5c437",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c36eb88d-275d-45e5-b08a-aca1f6bf6b7f",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    }
+  ],
+  "total_chapters": 12
 }
