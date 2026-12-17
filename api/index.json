@@ -14507,37 +14507,58 @@
     {
       "title": "Mr. Zombie",
       "folder": "Mr. Zombie",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "24dadf1b-1f92-43a9-b665-39beb31dfa09",
+      "cover": "api/komik/Mr. Zombie/Label/cover.jpg",
+      "total_chapters": 197
     },
     {
       "title": "MuMuMu",
       "folder": "MuMuMu",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "ea0dc018-03e6-471f-a080-c41d8aa8e494",
+      "cover": "api/komik/MuMuMu/Label/cover.jpg",
+      "total_chapters": 3
     },
     {
       "title": "Murim Login",
       "folder": "Murim Login",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "ab331ca6-22e4-4bfc-afa4-9813ab345de0",
+      "cover": "api/komik/Murim Login/Label/cover.jpg",
+      "total_chapters": 258
     },
     {
       "title": "Murim’s Debt King",
       "folder": "Murim’s Debt King",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "a0ebc4cb-b9c5-4b71-a1c9-41193d2d67be",
+      "cover": "api/komik/Murim’s Debt King/Label/cover.jpg",
+      "total_chapters": 31
     },
     {
       "title": "Muscle Joseon",
       "folder": "Muscle Joseon",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "a472b193-8acc-4432-849d-808bf0fe0279",
+      "cover": "api/komik/Muscle Joseon/Label/cover.jpg",
+      "total_chapters": 57
     },
     {
       "title": "Mushoku Tensei Isekai Ittara Honki Dasu",
       "folder": "Mushoku Tensei Isekai Ittara Honki Dasu",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "da50a279-afdf-4c41-b8e1-48aa76398980",
+      "cover": "api/komik/Mushoku Tensei Isekai Ittara Honki Dasu/Label/cover.jpg",
+      "total_chapters": 122
     },
     {
       "title": "Musician Genius Who Lives Twice",
       "folder": "Musician Genius Who Lives Twice",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "cbc88548-b8e3-4237-afa3-a70d3869e008",
+      "cover": "api/komik/Musician Genius Who Lives Twice/Label/cover.jpg",
+      "total_chapters": 43
     },
     {
       "manga_id": "df5cbdc7-5417-4a3f-922b-1be98b91e366",
@@ -14556,7 +14577,10 @@
     {
       "title": "My Avatar Is Becoming the Final Boss (Remake)",
       "folder": "My Avatar Is Becoming the Final Boss (Remake)",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "92fd3c22-d61d-4192-a38e-651fb35bb69f",
+      "cover": "api/komik/My Avatar Is Becoming the Final Boss (Remake)/Label/cover.jpg",
+      "total_chapters": 76
     },
     {
       "manga_id": "56c552be-3ba1-41b8-975e-d77fd4e1bc2c",
@@ -14575,17 +14599,26 @@
     {
       "title": "My Brother Is A Mad Dog",
       "folder": "My Brother Is A Mad Dog",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "779f2d08-c2ff-491c-ae2f-23b3ed05e023",
+      "cover": "api/komik/My Brother Is A Mad Dog/Label/cover.jpg",
+      "total_chapters": 26
     },
     {
       "title": "My Brother’s Soccer Class",
       "folder": "My Brother’s Soccer Class",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "e8d6535e-344e-48f0-843d-5066e3980e38",
+      "cover": "api/komik/My Brother’s Soccer Class/Label/cover.jpg",
+      "total_chapters": 5
     },
     {
       "title": "My Civil Servant Life Reborn in the Strange World",
       "folder": "My Civil Servant Life Reborn in the Strange World",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "12b93191-22d5-49db-b641-3b726f218fb5",
+      "cover": "api/komik/My Civil Servant Life Reborn in the Strange World/Label/cover.jpg",
+      "total_chapters": 85
     },
     {
       "manga_id": "e7fc1b71-01ec-4c4f-a2e6-b2a8a971c8b6",
@@ -14618,7 +14651,10 @@
     {
       "title": "My Dad Is Too Strong",
       "folder": "My Dad Is Too Strong",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "a0115272-ce06-4c28-82e0-d4106df1abe3",
+      "cover": "api/komik/My Dad Is Too Strong/Label/cover.jpg",
+      "total_chapters": 237
     },
     {
       "manga_id": "ce614364-aa9f-49db-8521-63e9bf2d0913",
@@ -14637,7 +14673,10 @@
     {
       "title": "My Daughter Is A Dragon!",
       "folder": "My Daughter Is A Dragon!",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "62043c4e-fa30-46fc-b22d-a3a5849f2a59",
+      "cover": "api/komik/My Daughter Is A Dragon!/Label/cover.jpg",
+      "total_chapters": 73
     },
     {
       "manga_id": "1d21befa-09ca-4967-9216-10eaeb94186d",
@@ -14684,7 +14723,10 @@
     {
       "title": "My Disciples Are All Big Villains",
       "folder": "My Disciples Are All Big Villains",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "db3daa3b-3799-40c4-b4b7-fc06b0cbba8d",
+      "cover": "api/komik/My Disciples Are All Big Villains/Label/cover.jpg",
+      "total_chapters": 596
     },
     {
       "manga_id": "c81007a9-de9c-4031-8e83-4e834f9380f5",
@@ -14703,7 +14745,10 @@
     {
       "title": "My Exclusive Tower Guide",
       "folder": "My Exclusive Tower Guide",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "144e8335-df1e-4bd2-877c-15e4042d362d",
+      "cover": "api/komik/My Exclusive Tower Guide/Label/cover.jpg",
+      "total_chapters": 149
     },
     {
       "manga_id": "564017f5-1ca3-4270-b8ce-29652a7ed003",
@@ -14722,7 +14767,10 @@
     {
       "title": "My Female Apprentices Are All Big Shots From the Future",
       "folder": "My Female Apprentices Are All Big Shots From the Future",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "49c35e26-2f78-4f21-838b-5f49660731fe",
+      "cover": "api/komik/My Female Apprentices Are All Big Shots From the Future/Label/cover.jpg",
+      "total_chapters": 426
     },
     {
       "manga_id": "9ca0d879-3c1b-45b2-b15b-b0f6410edd7a",
@@ -14741,7 +14789,10 @@
     {
       "title": "My Gift LVL 9999 Unlimited Gacha",
       "folder": "My Gift LVL 9999 Unlimited Gacha",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "6c60bd94-a37f-4cd2-bc2a-b6073c16fac1",
+      "cover": "api/komik/My Gift LVL 9999 Unlimited Gacha/Label/cover.jpg",
+      "total_chapters": 222
     },
     {
       "manga_id": "c0556c6e-414e-4212-b7de-0f43ff8b5ec9",
@@ -14760,7 +14811,10 @@
     {
       "title": "My Healing Skill Can Copy Anything, so I Conquered the Abyss",
       "folder": "My Healing Skill Can Copy Anything, so I Conquered the Abyss",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "8a049260-17f3-41a4-b7a6-9168084a5ed5",
+      "cover": "api/komik/My Healing Skill Can Copy Anything, so I Conquered the Abyss/Label/cover.jpg",
+      "total_chapters": 36
     },
     {
       "manga_id": "3dd24a33-14bb-426b-a820-d5bed1b7d63f",
@@ -14779,12 +14833,18 @@
     {
       "title": "My Insanely Competent Underlings",
       "folder": "My Insanely Competent Underlings",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "f29b89a7-c15f-453b-851d-83e001d6fd96",
+      "cover": "api/komik/My Insanely Competent Underlings/Label/cover.jpg",
+      "total_chapters": 86
     },
     {
       "title": "My Inventory is Abnormal",
       "folder": "My Inventory is Abnormal",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "88d74d0f-b79d-40ac-b7c8-bc590ba5df6e",
+      "cover": "api/komik/My Inventory is Abnormal/Label/cover.jpg",
+      "total_chapters": 34
     },
     {
       "manga_id": "61eeff31-5b5a-479a-a4d0-16273313bbc3",
@@ -14803,7 +14863,10 @@
     {
       "title": "My Lucky Encounter From the Game Turned Into Reality",
       "folder": "My Lucky Encounter From the Game Turned Into Reality",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "78a410db-8249-409c-964c-bb9ab77d7ed1",
+      "cover": "api/komik/My Lucky Encounter From the Game Turned Into Reality/Label/cover.jpg",
+      "total_chapters": 103
     },
     {
       "manga_id": "7f3b1f72-c623-4a41-b970-255c3012e272",
@@ -14822,7 +14885,10 @@
     {
       "title": "My Mom is My Constellation",
       "folder": "My Mom is My Constellation",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "3150a87a-3d76-4bc6-962a-ec770e1bf41d",
+      "cover": "api/komik/My Mom is My Constellation/Label/cover.jpg",
+      "total_chapters": 52
     },
     {
       "manga_id": "42374317-60e5-487f-a72c-bae79576d49c",
@@ -14841,12 +14907,18 @@
     {
       "title": "My Path to Killing God in Otherworld",
       "folder": "My Path to Killing God in Otherworld",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "9bc24a36-3a18-4071-b9d6-57e4ed7a7885",
+      "cover": "api/komik/My Path to Killing God in Otherworld/Label/cover.jpg",
+      "total_chapters": 73
     },
     {
       "title": "My Ruined Academy",
       "folder": "My Ruined Academy",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "7a396c2f-3ad1-415d-9002-367150194e34",
+      "cover": "api/komik/My Ruined Academy/Label/cover.jpg",
+      "total_chapters": 115
     },
     {
       "manga_id": "96d8bafd-c79a-4e40-a5e9-c796ac4ebd94",
@@ -14865,12 +14937,18 @@
     {
       "title": "My Senior Brother Is Too Steady",
       "folder": "My Senior Brother Is Too Steady",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "59d7acd3-c26a-4841-8fa4-0624abe48cd6",
+      "cover": "api/komik/My Senior Brother Is Too Steady/Label/cover.jpg",
+      "total_chapters": 175
     },
     {
       "title": "My Simulated Path to Immortality",
       "folder": "My Simulated Path to Immortality",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "a75decc3-b2f3-4643-8a5a-c175cac24817",
+      "cover": "api/komik/My Simulated Path to Immortality/Label/cover.jpg",
+      "total_chapters": 102
     },
     {
       "manga_id": "fe3c0dfb-3951-4942-8b72-de04fe7ade63",
@@ -14889,17 +14967,26 @@
     {
       "title": "My System Is Very Serious",
       "folder": "My System Is Very Serious",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "035344e8-752f-4b37-92f2-761c9a47badc",
+      "cover": "api/komik/My System Is Very Serious/Label/cover.jpg",
+      "total_chapters": 60
     },
     {
       "title": "My Twin Stole My Place as His Wife",
       "folder": "My Twin Stole My Place as His Wife",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "0da3cbbc-d2b0-4c5f-8192-115d11bde7e6",
+      "cover": "api/komik/My Twin Stole My Place as His Wife/Label/cover.jpg",
+      "total_chapters": 9
     },
     {
       "title": "My Unbeatable Passive Skill Lets Me Deal Massive Damage!",
       "folder": "My Unbeatable Passive Skill Lets Me Deal Massive Damage!",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "2f0e9280-3b55-4139-88f7-1c0493523da2",
+      "cover": "api/komik/My Unbeatable Passive Skill Lets Me Deal Massive Damage!/Label/cover.jpg",
+      "total_chapters": 167
     },
     {
       "manga_id": "0789be04-e787-48e2-9c16-edd4523bf4d8",
@@ -14918,7 +15005,10 @@
     {
       "title": "My Wife Is a Heavenly Big Shot",
       "folder": "My Wife Is a Heavenly Big Shot",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "cc1784d7-730d-4e92-994e-0c360bb8cc60",
+      "cover": "api/komik/My Wife Is a Heavenly Big Shot/Label/cover.jpg",
+      "total_chapters": 130
     },
     {
       "manga_id": "d74d81b8-90ed-4b10-97f3-b4eb3f1088c4",
@@ -14965,32 +15055,49 @@
     {
       "title": "My Younger Sister Was a Genius",
       "folder": "My Younger Sister Was a Genius",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "1dde6f17-6fc5-46c7-9b19-bcd1e47ad44d",
+      "cover": "api/komik/My Younger Sister Was a Genius/Label/cover.jpg",
+      "total_chapters": 93
     },
     {
       "title": "Myriad Tribes Invasion Rearguard’s Resolute Unity",
       "folder": "Myriad Tribes Invasion Rearguard’s Resolute Unity",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "350571f7-8669-4fd0-8a51-2ddf6d89ff7e",
+      "cover": "api/komik/Myriad Tribes Invasion Rearguard’s Resolute Unity/Label/cover.jpg",
+      "total_chapters": 64
     },
     {
       "title": "Mysterious Revival Starting with a Trillion Ghost Coins",
       "folder": "Mysterious Revival Starting with a Trillion Ghost Coins",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "4dc6218d-a690-45d4-b1dd-21e598e2e13a",
+      "cover": "api/komik/Mysterious Revival Starting with a Trillion Ghost Coins/Label/cover.jpg",
+      "total_chapters": 27
     },
     {
       "title": "Nakama wo Mamotte Shindara 20-nengo no Onaji Sekai ni Umarekawatta Ken…… demo Ore, Tensei 2-kaime Nanda kedo",
       "folder": "Nakama wo Mamotte Shindara 20-nengo no Onaji Sekai ni Umarekawatta Ken…… demo Ore, Tensei 2-kaime Nanda kedo",
-      "source": "komik"
+      "source": "komik",
+      "cover": "https://img.mangaku.top/upload5/nakama-wo-mamotte-shindara-20-nengo/15.2/2026-12-11/1_f3a2aa.webp",
+      "total_chapters": 1
     },
     {
       "title": "NamgoongSe Is a Little Prince",
       "folder": "NamgoongSe Is a Little Prince",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "aad4b676-192d-4a4b-a102-c21635c24aa5",
+      "cover": "api/komik/NamgoongSe Is a Little Prince/Label/cover.jpg",
+      "total_chapters": 12
     },
     {
       "title": "Nano Machine",
       "folder": "Nano Machine",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c",
+      "cover": "api/komik/Nano Machine/Label/cover.jpg",
+      "total_chapters": 342
     },
     {
       "manga_id": "088e0611-f9d9-4732-a030-ede3c6f92a03",
@@ -15009,7 +15116,10 @@
     {
       "title": "Necromancer Becoming A God Starting With Skeleton Clone",
       "folder": "Necromancer Becoming A God Starting With Skeleton Clone",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "194ad6ff-16ab-4e46-aaad-74b43ca30f93",
+      "cover": "api/komik/Necromancer Becoming A God Starting With Skeleton Clone/Label/cover.jpg",
+      "total_chapters": 33
     },
     {
       "manga_id": "fa126b13-de0a-4cde-a325-5d4df44dc7f3",
@@ -15035,32 +15145,50 @@
     {
       "title": "Never Die Extra",
       "folder": "Never Die Extra",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "569329d4-1894-48f3-90b8-8964c8b811a7",
+      "cover": "api/komik/Never Die Extra/Label/cover.jpg",
+      "total_chapters": 60
     },
     {
       "title": "Never Mind the Heir, I’ll Focus On Healing",
       "folder": "Never Mind the Heir, I’ll Focus On Healing",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "06f81bef-3156-4781-b0d0-0008d916408d",
+      "cover": "api/komik/Never Mind the Heir, I’ll Focus On Healing/Label/cover.jpg",
+      "total_chapters": 46
     },
     {
       "title": "Night of the Soulless Heathens",
       "folder": "Night of the Soulless Heathens",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "c55fd95a-f029-45c0-afb7-039af716294c",
+      "cover": "api/komik/Night of the Soulless Heathens/Label/cover.jpg",
+      "total_chapters": 54
     },
     {
       "title": "Nine Star Jinx",
       "folder": "Nine Star Jinx",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "94ad5279-94a6-4a49-9eec-797e960b249f",
+      "cover": "api/komik/Nine Star Jinx/Label/cover.jpg",
+      "total_chapters": 38
     },
     {
       "title": "Ninja Royale The Legendary Ninja Reborn After 500 Years",
       "folder": "Ninja Royale The Legendary Ninja Reborn After 500 Years",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "ffff4ba1-4f4e-4ee9-9295-461f3eb2f84e",
+      "cover": "api/komik/Ninja Royale The Legendary Ninja Reborn After 500 Years/Label/cover.jpg",
+      "total_chapters": 20
     },
     {
       "title": "Nito no Taidana Isekai Shoukougun",
       "folder": "Nito no Taidana Isekai Shoukougun",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "91d5a43a-6924-4166-bc17-26cef5c51a35",
+      "cover": "api/komik/Nito no Taidana Isekai Shoukougun/Label/cover.jpg",
+      "total_chapters": 7
     },
     {
       "manga_id": "9f61db45-0b4f-4cf5-94e7-66df6af0d1b2",
@@ -15079,17 +15207,26 @@
     {
       "title": "Not Over",
       "folder": "Not Over",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "5beb9795-295f-4046-a59e-16722db96fdb",
+      "cover": "api/komik/Not Over/Label/cover.jpg",
+      "total_chapters": 66
     },
     {
       "title": "Now It’s Your Turn To Regret",
       "folder": "Now It’s Your Turn To Regret",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "bbd2c736-6a68-4508-9d20-7d95a5771084",
+      "cover": "api/komik/Now It’s Your Turn To Regret/Label/cover.jpg",
+      "total_chapters": 26
     },
     {
       "title": "Number One Star Instructor Master Baek",
       "folder": "Number One Star Instructor Master Baek",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "5be6f8c4-28a2-4d1d-88c9-e169d544f707",
+      "cover": "api/komik/Number One Star Instructor Master Baek/Label/cover.jpg",
+      "total_chapters": 172
     },
     {
       "title": "OBAKE OVER CARE",
@@ -15115,22 +15252,33 @@
     {
       "title": "Obshchaka",
       "folder": "Obshchaka",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "17a855c5-1763-417e-961d-968c8aaa6348",
+      "cover": "api/komik/Obshchaka/Label/cover.jpg",
+      "total_chapters": 47
     },
     {
       "title": "Ochikobore Datta Ani Ga Jitsuha Saikyou Shijou Saikyou No Yuusha Wa Tensei-shi, Gakuen De Mujikaku Ni Musou Suru",
       "folder": "Ochikobore Datta Ani Ga Jitsuha Saikyou Shijou Saikyou No Yuusha Wa Tensei-shi, Gakuen De Mujikaku Ni Musou Suru",
-      "source": "komik"
+      "source": "komik",
+      "cover": "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/1_part1.webp",
+      "total_chapters": 2
     },
     {
       "title": "Ode Of The Brave",
       "folder": "Ode Of The Brave",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "832db5a4-bc6a-4f55-906c-2add30881568",
+      "cover": "api/komik/Ode Of The Brave/Label/cover.jpg",
+      "total_chapters": 23
     },
     {
       "title": "Off Work Today Too",
       "folder": "Off Work Today Too",
-      "source": "komik"
+      "source": "komik",
+      "manga_id": "9ad0275f-64d9-47a9-a7dc-e2793a95ff2f",
+      "cover": "api/komik/Off Work Today Too/Label/cover.jpg",
+      "total_chapters": 66
     },
     {
       "title": "Offering Kimchi Cup Noodles to the Gods’ Group Chat",
