@@ -6377,6 +6377,76 @@
   "total_komik": 461,
   "items": [
     {
+      "folder": "Komik A Sword’s Evolution Begins From Killing",
+      "title": "Komik A Sword’s Evolution Begins From Killing",
+      "base": "Komik1",
+      "manga_id": "a-swords-evolution-begins-from-killing",
+      "slug": "a-swords-evolution-begins-from-killing",
+      "cover": "api/Komik1/Komik A Sword’s Evolution Begins From Killing/Label/cover.jpg",
+      "total_chapters": 86,
+      "updated_at": "2026-12-17T22:26:49Z"
+    },
+    {
+      "folder": "Komik A Strange World",
+      "title": "Komik A Strange World",
+      "base": "Komik1",
+      "manga_id": "a-strange-world",
+      "slug": "a-strange-world",
+      "cover": "api/Komik1/Komik A Strange World/Label/cover.jpg",
+      "total_chapters": 4,
+      "updated_at": "2026-12-17T22:26:49Z"
+    },
+    {
+      "folder": "Komik A Post-Apocalyptic Journey",
+      "title": "Komik A Post-Apocalyptic Journey",
+      "base": "Komik1",
+      "manga_id": "a-post-apocalyptic-journey",
+      "slug": "a-post-apocalyptic-journey",
+      "cover": "api/Komik1/Komik A Post-Apocalyptic Journey/Label/cover.jpg",
+      "total_chapters": 74,
+      "updated_at": "2026-12-17T22:26:49Z"
+    },
+    {
+      "folder": "Komik A Novel Way of Escaping Death",
+      "title": "Komik A Novel Way of Escaping Death",
+      "base": "Komik1",
+      "manga_id": "a-novel-way-of-escaping-death",
+      "slug": "a-novel-way-of-escaping-death",
+      "cover": "api/Komik1/Komik A Novel Way of Escaping Death/Label/cover.jpg",
+      "total_chapters": 7,
+      "updated_at": "2026-12-17T22:26:49Z"
+    },
+    {
+      "folder": "Komik A Magic Move",
+      "title": "Komik A Magic Move",
+      "base": "Komik1",
+      "manga_id": "a-magic-move",
+      "slug": "a-magic-move",
+      "cover": "api/Komik1/Komik A Magic Move/Label/cover.jpg",
+      "total_chapters": 10,
+      "updated_at": "2026-12-17T22:26:49Z"
+    },
+    {
+      "folder": "Komik A Lonesome Fragrance Waiting To Be Appreciated",
+      "title": "Komik A Lonesome Fragrance Waiting To Be Appreciated",
+      "base": "Komik1",
+      "manga_id": "a-lonesome-fragrance-waiting-to-be-appreciated",
+      "slug": "a-lonesome-fragrance-waiting-to-be-appreciated",
+      "cover": "api/Komik1/Komik A Lonesome Fragrance Waiting To Be Appreciated/Label/cover.jpg",
+      "total_chapters": 6,
+      "updated_at": "2026-12-17T22:26:49Z"
+    },
+    {
+      "folder": "Komik A Legend of The Wind",
+      "title": "Komik A Legend of The Wind",
+      "base": "Komik1",
+      "manga_id": "a-legend-of-the-wind",
+      "slug": "a-legend-of-the-wind",
+      "cover": "api/Komik1/Komik A Legend of The Wind/Label/cover.jpg",
+      "total_chapters": 74,
+      "updated_at": "2026-12-17T22:26:49Z"
+    },
+    {
       "title": "+99 Wooden Reinforced Stick",
       "folder": "+99 Wooden Reinforced Stick",
       "source": "komik",
