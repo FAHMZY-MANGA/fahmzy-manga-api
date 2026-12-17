@@ -1,0 +1,45 @@
+{
+  "manga_id": "29-sai-dokushin-chuuken-boukensha-no-nichijou",
+  "slug": "29-sai-dokushin-chuuken-boukensha-no-nichijou",
+  "source": "komiku",
+  "title": "Komik 29-sai Dokushin Chuuken Boukensha no Nichijou",
+  "folder": "Komik 29-sai Dokushin Chuuken Boukensha no Nichijou",
+  "base": "Komik1",
+  "cover": "api/Komik1/Komik 29-sai Dokushin Chuuken Boukensha no Nichijou/Label/cover.jpg",
+  "total_chapters": 4,
+  "updated_at": "2026-12-17T21:50:37Z",
+  "chapters": [
+    {
+      "chapter_id": "29-sai-dokushin-chuuken-boukensha-no-nichijou-chapter-1",
+      "chapter_url": "https://komiku.org/29-sai-dokushin-chuuken-boukensha-no-nichijou-chapter-1/",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "29-sai-dokushin-chuuken-boukensha-no-nichijou-chapter-2",
+      "chapter_url": "https://komiku.org/29-sai-dokushin-chuuken-boukensha-no-nichijou-chapter-2/",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "29-sai-dokushin-chuuken-boukensha-no-nichijou-chapter-3",
+      "chapter_url": "https://komiku.org/29-sai-dokushin-chuuken-boukensha-no-nichijou-chapter-3/",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "29-sai-dokushin-chuuken-boukensha-no-nichijou-chapter-4",
+      "chapter_url": "https://komiku.org/29-sai-dokushin-chuuken-boukensha-no-nichijou-chapter-4/",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    }
+  ]
+}
