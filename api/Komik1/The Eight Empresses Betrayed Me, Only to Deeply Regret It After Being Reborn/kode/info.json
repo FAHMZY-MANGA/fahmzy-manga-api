@@ -4,6 +4,90 @@
   "source": "komiknesia.web.id",
   "chapters": [
     {
+      "chapter_id": "081321ee-66e2-4e45-90d5-b22997238c78",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e6ae196b-a01b-46b2-97be-32ecdcc45e03",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7b30fd68-52bd-4f02-a09c-75fc860fa8f4",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ab1a1e96-4e87-4561-bf9e-c854a3a4c549",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6989346a-c3ae-4df9-ad10-8685180c5c9b",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "78486fbd-fbc3-43c1-836d-0848ef55131b",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "cd9f30a0-376a-4e7e-adf7-08d4ea2b00fe",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "bf732086-d08a-4983-bdf3-146ddb136e8c",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "595371ce-a9da-4f68-a112-dc15a081a8e6",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ca6223a6-22ef-464b-9287-e747eaa5a12d",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c83f1ec3-a96f-42e6-bdf0-af013f42ba01",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "81c0c593-cd8e-4491-8914-f3b1a38b568a",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    },
+    {
       "id": "cp50",
       "no": 50,
       "title": "Chapter 50",
@@ -52,5 +136,7 @@
       ]
     }
   ],
-  "total_chapters": 1
+  "total_chapters": 13,
+  "manga_id": "38e76ae6-5cbf-4f97-ba8f-508f1e5507bb",
+  "folder": "The Eight Empresses Betrayed Me, Only to Deeply Regret It After Being Reborn"
 }
