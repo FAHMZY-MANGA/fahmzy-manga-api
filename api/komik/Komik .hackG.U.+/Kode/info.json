@@ -1,0 +1,61 @@
+{
+  "manga_id": "hack-g-u",
+  "slug": "hack-g-u",
+  "source": "komiku",
+  "title": "Komik .hack//G.U.+",
+  "folder": "Komik .hackG.U.+",
+  "base": "komik",
+  "cover": "api/komik/Komik .hackG.U.+/Label/cover.jpg",
+  "total_chapters": 6,
+  "updated_at": "2026-12-17T21:50:37Z",
+  "chapters": [
+    {
+      "chapter_id": "hack-g-u-chapter-1",
+      "chapter_url": "https://komiku.org/hack-g-u-chapter-1/",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "hack-g-u-chapter-2",
+      "chapter_url": "https://komiku.org/hack-g-u-chapter-2/",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "hack-g-u-chapter-3",
+      "chapter_url": "https://komiku.org/hack-g-u-chapter-3/",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "hack-g-u-chapter-4",
+      "chapter_url": "https://komiku.org/hack-g-u-chapter-4/",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "hack-g-u-chapter-5",
+      "chapter_url": "https://komiku.org/hack-g-u-chapter-5/",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "hack-g-u-chapter-6",
+      "chapter_url": "https://komiku.org/hack-g-u-chapter-6/",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    }
+  ]
+}
