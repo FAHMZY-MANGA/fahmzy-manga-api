@@ -6,8 +6,15 @@
   "country_id": "KR",
   "rating": "8.2",
   "description": "Dari Studio yang membawakan Damn Reincarnation Player Who Returned 10000 Years Later dan beberapa judul menarik lainnya. ﻿ Setiap manusia yang berusia antara 15 tahun sampai 25 tahun di seluruh dunia diwajibkan untuk berpartisipasi dalam death game permainan maut yang terdiri dari 20 ronde. Ryu Min berdiri sendirian di depan pintu masuk ronde terakhir Namun dia tidak bisa melanjutkannya karena tidak memenuhi persyaratan untuk memasuki ronde tersebut dengan 5 orang. ﻿ Sekarang pada percobaan yang ke100 dan terakhirnya dia menggunakan informasi yang sudah dia dapatkan dari 99 percobaan sebelumnya untuk membantu mengumpulkan rekan yang diperlukan guna memasuki ronde terakhir. ﻿ Dapatkah Ryu Min menyelesaikan game ini atau apakah dia akan berakhir di pertengahan jalan.",
-  "total_chapters": 90,
+  "total_chapters": 12,
   "chapters": [
+    {
+      "chapter_id": "2f534f32-ac9c-49b1-871a-abddcfea60be",
+      "chapter_number": 0,
+      "label": "Chapter 0",
+      "folder": "cp0",
+      "total_pages": 0
+    },
     {
       "chapter_id": "8119d85a-bfc0-46ce-828b-ba7a21faa0ea",
       "chapter_number": 1,
@@ -87,6 +94,13 @@
       "folder": "cp10",
       "label_image": "",
       "total_pages": 25
+    },
+    {
+      "chapter_id": "aab94661-1c45-4c5e-96c7-f380fe018509",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
     }
   ]
 }
