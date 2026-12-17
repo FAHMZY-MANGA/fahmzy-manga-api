@@ -1,0 +1,31 @@
+name: Auto Sync Chapter UUID
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Sync kode/info.json from Shinigami API
+        run: python scripts/sync_info_uuid.py
+      - name: Commit & Push if changed
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "FahmzyBot"
+            git config user.email "bot@fahmzy.store"
+            git add api/
+            git commit -m "chore(info): auto-sync chapter UUID dari Shinigami API"
+            git push
+          else
+            echo "Tidak ada perubahan."
+          fi
