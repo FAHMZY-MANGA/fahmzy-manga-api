@@ -6,7 +6,7 @@
   "country_id": "KR",
   "rating": "9.5",
   "description": "Seorang pria baik yang telah berusaha untuk membuat dirinya menjadi tipe pria ideal naksirnya selama sepuluh tahun Tetapi Suatu hari dia mengatakan bahwa dia menyukai anak lakilaki nakal Mulai hari ini dan seterusnya aku akan terlahir kembali sebagai anak nakal",
-  "total_chapters": 10,
+  "total_chapters": 12,
   "chapters": [
     {
       "chapter_id": "f35a8b52-fa5b-4935-804c-aa6bf0eb79b1",
@@ -87,6 +87,20 @@
       "folder": "cp10",
       "total_pages": 0,
       "pages": []
+    },
+    {
+      "chapter_id": "0a3a6c6a-8ef6-4ee7-b7f2-dd1b30be186f",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e27b308e-7cee-4d40-9e10-2ffbaaee7060",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
     }
   ]
 }
