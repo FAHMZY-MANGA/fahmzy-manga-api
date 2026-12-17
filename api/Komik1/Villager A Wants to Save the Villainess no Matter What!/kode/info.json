@@ -4,6 +4,90 @@
   "source": "komiknesia.web.id",
   "chapters": [
     {
+      "chapter_id": "737894b1-ca1c-4d90-8c76-649bf7fc5ffd",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6f4125e2-4edb-4c45-932b-e037c1f6f02e",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7409ea0f-40d2-42fd-88ed-4cabcdb2aa79",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "641c543c-a81b-4b6e-a31a-877dcc56db6f",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c173a9bb-f926-446c-b4b5-c726abf1fd80",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "52c186ea-38c0-421b-84ef-89d311bf0c57",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "72b21d1f-8f59-49cb-a844-ea40ce19c647",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d62cdacc-334a-49e9-860a-13b248d570c2",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9e877e13-5636-43cd-ade3-8504d646acb7",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "27d024a4-24f9-4aa2-bff2-230b2f840032",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "437958c1-b400-44ec-baa7-b025d5da6afe",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5de12190-51bd-41cf-8e71-572ffe165b2c",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    },
+    {
       "id": "cp52",
       "no": 52,
       "chapter_number": 52,
@@ -70,5 +154,7 @@
       ]
     }
   ],
-  "total_chapters": 1
+  "total_chapters": 13,
+  "manga_id": "9a75fdd5-956d-4cd5-b418-239fb0476e90",
+  "folder": "Villager A Wants to Save the Villainess no Matter What!"
 }
