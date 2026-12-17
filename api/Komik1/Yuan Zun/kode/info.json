@@ -10,5 +10,91 @@
   ],
   "rating": "8.8",
   "description": "Seorang remaja memegang sebuah pena sementara sang naga suci dalam kekacauan Di dunia ini apakah ular python yang akan menelan naga itu atau apakah naga suci itu yang akan bangkit",
-  "total_chapters": 695
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "77f98182-ad68-4b72-a7f8-6923a67b9747",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2b645a18-2f76-4924-be4b-63560a83442c",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e75a3229-4e0b-486c-9b03-ea0fc1232498",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7f95e4c5-9820-4620-98b2-32307abc467b",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "67a0f1fc-c67b-4b26-8f5d-0c7b4748a138",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3d159469-e1c9-45a2-8a30-cfce947a2420",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "af4180f8-ce8d-484d-acff-67ebf53ddddb",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4bb4664e-e3fd-4a3a-bd33-fc9b0aaafaf1",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "85a8933c-639f-471c-94f5-4e4657433e20",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4aeb9e51-f11b-4846-8d8e-bb559bcfe633",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "54709b1c-88d2-4940-a270-cd49b4c05cee",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7ddb2f8b-9031-4cc3-a04b-ed438948e079",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    }
+  ]
 }
