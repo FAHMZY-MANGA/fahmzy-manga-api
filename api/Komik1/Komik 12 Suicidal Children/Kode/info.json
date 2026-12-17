@@ -1,0 +1,21 @@
+{
+  "manga_id": "12-suicidal-children",
+  "slug": "12-suicidal-children",
+  "source": "komiku",
+  "title": "Komik 12 Suicidal Children",
+  "folder": "Komik 12 Suicidal Children",
+  "base": "Komik1",
+  "cover": "api/Komik1/Komik 12 Suicidal Children/Label/cover.jpg",
+  "total_chapters": 1,
+  "updated_at": "2026-12-17T21:50:37Z",
+  "chapters": [
+    {
+      "chapter_id": "12-suicidal-children-chapter-1",
+      "chapter_url": "https://komiku.org/12-suicidal-children-chapter-1/",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    }
+  ]
+}
