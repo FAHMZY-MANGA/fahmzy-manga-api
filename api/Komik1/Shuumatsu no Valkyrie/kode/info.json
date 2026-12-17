@@ -10,5 +10,91 @@
   ],
   "rating": "7.5",
   "description": "13 manusia terhebat dalam sejarah umat manusia akan melawan 13 dewa untuk menentukan nasib umat manusia apakah akan dimusnahkan atau tetap dibiarkan hidup dalam pertarungan ragnarok satu lawan satu antara manusia dengan dewa. Bagaimanakah hasil pertarungannya?",
-  "total_chapters": 200
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "4a2b3c6f-0932-4aaf-bbbf-da01017c7200",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "544ab461-c257-4dd8-8e65-3a5c3b681300",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f10875a2-c283-4c48-8ca1-0995ed931953",
+      "chapter_number": 2.5,
+      "label": "Chapter 2.5",
+      "folder": "cp2_5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3ab8df78-3df9-40b0-8d1d-d4f4e85f53ef",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6b36d0de-ecad-41df-8dcb-8fdf7f4292cc",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d4212f07-d6e0-4d7f-89d0-3dd7dc97cb0a",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a9d4a524-77a8-416a-bf28-b670164f7381",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b81fc68d-db2b-4925-b875-ea918a79a01c",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a6bfceb4-61fb-4662-b3e9-4805b725d0a7",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c8a3afda-5616-4646-8774-91679d8c0021",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9f57b4ae-983e-41c4-a550-915ed4089641",
+      "chapter_number": 9.5,
+      "label": "Chapter 9.5",
+      "folder": "cp9_5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d4d71fed-8e86-4b04-92de-7fcd2011b277",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    }
+  ]
 }
