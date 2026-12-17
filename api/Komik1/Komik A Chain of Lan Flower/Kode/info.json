@@ -1,0 +1,61 @@
+{
+  "manga_id": "a-chain-of-lan-flower",
+  "slug": "a-chain-of-lan-flower",
+  "source": "komiku",
+  "title": "Komik A Chain of Lan Flower",
+  "folder": "Komik A Chain of Lan Flower",
+  "base": "Komik1",
+  "cover": "api/Komik1/Komik A Chain of Lan Flower/Label/cover.jpg",
+  "total_chapters": 6,
+  "updated_at": "2026-12-17T22:03:13Z",
+  "chapters": [
+    {
+      "chapter_id": "a-chain-of-lan-flower-chapter-1",
+      "chapter_url": "https://komiku.org/a-chain-of-lan-flower-chapter-1/",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a-chain-of-lan-flower-chapter-2",
+      "chapter_url": "https://komiku.org/a-chain-of-lan-flower-chapter-2/",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a-chain-of-lan-flower-chapter-3",
+      "chapter_url": "https://komiku.org/a-chain-of-lan-flower-chapter-3/",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a-chain-of-lan-flower-chapter-4",
+      "chapter_url": "https://komiku.org/a-chain-of-lan-flower-chapter-4/",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a-chain-of-lan-flower-chapter-5",
+      "chapter_url": "https://komiku.org/a-chain-of-lan-flower-chapter-5/",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a-chain-of-lan-flower-chapter-6",
+      "chapter_url": "https://komiku.org/a-chain-of-lan-flower-chapter-6/",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    }
+  ]
+}
