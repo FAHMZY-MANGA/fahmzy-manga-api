@@ -7,5 +7,94 @@
   "genres": [
     "thriller",
     "romance"
-  ]
+  ],
+  "manga_id": "43efe5ee-3147-4b6d-b53b-40411fe0ef31",
+  "folder": "Blinded By The Setting Sun",
+  "chapters": [
+    {
+      "chapter_id": "6d201236-d9b3-4384-b09c-4c9b7881ee58",
+      "chapter_number": 0.1,
+      "label": "Chapter 0.1",
+      "folder": "cp0_1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "697281b8-6ad6-4507-b4c6-ce42bfda7516",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "271bce78-5e21-4e8f-b4bf-186f86455cf5",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1a7da610-3db5-432b-bdf3-10e016a74830",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "eb3daec6-a1f8-49e3-bd81-4ee6b779d7b7",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "38c7768c-f9e5-48ad-8b5a-7a700e818501",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e5426147-225a-4acc-8504-8e0994d2f1e8",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "8c2ffe17-45e7-421d-8d7c-c176969fc733",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ff9949c0-4675-44ae-8bb8-77f7560227bb",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9591940f-1fa9-4491-81de-02834721c98b",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d87fe6c2-2502-434c-85c6-2f785d2ea268",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c92d1197-af6c-444d-9b6e-2ec626cede54",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    }
+  ],
+  "total_chapters": 12
 }
