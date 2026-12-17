@@ -4,6 +4,90 @@
   "source": "komiknesia.web.id",
   "chapters": [
     {
+      "chapter_id": "a3271271-61bc-43f9-9a4f-a2554c39f650",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "000a978b-de33-4db5-8bfc-d77d76a204ea",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4410aab6-0184-4645-8f88-b68cd5d45c9f",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ea636ec3-39e6-43ab-8332-6511ef6e2507",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "76dba849-c253-4266-af6f-5f371259b4d5",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4090f872-71e1-4080-90af-bf3a97f00ce5",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5678d919-82dd-4390-8851-c6f9d7ae0138",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c3f348d6-424f-4155-8c24-f26df73f3c97",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3646fe8f-5076-43b8-8540-e7241845f3f3",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e37c04b8-3688-4dcb-af12-b3f3253cab39",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3b488b66-486d-4c4c-a1a0-bafad45158db",
+      "chapter_number": 10.1,
+      "label": "Chapter 10.1",
+      "folder": "cp10_1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b863994b-815a-4d38-9afe-fdb02324e508",
+      "chapter_number": 10.2,
+      "label": "Chapter 10.2",
+      "folder": "cp10_2",
+      "total_pages": 0
+    },
+    {
       "id": "cp86",
       "no": 86,
       "title": "Chapter 86",
@@ -33,5 +117,7 @@
       ]
     }
   ],
-  "total_chapters": 1
+  "total_chapters": 13,
+  "manga_id": "db7060cb-9b83-43f2-b58f-93b9c0df746f",
+  "folder": "Kage no Jitsuryokusha ni Naritakute"
 }
