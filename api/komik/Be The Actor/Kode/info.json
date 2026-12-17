@@ -7,5 +7,94 @@
   "genres": [
     "thriller",
     "romance"
-  ]
+  ],
+  "manga_id": "8be4fde1-29aa-4a8b-a599-944c39220704",
+  "folder": "Be The Actor",
+  "chapters": [
+    {
+      "chapter_id": "c903d4e5-347b-4521-a00c-112ba550e495",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "99367025-743a-4f47-9dad-bcefaffdc5d0",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4b267d0d-0d4c-43a9-8398-1fdf2843965e",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7987ebf8-97e2-431b-8236-84f5bf607346",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5b67cc19-672a-46ca-ba9a-8f0890eaf92b",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "729d82db-db4a-44d9-829b-43f598a00eef",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "468c373e-e684-4406-a786-d53a904afa5b",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a6bb19fd-5310-418a-a294-4bf091b604df",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4c2a8ad3-3132-4dcf-81c3-860751b33c3c",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "34413bba-5253-489e-898a-58145dbeb1d6",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2d6443be-6d9b-453e-9c8e-29cef2f620d1",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9f9faa8f-f549-46e6-a4e0-ddf3cae776c8",
+      "chapter_number": 0,
+      "label": "Chapter 0",
+      "folder": "cp0",
+      "total_pages": 0
+    }
+  ],
+  "total_chapters": 12
 }
