@@ -1,0 +1,86 @@
+{
+  "title": "Zombie Horde",
+  "folder": "Zombie Horde",
+  "manga_id": "cd4897a0-adae-468c-a637-15d91caff089",
+  "chapters": [
+    {
+      "chapter_id": "00c6db63-3006-4e3f-9de1-de81181a0742",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "source": "shinigami"
+    },
+    {
+      "chapter_id": "53430b76-8f1b-4895-a8f1-899f9e74f284",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "source": "shinigami"
+    },
+    {
+      "chapter_id": "fa4033aa-0f99-4c5d-aaba-c4d6daabaeec",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "source": "shinigami"
+    },
+    {
+      "chapter_id": "b9d3f327-feeb-49fc-a926-512c2e5bdbba",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "source": "shinigami"
+    },
+    {
+      "chapter_id": "50eb187b-2567-4cd6-a2ad-9d4a5864c009",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "source": "shinigami"
+    },
+    {
+      "chapter_id": "ec00d1b0-bc04-4ead-a5e1-405a337e473a",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "source": "shinigami"
+    },
+    {
+      "chapter_id": "e86689fd-ec22-42c5-85ba-32dddf8691d8",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "source": "shinigami"
+    },
+    {
+      "chapter_id": "dbc724a9-1e1b-4b97-a1d7-e900f2907808",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "source": "shinigami"
+    },
+    {
+      "chapter_id": "4d4ab9b3-518e-4985-a760-7fece6e19f0e",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "source": "shinigami"
+    },
+    {
+      "chapter_id": "dcba0aac-342c-4fd2-baf9-9ff6ac144079",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "source": "shinigami"
+    },
+    {
+      "chapter_id": "68fd86b9-5108-44db-87eb-c24b4cd8f30b",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "source": "shinigami"
+    }
+  ],
+  "total_chapter": 11,
+  "latest_chapter": 11
+}
