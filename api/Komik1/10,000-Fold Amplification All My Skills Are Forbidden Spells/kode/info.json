@@ -86,7 +86,29 @@
       "label": "Chapter 12",
       "folder": "cp12",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "63fb5bb8-a0d3-4b95-acee-caac544b654f",
+      "chapter_number": 13,
+      "label": "Chapter 13",
+      "folder": "cp13",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ada1f245-6d7d-46bb-9183-a7732d4ac083",
+      "chapter_number": 14,
+      "label": "Chapter 14",
+      "folder": "cp14",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1502e483-fa10-4a3b-9121-98196834a73e",
+      "chapter_number": 15,
+      "label": "Chapter 15",
+      "folder": "cp15",
+      "total_pages": 0
     }
   ],
-  "total_chapters": 12
+  "total_chapters": 15,
+  "updated_at": "2026-12-19T09:13:22Z"
 }
