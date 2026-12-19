@@ -23103,6 +23103,19 @@
       "type": "Manga",
       "country_id": "JP",
       "rating": "8.5"
+    },
+    {
+      "title": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
+      "folder": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu",
+      "bucket": "komik2",
+      "source": "komiknesia",
+      "cover": "api/komik2/Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu/Label/cover.jpg?v=1",
+      "total_chapters": 13,
+      "total_chapter": 13,
+      "latest_chapter": 12,
+      "type": "Manga",
+      "country_id": "JP",
+      "rating": "8.5"
     }
   ],
   "total": 1722
