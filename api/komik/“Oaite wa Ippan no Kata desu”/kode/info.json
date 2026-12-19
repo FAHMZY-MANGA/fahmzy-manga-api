@@ -1,0 +1,30 @@
+{
+  "manga_id": "oaite-wa-ippan-no-kata-desu",
+  "title": "“Oaite wa Ippan no Kata desu”",
+  "folder": "“Oaite wa Ippan no Kata desu”",
+  "cover": "api/komik/“Oaite wa Ippan no Kata desu”/Label/cover.jpg",
+  "country_id": "JP",
+  "genres": [],
+  "rating": "8.5",
+  "description": "Baca “Oaite wa Ippan no Kata desu” bahasa Indonesia di FAHMZY.",
+  "total_chapters": 2,
+  "chapters": [
+    {
+      "chapter_id": "https://komiknesia.web.id/oaite-wa-ippan-no-kata-desu-chapter-1/",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 63
+    },
+    {
+      "chapter_id": "https://komiknesia.web.id/oaite-wa-ippan-no-kata-desu-chapter-2/",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 25
+    }
+  ],
+  "sinopsis": "Baca “Oaite wa Ippan no Kata desu” bahasa Indonesia di FAHMZY.",
+  "status": "Ongoing",
+  "type": "Manga"
+}
