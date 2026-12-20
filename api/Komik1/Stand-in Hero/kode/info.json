@@ -6,7 +6,7 @@
   "country_id": "KR",
   "rating": "7",
   "description": "Untuk menghindari ancaman dari Raja Iblis, penduduk dari dunia lain mulai memanggil para pejuang kuat dari berbagai dunia yang berbeda. Sementara itu, Song Yi-seok, seorang pegawai kantoran biasa, justru dipanggil hanya karena namanya kebetulan sama dengan nama seniman bela diri terkuat di Korea Selatan. Orang-orang dunia lain salah mengira dirinya sebagai sang pahlawan terkuat! Dalam sebuah petualangan yang berawal dari kebohongan, mampukah ia menyembunyikan jati dirinya yang biasa-biasa saja dan mengalahkan Raja Iblis?",
-  "total_chapters": 24,
+  "total_chapters": 25,
   "chapters": [
     {
       "chapter_id": "ac49d05f-5c20-400b-8c44-74dbc1c58b99",
@@ -175,6 +175,14 @@
       "label": "Chapter 25",
       "folder": "cp25",
       "total_pages": 27
+    },
+    {
+      "chapter_id": "8fe4fbde-f031-4125-9745-6b64929601ae",
+      "chapter_number": 26,
+      "label": "Chapter 26",
+      "folder": "cp26",
+      "total_pages": 0
     }
-  ]
+  ],
+  "updated_at": "2026-12-20T21:33:07Z"
 }
