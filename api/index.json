@@ -14304,7 +14304,8 @@
       "source": "komik",
       "manga_id": "0781b5fd-0fc4-4aed-b135-0ec00c9d48bb",
       "cover": "api/komik/MEMORY DIVER/Label/cover.jpg",
-      "total_chapters": 7
+      "total_chapters": 9,
+      "updated_at": "2026-12-23T07:53:20Z"
     },
     {
       "title": "Mercenary Enrollment",
@@ -18234,7 +18235,8 @@
       "source": "Komik1",
       "manga_id": "d2f4edfb-5823-41cf-bab6-6f353d14441d",
       "cover": "https://cdn.shinigami.gg/assets/cover/banner_1790655716779_iz6b1o.webp",
-      "total_chapters": 24
+      "total_chapters": 27,
+      "updated_at": "2026-12-23T07:53:20Z"
     },
     {
       "title": "The Blood Knight’s Villains",
@@ -20880,7 +20882,8 @@
       "source": "Komik1",
       "manga_id": "ebd4fce3-09c3-4fa0-9673-fe9d121f084e",
       "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795919682014_2x40le.jpg",
-      "total_chapters": 10
+      "total_chapters": 37,
+      "updated_at": "2026-12-23T07:53:20Z"
     },
     {
       "title": "The Tale of the Skeleton Messenger",
@@ -21285,7 +21288,8 @@
       "source": "Komik1",
       "manga_id": "cf54ac12-830b-49a7-9d83-bf74c4b27197",
       "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795921909709_csvpv0.jpg",
-      "total_chapters": 72
+      "total_chapters": 73,
+      "updated_at": "2026-12-23T07:53:20Z"
     },
     {
       "manga_id": "a25d3480-a903-4ecb-95aa-3928c0552a53",
@@ -21418,8 +21422,9 @@
         "romance"
       ],
       "rating": "8.8",
-      "total_chapters": 60,
-      "source": "Komik1"
+      "total_chapters": 62,
+      "source": "Komik1",
+      "updated_at": "2026-12-23T07:53:20Z"
     },
     {
       "title": "The Youngest Son Of A Rich Family",
