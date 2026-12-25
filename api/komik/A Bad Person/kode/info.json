@@ -2,11 +2,11 @@
   "manga_id": "965b599c-54d5-4f91-820a-750d8f252a04",
   "title": "A Bad Person",
   "folder": "A Bad Person",
-  "cover": "api/komik/A Bad Person/Label/cover.webp",
+  "cover": "https://cdn.shinigami.gg/assets/cover/95251fd9154f.webp",
   "country_id": "KR",
   "rating": "9.5",
   "description": "Seorang pria baik yang telah berusaha untuk membuat dirinya menjadi tipe pria ideal naksirnya selama sepuluh tahun Tetapi Suatu hari dia mengatakan bahwa dia menyukai anak lakilaki nakal Mulai hari ini dan seterusnya aku akan terlahir kembali sebagai anak nakal",
-  "total_chapters": 349,
+  "total_chapters": 351,
   "chapters": [
     {
       "chapter_id": "f35a8b52-fa5b-4935-804c-aa6bf0eb79b1",
@@ -2450,6 +2450,22 @@
       "label": "Chapter 332",
       "folder": "cp332",
       "total_pages": 24
+    },
+    {
+      "chapter_id": "9dca15e2-264a-4793-92ad-8a7b8a39c5ee",
+      "chapter_number": 333,
+      "label": "Chapter 333",
+      "folder": "cp333",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "acef8f90-3ffe-4547-b9fc-42e1986e72b6",
+      "chapter_number": 334,
+      "label": "Chapter 334",
+      "folder": "cp334",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
