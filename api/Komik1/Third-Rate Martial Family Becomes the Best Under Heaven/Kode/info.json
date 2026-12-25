@@ -2,7 +2,7 @@
   "manga_id": "64981b95-9c46-4109-929e-f18887288ae7",
   "title": "Third-Rate Martial Family Becomes the Best Under Heaven",
   "folder": "Third-Rate Martial Family Becomes the Best Under Heaven",
-  "cover": "api/komik/Third-Rate Martial Family Becomes the Best Under Heaven/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1786287663539_ibyzgj.jpg",
   "country_id": "KR",
   "genres": [
     "action",
@@ -13,7 +13,7 @@
   ],
   "rating": "7",
   "description": "“Seperti yang kuduga, Pedang Terbaik di antara Para Kesatria. Aku tak bisa membiarkanmu tetap hidup.” Baek Yang-hwi berada di ambang kematian setelah disergap secara tiba-tiba. Padahal… dia belum berhasil mengangkat keluarganya menjadi salah satu keluarga besar. Seharusnya begitu. “Benarkah aku kembali ke usia 8 tahun?” Keluarganya kelas tiga, tetapi bakatnya adalah yang terbaik sepanjang sejarah. Kehidupan keduanya dimulai. Kali ini, dia bersumpah akan menjadikan keluarganya keluarga paling kuat di seluruh dunia!",
-  "total_chapters": 38,
+  "total_chapters": 40,
   "chapters": [
     {
       "chapter_id": "fdc076cf-df6e-458c-b137-4ac4b59a24bb",
@@ -280,6 +280,22 @@
       "label": "Chapter 38",
       "folder": "cp38",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "cc5b6413-62a5-43ce-b748-021f92df61b9",
+      "chapter_number": 39,
+      "label": "Chapter 39",
+      "folder": "cp39",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "618722f3-6bee-4f48-860d-e483ec3b93b9",
+      "chapter_number": 40,
+      "label": "Chapter 40",
+      "folder": "cp40",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
