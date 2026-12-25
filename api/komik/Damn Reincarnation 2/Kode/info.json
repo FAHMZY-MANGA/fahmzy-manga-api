@@ -2,7 +2,7 @@
   "manga_id": "75fe04d8-b729-4801-86b6-90231bee01be",
   "title": "Damn Reincarnation 2",
   "folder": "Damn Reincarnation 2",
-  "cover": "api/komik/Damn Reincarnation 2/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795909451425_4jfsu2.jpg",
   "country_id": "KR",
   "genres": [
     "comedy",
@@ -13,7 +13,7 @@
   ],
   "rating": "9.5",
   "description": "Warrior Hamel bertualang dengan temantemannya untuk mengalahkan Demon King Namun setelah mati tepat sebelum pertempuran terakhir dengan Raja Iblis Waaah Apaapaan ini Dia bereinkarnasi sebagai keturunan dari rekan pejuangnya Vermouth Hamel yang sekarang dikenal sebagai Eugene Lionheart terlahir kembali dengan darah The Great Vermouth Dengan tubuh yang memiliki spesifikasi lebih tinggi sejak awal ia menunjukkan pertumbuhan eksplosif yang jauh melampaui apa yang telah ia capai dalam kehidupan sebelumnya Seiring dengan alasan yang tidak diketahui untuk reinkarnasinya datanglah kenyataan yang tidak nyaman karena harus hidup berdampingan dengan iblis Dia dihadapkan pada dunia yang membuatnya mempertanyakan segala sesuatu yang dia yakini",
-  "total_chapters": 23,
+  "total_chapters": 24,
   "chapters": [
     {
       "chapter_id": "8f9408b0-f58a-4f70-abc8-16d125f03d57",
@@ -175,6 +175,15 @@
       "label": "Chapter 23",
       "folder": "cp23",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "00660e7d-bc49-490e-806d-b543499964f7",
+      "chapter_number": 24,
+      "label": "Chapter 24",
+      "folder": "cp24",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
