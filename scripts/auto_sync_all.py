@@ -1,32 +1,61 @@
-import base64, json, os, re, time, urllib.parse, urllib.request
+import base64
+import html
+import json
+import os
+import re
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
 from datetime import datetime, timezone
 from curl_cffi import requests as cffi_requests
 
-TOKEN = os.environ.get("GH_TOKEN", "")
+TOKEN = os.environ.get("GH_TOKEN", "").strip()
 OWNER = "FAHMZY-MANGA"
 REPO = "fahmzy-manga-api"
 BRANCH = "main"
+BUCKETS = ("komik", "Komik1", "komik2")
+NEW_BUCKET = "komik2"
+BUCKET_RANK = {"komik": 0, "Komik1": 1, "komik2": 2}
+SYNC_ALL = os.environ.get("SYNC_ALL", "0") == "1"
+MAX_NEW_PER_RUN = int(os.environ.get("MAX_NEW_PER_RUN", "12"))
+MAX_REPAIR_PER_RUN = int(os.environ.get("MAX_REPAIR_PER_RUN", "35"))
+MAX_BACKLOG_PER_RUN = int(os.environ.get("MAX_BACKLOG_PER_RUN", "180"))
+SLOTS = 12  # cron tiap 2 jam -> seluruh katalog tercek minimal 1x per 24 jam
 
-BASES = ["https://api.shinigami.io/v1", "https://api-dev.shinigami.io/v1"]
-SHINI_HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36",
-    "Accept": "application/json",
-    "Origin": "https://s1.shinigami.mx",
-    "Referer": "https://s1.shinigami.mx/",
-}
+BASES = [
+    "https://api.shngm.io/v1",
+    "https://api.shinigami.io/v1",
+    "https://api-dev.shinigami.io/v1",
+]
+HEADER_SETS = [
+    {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36",
+        "Accept": "application/json",
+        "Origin": "https://shinigami.asia",
+        "Referer": "https://shinigami.asia/",
+    },
+    {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36",
+        "Accept": "application/json",
+        "Origin": "https://s1.shinigami.mx",
+        "Referer": "https://s1.shinigami.mx/",
+    },
+]
 
 def shini_get(path):
-    for attempt in range(3):
+    for attempt in range(2):
         for base in BASES:
-            try:
-                r = cffi_requests.get(base + path, headers=SHINI_HEADERS, impersonate="chrome120", timeout=15)
-                if r.status_code == 200:
-                    return r.json()
-                if r.status_code == 429:
-                    time.sleep(2.0)
-            except Exception:
-                continue
-        time.sleep(1.0 * (attempt + 1))
+            for hdr in HEADER_SETS:
+                try:
+                    r = cffi_requests.get(base + path, headers=hdr, impersonate="chrome120", timeout=15)
+                    if r.status_code == 200:
+                        return r.json()
+                    if r.status_code == 429:
+                        time.sleep(2.0)
+                except Exception:
+                    continue
+        time.sleep(0.8 * (attempt + 1))
     return None
 
 def gh(method, path, data=None):
@@ -39,14 +68,15 @@ def gh(method, path, data=None):
                 headers={
                     "Authorization": f"Bearer {TOKEN}",
                     "Accept": "application/vnd.github+json",
-                    "User-Agent": "FahmzyBot/1.0",
+                    "User-Agent": "FahmzyBot/2.0",
                     "Content-Type": "application/json",
                 },
             )
             with urllib.request.urlopen(req, timeout=60) as r:
-                return json.loads(r.read().decode("utf-8"))
+                raw = r.read().decode("utf-8")
+                return json.loads(raw) if raw else {}
         except urllib.error.HTTPError as e:
-            if e.code == 404:
+            if e.code == 404 and method == "GET":
                 return None
             if e.code in (500, 502, 503, 504) and attempt < 3:
                 time.sleep(2)
@@ -58,6 +88,72 @@ def gh(method, path, data=None):
                 continue
             return None
 
+def raw_get_json(repo_path):
+    enc = urllib.parse.quote(repo_path, safe="/")
+    url = f"https://raw.githubusercontent.com/{OWNER}/{REPO}/{BRANCH}/{enc}?_t={int(time.time())}"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "FahmzyBot/2.0"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return json.loads(r.read().decode("utf-8", "replace"))
+    except Exception:
+        return None
+
+def gh_put_json(repo_path, obj, message, compact=False):
+    text = json.dumps(obj, ensure_ascii=False, separators=(",", ":")) if compact else json.dumps(obj, ensure_ascii=False, indent=2)
+    b64 = base64.b64encode(text.encode("utf-8")).decode("utf-8")
+    blob = gh("POST", "/git/blobs", {"content": b64, "encoding": "base64"})
+    for attempt in range(3):
+        ref = gh("GET", f"/git/ref/heads/{BRANCH}")
+        parent_sha = ref["object"]["sha"]
+        parent_commit = gh("GET", f"/git/commits/{parent_sha}")
+        new_tree = gh("POST", "/git/trees", {
+            "base_tree": parent_commit["tree"]["sha"],
+            "tree": [{"path": repo_path, "mode": "100644", "type": "blob", "sha": blob["sha"]}],
+        })
+        new_commit = gh("POST", "/git/commits", {
+            "message": message,
+            "tree": new_tree["sha"],
+            "parents": [parent_sha],
+        })
+        try:
+            gh("PATCH", f"/git/refs/heads/{BRANCH}", {"sha": new_commit["sha"], "force": False})
+            return True
+        except urllib.error.HTTPError as e:
+            if e.code in (409, 422) and attempt < 2:
+                time.sleep(1.5)
+                continue
+            raise
+    return False
+
+def load_index():
+    j = raw_get_json("api/index.json")
+    if isinstance(j, (dict, list)):
+        return j
+    ref = gh("GET", f"/git/ref/heads/{BRANCH}")
+    commit = gh("GET", f"/git/commits/{ref['object']['sha']}")
+    tree = gh("GET", f"/git/trees/{commit['tree']['sha']}")
+    api_node = next(x for x in tree["tree"] if x["path"] == "api" and x["type"] == "tree")
+    api_tree = gh("GET", f"/git/trees/{api_node['sha']}")
+    idx_node = next(x for x in api_tree["tree"] if x["path"] == "index.json")
+    blob = gh("GET", f"/git/blobs/{idx_node['sha']}")
+    return json.loads(base64.b64decode(blob["content"]).decode("utf-8", "replace"))
+
+def norm_key(s):
+    s = html.unescape(str(s or ""))
+    return re.sub(r"\s+", " ", s).strip().lower()
+
+def clean_title(s):
+    return re.sub(r"\s+", " ", html.unescape(str(s or ""))).strip()
+
+def safe_folder_name(title):
+    t = clean_title(title)
+    t = re.sub(r'[\\/:*?"<>|]+', " ", t)
+    t = re.sub(r"\s+", " ", t).strip(" .")
+    return t[:120].strip(" .")
+
+def slugify(s):
+    return re.sub(r"[^a-z0-9]+", "-", norm_key(s)).strip("-")
+
 def is_uuid(v):
     return bool(re.match(r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$", str(v or "").strip(), re.I))
 
@@ -65,15 +161,48 @@ def ch_num(v):
     m = re.search(r"chapter[-_\s]*(\d+(?:\.\d+)?)", str(v or ""), re.I)
     if not m:
         m = re.search(r"(\d+(?:\.\d+)?)", str(v or ""))
-    return float(m.group(1)) if m else 999999
+    return float(m.group(1)) if m else 999999.0
 
-def slugify(s):
-    return re.sub(r"[^a-z0-9]+", "-", str(s or "").lower()).strip("-")
+def ch_max(chapters):
+    nums = [ch_num(c.get("chapter_number") or c.get("label") or c.get("folder")) for c in (chapters or []) if isinstance(c, dict)]
+    nums = [n for n in nums if n < 999999.0]
+    if not nums:
+        return 0
+    mx = max(nums)
+    return int(mx) if float(mx).is_integer() else mx
 
-def get_all_chapters_cursor(manga_id):
+def get_all_chapters(manga_id):
+    if not is_uuid(manga_id):
+        return []
     all_ch, seen_ids = [], set()
+    # 1) Fast path: page_size=100 (sesuai sync_info_uuid.py)
+    for page in range(1, 120):
+        res = shini_get(f"/chapter/{urllib.parse.quote(str(manga_id))}/list?page={page}&page_size=100&sort_by=chapter_number&sort_order=asc")
+        if not res:
+            break
+        data = res.get("data") or []
+        if not data:
+            break
+        added = 0
+        for item in data:
+            cid = str(item.get("chapter_id") or item.get("id") or "").strip()
+            if cid and cid not in seen_ids:
+                seen_ids.add(cid)
+                all_ch.append(item)
+                added += 1
+        meta = res.get("meta") or {}
+        tp = meta.get("total_page") or meta.get("last_page")
+        if tp and page >= int(tp):
+            break
+        if added == 0 or (not tp and len(data) < 100):
+            break
+        time.sleep(0.08)
+    if all_ch:
+        return all_ch
+
+    # 2) Fallback: cursor pagination
     cursor = None
-    for _ in range(150):
+    for _ in range(180):
         qs = "limit=12&sort_by=chapter_number&sort_order=asc"
         if cursor:
             qs += f"&cursor={urllib.parse.quote(str(cursor))}"
@@ -94,12 +223,75 @@ def get_all_chapters_cursor(manga_id):
         if not meta.get("has_next") or not meta.get("next_cursor") or added == 0:
             break
         cursor = meta["next_cursor"]
-        time.sleep(0.08)
+        time.sleep(0.06)
     return all_ch
 
+def extract_shini_cover(item):
+    for k in ("cover_image_url", "cover_portrait_url", "cover", "thumbnail", "image"):
+        v = item.get(k)
+        if isinstance(v, str) and v.startswith("http"):
+            return v
+    return ""
+
+def search_shinigami_manga(title):
+    t_clean = clean_title(title)
+    t_slug = slugify(t_clean)
+    if not t_clean:
+        return None
+    words = [w for w in re.split(r"[^a-zA-Z0-9]+", t_clean) if w]
+    queries = [t_clean]
+    if len(words) > 4:
+        queries.append(" ".join(words[:4]))
+    for q in queries:
+        eq = urllib.parse.quote(q)
+        for ep in (f"/manga/list?q={eq}&page=1&page_size=12", f"/manga/list?search={eq}&page=1&page_size=12"):
+            res = shini_get(ep)
+            rows = (res or {}).get("data") or []
+            for row in rows:
+                mid = str(row.get("manga_id") or row.get("id") or "").strip()
+                rt = clean_title(row.get("title") or row.get("name") or "")
+                rs = slugify(rt)
+                if not is_uuid(mid) or not rs:
+                    continue
+                if rs == t_slug or (len(t_slug) >= 8 and (rs.startswith(t_slug) or t_slug.startswith(rs))):
+                    return row
+    return None
+
+def discover_latest_shinigami():
+    found, seen = [], set()
+    for page in (1, 2):
+        rows = []
+        for ep in (
+            f"/manga/list?page={page}&page_size=24&sort=latest&sort_order=desc",
+            f"/manga/list?page={page}&page_size=24&sort_by=latest_chapter_time&sort_order=desc",
+            f"/manga/list?page={page}&page_size=24",
+        ):
+            res = shini_get(ep)
+            cand = (res or {}).get("data") or []
+            if cand:
+                rows = cand
+                break
+        for row in rows:
+            mid = str(row.get("manga_id") or row.get("id") or "").strip()
+            title = clean_title(row.get("title") or row.get("name") or "")
+            if not is_uuid(mid) or not title or mid in seen:
+                continue
+            seen.add(mid)
+            found.append({
+                "manga_id": mid,
+                "title": title,
+                "cover": extract_shini_cover(row),
+                "description": clean_title(row.get("description") or row.get("synopsis") or ""),
+                "format": row.get("taxonomy", {}).get("Format", [{}])[0].get("name", "") if isinstance(row.get("taxonomy"), dict) and row.get("taxonomy", {}).get("Format") else "",
+                "status": "Ongoing",
+                "source": "shinigami",
+            })
+        time.sleep(0.15)
+    return found
+
 def search_komiknesia(title):
-    words = [w for w in re.split(r"[^a-zA-Z0-9]+", title) if w]
-    q = " ".join(words[:4]) if words else title
+    words = [w for w in re.split(r"[^a-zA-Z0-9]+", clean_title(title)) if w]
+    q = " ".join(words[:4]) if words else clean_title(title)
     try:
         r = cffi_requests.get(f"https://komiknesia.web.id/?s={urllib.parse.quote(q)}", impersonate="chrome120", timeout=15)
         if r.status_code != 200:
@@ -108,35 +300,171 @@ def search_komiknesia(title):
         target_slug = slugify(title)
         for lk in links:
             lk_slug = lk.rstrip("/").split("/")[-1]
-            if target_slug.startswith(lk_slug[:12]) or lk_slug.startswith(target_slug[:12]):
+            if lk_slug == target_slug or (len(target_slug) >= 10 and (target_slug.startswith(lk_slug[:12]) or lk_slug.startswith(target_slug[:12]))):
                 return lk
     except Exception:
         pass
     return None
 
+def discover_latest_komiknesia():
+    found, seen = [], set()
+    for url in ("https://komiknesia.web.id/", "https://komiknesia.web.id/manga/?order=update"):
+        try:
+            r = cffi_requests.get(url, impersonate="chrome120", timeout=15)
+            if r.status_code != 200:
+                continue
+            links = re.findall(r'href="(https://komiknesia\.web\.id/manga/[^"?#]+/)"', r.text)
+            for lk in links:
+                if lk in seen:
+                    continue
+                seen.add(lk)
+                slug = lk.rstrip("/").split("/")[-1]
+                title = clean_title(slug.replace("-", " ").title())
+                found.append({"source": "komiknesia", "detail_url": lk, "slug": slug, "title": title})
+                if len(found) >= 24:
+                    return found
+        except Exception:
+            continue
+    return found
+
 def fetch_komiknesia_detail(detail_url):
     try:
         r = cffi_requests.get(detail_url, impersonate="chrome120", timeout=15)
         if r.status_code != 200:
-            return None, []
+            return "", "", []
+        tm = re.search(r'<h1[^>]*class="[^"]*entry-title[^"]*"[^>]*>(.*?)</h1>', r.text, re.S | re.I)
+        title = clean_title(re.sub(r"<[^>]+>", "", tm.group(1))) if tm else ""
         cm = re.search(r'<img[^>]+class="[^"]*wp-post-image[^"]*"[^>]+src="([^"]+)"', r.text) or re.search(r'property="og:image"\s+content="([^"]+)"', r.text)
         cover = cm.group(1) if cm else ""
         slug = detail_url.rstrip("/").split("/")[-1]
         chs = re.findall(rf'href="(https://komiknesia\.web\.id/[^"]*{re.escape(slug[:15])}[^"]*chapter[^"]*)"', r.text, re.I)
         if not chs:
             chs = re.findall(r'href="(https://komiknesia\.web\.id/[^"]*chapter-[0-9]+[^"]*)"', r.text, re.I)
-        return cover, sorted(set(chs), key=ch_num)
+        return title, cover, sorted(set(chs), key=ch_num)
     except Exception:
-        return None, []
+        return "", "", []
+
+def read_info_fast(base_name, folder):
+    for kp in ("Kode/info.json", "kode/info.json"):
+        p = f"api/{base_name}/{folder}/{kp}"
+        data = raw_get_json(p)
+        if isinstance(data, dict):
+            return p, data
+    return f"api/{base_name}/{folder}/Kode/info.json", {}
+
+def merge_shini_chapters(old_chs, shini_chs):
+    existing_cids = {str(c.get("chapter_id") or "").strip() for c in old_chs if c.get("chapter_id")}
+    existing_nums = {ch_num(c.get("chapter_number") or c.get("label") or c.get("folder")) for c in old_chs}
+    merged = list(old_chs)
+    added = 0
+    for c in shini_chs:
+        cid = str(c.get("chapter_id") or c.get("id") or "").strip()
+        num = c.get("chapter_number")
+        if num is None or not cid:
+            continue
+        nv = int(num) if float(num).is_integer() else float(num)
+        nkey = ch_num(nv)
+        if cid in existing_cids or nkey in existing_nums:
+            continue
+        merged.append({
+            "chapter_id": cid,
+            "chapter_number": nv,
+            "label": f"Chapter {nv}",
+            "folder": "cp" + str(nv).replace(".", "_"),
+            "total_pages": 0,
+        })
+        existing_cids.add(cid)
+        existing_nums.add(nkey)
+        added += 1
+    if added > 0:
+        merged.sort(key=lambda x: ch_num(x.get("chapter_number") or x.get("label") or x.get("folder")))
+    return merged, added
+
+def merge_kn_chapters(old_chs, ch_urls):
+    existing_nums = {ch_num(c.get("chapter_number") or c.get("label") or c.get("folder")) for c in old_chs if isinstance(c, dict)}
+    merged = list(old_chs) if old_chs else []
+    added = 0
+    for u in ch_urls:
+        n = ch_num(u)
+        if n >= 999999.0 or n in existing_nums:
+            continue
+        nv = int(n) if float(n).is_integer() else float(n)
+        merged.append({
+            "chapter_id": u,
+            "chapter_url": u,
+            "chapter_number": nv,
+            "label": f"Chapter {nv}",
+            "folder": "cp" + str(nv).replace(".", "_"),
+            "source": "komiknesia",
+            "total_pages": 0,
+        })
+        existing_nums.add(n)
+        added += 1
+    if added > 0:
+        merged.sort(key=lambda x: ch_num(x.get("chapter_number") or x.get("label") or x.get("folder")))
+    return merged, added
+
+def build_index_entry(base_name, folder, info, old_entry=None, updated_at=None):
+    e = dict(old_entry or {})
+    chs = [c for c in (info.get("chapters") or []) if isinstance(c, dict)]
+    tc = len(chs) if chs else int(info.get("total_chapters") or e.get("total_chapters") or 0)
+    e["folder"] = folder
+    e["title"] = clean_title(info.get("title") or e.get("title") or folder)
+    e["base"] = base_name
+    e["bucket"] = base_name
+    e["manga_id"] = str(info.get("manga_id") or e.get("manga_id") or "")
+    if info.get("source"):
+        e["source"] = info["source"]
+    elif not e.get("source"):
+        e["source"] = base_name
+    if info.get("cover"):
+        e["cover"] = info["cover"]
+    elif not e.get("cover"):
+        e["cover"] = f"api/{base_name}/{folder}/Label/cover.jpg"
+    e["total_chapters"] = tc
+    if chs:
+        e["latest_chapter"] = ch_max(chs)
+    if updated_at:
+        e["updated_at"] = updated_at
+    elif info.get("updated_at"):
+        e["updated_at"] = info["updated_at"]
+    return e
+
+def pick_winner(candidates):
+    best = None
+    best_score = (-1, -1, -1, -1)
+    for b, folder in candidates:
+        tp, info = read_info_fast(b, folder)
+        chs = [c for c in (info.get("chapters") or []) if isinstance(c, dict)]
+        score = (
+            1 if is_uuid(info.get("manga_id")) else 0,
+            len(chs),
+            int(info.get("total_chapters") or 0) if str(info.get("total_chapters") or "").isdigit() else 0,
+            -BUCKET_RANK.get(b, 9),
+        )
+        if score > best_score:
+            best_score = score
+            best = (b, folder, tp, info)
+    return best
 
 def main():
+    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     print("Memuat api/index.json ...", flush=True)
-    idx_file = gh("GET", "/contents/api/index.json")
-    raw_idx = json.loads(base64.b64decode(idx_file["content"]).decode("utf-8"))
+    raw_idx = load_index()
     is_list = isinstance(raw_idx, list)
-    items = raw_idx if is_list else raw_idx.get("items", raw_idx.get("komik", []))
-    idx_map = {(x.get("folder") or x.get("title") or "").strip().lower(): x for x in items if (x.get("folder") or x.get("title"))}
-    idx_changed = False
+    base_items = raw_idx if is_list else ([raw_idx.get("items") or [], raw_idx.get("komik") or []])
+    idx_map = {}
+    if is_list:
+        for x in raw_idx:
+            k = norm_key(x.get("folder") or x.get("title"))
+            if k:
+                idx_map[k] = dict(x)
+    else:
+        for src in (raw_idx.get("komik") or [], raw_idx.get("items") or []):
+            for x in src:
+                k = norm_key(x.get("folder") or x.get("title"))
+                if k:
+                    idx_map[k] = {**idx_map[k], **x} if k in idx_map else dict(x)
 
     ref = gh("GET", f"/git/ref/heads/{BRANCH}")
     commit = gh("GET", f"/git/commits/{ref['object']['sha']}")
@@ -144,145 +472,266 @@ def main():
     api_entry = next(x for x in root_tree["tree"] if x["path"] == "api" and x["type"] == "tree")
     api_tree = gh("GET", f"/git/trees/{api_entry['sha']}")
 
-    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-
-    for base_name in ("komik", "Komik1"):
-        base_entry = next((x for x in api_tree["tree"] if x["path"] == base_name and x["type"] == "tree"), None)
-        if not base_entry:
+    # Kumpulkan semua folder dan deduplikasi lintas bucket
+    groups = {}
+    for base_name in BUCKETS:
+        be = next((x for x in api_tree["tree"] if x["path"] == base_name and x["type"] == "tree"), None)
+        if not be:
             continue
-        folders = [x for x in gh("GET", f"/git/trees/{base_entry['sha']}")["tree"] if x["type"] == "tree"]
-        total = len(folders)
-        print(f"\n=== AUTO SYNC api/{base_name} ({total} folder) ===", flush=True)
+        dirs = [x["path"] for x in gh("GET", f"/git/trees/{be['sha']}")["tree"] if x["type"] == "tree"]
+        print(f"Bucket api/{base_name}: {len(dirs)} folder", flush=True)
+        for d in dirs:
+            groups.setdefault(norm_key(d), []).append((base_name, d))
 
-        for i, f in enumerate(folders, 1):
-            name = f["path"]
-            upper_path = f"api/{base_name}/{name}/Kode/info.json"
-            lower_path = f"api/{base_name}/{name}/kode/info.json"
-            f_obj = gh("GET", f"/contents/{urllib.parse.quote(upper_path)}")
-            target_path = upper_path if f_obj else lower_path
-            if not f_obj:
-                f_obj = gh("GET", f"/contents/{urllib.parse.quote(lower_path)}")
+    print(f"Total folder unik (tanpa duplikat): {len(groups)}", flush=True)
 
-            existing_sha = f_obj["sha"] if f_obj else None
-            info = {}
-            if f_obj:
-                try:
-                    info = json.loads(base64.b64decode(f_obj["content"]).decode("utf-8"))
-                except Exception:
-                    info = {}
+    winners = {}      # norm_key -> (base, folder)
+    slug_map = {}     # slug -> norm_key
+    uuid_map = {}     # uuid -> norm_key
+    idx_changed = False
 
-            old_chs = [c for c in (info.get("chapters") or []) if isinstance(c, dict)]
-            # Skip cepat jika sudah > 12 ch dan bukan kelipatan 12
-            if len(old_chs) > 12 and (len(old_chs) % 12 != 0):
-                continue
-
-            key = name.lower()
-            idx_item = idx_map.get(key)
-            if not info.get("manga_id") and idx_item and idx_item.get("manga_id"):
-                info["manga_id"] = idx_item["manga_id"]
-            if not info.get("title"):
-                info["title"] = (idx_item.get("title") if idx_item else None) or name
-            if not info.get("folder"):
-                info["folder"] = name
-
-            title = info["title"]
-            manga_id = str(info.get("manga_id") or "").strip()
-            updated_info = False
-
-            # 1. Shinigami Cursor
-            shini_chs = get_all_chapters_cursor(manga_id) if is_uuid(manga_id) else []
-            if shini_chs:
-                existing_cids = {str(c.get("chapter_id") or "").strip() for c in old_chs if c.get("chapter_id")}
-                existing_nums = {ch_num(c.get("chapter_number") or c.get("label") or c.get("folder")) for c in old_chs}
-                merged = list(old_chs)
-                added = 0
-                for c in shini_chs:
-                    cid = str(c.get("chapter_id") or c.get("id") or "").strip()
-                    num = c.get("chapter_number")
-                    if num is None or not cid:
-                        continue
-                    nv = int(num) if float(num).is_integer() else float(num)
-                    if cid in existing_cids or ch_num(nv) in existing_nums:
-                        continue
-                    merged.append({"chapter_id": cid, "chapter_number": nv, "label": f"Chapter {nv}", "folder": "cp" + str(nv).replace(".", "_"), "total_pages": 0})
-                    existing_cids.add(cid)
-                    existing_nums.add(ch_num(nv))
-                    added += 1
-                if added > 0 or existing_sha is None:
-                    merged.sort(key=lambda x: ch_num(x.get("chapter_number") or x.get("label") or x.get("folder")))
-                    info["chapters"] = merged
-                    info["total_chapters"] = len(merged)
-                    info["updated_at"] = now_iso
-                    updated_info = True
-                    print(f"  [{i}/{total}] SHINI +{added} -> {len(merged)} ch : {name}", flush=True)
-            # 2. Fallback Komiknesia
-            elif len(old_chs) <= 1:
-                detail_url = search_komiknesia(title)
-                if detail_url:
-                    cover, ch_urls = fetch_komiknesia_detail(detail_url)
-                    if ch_urls:
-                        merged, seen_nums = [], set()
-                        for u in ch_urls:
-                            n = ch_num(u)
-                            if n == 999999 or n in seen_nums:
-                                continue
-                            seen_nums.add(n)
-                            nv = int(n) if float(n).is_integer() else float(n)
-                            merged.append({"chapter_id": u, "chapter_url": u, "chapter_number": nv, "label": f"Chapter {nv}", "folder": "cp" + str(nv).replace(".", "_"), "source": "komiknesia", "total_pages": 0})
-                        if len(merged) > len(old_chs):
-                            merged.sort(key=lambda x: ch_num(x["chapter_number"]))
-                            info["source"] = "komiknesia"
-                            info["source_url"] = detail_url
-                            if cover and not info.get("cover"):
-                                info["cover"] = cover
-                            info["chapters"] = merged
-                            info["total_chapters"] = len(merged)
-                            info["updated_at"] = now_iso
-                            updated_info = True
-                            print(f"  [{i}/{total}] KN    {len(merged)} ch : {name}", flush=True)
-
-            if updated_info:
-                payload = {
-                    "message": f"auto-sync: {name} ({info['total_chapters']} ch)",
-                    "content": base64.b64encode(json.dumps(info, ensure_ascii=False, indent=2).encode("utf-8")).decode("utf-8"),
-                }
-                if existing_sha:
-                    payload["sha"] = existing_sha
-                gh("PUT", f"/contents/{urllib.parse.quote(target_path)}", payload)
-
-                # Langsung update entri api/index.json agar muncul di Home
-                if idx_item is not None:
-                    idx_item["total_chapters"] = info["total_chapters"]
-                    idx_item["updated_at"] = now_iso
-                    if info.get("cover") and not idx_item.get("cover"):
-                        idx_item["cover"] = info["cover"]
-                else:
-                    new_entry = {
-                        "folder": name,
-                        "title": title,
-                        "base": base_name,
-                        "manga_id": info.get("manga_id", ""),
-                        "cover": info.get("cover", ""),
-                        "total_chapters": info["total_chapters"],
-                        "updated_at": now_iso,
-                    }
-                    items.append(new_entry)
-                    idx_map[key] = new_entry
+    # Resolve duplikat + pastikan semua folder (termasuk komik2) ada di idx_map
+    for k, cands in groups.items():
+        if len(cands) > 1:
+            b, folder, tp, info = pick_winner(cands)
+            print(f"[DEDUP] {folder} -> pilih api/{b}/{folder} (dari {[c[0] for c in cands]})", flush=True)
+            winners[k] = (b, folder)
+            idx_map[k] = build_index_entry(b, folder, info, idx_map.get(k))
+            idx_changed = True
+        else:
+            b, folder = cands[0]
+            winners[k] = (b, folder)
+            if k not in idx_map:
+                _, info = read_info_fast(b, folder)
+                idx_map[k] = build_index_entry(b, folder, info, None)
+                print(f"[INDEX+] Tambahkan dari api/{b}: {folder}", flush=True)
                 idx_changed = True
-                time.sleep(0.15)
+            else:
+                idx_map[k]["folder"] = folder
+                idx_map[k]["base"] = b
+                idx_map[k]["bucket"] = b
+                idx_map[k]["title"] = clean_title(idx_map[k].get("title") or folder)
+        slug_map[slugify(folder)] = k
+        slug_map[slugify(idx_map[k].get("title") or folder)] = k
+        mid = str(idx_map[k].get("manga_id") or "").strip().lower()
+        if is_uuid(mid):
+            uuid_map[mid] = k
 
-    # Rebuild / commit api/index.json jika ada perubahan
-    if idx_changed:
-        print("\nMengupdate api/index.json untuk halaman Home...", flush=True)
-        new_idx_data = items if is_list else {**raw_idx, "items": items}
-        gh("PUT", "/contents/api/index.json", {
-            "message": f"auto-sync: update api/index.json ({now_iso})",
-            "content": base64.b64encode(json.dumps(new_idx_data, ensure_ascii=False, indent=2).encode("utf-8")).decode("utf-8"),
-            "sha": idx_file["sha"],
-        })
-        print("api/index.json BERHASIL diperbarui!", flush=True)
+    def sync_existing(k, hint_uuid="", reason="backlog"):
+        nonlocal idx_changed
+        base_name, folder = winners[k]
+        target_path, info = read_info_fast(base_name, folder)
+        idx_item = idx_map.get(k) or {}
+        old_chs = [c for c in (info.get("chapters") or []) if isinstance(c, dict)]
+        if not info.get("title"):
+            info["title"] = clean_title(idx_item.get("title") or folder)
+        if not info.get("folder"):
+            info["folder"] = folder
+        if not info.get("manga_id") and idx_item.get("manga_id"):
+            info["manga_id"] = idx_item["manga_id"]
+
+        title = clean_title(info["title"])
+        manga_id = str(info.get("manga_id") or "").strip()
+        uuid_fixed = False
+        if not is_uuid(manga_id):
+            if is_uuid(hint_uuid):
+                manga_id = hint_uuid
+                info["manga_id"] = manga_id
+                uuid_fixed = True
+            else:
+                hit = search_shinigami_manga(title)
+                if hit:
+                    mid = str(hit.get("manga_id") or hit.get("id") or "").strip()
+                    if is_uuid(mid):
+                        manga_id = mid
+                        info["manga_id"] = manga_id
+                        if not info.get("cover") and extract_shini_cover(hit):
+                            info["cover"] = extract_shini_cover(hit)
+                        uuid_fixed = True
+
+        updated = uuid_fixed
+        added = 0
+        # 1) Shinigami API
+        shini_chs = get_all_chapters(manga_id) if is_uuid(manga_id) else []
+        if shini_chs:
+            merged, added = merge_shini_chapters(old_chs, shini_chs)
+            if added > 0:
+                info["chapters"] = merged
+                info["total_chapters"] = len(merged)
+                info["source"] = "shinigami"
+                info["updated_at"] = now_iso
+                updated = True
+                print(f"  [{reason}] SHINI +{added} -> {len(merged)} ch : {folder}", flush=True)
+            elif len(old_chs) != int(info.get("total_chapters") or 0):
+                info["total_chapters"] = len(old_chs)
+                updated = True
+        # 2) Komiknesia fallback / updater (tanpa batas <= 1 chapter!)
+        elif info.get("source") == "komiknesia" or len(old_chs) <= 1:
+            detail_url = info.get("source_url") if str(info.get("source_url") or "").startswith("https://komiknesia") else search_komiknesia(title)
+            if detail_url:
+                kn_title, cover, ch_urls = fetch_komiknesia_detail(detail_url)
+                if ch_urls:
+                    merged, added = merge_kn_chapters(old_chs, ch_urls)
+                    if added > 0:
+                        info["chapters"] = merged
+                        info["total_chapters"] = len(merged)
+                        info["source"] = "komiknesia"
+                        info["source_url"] = detail_url
+                        if cover and not info.get("cover"):
+                            info["cover"] = cover
+                        info["updated_at"] = now_iso
+                        updated = True
+                        print(f"  [{reason}] KN +{added} -> {len(merged)} ch : {folder}", flush=True)
+
+        if updated:
+            gh_put_json(target_path, info, f"auto-sync: {folder} ({len(info.get('chapters') or [])} ch)")
+            if is_uuid(manga_id):
+                uuid_map[manga_id.lower()] = k
+            idx_map[k] = build_index_entry(base_name, folder, info, idx_item, now_iso if added > 0 else None)
+            idx_changed = True
+            time.sleep(0.12)
+        return updated
+
+    def create_new_comic(title, info, source_label):
+        nonlocal idx_changed
+        folder = safe_folder_name(title)
+        if not folder:
+            return False
+        k = norm_key(folder)
+        sl = slugify(folder)
+        mid = str(info.get("manga_id") or "").strip().lower()
+        if k in winners or sl in slug_map or (is_uuid(mid) and mid in uuid_map):
+            return False
+        info["folder"] = folder
+        info["title"] = clean_title(title)
+        info["total_chapters"] = len(info.get("chapters") or [])
+        info["updated_at"] = now_iso
+        target_path = f"api/{NEW_BUCKET}/{folder}/Kode/info.json"
+        gh_put_json(target_path, info, f"auto-sync(new): {folder} ({info['total_chapters']} ch)")
+        winners[k] = (NEW_BUCKET, folder)
+        slug_map[sl] = k
+        if is_uuid(mid):
+            uuid_map[mid] = k
+        idx_map[k] = build_index_entry(NEW_BUCKET, folder, info, None, now_iso)
+        idx_changed = True
+        print(f"  [NEW:{source_label}] +{info['total_chapters']} ch -> api/{NEW_BUCKET}/{folder}", flush=True)
+        time.sleep(0.18)
+        return True
+
+    # === TAHAP A: Feed terbaru Shinigami (update existing + auto-add baru) ===
+    print("\n=== TAHAP A: CEK UPDATE & KOMIK BARU SHINIGAMI ===", flush=True)
+    added_new = 0
+    touched = set()
+    for row in discover_latest_shinigami():
+        try:
+            mid = row["manga_id"].lower()
+            k = uuid_map.get(mid) or slug_map.get(slugify(row["title"]))
+            if k:
+                if k not in touched:
+                    touched.add(k)
+                    sync_existing(k, hint_uuid=row["manga_id"], reason="latest-shini")
+            elif added_new < MAX_NEW_PER_RUN:
+                chs = get_all_chapters(row["manga_id"])
+                if not chs:
+                    continue
+                merged, _ = merge_shini_chapters([], chs)
+                info = {
+                    "title": row["title"],
+                    "manga_id": row["manga_id"],
+                    "source": "shinigami",
+                    "cover": row["cover"],
+                    "description": row["description"],
+                    "format": row["format"],
+                    "status": row["status"],
+                    "chapters": merged,
+                    "total_chapters": len(merged),
+                    "updated_at": now_iso,
+                }
+                if create_new_comic(row["title"], info, "SHINI"):
+                    added_new += 1
+        except Exception as e:
+            print(f"  [WARN] SHINI feed {row.get('title')}: {e}", flush=True)
+
+    # === TAHAP B: Feed terbaru Komiknesia (update existing + auto-add baru) ===
+    print("\n=== TAHAP B: CEK UPDATE & KOMIK BARU KOMIKNESIA ===", flush=True)
+    for row in discover_latest_komiknesia():
+        try:
+            k = slug_map.get(row["slug"]) or slug_map.get(slugify(row["title"]))
+            if k:
+                if k not in touched:
+                    touched.add(k)
+                    sync_existing(k, reason="latest-kn")
+            elif added_new < MAX_NEW_PER_RUN:
+                kn_title, cover, ch_urls = fetch_komiknesia_detail(row["detail_url"])
+                final_title = kn_title or row["title"]
+                if slugify(final_title) in slug_map:
+                    continue
+                if not ch_urls:
+                    continue
+                merged, _ = merge_kn_chapters([], ch_urls)
+                info = {
+                    "title": final_title,
+                    "manga_id": "",
+                    "source": "komiknesia",
+                    "source_url": row["detail_url"],
+                    "cover": cover,
+                    "chapters": merged,
+                    "total_chapters": len(merged),
+                    "updated_at": now_iso,
+                }
+                if create_new_comic(final_title, info, "KN"):
+                    added_new += 1
+        except Exception as e:
+            print(f"  [WARN] KN feed {row.get('title')}: {e}", flush=True)
+
+    # === TAHAP C: Repair non-UUID (seperti Demonic Emperor) + Rotasi Backlog ===
+    print("\n=== TAHAP C: REPAIR UUID & BACKLOG SWEEP ===", flush=True)
+    slot = (datetime.now(timezone.utc).hour // 2) % SLOTS
+    all_keys = sorted(winners.keys())
+    repaired = 0
+    swept = 0
+    for idx_i, k in enumerate(all_keys):
+        if k in touched:
+            continue
+        it = idx_map.get(k) or {}
+        mid = str(it.get("manga_id") or "").strip()
+        needs_uuid = not is_uuid(mid)
+        if needs_uuid and (SYNC_ALL or repaired < MAX_REPAIR_PER_RUN):
+            if SYNC_ALL or (idx_i % SLOTS == slot) or norm_key(it.get("title") or "") == "demonic emperor":
+                repaired += 1
+                try:
+                    sync_existing(k, reason="repair")
+                except Exception as e:
+                    print(f"  [WARN] repair {k}: {e}", flush=True)
+                continue
+        if SYNC_ALL or (idx_i % SLOTS == slot and swept < MAX_BACKLOG_PER_RUN):
+            swept += 1
+            try:
+                sync_existing(k, reason=f"slot-{slot}")
+            except Exception as e:
+                print(f"  [WARN] sweep {k}: {e}", flush=True)
+
+    # === TAHAP D: Rebuild api/index.json (dedup + sinkron items & komik) ===
+    if idx_changed or SYNC_ALL:
+        print("\n=== TAHAP D: REBUILD api/index.json ===", flush=True)
+        final_list = list(idx_map.values())
+        final_list.sort(key=lambda x: (
+            str(x.get("updated_at") or ""),
+            float(x.get("latest_chapter") or x.get("total_chapters") or 0),
+        ), reverse=True)
+        if is_list:
+            new_idx_data = final_list
+        else:
+            new_idx_data = {
+                "items": final_list,
+                "total": len(final_list),
+                "total_komik": len(final_list),
+                "updated_at": now_iso,
+            }
+        gh_put_json("api/index.json", new_idx_data, f"auto-sync: rebuild api/index.json ({len(final_list)} judul, {now_iso})", compact=True)
+        print(f"api/index.json UPDATED! total={len(final_list)}", flush=True)
     else:
-        print("\nTidak ada chapter baru, api/index.json tetap.", flush=True)
+        print("\nTidak ada perubahan baru di run ini.", flush=True)
 
 if __name__ == "__main__":
     main()
