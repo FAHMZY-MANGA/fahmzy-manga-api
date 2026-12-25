@@ -2,7 +2,7 @@
   "manga_id": "63b75631-19f8-4bf7-a686-19fa6531d26d",
   "title": "The Last All-Knowing Man Collected Trillions of Stuff from Day One",
   "folder": "The Last All-Knowing Man Collected Trillions of Stuff from Day One",
-  "cover": "api/komik/The Last All-Knowing Man Collected Trillions of Stuff from Day One/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/41fbb2f8-f81d-42e8-ae0b-026ae7a47c0a.jpg",
   "country_id": "CN",
   "genres": [
     "action",
@@ -13,7 +13,7 @@
   ],
   "rating": "7.5",
   "description": "Garis besarnya sih, mc tau segalanya tentang masa depan karena dia jadi manusia terakhir di kehidupan sebelumnya, dan mulai menimbun banyak persediaan lalu menjadi kuat",
-  "total_chapters": 123,
+  "total_chapters": 125,
   "chapters": [
     {
       "chapter_id": "aab4f577-1fae-4f18-9290-7354faecdc85",
@@ -875,6 +875,22 @@
       "label": "Chapter 123",
       "folder": "cp123",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "f02da7cc-8a04-4e45-9d56-4c28f4a92eac",
+      "chapter_number": 124,
+      "label": "Chapter 124",
+      "folder": "cp124",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4c058365-0956-4bbf-b7c2-540de301150e",
+      "chapter_number": 125,
+      "label": "Chapter 125",
+      "folder": "cp125",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
