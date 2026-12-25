@@ -2,7 +2,7 @@
   "manga_id": "a75decc3-b2f3-4643-8a5a-c175cac24817",
   "title": "My Simulated Path to Immortality",
   "folder": "My Simulated Path to Immortality",
-  "cover": "api/komik/My Simulated Path to Immortality/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1769594379218_ehve9z.jpg",
   "country_id": "CN",
   "genres": [
     "action",
@@ -14,7 +14,7 @@
   ],
   "rating": "7",
   "description": "Jalan menuju keabadian memang luar biasa sulit! Terlebih lagi di dunia kultivasi yang telah sepenuhnya berubah karena wabah mematikan! Manusia biasa membawa penyakit itu, dan bila seorang kultivator bersentuhan dengannya, paling ringan kekuatan kultivasinya akan melemah, dan paling parah, ia harus mengembalikan Dao-nya kepada langit. Karena itu, manusia fana dan para abadi kini terpisah selamanya. Baca hanya di Soulscans.my.id Aku bereinkarnasi ke dunia ini dengan penuh ambisi besar, namun hanya bisa berjuang di antara para manusia fana, menyia-nyiakan hidupku begitu saja. Beruntung, di saat-saat terakhir menjelang kematian, aku membangkitkan sebuah harta misterius—harta yang mampu mengubah kenyataan menjadi ilusi, menjadikan kehidupanku yang nyata tak lebih dari mimpi sesaat, dan memberiku kesempatan untuk kembali ke saat pertama kali aku tiba!",
-  "total_chapters": 102,
+  "total_chapters": 109,
   "chapters": [
     {
       "chapter_id": "e7c65d3b-d269-447b-aef9-c72eefa6b378",
@@ -729,6 +729,57 @@
       "label": "Chapter 102",
       "folder": "cp102",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "9aad105c-022a-4c53-8e12-5ea92d86e601",
+      "chapter_number": 103,
+      "label": "Chapter 103",
+      "folder": "cp103",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "530e4667-48a8-41b2-a993-ca4d711272e1",
+      "chapter_number": 104,
+      "label": "Chapter 104",
+      "folder": "cp104",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ffee160a-cff0-4feb-893d-1996db9e8d7c",
+      "chapter_number": 105,
+      "label": "Chapter 105",
+      "folder": "cp105",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "34d49263-4dcd-48e7-8c0a-eef6982407c1",
+      "chapter_number": 106,
+      "label": "Chapter 106",
+      "folder": "cp106",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f5922231-9c79-47e6-bc84-9270e05c532f",
+      "chapter_number": 107,
+      "label": "Chapter 107",
+      "folder": "cp107",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3bf8d633-e4f6-4f17-b088-a8170a828ddd",
+      "chapter_number": 108,
+      "label": "Chapter 108",
+      "folder": "cp108",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "772923da-e781-42a6-bac9-1c9ee254569f",
+      "chapter_number": 109,
+      "label": "Chapter 109",
+      "folder": "cp109",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
