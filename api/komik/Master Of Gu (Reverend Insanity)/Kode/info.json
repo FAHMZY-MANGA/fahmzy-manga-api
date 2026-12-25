@@ -2,7 +2,7 @@
   "manga_id": "4ffd2295-9e56-4dec-adb7-2c3a088f1042",
   "title": "Master Of Gu (Reverend Insanity)",
   "folder": "Master Of Gu (Reverend Insanity)",
-  "cover": "api/komik/Master Of Gu (Reverend Insanity)/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/6caa8ce2-1bb3-43f3-a1a8-2a888b2e5f4e.jpg",
   "country_id": "CN",
   "genres": [
     "action",
@@ -13,7 +13,7 @@
   ],
   "rating": "8.7",
   "description": "Cerita seorang villain Fang Yuan yang datang ke dunia lain dan 500 tahun sesudah dia tinggal di dunia barunya. Dia menggunakan ChunQiu Cicada untuk kembali ke 500 tahun lalu Dengan kebijaksanaan pengalaman bertarung dan pengalaman hidup 500 tahunnya. Dia melawan para musuhnya dengan kemampuan dan keberaniannya Kejam dan tak bermoral dia tidak menahan diri untuk mengejar citacita terbesarnya dalam hidup Di dunia yang kejam dimana seseorang berkultivasi dengan Gu mahluk magis dunia ini Fang Yuan harus bangkit di atas segalanya dengan kekuataannya sendiri. Dukung Studio yang mengerjakan agar terus lanjut yaa!! Link Patreon -> https://www.patreon.com/reverendinsanity",
-  "total_chapters": 35,
+  "total_chapters": 36,
   "chapters": [
     {
       "chapter_id": "d5df44e8-ab3d-4d4a-a4a5-5314e5a71937",
@@ -259,6 +259,15 @@
       "label": "Chapter 35",
       "folder": "cp35",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "32c913e1-9496-48dc-947a-ded356c84a4f",
+      "chapter_number": 36,
+      "label": "Chapter 36",
+      "folder": "cp36",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
