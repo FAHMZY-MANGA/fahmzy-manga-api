@@ -2,11 +2,11 @@
   "manga_id": "4c5a6b1c-91c4-4927-af8f-4150747863a0",
   "title": "Tales Of Demons And Gods",
   "folder": "Tales Of Demons And Gods",
-  "cover": "api/komik/Tales Of Demons And Gods/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/e676e4bd65c6.jpeg",
   "country_id": "CN",
   "rating": "8.8",
   "description": "Nie Lie Demon Spiritist yang terkuat dikehidupan masa lalunya yang berdiri di puncak dunia persilatan namun dia kehilangan nyawanya saat pertarungan dengan Sage Emperor dan keenam dewa berperingkat binatang jiwanya kemudian terlahir kembali saat dia masih berumur 13 tahun Meskipun dia yang paling lemah di kelasnya dengan bakat terendah hanya diranah Red soul tapi dengan bantuan pengetahuan yang luas yang dia akumulasi dari kehidupan sebelumnya dia terlatih begitu cepat dari pada siapapun Mencoba untuk melindungi kota di masa mendatang sedang diserang oleh binatang dan akhirnya hancur serta melindungi kekasihnya temantemannya dan keluarganya yang meninggal karena serangan binatang Dan untuk menghancurkan keluarga Sacred yang meninggalkan tugas mereka dan kota yang dikhianati dalam kehidupan masa lalunya",
-  "total_chapters": 1004,
+  "total_chapters": 1008,
   "chapters": [
     {
       "chapter_id": "56c80d82-e09d-49f2-8308-7c5a8b486700",
@@ -7035,6 +7035,36 @@
       "label": "Chapter 540.5",
       "folder": "cp540_5",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "c3cf42e1-96af-47d3-ac4b-b9dd694c73e9",
+      "chapter_number": 541,
+      "label": "Chapter 541",
+      "folder": "cp541",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "76de8cc8-714d-4ef4-a740-09927755f7cd",
+      "chapter_number": 541.5,
+      "label": "Chapter 541.5",
+      "folder": "cp541_5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "85339435-3acf-4ba9-92bd-4b32c8ee0263",
+      "chapter_number": 542,
+      "label": "Chapter 542",
+      "folder": "cp542",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7541fc4b-7f31-424e-8fb4-1a69569fdf83",
+      "chapter_number": 542.5,
+      "label": "Chapter 542.5",
+      "folder": "cp542_5",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
