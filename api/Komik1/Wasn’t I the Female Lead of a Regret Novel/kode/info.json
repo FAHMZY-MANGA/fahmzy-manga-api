@@ -2,7 +2,7 @@
   "manga_id": "1ffc8c36-f2be-4b5c-9c69-0cd4594431c4",
   "title": "Wasn’t I the Female Lead of a Regret Novel",
   "folder": "Wasn’t I the Female Lead of a Regret Novel",
-  "cover": "api/komik/Wasn’t I the Female Lead of a Regret Novel/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1788102002908_m0u425.jpg",
   "country_id": "KR",
   "genres": [
     "thriller",
@@ -10,7 +10,7 @@
   ],
   "rating": "7",
   "description": "Sebuah kalimat singkat keluar dari mulut suaminya. “Mari kita bercerai.” Vendia Rose menjatuhkan surat cerai yang baru saja diberikannya kepada suaminya. ‘T-Tunggu, bukankah seharusnya begini…?’ Karena mengira dirinya berada dalam cerita “genre penyesalan”, Vendia berpikir bahwa menuntut cerai akan memicu awal cinta sejati dengan pemeran utama pria. Namun, bertentangan dengan harapannya, perceraian itu diselesaikan dalam sekejap, meninggalkannya untuk tinggal di sebuah rumah besar bobrok yang ia terima sebagai tunjangan. ‘Baiklah, mari kita manfaatkan kesempatan ini untuk hidup sebagai tuan tanah kelas atas!’ Tapi berapa lama waktu telah berlalu sejak ia membuat keputusan ambisius itu? “Kapan kau akan memasang perapiannya?!” Seorang penyewa yang menyebalkan menuntut perapian yang berfungsi di tengah musim panas. “T-Tuan, haruskah saya mengubur mereka?” Seorang pengelola properti dengan pola pikir gelap yang mencurigakan yang sangat kontras dengan penampilannya yang polos. “Sudah lama, Nyonya.” Bahkan mantan suaminya, yang dengan dinginnya menerima perceraian itu?! Mengapa semua orang mulai berkumpul di sini?!",
-  "total_chapters": 33,
+  "total_chapters": 36,
   "chapters": [
     {
       "chapter_id": "07aadacf-bce1-42b6-921b-097602e9e148",
@@ -242,6 +242,29 @@
       "label": "Chapter 34",
       "folder": "cp34",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "7d9fb056-4f48-47bc-a13b-c67d59311191",
+      "chapter_number": 35,
+      "label": "Chapter 35",
+      "folder": "cp35",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ffcc2e83-41b0-40cb-8e15-9ab19c9b5ceb",
+      "chapter_number": 36,
+      "label": "Chapter 36",
+      "folder": "cp36",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5357d1bd-9816-41eb-b664-8d7928f42206",
+      "chapter_number": 37,
+      "label": "Chapter 37",
+      "folder": "cp37",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
