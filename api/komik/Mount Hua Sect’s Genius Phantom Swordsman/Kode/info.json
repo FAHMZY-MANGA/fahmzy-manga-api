@@ -2,7 +2,7 @@
   "manga_id": "5d56add0-399a-47f6-ba93-12af1d53accf",
   "title": "Mount Hua Sect’s Genius Phantom Swordsman",
   "folder": "Mount Hua Sect’s Genius Phantom Swordsman",
-  "cover": "api/komik/Mount Hua Sect’s Genius Phantom Swordsman/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795919804339_fn8l23.jpg",
   "country_id": "KR",
   "genres": [
     "action",
@@ -13,7 +13,7 @@
   ],
   "rating": "8.5",
   "description": "Oleh Studio yang membawakan Childhood Friend of the Zenith. Phantom Swordsman Dokgo Heon, Master hebat dari faksi Unortodoks, bersama dengan Hyun Jo, Master dari Sekte Mount Hua, menjalin persabatan melalui pedang. Akan tetapi, Kultus Demonic yang melancarkan serangan tiba-tiba, secara tragis mengakhiri hidup Hyun Jo. Saat di ambang kematiannya, Dokgo Heon merasuki tubuh Mu Hwi, murid dari Hyun Jo. ...Dan dengan begitulah dimulainya perjuangan Mu Hwi memenuhi keinginan temannya yang sedang sekarang - untuk menyelamatkan sekte.",
-  "total_chapters": 89,
+  "total_chapters": 91,
   "chapters": [
     {
       "chapter_id": "68d55571-39bc-4c5f-9210-3471edc95f55",
@@ -637,6 +637,22 @@
       "label": "Chapter 89",
       "folder": "cp89",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "13b300a6-ceaf-4f61-ba61-5adf1102fa49",
+      "chapter_number": 90,
+      "label": "Chapter 90",
+      "folder": "cp90",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "67d90043-b9a6-4cef-a7ee-9ac9ae9a299c",
+      "chapter_number": 91,
+      "label": "Chapter 91",
+      "folder": "cp91",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
