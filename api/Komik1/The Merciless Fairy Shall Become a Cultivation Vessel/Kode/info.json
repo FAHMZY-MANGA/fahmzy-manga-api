@@ -2,7 +2,7 @@
   "manga_id": "3ad003e0-913d-40e0-be6a-eda064c7fb81",
   "title": "The Merciless Fairy Shall Become a Cultivation Vessel",
   "folder": "The Merciless Fairy Shall Become a Cultivation Vessel",
-  "cover": "api/komik/The Merciless Fairy Shall Become a Cultivation Vessel/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1774443153865_w1o2ln.jpg",
   "country_id": "CN",
   "genres": [
     "action",
@@ -14,7 +14,7 @@
   ],
   "rating": "7",
   "description": "Di dunia di mana “kebenaran” hanyalah topeng untuk kekejaman, Ye Zheng hanya menginginkan satu hal: meninggalkan jalan kultivasi dan menjalani kehidupan sederhana bersama Xiao Tao, gadis yang menyelamatkan jiwanya. Tetapi dunia orang-orang kuat tidak mengizinkan kedamaian. Atas nama “keadilan,” sekte-sekte yang konon suci membantai kekasihnya dan meninggalkannya membusuk di tanah.",
-  "total_chapters": 41,
+  "total_chapters": 43,
   "chapters": [
     {
       "chapter_id": "8c6419d2-a2bb-416e-8c7b-a133f1c0d12b",
@@ -302,6 +302,22 @@
       "label": "Chapter 41",
       "folder": "cp41",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "e280a293-664b-410e-8d24-93675d565cad",
+      "chapter_number": 42,
+      "label": "Chapter 42",
+      "folder": "cp42",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2af29227-31c5-4118-b173-4a61b6ff7b3f",
+      "chapter_number": 43,
+      "label": "Chapter 43",
+      "folder": "cp43",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
