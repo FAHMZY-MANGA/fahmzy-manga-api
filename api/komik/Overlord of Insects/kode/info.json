@@ -2,11 +2,11 @@
   "manga_id": "d424a703-e576-4c45-94cc-1bf71f4818f6",
   "title": "Overlord of Insects",
   "folder": "Overlord of Insects",
-  "cover": "api/komik/Overlord of Insects/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/aac8ecca-00cc-4e21-953f-4bbede1d1ce9.jpg",
   "country_id": "CN",
   "rating": "7.5",
   "description": "Setelah diangkut ke dunia di mana setiap orang adalah Job-Changer, Jiang Chen membangkitkan Sistem Dominasi Serangga! Serangga-serangga kecil itu dapat berevolusi, menyerang, dan mengekstrak bakat! Yang paling penting, mereka dapat melahirkan bencana alam yang tak terkalahkan!",
-  "total_chapters": 116,
+  "total_chapters": 118,
   "chapters": [
     {
       "chapter_id": "2cb062af-89f2-44ed-ac72-16339938cf3f",
@@ -819,6 +819,22 @@
       "label": "Chapter 116",
       "folder": "cp116",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "f5e4e3e0-2df9-47b6-91d8-d581675dba4a",
+      "chapter_number": 117,
+      "label": "Chapter 117",
+      "folder": "cp117",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4bffd4a4-f86b-4980-bbcb-fccd5ee338a3",
+      "chapter_number": 118,
+      "label": "Chapter 118",
+      "folder": "cp118",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
