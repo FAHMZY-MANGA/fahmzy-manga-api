@@ -2,7 +2,7 @@
   "manga_id": "4a9d72fe-a059-4097-bf52-55f8fa88b543",
   "title": "The Serpent of Paradise",
   "folder": "The Serpent of Paradise",
-  "cover": "api/komik/The Serpent of Paradise/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787069758925_59m1dh.png",
   "country_id": "KR",
   "genres": [
     "thriller",
@@ -10,7 +10,7 @@
   ],
   "rating": "7",
   "description": "Edenhurst, surga yang indah. Satu-satunya makhluk yang ditolak masuk ke sana adalah Anastasia. Menerima masa depan yang tak berubah dan hanya menunggu akhir hidupnya, seorang pria muncul di hadapannya. Ia menghancurkan tuhan yang selama ini dipercayainya dan mengguncang surga hingga ke dasarnya… Seorang wanita yang dijinakkan seperti sebuah barang dan seorang pria yang berusaha mengambil segalanya darinya. Di mana hubungan ini, yang dimulai dengan kehancuran, akan berakhir?",
-  "total_chapters": 35,
+  "total_chapters": 36,
   "chapters": [
     {
       "chapter_id": "48c88de0-7f4b-424e-a259-f86af5531509",
@@ -256,6 +256,15 @@
       "label": "Chapter 35",
       "folder": "cp35",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "bcd20ddf-55d0-4031-96d8-3bd1d05f8d61",
+      "chapter_number": 36,
+      "label": "Chapter 36",
+      "folder": "cp36",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
