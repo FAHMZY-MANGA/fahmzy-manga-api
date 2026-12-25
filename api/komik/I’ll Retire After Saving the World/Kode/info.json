@@ -2,7 +2,7 @@
   "manga_id": "98bc5ad5-6313-4319-9701-7cefa34d86e0",
   "title": "I’ll Retire After Saving the World",
   "folder": "I’ll Retire After Saving the World",
-  "cover": "api/komik/I’ll Retire After Saving the World/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/01dfc26e-e52b-4dc1-a222-f6412d501f61.jpg",
   "country_id": "KR",
   "genres": [
     "action",
@@ -11,7 +11,7 @@
   ],
   "rating": "7.5",
   "description": "Saat sebelum ledakan global dungeon – akhir dunia. Dan… ketika aku membuka mataku lagi, itu adalah dua puluh tahun sebelum akhir. Aku, Woo Hwijae, harus menghentikan kiamat untuk mengamankan rencana pensiunku!",
-  "total_chapters": 110,
+  "total_chapters": 111,
   "chapters": [
     {
       "chapter_id": "324543bf-4e35-4198-8dd5-2ae2426122a9",
@@ -782,6 +782,15 @@
       "label": "Chapter 110",
       "folder": "cp110",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "8bf15e5b-e859-415c-92f4-05ee1dbffa6a",
+      "chapter_number": 111,
+      "label": "Chapter 111",
+      "folder": "cp111",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
