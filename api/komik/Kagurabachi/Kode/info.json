@@ -2,7 +2,7 @@
   "manga_id": "060dc935-1a69-4561-bd83-184578a404b0",
   "title": "Kagurabachi",
   "folder": "Kagurabachi",
-  "cover": "api/komik/Kagurabachi/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/8afa61da1057.jpeg",
   "country_id": "JP",
   "genres": [
     "comedy",
@@ -16,7 +16,7 @@
   ],
   "rating": "7",
   "description": "Mantan murid penempa pedang menempuh jalan penuh darah untuk melawan gengster penyihir yang telah menguasai kota",
-  "total_chapters": 146,
+  "total_chapters": 147,
   "chapters": [
     {
       "chapter_id": "b3fda970-ba3c-4087-8aba-155841a877c9",
@@ -1039,6 +1039,15 @@
       "label": "Chapter 142",
       "folder": "cp142",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "d2471e45-ee7a-4256-89a9-d1a0d11480df",
+      "chapter_number": 143,
+      "label": "Chapter 143",
+      "folder": "cp143",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
