@@ -2,11 +2,11 @@
   "manga_id": "dd8ac0a4-b6ec-4f46-842c-98871ea3dc43",
   "title": "Infinite Mage",
   "folder": "Infinite Mage",
-  "cover": "api/komik/Infinite Mage/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1796139680492_mzxl6u.jpg",
   "country_id": "KR",
   "rating": "9.4",
   "description": "Shirone seorang anak yang ditinggalkan di kandang dan dibesarkan sebagai orang biasa Seorang anak yang terbangun untuk menulis dengan wawasan bawaan Suatu hari ketika dia pergi ke kota dia mengalami keajaiban yang sangat dia ingin tahu Di jalan itu Sirone bermimpi menjadi seorang penyihir Namun tempat dengan penghalang status yang tebal ini kejam terhadap anakanak Dia menemukan sisi lain dari dunia ini bahkan sebelum dia menjadi dewasa Di dunia ini berputar di suatu tempat Akankah dia bisa menjadi penyihir impiannya.",
-  "total_chapters": 197,
+  "total_chapters": 199,
   "chapters": [
     {
       "chapter_id": "fcf54cd3-612d-47e8-83aa-995bb6a7368e",
@@ -1386,6 +1386,22 @@
       "label": "Chapter 197",
       "folder": "cp197",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "5f9bbfbb-fa01-4f68-b3c3-12e88dcbe6da",
+      "chapter_number": 198,
+      "label": "Chapter 198",
+      "folder": "cp198",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "cde291a9-68d2-4128-ae33-ccba176984e0",
+      "chapter_number": 199,
+      "label": "Chapter 199",
+      "folder": "cp199",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
