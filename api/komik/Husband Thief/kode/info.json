@@ -2,7 +2,7 @@
   "manga_id": "7928491f-078a-470d-b12c-ebcb85b7ddae",
   "title": "Husband Thief",
   "folder": "Husband Thief",
-  "cover": "api/komik/Husband Thief/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780385512908_eh2ak6.jpg",
   "country_id": "KR",
   "genres": [
     "thriller",
@@ -10,7 +10,7 @@
   ],
   "rating": "7",
   "description": "Meskipun berhasil mencapai posisi bangsawan seperti yang diinginkannya, keponakannya, Merran, mengakhiri hidupnya sendiri. Dalam upaya menyelamatkan Merran, ia pun meninggal, tetapi diberi kesempatan kedua. Ia bertekad untuk mengubah masa depan dan menyelamatkan keponakannya. Claisey mengambil keputusan. Tetapi itu tidak berarti ia akan memberikan suami sempurnanya kepada pria itu. “Maaf, Bibi. Tapi Bibi sendiri yang bilang. Aku harus menikahi pria terbaik di dunia. Bibi… aku ingin bahagia.” Ia hanya ingin menyelamatkan nyawa keponakannya, tetapi sekarang ia mungkin akan kehilangan segalanya",
-  "total_chapters": 46,
+  "total_chapters": 48,
   "chapters": [
     {
       "chapter_id": "0d59a9cc-6aaf-445d-a1bb-b670aece283e",
@@ -333,6 +333,22 @@
       "label": "Chapter 45",
       "folder": "cp45",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "6867ad58-e127-4f8e-b085-7cb51af2cd3d",
+      "chapter_number": 46,
+      "label": "Chapter 46",
+      "folder": "cp46",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "460a218f-e4ff-4fb9-9dad-416a780e87ad",
+      "chapter_number": 47,
+      "label": "Chapter 47",
+      "folder": "cp47",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
