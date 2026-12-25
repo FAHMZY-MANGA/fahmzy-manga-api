@@ -13,7 +13,7 @@
   ],
   "rating": "8.5",
   "description": "Yeon Sowol, seorang siswi tingkat akhir SMA asal Korea Selatan, sangat percaya diri dalam satu hal: belajar. Pada hari pelaksanaan ujian masuk universitas (CSAT) yang telah lama dinanti, bus yang membawa Sowol menuju lokasi ujian terperosok keluar dari jalan raya, membuat segalanya berakhir secara tiba-tiba dan sia-sia… …atau setidaknya, itulah yang dipikirkan Sowol. \"Sepertinya aku terdampar di dunia murim.\"",
-  "total_chapters": 8,
+  "total_chapters": 9,
   "chapters": [
     {
       "chapter_id": "6e620b5b-34cd-45f6-9f3b-2e73c82c9e84",
@@ -69,6 +69,13 @@
       "chapter_number": 8,
       "label": "Chapter 8",
       "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "83555de2-9772-49a9-b4f8-3b4fcb6c56e5",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
       "total_pages": 0
     }
   ],

@@ -6,7 +6,7 @@
   "country_id": "KR",
   "rating": "8.7",
   "description": "Baca Reality Quest bahasa Indonesia terbaru di FAHMZY.",
-  "total_chapters": 4,
+  "total_chapters": 14,
   "chapters": [
     {
       "chapter_id": "reality-quest-cp1",
@@ -17,12 +17,82 @@
       "total_pages": 51
     },
     {
+      "chapter_id": "1dd078c3-bdc0-4c54-ae0c-12b167d8a851",
+      "chapter_number": 1.1,
+      "label": "Chapter 1.1",
+      "folder": "cp1_1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0d383e9e-3184-4b9c-ad2f-3da33721098c",
+      "chapter_number": 1.2,
+      "label": "Chapter 1.2",
+      "folder": "cp1_2",
+      "total_pages": 0
+    },
+    {
       "chapter_id": "reality-quest-cp2",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
       "label_image": "",
       "total_pages": 46
+    },
+    {
+      "chapter_id": "b959bc18-a781-43a5-81eb-87e7ee52774e",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "184b4919-d1f1-4ccc-b912-0448e8d70a90",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "95382c20-b04d-4b8c-8147-d0057507078e",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4ec99b02-b4d1-42a9-9fc9-edd35582f677",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "03194245-f43d-4e48-ba0d-beb32716a7eb",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "58e5d31b-7b2c-4fe6-a7ac-6994043f4968",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "19388184-7742-4389-8349-f85bbeb33bbc",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "08e93f64-4b91-460f-aa8b-76fd2859dce2",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
     },
     {
       "chapter_id": "reality-quest-cp1_1",
