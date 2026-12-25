@@ -1,13 +1,97 @@
 {
-  "manga_id": "Demonic Emperor",
+  "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
   "title": "Demonic Emperor",
   "folder": "Demonic Emperor",
   "cover": "api/komik/Demonic Emperor/Label/cover.jpg",
   "country_id": "CN",
   "rating": "8.6",
   "description": "Karena dia memiliki warisan Ancient Demonic emperor Demonic Emperor Zhuo Yifan menemui nasib sial karena dikhianati dan dibunuh oleh murid kepercayaannya Setelah terlahir kembali kultivasinya kembali ke nol dan dia terjebak oleh heart demon tidak diberi pilihan selain menjadi pengurus rumah tangga dari satusatunya nona tertua Keluarga Luo Dari menjadi Demonic Emperor menjadi pengurus rumah tangga yang tidak penting bagaimana dia bisa bergaul dengan eart demon eldest miss dan kekuatan apa yang akan dia peroleh untuk memimpin dirinya sendiri dan keluarga yang menurun untuk bangkit kembali ke puncak benuaaa",
-  "total_chapters": 950,
+  "total_chapters": 13,
   "chapters": [
+    {
+      "chapter_id": "8b01b9ec-876c-4908-b153-97e86bc9e12f",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "30d48049-cc94-48cb-8dd3-4a3ec67300de",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e4db3baf-e655-436e-ac31-c86f2e3f1dac",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f92d64b1-8f7e-4254-bb49-9f174a19148a",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2f880e0d-b18e-48f2-879a-71529e4e44e6",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4b0c6c79-7f3f-432a-9255-b60fbb3c7990",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ad7e0e6b-eac3-40d5-8048-4361e95b05a4",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "657fe930-06f9-404c-9a1e-b7177da97d5f",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b17361d8-c489-4bbb-af35-0d1cd9e613c7",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "71debd2c-1a5f-45b6-bfe0-347335287306",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "bc20f9e4-49de-41d2-8ab5-f5c3d2c47b77",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "87585823-6454-4266-bbfb-5e3aac5fbf81",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    },
     {
       "chapter_id": "e92668c8-ea0e-4eba-b455-2d0a4b3ddb2d",
       "chapter_number": 948,
@@ -16,5 +100,7 @@
       "label_image": "",
       "total_pages": 9
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T07:28:58Z"
 }
