@@ -2,11 +2,11 @@
   "manga_id": "8da1db7b-aeb3-43e9-a04c-d5f63e1c55bc",
   "title": "I May Be a Sickly Mom, but I’ll Raise My Fallen Son!",
   "folder": "I May Be a Sickly Mom, but I’ll Raise My Fallen Son!",
-  "cover": "api/komik/I May Be a Sickly Mom, but I’ll Raise My Fallen Son!/Label/cover.webp",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1784710794817_j94p5h.avif",
   "country_id": "JP",
   "rating": "7",
   "description": "Setelah meninggal, dia terbangun di dalam dunia novel fantasi romantis yang pernah dia baca—dan tidak hanya di mana saja, tetapi sebagai ibu tiri jahat yang ditakdirkan untuk dibunuh oleh putranya yang gelap. Menolak untuk menerima nasib seperti itu, dia bersumpah untuk menghentikan turunnya ke dalam kegelapan dan menghancurkan setiap bendera kematian di jalannya. Tapi ada satu masalah besar: tubuh barunya sangat rapuh, runtuh setelah upaya sekecil apa pun dan mengancam akan menyerah bahkan sebelum cerita dapat mencapai akhir yang tragis. Untuk bertahan hidup, dia harus meningkatkan kesehatannya, menghujani putranya dengan cinta, dan mengubah masa depan sebelum terlambat.",
-  "total_chapters": 52,
+  "total_chapters": 53,
   "chapters": [
     {
       "chapter_id": "558f1c3b-80c2-47a4-800d-34a590afa892",
@@ -371,6 +371,15 @@
       "label": "Chapter 53",
       "folder": "cp53",
       "total_pages": 18
+    },
+    {
+      "chapter_id": "7baa8e67-8395-47c1-b4ec-63f5108921c3",
+      "chapter_number": 54,
+      "label": "Chapter 54",
+      "folder": "cp54",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
