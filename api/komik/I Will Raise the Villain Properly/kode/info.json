@@ -2,7 +2,7 @@
   "manga_id": "dfc9765d-4047-4dd4-a677-c02aeb315b3e",
   "title": "I Will Raise the Villain Properly",
   "folder": "I Will Raise the Villain Properly",
-  "cover": "api/komik/I Will Raise the Villain Properly/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780386419893_721kba.jpg",
   "country_id": "KR",
   "genres": [
     "thriller",
@@ -10,7 +10,7 @@
   ],
   "rating": "7",
   "description": "Lucella, yang kehilangan satu-satunya saudara kandungnya, kakaknya, kini membesarkan putra kakaknya, Lucian, sendirian. Suatu hari, dia menyadari bahwa dunia ini sebenarnya berada di dalam sebuah novel, dan Lucian ditakdirkan menjadi seorang Villain di masa depan. Lebih parah lagi, dia akan menjadi Villain mengerikan yang menyiksa karakter utama dan dibunuh secara brutal! “Aku tidak bisa membiarkan keponakan tercintaku mati!” Untuk menepati janjinya pada sang kakak dan untuk menyelamatkan keponakan yang ia cintai, dia memutuskan untuk membesarkan Lucian menjadi orang yang baik alih-alih seorang Villain. Tapi kemudian… “Tante, aku mau Tante menikah dengan Marquis.” Seolah membesarkannya dengan benar saja sudah sulit, kini dia mengatakan hal-hal aneh! “Pamanku mungkin bukan suami yang terbaik, tapi… setidaknya dia terlihat lumayan.” Bahkan karakter utama wanita dari cerita aslinya pun berusaha keras mengatur pertemuan perjodohan. “Aku setuju dengan pendapat itu.” Dan pamannya hanya mengangguk seolah itu masuk akal. “Maaf, tapi aku tidak akan memikirkan pernikahan sampai aku membesarkan Lucian dengan benar.” “Jadi, maksud Tante… selama Lucian dibesarkan dengan baik, itu tidak masalah?” “I-Itu bukan yang ku—” “Aku paham.” Kenapa semua orang terlihat sangat bersemangat?!",
-  "total_chapters": 44,
+  "total_chapters": 45,
   "chapters": [
     {
       "chapter_id": "6dc870c4-0402-4520-b41b-6e27e7383e4f",
@@ -319,6 +319,15 @@
       "label": "Chapter 44",
       "folder": "cp44",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "f796fba9-7daf-4526-8977-398e9a3674d1",
+      "chapter_number": 45,
+      "label": "Chapter 45",
+      "folder": "cp45",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
