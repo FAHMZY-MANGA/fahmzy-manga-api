@@ -2,11 +2,11 @@
   "manga_id": "dbe6a27e-7757-4175-86b9-4d9e2d0b3aab",
   "title": "I Took over The Academy With a Single Sashimi Knife",
   "folder": "I Took over The Academy With a Single Sashimi Knife",
-  "cover": "api/komik/I Took over The Academy With a Single Sashimi Knife/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795918308334_zun0dr.jpg",
   "country_id": "KR",
   "rating": "8.6",
   "description": "Target akan langsung terpotong jika aku menebasnya Aku yang dulu pernah disebut sebagai pemotong sashimi terhebat di Korea Selatan telah terperosok ke dalam mobile game yang membuatku menghabiskan banyak uang Bahkan sudah topup pun game ampas ini masih membuatku kesulitan menyelesaikannya Apesnya aku malah jadi mob ampas disana tapi yang mengejutkannya aku juga dianugerahi Sword Gods Blessing",
-  "total_chapters": 109,
+  "total_chapters": 110,
   "chapters": [
     {
       "chapter_id": "642d1200-e0bc-475c-9e14-4eef679e2619",
@@ -770,6 +770,15 @@
       "label": "Chapter 106",
       "folder": "cp106",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "5eb0cf81-2d71-4ad8-8543-a13ebc613065",
+      "chapter_number": 107,
+      "label": "Chapter 107",
+      "folder": "cp107",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
