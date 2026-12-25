@@ -43,6 +43,18 @@ HEADER_SETS = [
     },
 ]
 
+def safe_int(v, default=0):
+    try:
+        return int(float(v))
+    except (TypeError, ValueError):
+        return default
+
+def safe_float(v, default=0.0):
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return default
+
 def shini_get(path):
     for attempt in range(2):
         for base in BASES:
@@ -99,28 +111,25 @@ def raw_get_json(repo_path):
         return None
 
 def gh_put_json(repo_path, obj, message, compact=False):
+    enc = urllib.parse.quote(repo_path, safe="/")
     text = json.dumps(obj, ensure_ascii=False, separators=(",", ":")) if compact else json.dumps(obj, ensure_ascii=False, indent=2)
     b64 = base64.b64encode(text.encode("utf-8")).decode("utf-8")
-    blob = gh("POST", "/git/blobs", {"content": b64, "encoding": "base64"})
-    for attempt in range(3):
-        ref = gh("GET", f"/git/ref/heads/{BRANCH}")
-        parent_sha = ref["object"]["sha"]
-        parent_commit = gh("GET", f"/git/commits/{parent_sha}")
-        new_tree = gh("POST", "/git/trees", {
-            "base_tree": parent_commit["tree"]["sha"],
-            "tree": [{"path": repo_path, "mode": "100644", "type": "blob", "sha": blob["sha"]}],
-        })
-        new_commit = gh("POST", "/git/commits", {
-            "message": message,
-            "tree": new_tree["sha"],
-            "parents": [parent_sha],
-        })
+    for attempt in range(4):
+        cur = gh("GET", f"/contents/{enc}?ref={BRANCH}")
+        payload = {"message": message, "content": b64, "branch": BRANCH}
+        if isinstance(cur, dict) and cur.get("sha"):
+            payload["sha"] = cur["sha"]
         try:
-            gh("PATCH", f"/git/refs/heads/{BRANCH}", {"sha": new_commit["sha"], "force": False})
+            res = gh("PUT", f"/contents/{enc}", payload)
+            if res is None:
+                if attempt < 3:
+                    time.sleep(2 * (attempt + 1))
+                    continue
+                raise RuntimeError(f"GitHub PUT tidak merespons: {repo_path}")
             return True
         except urllib.error.HTTPError as e:
-            if e.code in (409, 422) and attempt < 2:
-                time.sleep(1.5)
+            if e.code in (409, 422, 500, 502, 503, 504) and attempt < 3:
+                time.sleep(2 * (attempt + 1))
                 continue
             raise
     return False
@@ -407,7 +416,7 @@ def merge_kn_chapters(old_chs, ch_urls):
 def build_index_entry(base_name, folder, info, old_entry=None, updated_at=None):
     e = dict(old_entry or {})
     chs = [c for c in (info.get("chapters") or []) if isinstance(c, dict)]
-    tc = len(chs) if chs else int(info.get("total_chapters") or e.get("total_chapters") or 0)
+    tc = len(chs) if chs else safe_int(info.get("total_chapters") or e.get("total_chapters"))
     e["folder"] = folder
     e["title"] = clean_title(info.get("title") or e.get("title") or folder)
     e["base"] = base_name
@@ -439,7 +448,7 @@ def pick_winner(candidates):
         score = (
             1 if is_uuid(info.get("manga_id")) else 0,
             len(chs),
-            int(info.get("total_chapters") or 0) if str(info.get("total_chapters") or "").isdigit() else 0,
+            safe_int(info.get("total_chapters")),
             -BUCKET_RANK.get(b, 9),
         )
         if score > best_score:
@@ -452,7 +461,6 @@ def main():
     print("Memuat api/index.json ...", flush=True)
     raw_idx = load_index()
     is_list = isinstance(raw_idx, list)
-    base_items = raw_idx if is_list else ([raw_idx.get("items") or [], raw_idx.get("komik") or []])
     idx_map = {}
     if is_list:
         for x in raw_idx:
@@ -562,7 +570,7 @@ def main():
                 info["updated_at"] = now_iso
                 updated = True
                 print(f"  [{reason}] SHINI +{added} -> {len(merged)} ch : {folder}", flush=True)
-            elif len(old_chs) != int(info.get("total_chapters") or 0):
+            elif len(old_chs) != safe_int(info.get("total_chapters")):
                 info["total_chapters"] = len(old_chs)
                 updated = True
         # 2) Komiknesia fallback / updater (tanpa batas <= 1 chapter!)
@@ -711,13 +719,13 @@ def main():
             except Exception as e:
                 print(f"  [WARN] sweep {k}: {e}", flush=True)
 
-    # === TAHAP D: Rebuild api/index.json (dedup + sinkron items & komik) ===
+    # === TAHAP D: Rebuild api/index.json (dedup + sinkron items) ===
     if idx_changed or SYNC_ALL:
         print("\n=== TAHAP D: REBUILD api/index.json ===", flush=True)
         final_list = list(idx_map.values())
         final_list.sort(key=lambda x: (
             str(x.get("updated_at") or ""),
-            float(x.get("latest_chapter") or x.get("total_chapters") or 0),
+            safe_float(x.get("latest_chapter") or x.get("total_chapters")),
         ), reverse=True)
         if is_list:
             new_idx_data = final_list
