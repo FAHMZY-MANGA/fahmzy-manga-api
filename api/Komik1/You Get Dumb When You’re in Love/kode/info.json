@@ -2,7 +2,7 @@
   "manga_id": "fc8337f8-e668-4ea2-aed1-49e18a3ae837",
   "title": "You Get Dumb When You’re in Love",
   "folder": "You Get Dumb When You’re in Love",
-  "cover": "api/komik/You Get Dumb When You’re in Love/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789726850485_b3khku.jpg",
   "country_id": "KR",
   "genres": [
     "thriller",
@@ -10,7 +10,7 @@
   ],
   "rating": "7",
   "description": "Serin adalah gadis yang dingin, modis, dan memiliki “tembok pertahanan” yang membuatnya sama sekali tak bisa didekati, sedangkan Jinhyung hanyalah mahasiswa biasa. Di hadapan orang lain, mereka berdua bersikap sangat wajar—namun saat sedang berdua saja, mereka berubah menjadi orang yang benar-benar konyol.",
-  "total_chapters": 35,
+  "total_chapters": 36,
   "chapters": [
     {
       "chapter_id": "9d2d2b2a-8b0b-4d9b-996a-2069d87c56e2",
@@ -256,6 +256,15 @@
       "label": "Chapter 35",
       "folder": "cp35",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "31b60844-9b57-463d-b9bf-da848b0a529e",
+      "chapter_number": 36,
+      "label": "Chapter 36",
+      "folder": "cp36",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
