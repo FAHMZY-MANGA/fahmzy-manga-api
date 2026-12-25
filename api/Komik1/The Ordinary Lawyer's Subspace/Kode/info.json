@@ -2,7 +2,7 @@
   "manga_id": "716d806a-53ed-4a76-85ab-45f3d56dc4a4",
   "title": "The Ordinary Lawyer's Subspace",
   "folder": "The Ordinary Lawyer's Subspace",
-  "cover": "api/komik/The Ordinary Lawyer's Subspace/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/768a0f00-b439-43a1-8468-8b5758b5bc1f.jpg",
   "country_id": "KR",
   "genres": [
     "fantasy",
@@ -10,7 +10,7 @@
   ],
   "rating": "7.5",
   "description": "Sebuah pintu aneh muncul di hadapan pengacara Han Beom-sang. Di balik pintu itu terdapat ruang di mana waktu tidak mengalir.",
-  "total_chapters": 54,
+  "total_chapters": 56,
   "chapters": [
     {
       "chapter_id": "921a812b-da92-49d3-bd1c-258404ce19ea",
@@ -389,6 +389,22 @@
       "label": "Chapter 54",
       "folder": "cp54",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "e2c1b18f-94ab-4e44-be69-25b802fe80c7",
+      "chapter_number": 55,
+      "label": "Chapter 55",
+      "folder": "cp55",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "06015510-9b67-4d5a-acc2-ae76c4d47578",
+      "chapter_number": 56,
+      "label": "Chapter 56",
+      "folder": "cp56",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
