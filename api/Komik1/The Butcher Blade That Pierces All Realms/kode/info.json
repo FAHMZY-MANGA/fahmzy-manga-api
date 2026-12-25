@@ -2,11 +2,11 @@
   "manga_id": "ca940720-93ac-4c05-97c4-93efce095fc9",
   "title": "The Butcher Blade That Pierces All Realms",
   "folder": "The Butcher Blade That Pierces All Realms",
-  "cover": "api/komik/The Butcher Blade That Pierces All Realms/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1769442841318_u0xzfr.jpg",
   "country_id": "CN",
   "rating": "7.5",
   "description": "Ye Chuan—seorang pasien gangguan jiwa—melihat semua makhluk hidup di dunia sebagai babi. Pada hari ia berganti profesi, ia menemukan pekerjaan yang sangat bergengsi: Butcher. Guru-guru dan teman sekelasnya sangat kecewa, dan bahkan kekasih masa kecilnya meninggalkannya. Namun, profesi Butcher memberinya kerusakan ekstra terhadap babi dan mengurangi separuh kerusakan yang ia terima dari mereka. Karena ia melihat semua orang sebagai babi, ia menggunakan satu pisau jagal untuk bangkit dan menjadi dewa!",
-  "total_chapters": 64,
+  "total_chapters": 66,
   "chapters": [
     {
       "chapter_id": "e38be00e-2d43-44f9-89a9-04c5b81dc71f",
@@ -455,6 +455,22 @@
       "label": "Chapter 64",
       "folder": "cp64",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "7069c557-ee7a-49a0-92ea-7c3af2f6645b",
+      "chapter_number": 65,
+      "label": "Chapter 65",
+      "folder": "cp65",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0f0685ad-3cc1-4cc2-a2ef-c443e6b990cb",
+      "chapter_number": 66,
+      "label": "Chapter 66",
+      "folder": "cp66",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
