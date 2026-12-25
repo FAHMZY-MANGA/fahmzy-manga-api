@@ -2,7 +2,7 @@
   "manga_id": "f8568e78-7b71-4c2b-87d9-e98e766dcf71",
   "title": "S-Class Hunter Heals with Monsters",
   "folder": "S-Class Hunter Heals with Monsters",
-  "cover": "api/komik/S-Class Hunter Heals with Monsters/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/72113f46-227e-4f4d-bc87-7878754e7ca4.jpg",
   "country_id": "KR",
   "genres": [
     "action",
@@ -12,7 +12,7 @@
   ],
   "rating": "7.5",
   "description": "Selama puluhan tahun, aku adalah Pemburu Chimera yang tak berakal—senjata yang ditempa dan dibuang. Namun setelah mati di kedalaman gate yang dipenuhi monster, aku terbangun… sebagai manusia. Sekarang, sebagai Cheon Dowoon, aku hanya menginginkan kedamaian—hidup yang tenang, secangkir teh hangat, dan tanpa omong kosong iblis. Sayang sekali takdir punya rencana lain. Pertama, seekor anjing neraka yang hilang menggali kebunku. Lalu, seekor monster bayangan yang sinis mulai tidur siang di berandaku. Yang terburuk? “Kenalan-kenalan” lamaku terus bermunculan—beberapa memohon bantuan, yang lain… meminta kepalaku. Balas dendam? Bertahan hidup? Kumohon. Aku hanya ingin pakai celana dulu.",
-  "total_chapters": 67,
+  "total_chapters": 68,
   "chapters": [
     {
       "chapter_id": "8f7bcbb1-6530-4818-bc7b-5b7d8c3edb47",
@@ -482,6 +482,15 @@
       "label": "Chapter 65",
       "folder": "cp65",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "f8a4e7b5-837f-442e-8c9e-316ca8d4190c",
+      "chapter_number": 66,
+      "label": "Chapter 66",
+      "folder": "cp66",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
