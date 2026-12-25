@@ -2,7 +2,7 @@
   "manga_id": "df5cbdc7-5417-4a3f-922b-1be98b91e366",
   "title": "My Academic System Is Making Me Date!",
   "folder": "My Academic System Is Making Me Date!",
-  "cover": "api/komik/My Academic System Is Making Me Date!/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785514516641_fv2pci.jpg",
   "country_id": "CN",
   "genres": [
     "thriller",
@@ -10,7 +10,7 @@
   ],
   "rating": "7",
   "description": "Chu Xun, siswa berprestasi yang keras kepala dan sangat kompetitif, yang harus menjadi yang terbaik sepanjang hidupnya, secara kebetulan bertemu dengan Su Muqing, seorang gadis jenius yang bisa membaca pikiran. Dia bertekad untuk menjadi siswa nomor satu di seluruh sekolah! Ini dia! Sistem Siswa Terbaik telah tiba! Kemampuan belajar Chu Xun meningkat! Meningkat! Meningkat! Tapi… mengapa tugas-tugas sistem ini terasa seperti… kencan?! Dan… tingkat kasih sayang teman sekelasnya, Su, meningkat\\~ meningkat\\~ meningkat\\~",
-  "total_chapters": 44,
+  "total_chapters": 45,
   "chapters": [
     {
       "chapter_id": "6647b6a3-9776-47c2-9305-8f7b379c7875",
@@ -319,6 +319,15 @@
       "label": "Chapter 42",
       "folder": "cp42",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "7e54b04d-fc21-427e-935b-b81d2d2e0bbb",
+      "chapter_number": 43,
+      "label": "Chapter 43",
+      "folder": "cp43",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
