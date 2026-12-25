@@ -407,7 +407,13 @@ def build_index_entry(base_name, folder, info, old_entry=None, updated_at=None):
         e["source"] = info["source"]
     elif not e.get("source"):
         e["source"] = base_name
-    if info.get("cover"):
+    if info.get("source_url"):
+        e["source_url"] = info["source_url"]
+    if str(info.get("cover") or "").startswith("http"):
+        e["cover"] = info["cover"]
+    elif str(e.get("cover") or "").startswith("http"):
+        pass
+    elif info.get("cover"):
         e["cover"] = info["cover"]
     elif not e.get("cover"):
         e["cover"] = f"api/{base_name}/{folder}/Label/cover.jpg"
@@ -573,6 +579,28 @@ def main():
                         info["updated_at"] = now_iso
                         updated = True
                         print(f"  [{reason}] KN +{added} -> {len(merged)} ch : {folder}", flush=True)
+
+        # Backfill cover jika kosong / belum berupa URL http valid
+        cur_cov = str(info.get("cover") or idx_item.get("cover") or "").strip()
+        if not cur_cov.startswith("http"):
+            fixed_cov = ""
+            if is_uuid(manga_id):
+                det = shini_get(f"/manga/detail/{urllib.parse.quote(manga_id)}")
+                if isinstance(det, dict):
+                    fixed_cov = extract_shini_cover(det.get("data") or det)
+            if not fixed_cov and str(info.get("source_url") or idx_item.get("source_url") or "").startswith("https://komiknesia"):
+                try:
+                    rk = cffi_requests.get(str(info.get("source_url") or idx_item.get("source_url")), impersonate="chrome120", timeout=15)
+                    if rk.status_code == 200:
+                        cm = re.search(r'<img[^>]+class="[^"]*wp-post-image[^"]*"[^>]+(?:data-src|data-lazy-src|src)="([^"]+)"', rk.text, re.I) or re.search(r'property="og:image"[^>]+content="([^"]+)"', rk.text, re.I)
+                        if cm and cm.group(1).strip().startswith("http"):
+                            fixed_cov = html.unescape(cm.group(1).strip())
+                except Exception:
+                    pass
+            if fixed_cov:
+                info["cover"] = fixed_cov
+                updated = True
+                print(f"  [cover] fixed -> {folder}", flush=True)
 
         if updated:
             gh_put_json(target_path, info, f"auto-sync: {folder} ({len(info.get('chapters') or [])} ch)")
