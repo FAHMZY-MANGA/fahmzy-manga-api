@@ -15,8 +15,40 @@ OWNER = "FAHMZY-MANGA"
 REPO = "fahmzy-manga-api"
 BRANCH = "main"
 BUCKETS = ("komik", "Komik1", "komik2")
-NEW_BUCKET = "komik2"
+MAX_PER_BUCKET = int(os.environ.get("MAX_PER_BUCKET", "1000"))
+NEW_BUCKET = "komik"
 BUCKET_RANK = {"komik": 0, "Komik1": 1, "komik2": 2}
+ACTIVE_BUCKETS = list(BUCKETS)
+
+def bucket_order_key(name):
+    m = re.match(r"^komik(\d*)$", str(name or ""), re.I)
+    if not m:
+        return (1, 999999, str(name).lower())
+    return (0, int(m.group(1)) if m.group(1) else 0, str(name).lower())
+
+def bucket_rank(name):
+    m = re.match(r"^komik(\d*)$", str(name or ""), re.I)
+    if not m:
+        return 9999
+    return int(m.group(1)) if m.group(1) else 0
+
+def discover_buckets_from_tree(api_tree):
+    found = [
+        x["path"] for x in (api_tree or {}).get("tree", [])
+        if x.get("type") == "tree" and re.match(r"^komik\d*$", x.get("path", ""), re.I)
+    ]
+    return sorted(found, key=bucket_order_key) if found else list(BUCKETS)
+
+def pick_target_bucket(bucket_counts, limit=MAX_PER_BUCKET):
+    existing = sorted(
+        [b for b in bucket_counts if re.match(r"^komik\d*$", str(b), re.I)],
+        key=bucket_order_key,
+    )
+    for b in existing:
+        if int(bucket_counts.get(b, 0)) < limit:
+            return b
+    nums = [int(m.group(1)) if m.group(1) else 0 for b in existing if (m := re.match(r"^komik(\d*)$", str(b), re.I))]
+    return f"komik{max(nums + [2]) + 1}"
 SYNC_ALL = os.environ.get("SYNC_ALL", "0") == "1"
 MAX_NEW_PER_RUN = int(os.environ.get("MAX_NEW_PER_RUN", "12"))
 MAX_REPAIR_PER_RUN = int(os.environ.get("MAX_REPAIR_PER_RUN", "35"))
@@ -436,7 +468,7 @@ def pick_winner(candidates):
             1 if is_uuid(info.get("manga_id")) else 0,
             len(chs),
             safe_int(info.get("total_chapters")),
-            -BUCKET_RANK.get(b, 9),
+            -bucket_rank(b),
         )
         if score > best_score:
             best_score = score
@@ -469,12 +501,16 @@ def main():
 
     # Kumpulkan semua folder dan deduplikasi lintas bucket
     groups = {}
-    for base_name in BUCKETS:
+    active_buckets = discover_buckets_from_tree(api_tree)
+    ACTIVE_BUCKETS[:] = active_buckets
+    bucket_counts = {}
+    for base_name in active_buckets:
         be = next((x for x in api_tree["tree"] if x["path"] == base_name and x["type"] == "tree"), None)
         if not be:
             continue
         dirs = [x["path"] for x in gh("GET", f"/git/trees/{be['sha']}")["tree"] if x["type"] == "tree"]
-        print(f"Bucket api/{base_name}: {len(dirs)} folder", flush=True)
+        bucket_counts[base_name] = len(dirs)
+        print(f"Bucket api/{base_name}: {len(dirs)}/1000 folder", flush=True)
         for d in dirs:
             groups.setdefault(norm_key(d), []).append((base_name, d))
 
@@ -625,15 +661,22 @@ def main():
         info["title"] = clean_title(title)
         info["total_chapters"] = len(info.get("chapters") or [])
         info["updated_at"] = now_iso
-        target_path = f"api/{NEW_BUCKET}/{folder}/Kode/info.json"
+        target_bk = pick_target_bucket(bucket_counts, MAX_PER_BUCKET)
+        bucket_counts[target_bk] = bucket_counts.get(target_bk, 0) + 1
+        if target_bk not in active_buckets:
+            active_buckets.append(target_bk)
+            active_buckets.sort(key=bucket_order_key)
+            ACTIVE_BUCKETS[:] = active_buckets
+            print(f"  [SHARD] Bucket penuh! Lanjut buat bucket baru: api/{target_bk}", flush=True)
+        target_path = f"api/{target_bk}/{folder}/Kode/info.json"
         gh_put_json(target_path, info, f"auto-sync(new): {folder} ({info['total_chapters']} ch)")
-        winners[k] = (NEW_BUCKET, folder)
+        winners[k] = (target_bk, folder)
         slug_map[sl] = k
         if is_uuid(mid):
             uuid_map[mid] = k
-        idx_map[k] = build_index_entry(NEW_BUCKET, folder, info, None, now_iso)
+        idx_map[k] = build_index_entry(target_bk, folder, info, None, now_iso)
         idx_changed = True
-        print(f"  [NEW:{source_label}] +{info['total_chapters']} ch -> api/{NEW_BUCKET}/{folder}", flush=True)
+        print(f"  [NEW:{source_label}] +{info['total_chapters']} ch -> api/{target_bk}/{folder}", flush=True)
         time.sleep(0.18)
         return True
 
@@ -744,7 +787,7 @@ def main():
             new_idx_data = {
                 "items": final_list,
                 "total": len(final_list),
-                "total_komik": len(final_list),
+                "total_komik": len(final_list), "buckets": sorted(ACTIVE_BUCKETS, key=bucket_order_key),
                 "updated_at": now_iso,
             }
         gh_put_json("api/index.json", new_idx_data, f"auto-sync: rebuild api/index.json ({len(final_list)} judul, {now_iso})", compact=True)
