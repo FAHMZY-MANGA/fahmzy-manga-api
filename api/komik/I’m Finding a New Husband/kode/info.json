@@ -2,7 +2,7 @@
   "manga_id": "0556c4f5-f85d-448a-8a6a-c7505dfc684c",
   "title": "I’m Finding a New Husband",
   "folder": "I’m Finding a New Husband",
-  "cover": "api/komik/I’m Finding a New Husband/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789657293681_i90wda.jpg",
   "country_id": "KR",
   "genres": [
     "thriller",
@@ -10,7 +10,7 @@
   ],
   "rating": "7",
   "description": "Setelah berkali-kali kembali ke masa lalu, Lyatte akhirnya berhasil lolos dari hukuman mati dengan membunuh suaminya yang berkhianat. Satu-satunya masalah adalah setiap kali dia kembali, itu menghabiskan setengah dari sisa hidupnya, dan sekarang dia hanya memiliki kurang dari dua tahun lagi. Bertekad untuk menjalani sisa hidupnya yang singkat dengan sebaik-baiknya, Lyatte memutuskan untuk mengadakan kontes untuk mencari suami baru. Akankah kompetisi ini berhasil, atau akankah waktu Lyatte habis sebelum dia dapat mengalami cinta sejati?",
-  "total_chapters": 56,
+  "total_chapters": 59,
   "chapters": [
     {
       "chapter_id": "24ac7092-c1d8-4601-87b7-ea269009aa5b",
@@ -403,6 +403,29 @@
       "label": "Chapter 59",
       "folder": "cp59",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "25a6e5b9-c702-4db5-a451-1280b6b14c5f",
+      "chapter_number": 60,
+      "label": "Chapter 60",
+      "folder": "cp60",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "04b87ac9-c6cf-4e63-9a03-28c6228411aa",
+      "chapter_number": 61,
+      "label": "Chapter 61",
+      "folder": "cp61",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ee0701b3-e7f7-473e-89f9-cdaf0988904e",
+      "chapter_number": 62,
+      "label": "Chapter 62",
+      "folder": "cp62",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
