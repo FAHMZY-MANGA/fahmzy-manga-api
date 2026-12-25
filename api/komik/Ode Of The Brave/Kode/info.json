@@ -2,7 +2,7 @@
   "manga_id": "832db5a4-bc6a-4f55-906c-2add30881568",
   "title": "Ode Of The Brave",
   "folder": "Ode Of The Brave",
-  "cover": "api/komik/Ode Of The Brave/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795909192931_r5gmba.jpg",
   "country_id": "KR",
   "genres": [
     "action",
@@ -16,7 +16,7 @@
   ],
   "rating": "8.5",
   "description": "Dari studio yang mengerjakan Solo Leveling, Omniscient Reader's Viewpoint, Revenge of the Iron-Blooded Sword Hound, Pick Me Up, dan masih banyak lagi! Hanya jiwa murni yang bisa menjadi bintang paling terang, dan bintang paling terang selalu menjadi yang paling menghancurkan. Mungkin Raja Iblis dan Sang Pahlawan sebenarnya tidak jauh berbeda.",
-  "total_chapters": 23,
+  "total_chapters": 25,
   "chapters": [
     {
       "chapter_id": "fffdfcb8-82a6-4148-92e7-e9fa83a1e5d3",
@@ -178,6 +178,22 @@
       "label": "Chapter 21",
       "folder": "cp21",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "fc4e81dd-0660-4b80-ab5f-b621291c1d3b",
+      "chapter_number": 22,
+      "label": "Chapter 22",
+      "folder": "cp22",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "52f29d42-acc3-4400-ae77-2ff8b5909724",
+      "chapter_number": 23,
+      "label": "Chapter 23",
+      "folder": "cp23",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
