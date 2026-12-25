@@ -74,7 +74,7 @@ if idx_path.exists():
             idx_map[k] = x
 
 updated_total = 0
-for base_name in ("komik", "Komik1"):
+for base_name in ("komik", "Komik1", "komik2"):
     base_dir = Path("api") / base_name
     if not base_dir.exists():
         continue
