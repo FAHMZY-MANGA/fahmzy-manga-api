@@ -52,7 +52,7 @@ MAX_CHAPTERS_PER_RUN = 400
 fetched = 0
 saved_comics = 0
 
-for base_name in ("komik", "Komik1"):
+for base_name in ("komik", "Komik1", "komik2"):
     base_dir = Path("api") / base_name
     if not base_dir.exists():
         continue
