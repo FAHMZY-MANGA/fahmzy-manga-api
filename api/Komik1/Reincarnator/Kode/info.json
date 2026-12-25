@@ -2,7 +2,7 @@
   "manga_id": "d935454d-982a-48d8-b779-2973061e19ac",
   "title": "Reincarnator",
   "folder": "Reincarnator",
-  "cover": "api/komik/Reincarnator/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/02680f6dbbec.jpeg",
   "country_id": "KR",
   "genres": [
     "action",
@@ -15,7 +15,7 @@
   ],
   "rating": "7",
   "description": "Dewa menciptakan Abyss untuk menghilangkan kebosanannya Terperangkap di jurang maut yang mengerikan umat manusia berada di jalan menuju kiamat Apakah ini sudah berakhir bagi kita sekarang Di ambang kehancuran umat manusia empat orang terkuat yang selamat mencoba mencegahnya dengan melakukan perjalanan kembali ke masa lalu ke titik tepat sebelum umat manusia ditarik ke dalam jurang maut Tapi hanya satu dari mereka yang bisa kembali ke masa lalu Apa yang perlu dipikirkan Bukankah sudah diputuskan siapa yang akan pergi Yang terkuat di antara kita Kang Hansoo Ini adalah kisah kehidupan orang kuat yang legendaris Kang Hansoo yang kembali demi menyelamatkan umat manusia dari kehancuran Akankah dia bisa menyelamatkan semua orang",
-  "total_chapters": 165,
+  "total_chapters": 166,
   "chapters": [
     {
       "chapter_id": "f5f2f869-5f6d-4451-aaea-824652646b86",
@@ -1171,6 +1171,15 @@
       "label": "Chapter 163",
       "folder": "cp163",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "0483e170-bba6-4a0e-90e4-c6865c70afdc",
+      "chapter_number": 164,
+      "label": "Chapter 164",
+      "folder": "cp164",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
