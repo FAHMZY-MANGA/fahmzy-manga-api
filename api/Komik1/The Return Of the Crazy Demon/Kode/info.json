@@ -2,7 +2,7 @@
   "manga_id": "4751525f-359c-423a-9fdb-44d40ac8105d",
   "title": "The Return Of the Crazy Demon",
   "folder": "The Return Of the Crazy Demon",
-  "cover": "api/komik/The Return Of the Crazy Demon/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795913167055_9q6kdc.jpg",
   "country_id": "KR",
   "genres": [
     "comedy",
@@ -19,7 +19,7 @@
   ],
   "rating": "9.5",
   "description": "Yi Zaha Crazy Demon yang tergilagila pada seni bela diri Saat dia melarikan diri setelah mencuri Heavenly Pearl dari Lord Kultus Demonic dia jatuh dari tebing Setelah berpikir bahwa semuanya sudah berakhir dia membuka matanya untuk melihat bahwa dia telah kembali ke saat dia menjadi Servant Dan dia dipukuli karena sesuatu yang tidak dia lakukan Crazy Demon yang kembali ke awal hariharinya sebagai Servant",
-  "total_chapters": 224,
+  "total_chapters": 225,
   "chapters": [
     {
       "chapter_id": "647b5347-f11e-452c-be03-3dddce40f3b9",
@@ -1588,6 +1588,15 @@
       "label": "Chapter 224",
       "folder": "cp224",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "8cc6358e-4ded-4bcf-9b74-f2260f432d0c",
+      "chapter_number": 225,
+      "label": "Chapter 225",
+      "folder": "cp225",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
