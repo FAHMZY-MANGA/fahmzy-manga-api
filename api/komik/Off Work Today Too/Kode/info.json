@@ -2,7 +2,7 @@
   "manga_id": "9ad0275f-64d9-47a9-a7dc-e2793a95ff2f",
   "title": "Off Work Today Too",
   "folder": "Off Work Today Too",
-  "cover": "api/komik/Off Work Today Too/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/49c072f7-f13c-4a53-bc7f-63c0d7cc28ac.jpg",
   "country_id": "KR",
   "genres": [
     "slice of life",
@@ -11,7 +11,7 @@
   ],
   "rating": "7.5",
   "description": "Min-su Lee adalah pemimpin tim ESG di konglomerat besar Soya Group. Wajahnya selalu datar, hidupnya sederhana, dan prinsipnya cuma satu: “Kerja boleh ribet, tapi pulang harus tepat waktu!” Sayangnya, kedamaian itu buyar begitu Kang Chae-eun, putri bungsu sang ketua perusahaan, tiba-tiba masuk ke timnya. Sejak hari pertama, suasana jadi heboh—mulai dari drama politik kantor, rekan kerja tukang cari muka, sampai bos-bos yang hobi bikin masalah. Tanpa mau, Min-su terseret ke pusaran intrik kantor yang absurd. Tapi di balik semua itu, tekadnya tetap sama:pulang kerja tepat waktu. Apakah Min-su bisa mempertahankan mimpi sucinya untuk pulang kerja tepat waktu? Atau malah terjebak selamanya dalam drama kantor yang penuh gila-gilaan?",
-  "total_chapters": 66,
+  "total_chapters": 67,
   "chapters": [
     {
       "chapter_id": "f7004580-de5d-4ba6-b7dc-9421a1d3ddd7",
@@ -474,6 +474,15 @@
       "label": "Chapter 66",
       "folder": "cp66",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "eb361846-dd9c-4bc1-b481-3ca695085c4c",
+      "chapter_number": 67,
+      "label": "Chapter 67",
+      "folder": "cp67",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
