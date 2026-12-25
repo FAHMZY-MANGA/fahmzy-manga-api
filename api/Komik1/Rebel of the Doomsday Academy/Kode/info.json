@@ -2,7 +2,7 @@
   "manga_id": "1aa1bdf7-3b58-4e01-bbac-81dbbd513085",
   "title": "Rebel of the Doomsday Academy",
   "folder": "Rebel of the Doomsday Academy",
-  "cover": "api/komik/Rebel of the Doomsday Academy/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795779998205_lbk3vo.jpg",
   "country_id": "CN",
   "genres": [
     "action",
@@ -12,7 +12,7 @@
   ],
   "rating": "7.5",
   "description": "Kanata Kambayashi dan adik perempuannya dibawa ke sebuah fasilitas untuk anak yatim piatu berbakat setelah kehilangan orang tua mereka. Berusaha keras memenuhi harapan sang direktur—yang ia anggap layaknya seorang ayah—Kanata mendedikasikan dirinya pada penelitian, hingga pada usia 18 tahun, ia berhasil menciptakan perangkat yang mampu menjangkau dimensi yang tak diketahui. Namun, imbalan yang ia terima justru sebuah pengkhianatan yang kejam. Dalam keputusasaan, Kanata melompat ke dalam gerbang pemindah dan tiba di “Tanah Kiamat” (Doomsday Lands) yang sunyi dan dipenuhi oleh Monster Kabut (Fog Monsters). Ia segera menyadari bahwa tanah tandus yang berbahaya ini ternyata menjadi tempat berkumpulnya orang-orang yang dipindahkan (Transferees) dari berbagai dimensi ke “Akademi Resonansi Kiamat” (Doomsday Resonance Academy). Setelah nyaris selamat dalam perjalanan mematikan menuju akademi dengan menaiki “Bus Sekolah 30”, Kanata akhirnya tiba—hanya untuk mendapati bahwa Kepala Akademi tersebut, Teruhisa Shirogane, adalah orang yang sama yang telah mengkhianatinya! Mampukah Kanata bertahan hidup di dunia baru yang penuh distorsi ini, menjadi yang terkuat, dan membalaskan dendamnya? Tirai pun tersingkap untuk sebuah pertempuran penuh dendam yang berlatar di sebuah akademi dari dunia lain!",
-  "total_chapters": 27,
+  "total_chapters": 29,
   "chapters": [
     {
       "chapter_id": "74fa3327-5d8b-4d4b-b3b2-44745ec6b50c",
@@ -202,6 +202,22 @@
       "label": "Chapter 27",
       "folder": "cp27",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "3cd103e0-115e-42b7-a5ad-2521b494cba6",
+      "chapter_number": 28,
+      "label": "Chapter 28",
+      "folder": "cp28",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "12f85d89-6e86-42d3-8540-ca31478c5c26",
+      "chapter_number": 29,
+      "label": "Chapter 29",
+      "folder": "cp29",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
