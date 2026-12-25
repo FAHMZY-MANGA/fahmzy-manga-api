@@ -2,11 +2,11 @@
   "manga_id": "bbebbe87-dc16-4bcc-88b9-c76c7dbf4afe",
   "title": "Cosmic Heavenly Demon 3077",
   "folder": "Cosmic Heavenly Demon 3077",
-  "cover": "api/komik/Cosmic Heavenly Demon 3077/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/f58f2e42-9c10-44ce-9a20-45966af464fd.jpg",
   "country_id": "KR",
   "rating": "7.5",
   "description": "Setelah bertahun-tahun yang tak terhitung jumlahnya, Iblis Surgawi yang tersegel di dalam Gunung Tai akhirnya terbangun, hanya untuk mengetahui bahwa umat manusia telah lama meninggalkan Bumi yang penuh radiasi dan kini menjelajahi pelosok galaksi.",
-  "total_chapters": 116,
+  "total_chapters": 118,
   "chapters": [
     {
       "chapter_id": "2416bac2-3e7a-4517-9dcd-7bf593f49ab1",
@@ -819,6 +819,22 @@
       "label": "Chapter 117",
       "folder": "cp117",
       "total_pages": 25
+    },
+    {
+      "chapter_id": "c2239ca2-2720-41f1-a284-036ae7689f47",
+      "chapter_number": 118,
+      "label": "Chapter 118",
+      "folder": "cp118",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b5ba30cd-c535-4c33-b8a3-aea7aa38ea35",
+      "chapter_number": 119,
+      "label": "Chapter 119",
+      "folder": "cp119",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
