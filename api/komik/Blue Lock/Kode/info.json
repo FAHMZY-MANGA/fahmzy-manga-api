@@ -1,6 +1,6 @@
 {
   "title": "Blue Lock",
-  "cover": "api/komik/Blue Lock/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/9848f5698b1f.jpeg",
   "sinopsis": "Baca Blue Lock terbaru di FAHMZY.",
   "status": "Ongoing",
   "type": "Manhwa",
@@ -2670,7 +2670,16 @@
       "label": "Chapter 371",
       "folder": "cp371",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "ee04259b-67cd-4c8f-84dc-ab8273e735b2",
+      "chapter_number": 372,
+      "label": "Chapter 372",
+      "folder": "cp372",
+      "total_pages": 0
     }
   ],
-  "total_chapters": 380
+  "total_chapters": 381,
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
