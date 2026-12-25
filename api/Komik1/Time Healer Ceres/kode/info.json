@@ -2,7 +2,7 @@
   "manga_id": "1e9861a2-5ec5-45e9-a5ba-d80229b0c39e",
   "title": "Time Healer Ceres",
   "folder": "Time Healer Ceres",
-  "cover": "api/komik/Time Healer Ceres/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787070527182_d6lfq1.jpg",
   "country_id": "KR",
   "genres": [
     "thriller",
@@ -10,7 +10,7 @@
   ],
   "rating": "7",
   "description": "Grace, kepala keluarga Ellisia Count, memiliki kemampuan misterius untuk memutar waktu dan dikenal sebagai santo sekaligus iblis. Meskipun ia menyelamatkan banyak nyawa di seluruh dunia, ia tidak bisa menyembuhkan penyakitnya sendiri. Karena dia hampir mati karena penyakit yang tak bisa disembuhkan, ada satu kekhawatiran terakhir yang dia miliki. Dia khawatir Kai akan melampiaskan kemarahannya pada murid-muridnya karena diam tentang kematiannya. “Kalau Kai datang… Bawa anak-anak dan lari.” Dengan keras, pintu itu terlepas dari engselnya, dan Adipati Persia masuk terlambat. Tapi— ‘Aku lelah, aku hanya ingin beristirahat sekarang.’ Maka, Grace Ellesia, yang telah menyembuhkan banyak orang dan mencapai prestasi besar, menutup matanya untuk terakhir kalinya. \\* Ini tempat yang akan aku tinggali mulai sekarang? Tempat di mana dia membuka matanya lagi setelah meninggalkan dunia di usia muda adalah— “Jadi, ini yang mereka sebut kamar putri yang terabaikan?” “Omong kosong! Keluarganya baru saja bangkrut, itu saja .” Dalam sekejap mata, Grace… tidak, Ceres, telah menjadi putri sulung dari keluarga yang hancur. Selain itu… ‘Tiga ratus tahun telah berlalu sejak aku mati? ‘ Wow, ini gila. ‘Yah, terserah….’ Tiga ratus tahun atau tidak, itu semua tidak masalah. Tapi sekarang— “Bukankah aku harus mengurus surat utang ini dulu?” Satu-satunya sumber uang di keluarga terkutuk dan hancur ini adalah toko semur. Tempat yang menjual makanan jiwa tentara bayaran, ‘Where Your Feet Rest.’ Tapi resep supnya terasa anehnya familiar. … Bukankah aku pencipta asli ini? “Itu masakanku!” “Siapa cepat dia dapat!” “Pergi sana!” … Ini benar-benar berantakan, bencana total. Pertama-tama, saya harus membersihkan ini. Tapi, omong-omong… “Permisi. Apakah kamu melihat Bluey-ku di mana pun?” “Bisakah kau pastikan Duke setidaknya bisa makan dengan benar?” … Kenapa semua orang aneh ini terus muncul? Tidak bisakah aku hidup tenang sekali saja?",
-  "total_chapters": 40,
+  "total_chapters": 42,
   "chapters": [
     {
       "chapter_id": "4cc5b5d1-8b22-40c2-b836-79e836d20803",
@@ -291,6 +291,22 @@
       "label": "Chapter 40",
       "folder": "cp40",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "2a0f4fd0-9ecc-4d46-86ac-9af29f044a2b",
+      "chapter_number": 41,
+      "label": "Chapter 41",
+      "folder": "cp41",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0cad087b-51b8-4ad5-ac88-2ea604d5b763",
+      "chapter_number": 42,
+      "label": "Chapter 42",
+      "folder": "cp42",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
