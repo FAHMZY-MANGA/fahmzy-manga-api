@@ -1,6 +1,6 @@
 {
   "title": "Asha of the Borderlands",
-  "cover": "api/komik/Asha of the Borderlands/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789374596331_f8xqst.png",
   "sinopsis": "Baca Asha of the Borderlands terbaru di FAHMZY.",
   "status": "Ongoing",
   "type": "Manhwa",
@@ -213,7 +213,16 @@
       "label": "Chapter 28",
       "folder": "cp28",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "624b1d55-33aa-4a4a-99a2-d6eb54b698ad",
+      "chapter_number": 29,
+      "label": "Chapter 29",
+      "folder": "cp29",
+      "total_pages": 0
     }
   ],
-  "total_chapters": 29
+  "total_chapters": 30,
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
