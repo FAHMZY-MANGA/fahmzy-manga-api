@@ -2,7 +2,7 @@
   "manga_id": "326225a3-ea2e-463b-8870-88e37a86b874",
   "title": "Like Father, Like Son",
   "folder": "Like Father, Like Son",
-  "cover": "api/komik/Like Father, Like Son/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1778743263129_kkdc1e.jpg",
   "country_id": "KR",
   "genres": [
     "action",
@@ -12,7 +12,7 @@
   ],
   "rating": "7",
   "description": "Tentu, ini adalah terjemahan bahasa Indonesia untuk sinopsis tersebut dengan gaya bahasa yang sesuai untuk platform konten atau komik: “Semua Ini Gara-Gara Ayah!!” Tahun 2026. ‘Kang Kwon’ memiliki tubuh mungil dengan tinggi 159 cm dan berat 51 kg, persis seperti ayahnya. Setiap hari ia menjadi korban perundungan di sekolah, hingga akhirnya ia jatuh dari atap. Tahun 1996. Kang Kwon terbangun di dalam tubuh ‘Choi Kang-kwon’, sahabat karib ayahnya yang memiliki fisik perkasa (188 cm, 71 kg). Namun, berbanding terbalik dengan ekspektasinya, Paman Choi Kang-kwon di masa muda ternyata adalah seorang cupu (pecundang) yang juga jadi sasaran bully… Meski badannya sudah jadi besar, tapi jiwanya tetaplah si cupu Kang Kwon. Kehidupan SMA tahun 1996 yang sangat berat (?) bagi (Choi) Kang-kwon pun dimulai!",
-  "total_chapters": 30,
+  "total_chapters": 32,
   "chapters": [
     {
       "chapter_id": "48b43320-39f0-483c-ba8f-b5832e457325",
@@ -223,6 +223,22 @@
       "label": "Chapter 30",
       "folder": "cp30",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "7f757bec-fab4-4d08-9544-edc68004d790",
+      "chapter_number": 31,
+      "label": "Chapter 31",
+      "folder": "cp31",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "de6b1618-1ed7-4e4b-9d7a-078f12d92437",
+      "chapter_number": 32,
+      "label": "Chapter 32",
+      "folder": "cp32",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
