@@ -647,7 +647,19 @@ def main():
             time.sleep(0.12)
         return updated
 
+    def is_valid_comic_entry(info_obj, entry=None):
+        src = entry if isinstance(entry, dict) else (info_obj if isinstance(info_obj, dict) else {})
+        cov = str((info_obj or {}).get('cover') or src.get('cover') or '').strip()
+        if not cov or not (cov.startswith('http') or cov.startswith('api/')):
+            return False
+        chs = (info_obj or {}).get('chapters')
+        ch_cnt = len(chs) if isinstance(chs, list) else int((info_obj or {}).get('total_chapters') or src.get('total_chapters') or 0)
+        return ch_cnt >= 1
+
     def create_new_comic(title, info, source_label):
+        if not is_valid_comic_entry(info):
+            print(f"  [SKIP:INVALID] {title} (cover/chapter kosong)", flush=True)
+            return False
         nonlocal idx_changed
         folder = safe_folder_name(title)
         if not folder:
@@ -776,7 +788,7 @@ def main():
     # === TAHAP D: Rebuild api/index.json (dedup + sinkron items) ===
     if idx_changed or SYNC_ALL:
         print("\n=== TAHAP D: REBUILD api/index.json ===", flush=True)
-        final_list = list(idx_map.values())
+        final_list = [v for v in idx_map.values() if str(v.get("cover") or "").strip() and int(v.get("total_chapters") or 0) >= 1]
         final_list.sort(key=lambda x: (
             str(x.get("updated_at") or ""),
             safe_float(x.get("latest_chapter") or x.get("total_chapters")),
