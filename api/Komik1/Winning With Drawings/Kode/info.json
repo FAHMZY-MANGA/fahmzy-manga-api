@@ -2,7 +2,7 @@
   "manga_id": "7eb42ad4-35d8-4eaf-8c9a-fb0901ebd760",
   "title": "Winning With Drawings",
   "folder": "Winning With Drawings",
-  "cover": "api/komik/Winning With Drawings/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1797327235452_usrnxm.webp",
   "country_id": "KR",
   "genres": [
     "action",
@@ -11,7 +11,7 @@
   ],
   "rating": "7.5",
   "description": "Di tengah dunia yang diserbu oleh dimensi lain dan dipertahankan oleh para pahlawan, Kim yang lemah dan hanya pandai menggambar berhasil memanggil “Martin”, sosok pahlawan imajiner gambarannya sejak kecil, ke dunia nyata. Kisah aksi fantasi ini mengikuti perjalanan pendewasaan seorang pemuda yang melindungi dunianya bukan dengan kekuatan fisik semata, melainkan lewat kreativitas dan hasrat seninya.",
-  "total_chapters": 13,
+  "total_chapters": 18,
   "chapters": [
     {
       "chapter_id": "e365b6f8-cd23-4401-9437-10fe5a834296",
@@ -103,7 +103,43 @@
       "label": "Chapter 13",
       "folder": "cp13",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "e4b003ca-88bf-47e2-bf4f-b83451bc9eda",
+      "chapter_number": 14,
+      "label": "Chapter 14",
+      "folder": "cp14",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "aee913a1-1d7c-4cc3-a203-03448b74189f",
+      "chapter_number": 15,
+      "label": "Chapter 15",
+      "folder": "cp15",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c08bbd0f-804b-4875-8ed9-f5f3df1b859d",
+      "chapter_number": 16,
+      "label": "Chapter 16",
+      "folder": "cp16",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2aa74f02-f374-40b0-b4b7-7d9e6bdc43b3",
+      "chapter_number": 17,
+      "label": "Chapter 17",
+      "folder": "cp17",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4c0c0249-16af-4256-b87f-114691c16bfd",
+      "chapter_number": 18,
+      "label": "Chapter 18",
+      "folder": "cp18",
+      "total_pages": 0
     }
   ],
-  "updated_at": "2026-12-18T07:13:15Z"
+  "updated_at": "2026-12-25T15:29:31Z",
+  "source": "shinigami"
 }
