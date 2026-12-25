@@ -2,7 +2,7 @@
   "manga_id": "e53a5528-943c-462f-b3ff-004d4aa8c08f",
   "title": "Chronicles Of The Lazy Sovereign",
   "folder": "Chronicles Of The Lazy Sovereign",
-  "cover": "api/komik/Chronicles Of The Lazy Sovereign/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795922312749_tswpr4.jpg",
   "country_id": "KR",
   "genres": [
     "comedy",
@@ -17,7 +17,7 @@
   ],
   "rating": "8.5",
   "description": "Dari penulis yang sama, Return of the Mount Hua Sect! Sang pendekar agung yang mengakhiri kekacauan yang melanda dunia, dialah Wi Yeonho, Sang Kaisar Bela Diri yang Cemerlang. Ia dikenal sebagai seorang pria terhormat, sosok agung, dan pendekar ksatria... “Orang itu? Dia bajingan sejati.” Kebenaran mengejutkan yang terlalu memalukan untuk diungkap ke dunia, tentang sosok yang disebut-sebut sebagai pendekar paling ksatria dalam sejarah, akhirnya terungkap!",
-  "total_chapters": 77,
+  "total_chapters": 78,
   "chapters": [
     {
       "chapter_id": "b9441026-0a50-460c-b88b-abe708c4025f",
@@ -557,6 +557,15 @@
       "label": "Chapter 76",
       "folder": "cp76",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "ce80fc96-81d5-4dbc-9647-47490d7a2958",
+      "chapter_number": 77,
+      "label": "Chapter 77",
+      "folder": "cp77",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
