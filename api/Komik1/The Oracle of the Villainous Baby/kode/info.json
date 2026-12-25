@@ -2,7 +2,7 @@
   "manga_id": "a97b5ec1-a9ce-4ea2-aca4-b880b784fd54",
   "title": "The Oracle of the Villainous Baby",
   "folder": "The Oracle of the Villainous Baby",
-  "cover": "api/komik/The Oracle of the Villainous Baby/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1798042806572_928ch4.jpg",
   "country_id": "KR",
   "genres": [
     "thriller",
@@ -10,7 +10,7 @@
   ],
   "rating": "7",
   "description": "Bunny, 4 tahun, tinggal di panti asuhan. Kelihatannya sih anak biasa… tapi aslinya dia anak campuran antara Raja Iblis dan manusia, sekaligus “pewaris Raja Iblis” yang sah. Saat lagi berada di dunia manusia demi jadi Raja Iblis, dia dengar kabar kalau dirinya bakal diangkat jadi anak keluarga bangsawan (keluarga adipati). Masih bengong bentar, dia langsung keinget nasihat pengasuh dari dunia iblis, Ruri: “Kalau mau jadi Raja Iblis, kamu harus punya wali manusia yang hebat!” “Iya! Manusia gampang dimanfaatin!” Tanpa mikir panjang dia nerima… tapi ternyata zonk. Bukan keluarga adipati biasa, melainkan keluarga Yudia—musuh bebuyutan dunia iblis, yang punya kekuatan suci. Masuk tempat segitu seremnya? Bunny langsung ngerasa hidupnya hancur. Tapi yaudah, nangis bentar doang. Dengan bantuan \\[Buku Ramalan] dari Ruri dan modal imutnya, dia bertekad buat “menaklukkan” keluarga adipati itu. Tujuannya jelas: ngubah jalan susah jadi mulus demi jadi Raja Iblis. Jadi, apakah Bunny bisa dapet wali manusia dan berhasil jadi Raja Iblis? Ikutin aja perjalanan panjang si bocah ini.",
-  "total_chapters": 38,
+  "total_chapters": 41,
   "chapters": [
     {
       "chapter_id": "3eb35d8a-2440-4e04-a0a2-762d59499194",
@@ -277,6 +277,29 @@
       "label": "Chapter 38",
       "folder": "cp38",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "20bc16c4-9371-470c-b7d1-65ed2458c219",
+      "chapter_number": 39,
+      "label": "Chapter 39",
+      "folder": "cp39",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "44530e19-2631-48bc-b409-c4f4396bc141",
+      "chapter_number": 40,
+      "label": "Chapter 40",
+      "folder": "cp40",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d217e374-cd6d-47df-8029-2fcdbf9b0c9a",
+      "chapter_number": 41,
+      "label": "Chapter 41",
+      "folder": "cp41",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
