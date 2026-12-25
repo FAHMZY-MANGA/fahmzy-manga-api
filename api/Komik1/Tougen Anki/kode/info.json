@@ -6,7 +6,7 @@
   "country_id": "JP",
   "rating": "7.5",
   "description": "Ichinose Shiki, pewaris darah Oni telah menjalani seluruh masa kecilnya tanpa menyadari fakta ini. Namun, ketika seorang pria tak dikenal datang bergegas ke rumahnya dalam upaya untuk membunuhnya, ayah angkatnya akhirnya mengungkapkan kebenarannya. Di dunia di mana Oni dan Momotarou tidak pernah bisa hidup berdampingan, bergabunglah dengan Ichinose dalam perjuangannya untuk mendapatkan kekuasaan dan mempersatukan dua ras!",
-  "total_chapters": 263,
+  "total_chapters": 269,
   "chapters": [
     {
       "chapter_id": "eaaba5f5-7b92-4030-b3ff-43b5f713a3bb",
@@ -1848,6 +1848,50 @@
       "label": "Chapter 259",
       "folder": "cp259",
       "total_pages": 22
+    },
+    {
+      "chapter_id": "4704b606-e401-4d17-a22a-713b285072a3",
+      "chapter_number": 260,
+      "label": "Chapter 260",
+      "folder": "cp260",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "83885869-5cc3-4d71-8e8d-bef4f29b4e35",
+      "chapter_number": 261,
+      "label": "Chapter 261",
+      "folder": "cp261",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a5ed474e-86cd-4e93-99d0-32a73822b46a",
+      "chapter_number": 262,
+      "label": "Chapter 262",
+      "folder": "cp262",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "108dd48e-0a98-4fa4-8748-948a747e67d4",
+      "chapter_number": 263,
+      "label": "Chapter 263",
+      "folder": "cp263",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ead4fd66-234a-427f-a6b5-4951924b195e",
+      "chapter_number": 264,
+      "label": "Chapter 264",
+      "folder": "cp264",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "498124ce-902e-42f7-b6b6-1cc7c4fb9288",
+      "chapter_number": 265,
+      "label": "Chapter 265",
+      "folder": "cp265",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
