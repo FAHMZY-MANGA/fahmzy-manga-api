@@ -2,7 +2,7 @@
   "manga_id": "17ae038f-8876-4d1e-a679-0235fc4ae80b",
   "title": "Sword Of The Undying",
   "folder": "Sword Of The Undying",
-  "cover": "api/komik/Sword Of The Undying/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795925029424_xgwxlo.jpg",
   "country_id": "KR",
   "genres": [
     "comedy",
@@ -12,7 +12,7 @@
   ],
   "rating": "8.5",
   "description": "**Dari Artist yang mengerjakan *Noblesse!*** Archimond, Sang Necromancer Terkuat yang Pernah Menebar Teror di Seluruh Benua. Nyawanya melayang di ujung pedang sang pahlawan, Berkel Reinland. Dan 200 tahun kemudian... ia terlahir kembali sebagai bayi dari sebuah keluarga bangsawan. Kata-kata pertama yang terucap dari bibirnya: **\"Wahai para penjaga kegelapan, para kaki tangan, dan seluruh pasukanku... taatilah perintahku!\"**",
-  "total_chapters": 39,
+  "total_chapters": 40,
   "chapters": [
     {
       "chapter_id": "3f397799-e38e-44af-b5c7-39d27704c673",
@@ -286,6 +286,15 @@
       "label": "Chapter 38",
       "folder": "cp38",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "d9bacb61-723c-4214-aa84-d6d4260e3403",
+      "chapter_number": 39,
+      "label": "Chapter 39",
+      "folder": "cp39",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
