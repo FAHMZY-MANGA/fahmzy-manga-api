@@ -2,7 +2,7 @@
   "manga_id": "25d94d9c-3f7d-4e94-bab3-1130945d0d2e",
   "title": "Return of the High-Ranking Civil Servant",
   "folder": "Return of the High-Ranking Civil Servant",
-  "cover": "api/komik/Return of the High-Ranking Civil Servant/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/300a8d38-119b-42c7-b0bf-39fa448dd0c5.jpg",
   "country_id": "KR",
   "genres": [
     "action",
@@ -12,7 +12,7 @@
   ],
   "rating": "7.5",
   "description": "Dewa Pedang, Ahn Su-ho. Anehnya, pemain pendekar pedang terhebat umat manusia adalah seorang pemburu pegawai negeri yang berafiliasi dengan Asosiasi Pemburu Korea. Su-ho memilih jalur pegawai negeri semata-mata untuk mengakhiri gerbang. Mungkin itu sebabnya? Ketika salah satu gerbang tingkat bencana, yang disebut gerbang terakhir, diserang, dalam kejadian yang ironis, dia dikhianati oleh rekan-rekannya. “Akan lebih baik jika dia bergabung dengan kami sejak awal. Pegawai negeri sangat keras kepala.” Alasan rekan-rekannya mengkhianatinya? Karena jika gerbang ditutup, pengaruh mereka akan hilang. Apakah ini akhirnya? Saat kesadaran Su-ho mulai memudar, \\[Me-reboot sistem pemain Ahn Su- ho.] Sistem memberi Su-ho satu kesempatan lagi untuk kembali ke masa lalu dan mengatur segalanya dengan benar.",
-  "total_chapters": 99,
+  "total_chapters": 101,
   "chapters": [
     {
       "chapter_id": "fe521aff-595b-484c-ab04-31053485a3f7",
@@ -706,6 +706,22 @@
       "label": "Chapter 99",
       "folder": "cp99",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "d0a846ef-10d5-434d-bff2-d71bbdd02b1c",
+      "chapter_number": 100,
+      "label": "Chapter 100",
+      "folder": "cp100",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "aff17d9d-177c-44d2-af6e-6afef59e5d9e",
+      "chapter_number": 101,
+      "label": "Chapter 101",
+      "folder": "cp101",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
