@@ -24,8 +24,8 @@ MAX_BACKLOG_PER_RUN = int(os.environ.get("MAX_BACKLOG_PER_RUN", "180"))
 SLOTS = 12  # cron tiap 2 jam -> seluruh katalog tercek minimal 1x per 24 jam
 
 BASES = [
-    "https://api.shngm.io/v1",
     "https://api.shinigami.io/v1",
+    "https://api.shngm.io/v1",
     "https://api-dev.shinigami.io/v1",
 ]
 HEADER_SETS = [
@@ -180,39 +180,15 @@ def ch_max(chapters):
     mx = max(nums)
     return int(mx) if float(mx).is_integer() else mx
 
-def get_all_chapters(manga_id):
+def get_all_chapters(manga_id, known_cids=None, desc_stop=False):
     if not is_uuid(manga_id):
         return []
     all_ch, seen_ids = [], set()
-    # 1) Fast path: page_size=100 (sesuai sync_info_uuid.py)
-    for page in range(1, 120):
-        res = shini_get(f"/chapter/{urllib.parse.quote(str(manga_id))}/list?page={page}&page_size=100&sort_by=chapter_number&sort_order=asc")
-        if not res:
-            break
-        data = res.get("data") or []
-        if not data:
-            break
-        added = 0
-        for item in data:
-            cid = str(item.get("chapter_id") or item.get("id") or "").strip()
-            if cid and cid not in seen_ids:
-                seen_ids.add(cid)
-                all_ch.append(item)
-                added += 1
-        meta = res.get("meta") or {}
-        tp = meta.get("total_page") or meta.get("last_page")
-        if tp and page >= int(tp):
-            break
-        if added == 0 or (not tp and len(data) < 100):
-            break
-        time.sleep(0.08)
-    if all_ch:
-        return all_ch
-
-    # 2) Fallback: cursor pagination
+    known_cids = set(known_cids or [])
+    order = "desc" if (desc_stop and True and known_cids) else "asc"
     cursor = None
-    for _ in range(180):
-        qs = "limit=12&sort_by=chapter_number&sort_order=asc"
+    for _ in range(260):
+        qs = f"limit=12&sort_by=chapter_number&sort_order={order}"
         if cursor:
             qs += f"&cursor={urllib.parse.quote(str(cursor))}"
         res = shini_get(f"/chapter/{urllib.parse.quote(str(manga_id))}/list?{qs}")
@@ -221,6 +197,7 @@ def get_all_chapters(manga_id):
         data = res.get("data") or []
         if not data:
             break
+        new_in_page = 0
         added = 0
         for item in data:
             cid = str(item.get("chapter_id") or item.get("id") or "").strip()
@@ -228,11 +205,15 @@ def get_all_chapters(manga_id):
                 seen_ids.add(cid)
                 all_ch.append(item)
                 added += 1
+                if cid not in known_cids:
+                    new_in_page += 1
         meta = res.get("meta") or {}
+        if order == "desc" and new_in_page == 0:
+            break
         if not meta.get("has_next") or not meta.get("next_cursor") or added == 0:
             break
         cursor = meta["next_cursor"]
-        time.sleep(0.06)
+        time.sleep(0.08)
     return all_ch
 
 def extract_shini_cover(item):
@@ -560,7 +541,9 @@ def main():
         updated = uuid_fixed
         added = 0
         # 1) Shinigami API
-        shini_chs = get_all_chapters(manga_id) if is_uuid(manga_id) else []
+        known_cids = {str(c.get("chapter_id") or "").strip() for c in old_chs if c.get("chapter_id")}
+        fast_chk = (len(old_chs) >= 20 and reason != "repair" and not SYNC_ALL)
+        shini_chs = get_all_chapters(manga_id, known_cids=known_cids, desc_stop=fast_chk) if is_uuid(manga_id) else []
         if shini_chs:
             merged, added = merge_shini_chapters(old_chs, shini_chs)
             if added > 0:
