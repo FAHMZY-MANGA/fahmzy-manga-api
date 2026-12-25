@@ -2,11 +2,11 @@
   "manga_id": "44b1c34e-1d54-4a00-8541-d2cc68f0aec5",
   "title": "Unrivaled Spear Demon",
   "folder": "Unrivaled Spear Demon",
-  "cover": "api/komik/Unrivaled Spear Demon/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795912673312_caiepb.jpg",
   "country_id": "JP",
   "rating": "8.6",
   "description": "Shuji, seorang prajurit yang berkali-kali menari bersama maut di medan perang, dirasuki oleh dendam dan kebencian dari mereka yang telah ia bunuh. Ia pun akhirnya tewas, namun entah bagaimana ia terbangun dalam versi dirinya yang lebih muda. Ia kembali ke masa ketika dirinya masih menjadi seorang pengantar pesan, belum berpengalaman dalam perang, namun tetap mempertahankan semua ingatannya. Mengingat Kyo Aiyo, rekan dan penyelamatnya, Shuji pun melakukan perjalanan menuju Sekte ‘Tiger Pit’. Namun, alih-alih bertemu dengan sosok wanita yang kuat dan dapat diandalkan, ia justru disambut oleh gadis ceria dan mungil. Ia teringat akan masa lalu tragis yang membuat gadis itu mendedikasikan hidupnya pada militer—di kehidupan sebelumnya, keluarganya hancur karena rumor palsu. ‘Kali ini, aku yang akan melindungimu.’ Ia bersumpah akan membalas kebaikan yang pernah ia terima di kehidupan sebelumnya dengan mengubah takdir gadis itu. Dengan tombak di tangan kanannya, Shuji kembali melangkah ke medan perang, menjelma menjadi Unrivaled Spear Demon.",
-  "total_chapters": 64,
+  "total_chapters": 66,
   "chapters": [
     {
       "chapter_id": "7efb010d-3eb6-45c0-9d95-71945ef9597e",
@@ -455,6 +455,22 @@
       "label": "Chapter 64",
       "folder": "cp64",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "04b085d4-92a4-461b-b240-b2cd882e96f3",
+      "chapter_number": 65,
+      "label": "Chapter 65",
+      "folder": "cp65",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "37348a4b-7c44-4758-92f5-4e04831f131a",
+      "chapter_number": 66,
+      "label": "Chapter 66",
+      "folder": "cp66",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
