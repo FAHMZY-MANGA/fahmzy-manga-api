@@ -2,11 +2,11 @@
   "manga_id": "5c871693-d229-486b-a9dc-a75b02208ad4",
   "title": "After the High School Goddess Dumped Me, I Became a Martial Arts God",
   "folder": "After the High School Goddess Dumped Me, I Became a Martial Arts God",
-  "cover": "api/komik/After the High School Goddess Dumped Me, I Became a Martial Arts God/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/2fdf302d-d550-4e33-b39c-29832da356ff.jpg",
   "country_id": "CN",
   "rating": "7.5",
   "description": "Fang Yi bertransmigrasi ke dunia baru, lalu dicampakkan oleh pacarnya yang cantik di sekolah tepat setelah tiba. Ia pikir itu hanyalah awal dari kisah romansa urban yang klise… Hingga sistem memperingatkannya: “Energi spiritual akan bangkit dalam satu tahun. Dunia akan menghadapi pergolakan besar. Kiamat akan datang.”  “Dengan sistem dan monzeekomik di sisi ku, mengapa aku harus takut pada apa pun?”",
-  "total_chapters": 134,
+  "total_chapters": 135,
   "chapters": [
     {
       "chapter_id": "aedf599f-7c76-401b-91ba-716bcb18631b",
@@ -945,6 +945,15 @@
       "label": "Chapter 134",
       "folder": "cp134",
       "total_pages": 22
+    },
+    {
+      "chapter_id": "dccb25b0-2bcc-49cd-9db7-117541fe4de5",
+      "chapter_number": 135,
+      "label": "Chapter 135",
+      "folder": "cp135",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
