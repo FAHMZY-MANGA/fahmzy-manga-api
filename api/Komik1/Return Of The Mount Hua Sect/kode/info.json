@@ -2,11 +2,11 @@
   "manga_id": "1aba726d-fb23-4e05-aafa-f6b5bb67c489",
   "title": "Return Of The Mount Hua Sect",
   "folder": "Return Of The Mount Hua Sect",
-  "cover": "api/komik/Return Of The Mount Hua Sect/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795921032980_eljln2.jpg",
   "country_id": "KR",
   "rating": "9.8",
   "description": "Chung Myung Murid ke- 13 dari Mount hua sect salah satu dari 3 swordsman terkuat Plum Blossom Sword Saint Mengalahkan Cheonn Ma yang membawa kehancuran pada dunia ini. Setelah pertarungan tersebut ia menghembuskan nafas terakhirnya di atas gunung tempat mount hua sect berada. dia terlahir kembali 100 tahun kemudian di dalam tubuh seorang anak kecil > Apa?, Sekte Mount Hua telah hancur? > Omong kosong macam apa itu > \\[!caution] > Badass MC",
-  "total_chapters": 197,
+  "total_chapters": 198,
   "chapters": [
     {
       "chapter_id": "957025d5-801e-44bb-8b4c-490d8cd7f517",
@@ -1386,6 +1386,15 @@
       "label": "Chapter 191",
       "folder": "cp191",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "c59d4d50-bcb3-4f50-b21e-1bce3f26183a",
+      "chapter_number": 192,
+      "label": "Chapter 192",
+      "folder": "cp192",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
