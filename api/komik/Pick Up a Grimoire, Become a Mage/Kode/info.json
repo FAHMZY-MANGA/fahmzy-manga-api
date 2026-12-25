@@ -2,7 +2,7 @@
   "manga_id": "2d2a943b-a043-428c-8c87-3d9d4251368d",
   "title": "Pick Up a Grimoire, Become a Mage",
   "folder": "Pick Up a Grimoire, Become a Mage",
-  "cover": "api/komik/Pick Up a Grimoire, Become a Mage/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795835638279_jmr9i8.webp",
   "country_id": "KR",
   "genres": [
     "action",
@@ -12,7 +12,7 @@
   ],
   "rating": "7.5",
   "description": "\\[Dari studio yang menggarap Lookism dan The Shepherd Wizard!] Hidup seorang mahasiswa biasa berubah total setelah ia tanpa sengaja menemukan sebuah grimoire kuno di toko buku bekas. Terikat oleh perjanjian berbahaya dengan sesosok vampir tak kasatmata yang memiliki naluri mematikan dan haus darah, ia pun terseret ke dalam dunia penuh bayang-bayang kelam dan ancaman tersembunyi. Sembari menyembunyikan sisi supranatural dirinya dari kehidupan sehari-hari, ia memulai perjalanan penuh bahaya untuk menguasai rahasia magis dan tumbuh menjadi penyihir tangguh dalam kisah fantasi okultisme modern yang mendebarkan ini.",
-  "total_chapters": 16,
+  "total_chapters": 17,
   "chapters": [
     {
       "chapter_id": "2322b7f9-4c14-44fe-b129-162725f3da4b",
@@ -125,6 +125,15 @@
       "label": "Chapter 16",
       "folder": "cp16",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "151e9ef2-dc80-4a28-b8a6-f2906bd4eca9",
+      "chapter_number": 17,
+      "label": "Chapter 17",
+      "folder": "cp17",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
