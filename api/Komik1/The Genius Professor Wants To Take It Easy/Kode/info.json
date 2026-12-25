@@ -2,7 +2,7 @@
   "manga_id": "a6dfca2a-2fde-414a-b28e-a8bc7492e69d",
   "title": "The Genius Professor Wants To Take It Easy",
   "folder": "The Genius Professor Wants To Take It Easy",
-  "cover": "api/komik/The Genius Professor Wants To Take It Easy/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795912341351_q1h4c0.jpg",
   "country_id": "KR",
   "genres": [
     "comedy",
@@ -12,7 +12,7 @@
   ],
   "rating": "8.5",
   "description": "\\[Dari Author \\<Dr. Player>] Lahir dalam kemiskinan, sang protagonis telah melalui berbagai kesulitan hidup hingga menjadi ahli penjualan ulung dan dijuluki \"King Of Groveling\". Impiannya? Pensiun dini dan menikmati hidup yang nyaman. Namun, saat sedang memainkan game milik perusahaan klien untuk keperluan pekerjaan, entah bagaimana ia justru terbawa masuk ke dalam dunia game tersebut. Dan dari sekian banyak karakter, ia malah menjadi Van Ecclesia. Sosok yang sama sekali tidak kompeten, terkenal sebagai orang tak berguna yang payah dalam segala hal... tapi hei, itu justru sempurna! Dia adalah sosok yang hidup bergelimang harta sejak lahir. Berparas rupawan, berstatus tinggi, dan kaya raya. Karena dia tidak bisa melakukan apa pun, satu-satunya hal yang perlu dia lakukan hanyalah menghabiskan sisa hidupnya dengan makan, bermain, dan bersenang-senang! Namun kemudian… “Anda telah membangkitkan trait Archmage!” “Anda telah membangkitkan trait Myriad Talents!” “Anda telah membangkitkan Black Flame Dragon's Charisma...” Ah, aku tidak butuh kemampuan apa pun!!",
-  "total_chapters": 31,
+  "total_chapters": 32,
   "chapters": [
     {
       "chapter_id": "38860885-63da-4a0d-9070-119551ee35df",
@@ -230,6 +230,15 @@
       "label": "Chapter 31",
       "folder": "cp31",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "38538fe3-e4a1-462c-a60f-b899cfea020f",
+      "chapter_number": 32,
+      "label": "Chapter 32",
+      "folder": "cp32",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
