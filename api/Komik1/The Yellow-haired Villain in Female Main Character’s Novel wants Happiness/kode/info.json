@@ -2,7 +2,7 @@
   "manga_id": "d318686b-44be-430f-a853-0b3cc8bda228",
   "title": "The Yellow-haired Villain in Female Main Character’s Novel wants Happiness",
   "folder": "The Yellow-haired Villain in Female Main Character’s Novel wants Happiness",
-  "cover": "api/komik/The Yellow-haired Villain in Female Main Character’s Novel wants Happiness/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/b714c6ec-2b40-4a66-bcfb-de0eadd2c55c.jpg",
   "country_id": "CN",
   "genres": [
     "thriller",
@@ -10,7 +10,7 @@
   ],
   "rating": "7.5",
   "description": "Setelah melakukan perjalanan melalui ruang dan waktu dan menjadi penjahat berambut kuning pada tahap awal novel protagonis wanita tertentu, Moon mengatakan bahwa ia hanya ingin hidup dengan baik. Tapi, perkembangan cerita sepertinya sedikit salah? Sang putri dibius dan celananya dilepas, tetapi mengapa protagonis belum tiba? Mengapa kekasih masa kecil protagonis, santa yang mulia dan suci, sering menggoda saya? Bahkan pelayan yang patuh dan berperilaku baik telah menatapku dengan tatapan berbahaya baru-baru ini! Di mana protagonisnya? Sang protagonis, tolong selamatkan dia !! “Haha, kamu harus bertanggung jawab untuk merampok wanitaku ~” Protagonis protagonis wanita berkata dengan senyum ramah, memegang kapak di tangannya.",
-  "total_chapters": 100,
+  "total_chapters": 101,
   "chapters": [
     {
       "chapter_id": "d8255153-7d47-424b-9d8e-20e28291ade7",
@@ -711,6 +711,15 @@
       "label": "Chapter 100",
       "folder": "cp100",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "3d7a8642-7f67-4350-aea0-b5aa1400b997",
+      "chapter_number": 101,
+      "label": "Chapter 101",
+      "folder": "cp101",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
