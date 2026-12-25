@@ -2,7 +2,7 @@
   "manga_id": "06772959-757f-45e9-945d-d57086179454",
   "title": "The S-Classes That I Raised",
   "folder": "The S-Classes That I Raised",
-  "cover": "api/komik/The S-Classes That I Raised/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/b4fdbb5a21f5.jpeg",
   "country_id": "KR",
   "genres": [
     "comedy",
@@ -14,7 +14,7 @@
   ],
   "rating": "7.4",
   "description": "Seorang hunter Rank F Dia juga seseorang yang tidak berguna seorang Rank F yang menahan adiknya seorang Rank S yang luar biasa Title yang diberikan kepadaku yang sudah beregresi dari hidupku yang menyedihkan dan penuh penderitaan dan bahkan mengambil nyawa adikku Perfect Caregiver Itu benar kali ini daripada repot mengurus diriku sendiri aku akan mengurus para bajingan luar biasa ini itulah yang kupikirkan tapi para Rank S ini sedikit aneh",
-  "total_chapters": 195,
+  "total_chapters": 196,
   "chapters": [
     {
       "chapter_id": "e39ed0ec-5736-4089-90f4-1592a38ee7d3",
@@ -1380,6 +1380,15 @@
       "label": "Chapter 193",
       "folder": "cp193",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "470f880f-329a-4468-974c-cbe7b195caff",
+      "chapter_number": 194,
+      "label": "Chapter 194",
+      "folder": "cp194",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
