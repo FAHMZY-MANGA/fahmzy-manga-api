@@ -2,7 +2,7 @@
   "manga_id": "90c7bae3-19ea-4817-b417-37e7bdbef6f6",
   "title": "My Death Flags Show No Sign of Ending",
   "folder": "My Death Flags Show No Sign of Ending",
-  "cover": "api/komik/My Death Flags Show No Sign of Ending/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/8a99e39d9283.jpeg",
   "country_id": "JP",
   "genres": [
     "thriller",
@@ -10,7 +10,7 @@
   ],
   "rating": "8.3",
   "description": "Ketika dia sadar Hirasawa Kazuki seorang mahasiswa biasa mengetahui dirinya dalam tubuh dari karakter game Selain itu tubuh yang ia tempati adalah tubuh Harold Stokes karakter cerita yang paling dibenci yang bahkan dijuluki King of tr sh oleh para pemain Berjutajuta ranjau menunggu untuk diinjaknya layaknya Death Flags akan datang setiap saat Akankah Harold bisa membersihkan rute untuk bisa bertahan hidup sambil menghindari rute kematian yang tak terhitung jumlahnya Ini",
-  "total_chapters": 97,
+  "total_chapters": 101,
   "chapters": [
     {
       "chapter_id": "6f32c006-3887-4aee-a41f-66add52da056",
@@ -690,6 +690,36 @@
       "label": "Chapter 88",
       "folder": "cp88",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "21d8cae0-8857-4de9-b134-f5d4275d18bc",
+      "chapter_number": 89,
+      "label": "Chapter 89",
+      "folder": "cp89",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "92b8a3bd-32e7-4807-af45-613699017637",
+      "chapter_number": 90,
+      "label": "Chapter 90",
+      "folder": "cp90",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "59279e90-93d7-481b-a9e2-cb4be8598965",
+      "chapter_number": 91,
+      "label": "Chapter 91",
+      "folder": "cp91",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "141e731b-1313-4a0b-a130-8cba46713bd0",
+      "chapter_number": 92,
+      "label": "Chapter 92",
+      "folder": "cp92",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
