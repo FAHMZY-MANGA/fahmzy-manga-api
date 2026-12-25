@@ -2,7 +2,7 @@
   "manga_id": "e95b9e7e-9be5-44fd-92e3-96fb356227fb",
   "title": "It All Starts With Trillions Of Nether Currency",
   "folder": "It All Starts With Trillions Of Nether Currency",
-  "cover": "api/komik/It All Starts With Trillions Of Nether Currency/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/0db335d7-7158-42ca-a299-d6f56bcadcc4.jpg",
   "country_id": "CN",
   "genres": [
     "action",
@@ -18,7 +18,7 @@
   ],
   "rating": "7.5",
   "description": "Setelah menentang cengkeraman kematian, Yu Lin membangunkan “Sistem Tycoon Ilahi”, yang memberinya pembayaran tunai harian. Namun ada kendalanya: uang tersebut adalah Token Nether yang tidak dapat digunakan. Bertahun-tahun kemudian, dia terpilih sebagai salah satu dari sedikit orang yang beruntung yang melakukan uji beta Global Menace, sebuah game horor di mana hanya yang terbaik dan terkuat yang bisa bertahan. Sementara yang lain dengan panik menenangkan roh-roh jahat, Yu Lin merekrut pengikut hantu yang setia dengan pengeluaran Tycoon-nya. Sepertinya hanya punya uang saja yang kamu perlukan untuk menguasai dunia bawah!",
-  "total_chapters": 291,
+  "total_chapters": 294,
   "chapters": [
     {
       "chapter_id": "2d15a600-7a1d-43a4-82d8-621ccddae340",
@@ -2056,6 +2056,29 @@
       "label": "Chapter 291",
       "folder": "cp291",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "1ce1194a-2e1c-4942-8dcf-f0983be39d95",
+      "chapter_number": 292,
+      "label": "Chapter 292",
+      "folder": "cp292",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3401edd3-e5b9-43a6-9e51-f0b27f2253cc",
+      "chapter_number": 293,
+      "label": "Chapter 293",
+      "folder": "cp293",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "529114bf-d0a4-4adf-b175-bb63b9648948",
+      "chapter_number": 294,
+      "label": "Chapter 294",
+      "folder": "cp294",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
