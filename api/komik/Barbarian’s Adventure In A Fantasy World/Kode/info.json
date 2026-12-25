@@ -2,7 +2,7 @@
   "manga_id": "ba8918da-e213-48eb-8174-9ba64c8ab685",
   "title": "Barbarian’s Adventure In A Fantasy World",
   "folder": "Barbarian’s Adventure In A Fantasy World",
-  "cover": "api/komik/Barbarian’s Adventure In A Fantasy World/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795925088250_xxgbxs.jpg",
   "country_id": "KR",
   "genres": [
     "comedy",
@@ -14,7 +14,7 @@
   ],
   "rating": "8.5",
   "description": "Setiap malam, ia berdoa kepada setiap dewa yang ada: \"Tolong, saat aku bangun besok, biarkan aku berada di tengah dunia fantasi.\" Suatu hari, doa yang telah lama ia panjatkan itu akhirnya terkabul. hanya saja, bukan dengan cara yang ia harapkan. Ia terbangun di dunia yang memutih menyilaukan, tanah bersalju yang membeku dan sunyi… sebagai seorang Barbarian. Istilah \"Barbarian\" itu asing baginya, namun rasa takjub karena akhirnya memasuki dunia fantasi yang selama ini ia impikan membuatnya bersemangat untuk mempelajari lebih banyak tentang dunia barunya. Berbeda dengan barbarian pada umumnya, ia dengan sungguh-sungguh mempelajari bahasa manusia dan menimba pengetahuan agar bisa memahami dunia ini lebih baik, bahkan sampai mendapatkan lisensi resmi sebagai tentara bayaran. Namun, penampilannya yang mengerikan dan kekuatan luar biasa yang dimilikinya terus-menerus menimbulkan kesalahpahaman demi kesalahpahaman…",
-  "total_chapters": 78,
+  "total_chapters": 79,
   "chapters": [
     {
       "chapter_id": "b85b1e0a-cb0e-40f0-bda7-75fc0a481480",
@@ -561,9 +561,18 @@
       "label": "Chapter 78",
       "folder": "cp78",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "af74f865-082d-440c-a2b6-9a20ce1e49e7",
+      "chapter_number": 79,
+      "label": "Chapter 79",
+      "folder": "cp79",
+      "total_pages": 0
     }
   ],
   "sinopsis": "Baca Barbarian’s Adventure In A Fantasy World dengan update chapter terbaru di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manhwa"
+  "type": "Manhwa",
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
