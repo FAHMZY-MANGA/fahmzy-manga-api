@@ -1,6 +1,19 @@
 import json, re, time, urllib.request
 from pathlib import Path
 
+def discover_comic_buckets(api_root=Path("api")):
+    if not api_root.exists():
+        return ["komik", "Komik1", "komik2"]
+    found = [
+        p.name for p in api_root.iterdir()
+        if p.is_dir() and re.match(r"^komik\d*$", p.name, re.I)
+    ]
+    def _key(n):
+        m = re.match(r"^komik(\d*)$", n, re.I)
+        return (int(m.group(1)) if (m and m.group(1)) else 0, n.lower())
+    return sorted(found, key=_key) if found else ["komik", "Komik1", "komik2"]
+
+
 BASES = ["https://api.shinigami.io/v1", "https://api.shngm.io/v1"]
 TEST_MID = "3ce6f8ce-b3fe-4bbe-aedf-f9c0811798bf"
 HEADERS = {
@@ -74,7 +87,7 @@ if idx_path.exists():
             idx_map[k] = x
 
 updated_total = 0
-for base_name in ("komik", "Komik1", "komik2"):
+for base_name in discover_comic_buckets(Path("api")):
     base_dir = Path("api") / base_name
     if not base_dir.exists():
         continue
