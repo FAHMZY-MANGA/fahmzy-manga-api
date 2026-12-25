@@ -2,7 +2,7 @@
   "manga_id": "48e456b3-7f3a-472f-86e6-2b84405e2364",
   "title": "I Alone Am the True Chaebol",
   "folder": "I Alone Am the True Chaebol",
-  "cover": "api/komik/I Alone Am the True Chaebol/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795572032121_mj0fao.jpg",
   "country_id": "KR",
   "genres": [
     "slice of life",
@@ -11,7 +11,7 @@
   ],
   "rating": "7.5",
   "description": "Lee Gyeong-suk—seorang ibu yang menghabiskan seluruh hidupnya dengan mengorbankan segalanya demi keluarga. Ia adalah sosok yang melambangkan pengabdian sejati, namun putranya, Seo Min-wook, tak pernah sekalipun mengucapkan kata “terima kasih” kepadanya. Setelah sang ibu meninggal dunia, Min-wook hidup dalam penyesalan mendalam—hingga sebuah keajaiban luar biasa membawanya kembali ke masa lalu, merasuki tubuh pamannya, Lee Dong-ho, tepat pada hari saat tragedi keluarga itu bermula. Lee Dong-ho. Seorang pria yang menginjak-injak impian dan harapan keluarganya, menghabiskan seluruh harta mereka, dan membiarkan segalanya hancur berantakan. Setelah kembali ke masa lalu, Min-wook bertekad untuk memperbaiki keadaan—namun ia justru dihadapkan pada berbagai pertanyaan yang kian mendalam seiring berjalannya waktu. “Seandainya saja keluargaku bisa terhindar dari hujan yang mengguyur seluruh dunia ini… apakah hal itu benar-benar cukup untuk memuaskan hatiku?” Akankah pilihan-pilihannya untuk menebus masa lalu mampu membuat sang ibu benar-benar bahagia? Kisah tentang pengorbanan, penyesalan, dan penebusan pun dimulai!",
-  "total_chapters": 35,
+  "total_chapters": 37,
   "chapters": [
     {
       "chapter_id": "0b2901bf-160d-4dcc-9067-137a97438cf6",
@@ -257,6 +257,22 @@
       "label": "Chapter 35",
       "folder": "cp35",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "0951f4a7-6690-4380-9fb1-34f16a305597",
+      "chapter_number": 36,
+      "label": "Chapter 36",
+      "folder": "cp36",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9891cb0d-9f07-4177-a735-ef7c3167a017",
+      "chapter_number": 37,
+      "label": "Chapter 37",
+      "folder": "cp37",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
