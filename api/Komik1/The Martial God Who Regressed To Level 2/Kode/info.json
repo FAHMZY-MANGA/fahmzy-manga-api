@@ -2,7 +2,7 @@
   "manga_id": "f7adc379-9bb4-48d0-8cf5-3b1600fcc2de",
   "title": "The Martial God Who Regressed To Level 2",
   "folder": "The Martial God Who Regressed To Level 2",
-  "cover": "api/komik/The Martial God Who Regressed To Level 2/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795923026783_evh3wh.jpg",
   "country_id": "KR",
   "genres": [
     "action",
@@ -12,7 +12,7 @@
   ],
   "rating": "8.5",
   "description": "Pemusnahan umat manusia yang tidak berharga akan dimulai Battle Net yang dianggap sebagai suatu game telah menjadi bencana bagi umat manusia Setelah dilangsungkannya Space League Dimana makhluk dari seluruh alam semesta bersaing untuk hidup mereka masingmasing Perwakilan dari Bumi telah mengalami kekalahan yang berulang Kecuali satu orang dia adalah sang Martial Saint Seong JiHan Dengan skillnya Nameless Divine Arts menolak penghapusan sistem yang ada Manusia yang sudah dianggap sebagai spesies yang tidak berharga mendapatkan Kesempatan lain Kesempatan itu diberikan kepada Seong JiHan Kali ini pasti akan berbeda Karena dia kembali ke awal setelah melihat akhir dari game itu",
-  "total_chapters": 140,
+  "total_chapters": 141,
   "chapters": [
     {
       "chapter_id": "9d56b47d-29fb-4bcb-9afd-7f542b67b7cb",
@@ -993,6 +993,15 @@
       "label": "Chapter 139",
       "folder": "cp139",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "43b633d9-d7f7-49fc-8d68-7d297d1acfc1",
+      "chapter_number": 140,
+      "label": "Chapter 140",
+      "folder": "cp140",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
