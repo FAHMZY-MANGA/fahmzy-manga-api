@@ -2,11 +2,11 @@
   "manga_id": "684788e1-8835-43aa-b134-de23e196b6f6",
   "title": "The Ultimate of All Ages",
   "folder": "The Ultimate of All Ages",
-  "cover": "api/komik/The Ultimate of All Ages/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/4cf349a5e882.jpeg",
   "country_id": "CN",
   "rating": "8.8",
   "description": "Pertama di antara sepuluh kaisar bela diri Kaisar Bela Diri Peerless Gu Feiyang menemui ajalnya di pegunungan Tiandang Dia bereinkarnasi lima belas tahun kemudian sebagai Li Yun Xiao dari Bangsa Tianshui dan dengan demikian memulai pertempuran yang menantang surga dengan talenta yang tak terhitung jumlahnya dari generasi saat ini Seni bela diri dari sembilan surga dan sepuluh realm suci Sejak saat itu seluruh dunia dibakar",
-  "total_chapters": 592,
+  "total_chapters": 594,
   "chapters": [
     {
       "chapter_id": "a7eedb5a-5b47-45d9-978c-ac45d6d8bf00",
@@ -4161,6 +4161,22 @@
       "label": "Chapter 592",
       "folder": "cp592",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "2e717c55-d611-4f13-9faa-1ea91739466f",
+      "chapter_number": 593,
+      "label": "Chapter 593",
+      "folder": "cp593",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6f59f28e-8e2f-4e01-909d-511d6159cdc4",
+      "chapter_number": 594,
+      "label": "Chapter 594",
+      "folder": "cp594",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
