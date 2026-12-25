@@ -2,11 +2,11 @@
   "manga_id": "badacf54-5e5e-4548-9470-7f533e88fc77",
   "title": "Reincarnation Of Suicidal Battle God",
   "folder": "Reincarnation Of Suicidal Battle God",
-  "cover": "api/komik/Reincarnation Of Suicidal Battle God/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1797002161984_zyw7qm.jpg",
   "country_id": "KR",
   "rating": "9.5",
   "description": "Perjalanan waktu action fantasy dari manusia terkuat bahkan jika ini pemberian dari dewa menjijikan kesempatan tetap lah kesempatan Karena ingin sekali mau menemui kematian akan kubunuh mereka Survivor umat manusia terkuat zephyr pertarungan melawan iblis berakhir dalam kekalahan dan para dewa memberinya kesempatan untuk kembali ke 10 tahun yang lalu Iblis yang meregut segalanya dari manusia dan dewa yang memperlakukan manusia selayaknya tontonan Kali ini akan kubantai mereka semua",
-  "total_chapters": 114,
+  "total_chapters": 115,
   "chapters": [
     {
       "chapter_id": "ffe69575-26d4-4113-bfb0-81674ef7f1c1",
@@ -805,6 +805,15 @@
       "label": "Chapter 112",
       "folder": "cp112",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "7d93e86b-0160-44ef-a222-837667a3158a",
+      "chapter_number": 113,
+      "label": "Chapter 113",
+      "folder": "cp113",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
