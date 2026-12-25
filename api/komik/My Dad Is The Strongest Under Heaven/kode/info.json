@@ -2,11 +2,11 @@
   "manga_id": "c8077427-0ad6-4358-9497-98fd338f6425",
   "title": "My Dad Is The Strongest Under Heaven",
   "folder": "My Dad Is The Strongest Under Heaven",
-  "cover": "api/komik/My Dad Is The Strongest Under Heaven/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795912959792_samm94.jpg",
   "country_id": "KR",
   "rating": "8.5",
   "description": "Setelah semua orang yang dicintainya direnggut darinya, Yeo Woon-hwi kehilangan kewarasannya dan hidup sebagai \"Iblis Darah\" hingga akhirnya menemui ajalnya. Tepat ketika ia mengira tirai telah jatuh pada kehidupan tragisnya, sebuah suara yang familiar bergema: \"Ayah!\" Diberi kesempatan kedua, waktu berputar kembali ke saat sebelum ia kehilangan segalanya. Sekarang, ia bersumpah untuk mengabdikan tubuh dan jiwanya untuk melindungi keluarganya... Tapi kali ini, ia tidak akan menjadi \"Iblis Darah\"... ia akan naik menjadi \"Dewa Bela Diri\"!",
-  "total_chapters": 41,
+  "total_chapters": 43,
   "chapters": [
     {
       "chapter_id": "bcce3d6d-b63c-4ded-8a46-4f62899267ef",
@@ -294,6 +294,22 @@
       "label": "Chapter 41",
       "folder": "cp41",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "6625ef4b-1cb9-4e49-a1dd-e3e5bf1e7c8c",
+      "chapter_number": 42,
+      "label": "Chapter 42",
+      "folder": "cp42",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "363385e5-8afd-4f4b-94c6-2da7bcadea41",
+      "chapter_number": 43,
+      "label": "Chapter 43",
+      "folder": "cp43",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
