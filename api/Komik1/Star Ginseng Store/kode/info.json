@@ -2,7 +2,7 @@
   "manga_id": "e4c56a73-cba6-4686-bc3c-00e472e7846e",
   "title": "Star Ginseng Store",
   "folder": "Star Ginseng Store",
-  "cover": "api/komik/Star Ginseng Store/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/df16e254-8b3a-461c-82ca-9927dd68baeb.jpg",
   "country_id": "KR",
   "genres": [
     "thriller",
@@ -10,7 +10,7 @@
   ],
   "rating": "7.5",
   "description": "Ceritanya tentang Ji Suwon, seorang siswa baru SMA biasa yang memiliki bakat menggambar. Ia jatuh cinta pada seorang gadis yang sudah punya pacar, tetapi kemudian bertemu Seol Hyorim, gadis tercantik di sekolah, dan langsung jatuh cinta padanya. Ia menggambar gadis itu secara diam-diam, tetapi gambarnya ditemukan oleh Yang Jinsu dan diperlihatkan kepada Seol Hyorim. Apakah cinta pertama Suwon yang kedua dapat dipertahankan?",
-  "total_chapters": 226,
+  "total_chapters": 227,
   "chapters": [
     {
       "chapter_id": "b38332f4-0cb3-4063-a2a1-cc966ae75ee1",
@@ -1593,6 +1593,15 @@
       "label": "Chapter 226",
       "folder": "cp226",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "1d884624-3030-455f-b5eb-0581e99a4ccc",
+      "chapter_number": 227,
+      "label": "Chapter 227",
+      "folder": "cp227",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
