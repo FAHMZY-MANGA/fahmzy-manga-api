@@ -2,7 +2,7 @@
   "manga_id": "68ddf8ef-2d12-4161-a0ba-a556a15d3c6d",
   "title": "Brother, Am I Cute",
   "folder": "Brother, Am I Cute",
-  "cover": "api/komik/Brother, Am I Cute/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/8e8c7d18-4111-4bb0-b17b-fe4be18a3969.jpg",
   "country_id": "KR",
   "genres": [
     "slice of life",
@@ -13,7 +13,7 @@
   ],
   "rating": "7.5",
   "description": "Cerita tentang seorang kakak yang bersusah payah merawat adik kecilnya setelah kehilangan kedua orang tua mereka karena kecelakaan.",
-  "total_chapters": 110,
+  "total_chapters": 111,
   "chapters": [
     {
       "chapter_id": "4ba41fa1-c145-48dc-a370-676ddc23d026",
@@ -784,9 +784,18 @@
       "label": "Chapter 110",
       "folder": "cp110",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "75d99649-d7d6-42e2-900e-2096a4ae3853",
+      "chapter_number": 111,
+      "label": "Chapter 111",
+      "folder": "cp111",
+      "total_pages": 0
     }
   ],
   "sinopsis": "Baca Brother, Am I Cute dengan update chapter terbaru di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manhwa"
+  "type": "Manhwa",
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
