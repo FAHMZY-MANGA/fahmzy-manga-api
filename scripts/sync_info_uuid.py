@@ -1,7 +1,7 @@
 import json, re, time, urllib.request
 from pathlib import Path
 
-BASES = ["https://api.shngm.io/v1", "https://api.shinigami.io/v1"]
+BASES = ["https://api.shinigami.io/v1", "https://api.shngm.io/v1"]
 TEST_MID = "3ce6f8ce-b3fe-4bbe-aedf-f9c0811798bf"
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36",
