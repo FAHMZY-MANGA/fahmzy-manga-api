@@ -2,7 +2,7 @@
   "manga_id": "8ac46849-b4e0-4d3f-9e7e-f9a291502252",
   "title": "Dark And Light Martial Emperor",
   "folder": "Dark And Light Martial Emperor",
-  "cover": "api/komik/Dark And Light Martial Emperor/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/16654ad926eb.webp",
   "country_id": "KR",
   "genres": [
     "action",
@@ -12,7 +12,7 @@
   ],
   "rating": "7",
   "description": "Yeon Hojeong orang pertama yang menyatukan Faksi Dark sebagai pemimpin fraksi Unortodoks bekerja sama dengan Fraksi Ortodoks untuk melewati kekacauan Tiga Kultus Namun dia mati lebih cepat dari yang seharusnya karena terjebak rencana busuk Pemimpin Aliansi Murim Ini benarbenar rumahku Ketika dia membuka matanya dia berada di Klan Yeon yang seharusnya sudah runtuh tempat yang tidak mungkin pernah ia lupakan Aku tidak akan membuat kesalahan kali ini tidak lagi Ketetapan untuk mencegah keruntuhan keluarganya dan masa depan yang bergejolak garagara Tiga Kultus dia memulai perjalanan tiada akhir Ini adalah perjuangan Yeon Hojeong putra tertua untuk menyatukan dunia murim",
-  "total_chapters": 79,
+  "total_chapters": 81,
   "chapters": [
     {
       "chapter_id": "e572581e-913c-46af-aedc-8851a9937396",
@@ -566,6 +566,22 @@
       "label": "Chapter 79",
       "folder": "cp79",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "ef1013f7-1683-4e45-8fc1-f3a89fbedac2",
+      "chapter_number": 80,
+      "label": "Chapter 80",
+      "folder": "cp80",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "bc360a4a-903a-4af2-b347-8786192d1608",
+      "chapter_number": 81,
+      "label": "Chapter 81",
+      "folder": "cp81",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
