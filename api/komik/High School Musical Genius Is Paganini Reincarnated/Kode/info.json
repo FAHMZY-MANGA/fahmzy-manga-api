@@ -2,7 +2,7 @@
   "manga_id": "059096f7-2a22-4d73-b16b-2df4ab5209a7",
   "title": "High School Musical Genius Is Paganini Reincarnated",
   "folder": "High School Musical Genius Is Paganini Reincarnated",
-  "cover": "api/komik/High School Musical Genius Is Paganini Reincarnated/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/2c56f1be25d7.png",
   "country_id": "KR",
   "genres": [
     "fantasy",
@@ -11,7 +11,7 @@
   ],
   "rating": "7",
   "description": "Joowon Moon si jenius biola dahlah males ngetikintinya komik Biolangerti kan gw tempeleng nih kalau gak ngerti",
-  "total_chapters": 123,
+  "total_chapters": 125,
   "chapters": [
     {
       "chapter_id": "d34fc3a2-d7c6-4856-a6ec-106d4dafa2d4",
@@ -873,6 +873,22 @@
       "label": "Chapter 123",
       "folder": "cp123",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "0a223865-f822-44cd-9536-51e4db766ada",
+      "chapter_number": 124,
+      "label": "Chapter 124",
+      "folder": "cp124",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1c039a50-2abd-45a9-a859-46597f78d4ba",
+      "chapter_number": 125,
+      "label": "Chapter 125",
+      "folder": "cp125",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
