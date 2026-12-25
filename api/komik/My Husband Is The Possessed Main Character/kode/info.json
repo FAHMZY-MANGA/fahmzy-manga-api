@@ -2,7 +2,7 @@
   "manga_id": "3dd24a33-14bb-426b-a820-d5bed1b7d63f",
   "title": "My Husband Is The Possessed Main Character",
   "folder": "My Husband Is The Possessed Main Character",
-  "cover": "api/komik/My Husband Is The Possessed Main Character/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1790091781165_79yx7z.png",
   "country_id": "KR",
   "genres": [
     "thriller",
@@ -10,7 +10,7 @@
   ],
   "rating": "7",
   "description": "Keluarga Myers sedang sial. Kaisar tiran tidak hanya mencabut gelar dan tanah mereka, tetapi Alexis, kepala keluarga, juga bunuh diri karena hal itu… Dan tidak ada yang lebih terkejut daripada istrinya, Louise, ketika ia tiba-tiba terbangun sebagai orang yang sama sekali berbeda! Tetapi Louise tidak menyadari bahwa Alexis telah dirasuki oleh seorang pahlawan dari dunia lain, seseorang yang bertekad untuk menyelamatkan keluarga Myers sekali dan untuk selamanya. Dapatkah Alexis yang baru menjadi penyelamat keluarga? Atau akankah ia ditolak sebagai penipu? (Dari Tapas)",
-  "total_chapters": 58,
+  "total_chapters": 60,
   "chapters": [
     {
       "chapter_id": "ed3a5408-9cec-4dc3-bf74-dcf1a892b6d8",
@@ -417,6 +417,22 @@
       "label": "Chapter 57",
       "folder": "cp57",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "34ba105c-811b-46d3-9dcf-931726cc7208",
+      "chapter_number": 58,
+      "label": "Chapter 58",
+      "folder": "cp58",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f09d5f40-f2ba-4126-ad64-c9a2dafbde78",
+      "chapter_number": 59,
+      "label": "Chapter 59",
+      "folder": "cp59",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T21:08:09Z"
 }
