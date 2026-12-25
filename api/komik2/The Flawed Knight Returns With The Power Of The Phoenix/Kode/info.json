@@ -90,9 +90,37 @@
       "label": "Chapter 12",
       "folder": "cp12",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "3d515492-57f6-45a5-82a7-432398697d4e",
+      "chapter_number": 13,
+      "label": "Chapter 13",
+      "folder": "cp13",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "db1a3888-3309-44b3-9161-26cefd57fdc5",
+      "chapter_number": 14,
+      "label": "Chapter 14",
+      "folder": "cp14",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e0c9a803-fc56-40d4-902b-a5ac780a9362",
+      "chapter_number": 15,
+      "label": "Chapter 15",
+      "folder": "cp15",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2ef2cca4-3974-4156-9d43-14a52a47f149",
+      "chapter_number": 16,
+      "label": "Chapter 16",
+      "folder": "cp16",
+      "total_pages": 0
     }
   ],
-  "total_chapters": 12,
-  "updated_at": "2026-12-25T07:28:58Z",
+  "total_chapters": 16,
+  "updated_at": "2026-12-25T15:29:31Z",
   "folder": "The Flawed Knight Returns With The Power Of The Phoenix"
 }
