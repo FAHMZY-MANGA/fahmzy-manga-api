@@ -2,8 +2,18 @@ name: Auto Sync Manga (Shinigami + Komiknesia + Home Index)
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "0 */2 * * *"
   workflow_dispatch:
+    inputs:
+      sync_all:
+        description: "Set 1 untuk cek semua komik sekaligus tanpa rotasi"
+        required: false
+        default: "0"
+        type: string
+
+concurrency:
+  group: fahmzy-api-main
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -12,8 +22,12 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repo
+      - name: Checkout repo (minimal)
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            scripts
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -26,4 +40,5 @@ jobs:
       - name: Run Auto Sync + Rebuild Home Index
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SYNC_ALL: ${{ inputs.sync_all || '0' }}
         run: python scripts/auto_sync_all.py

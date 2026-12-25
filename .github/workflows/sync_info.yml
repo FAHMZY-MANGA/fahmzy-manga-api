@@ -2,8 +2,12 @@ name: Auto Sync Chapter UUID
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "30 */6 * * *"
   workflow_dispatch:
+
+concurrency:
+  group: fahmzy-api-main
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -25,7 +29,8 @@ jobs:
             git config user.email "bot@fahmzy.store"
             git add api/
             git commit -m "chore(info): auto-sync chapter UUID dari Shinigami API"
-            git push
+            git pull --rebase --autostash origin main
+            git push origin main
           else
             echo "Tidak ada perubahan."
           fi
