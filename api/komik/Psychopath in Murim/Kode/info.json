@@ -2,7 +2,7 @@
   "manga_id": "9d296a7e-6e6c-4908-a172-87d5239b2ba4",
   "title": "Psychopath in Murim",
   "folder": "Psychopath in Murim",
-  "cover": "api/komik/Psychopath in Murim/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1772180040546_z1vfs6.jpg",
   "country_id": "KR",
   "genres": [
     "action",
@@ -15,7 +15,7 @@
   ],
   "rating": "7",
   "description": "\\[Selamat datang di Murim Online, dunia tempat para terkuat berada.] \\[Perangkatmu mengalami kerusakan, dan keluar dari sistem gagal.] \\[Apakah kamu ingin mencoba untuk keluar sekali lagi?] \\[Ya atau Tidak] Ketika dia mencoba kembali ke realitas virtual, tempat yang dia masuki justru adalah “Murim yang nyata.” Seorang psikopat yang muncul sekali dalam seabad jatuh ke dalam Murim karena kesalahan Sang Pencabut Nyawa. Gigi tajam Dong Bongsu yang tanpa ampun membayangi Murim, yang penuh dengan intrik dan kebencian.",
-  "total_chapters": 54,
+  "total_chapters": 55,
   "chapters": [
     {
       "chapter_id": "4050d2e7-f97b-4f50-b5fc-4adde90df34e",
@@ -394,6 +394,15 @@
       "label": "Chapter 54",
       "folder": "cp54",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "2c3845d5-9571-4d5e-b4d5-f3f6bc945612",
+      "chapter_number": 55,
+      "label": "Chapter 55",
+      "folder": "cp55",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-25T15:29:31Z"
 }
