@@ -18873,7 +18873,7 @@
       "folder": "Reaper Of The Drifting Moon",
       "source": "shinigami",
       "manga_id": "68c84e47-3920-4c33-b004-fddf0e34c59f",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1798032100606_64cio8.jpg",
+      "cover": "api/Komik1/Reaper Of The Drifting Moon/kode/cover.jpg",
       "total_chapters": 140,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -18882,7 +18882,24 @@
       "rating": "9.5",
       "kind": "Manhwa",
       "latest_chapter": 138,
-      "updated_at": "2026-12-26T06:08:48Z"
+      "updated_at": "2026-12-26T13:35:25Z",
+      "slug": "reaper-of-the-drifting-moon",
+      "source_url": "https://s1.shinigami.mx/series/68c84e47-3920-4c33-b004-fddf0e34c59f",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Murim",
+        "Drama",
+        "Supernatural",
+        "Tragedy",
+        "Psychological",
+        "Mystery"
+      ],
+      "cover_url": "api/Komik1/Reaper Of The Drifting Moon/kode/cover.jpg",
+      "description": "Dia Terjebak di Sisi Gelap Dunia Murim nan kelam dan kejam Sebagai Seorang Assassin Bukalah Matamu yang lebar dan Teruslah Waspada Jika kau tak ingin Diseret Kedalam Kegelapan Abadi"
     },
     {
       "title": "I Will Raise This Family!",
@@ -19600,7 +19617,7 @@
       "folder": "Overpowered Sword",
       "source": "shinigami",
       "manga_id": "f177f9f0-da34-48e0-9b6b-15a018ec4932",
-      "cover": "https://cdn.shinigami.gg/assets/cover/c5b8830d315a.jpeg",
+      "cover": "api/komik/Overpowered Sword/Kode/cover.jpg",
       "total_chapters": 144,
       "base": "komik",
       "bucket": "komik",
@@ -19610,14 +19627,19 @@
       "rating": "7.8",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "supernatural"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural"
       ],
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T13:33:25Z",
+      "slug": "overpowered-sword",
+      "source_url": "https://s1.shinigami.mx/series/f177f9f0-da34-48e0-9b6b-15a018ec4932",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Overpowered Sword/Kode/cover.jpg",
+      "description": "Protagonis dari sebuah cerita selalu ditentukan sejak awal Tidak peduli seberapa keras peran pendukung mencoba mereka hanya akan menjadi peran pendukung pada akhirnya Kemudian suatu saat datang di mana semua itu berubah Leon apakah kamu pik"
     },
     {
       "title": "Han Dae Sung Returned From Hell",
@@ -29133,9 +29155,9 @@
     {
       "title": "Urban God of Medicine",
       "folder": "Urban God of Medicine",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "4ca196a8-3658-4259-9dbb-576f6538b135",
-      "cover": "https://cdn.shinigami.gg/assets/cover/a39b12736b2e.jpeg",
+      "cover": "api/komik/Urban God of Medicine/Label/cover.jpg",
       "total_chapters": 145,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -29144,20 +29166,27 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "medical",
-        "shounen",
-        "wuxia"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Medical",
+        "Shounen",
+        "Wuxia"
+      ],
+      "slug": "urban-god-of-medicine",
+      "source_url": "https://s1.shinigami.mx/series/4ca196a8-3658-4259-9dbb-576f6538b135",
+      "status": "Ongoing",
+      "latest_chapter": 144,
+      "updated_at": "2026-12-26T13:32:54Z",
+      "cover_url": "api/komik/Urban God of Medicine/Label/cover.jpg",
+      "description": "Lima tahun lalu keluarga Ye musnah dan sampah tak berguna Ye Chen menghilang secara misterius Lima tahun kemudian sampah keluarga Ye itu telah kembali Kembali dengan kekuatan kultivasi yang bisa menjatuhkan para dewa dan mengguncang bumi Ka"
     },
     {
       "title": "Youngest Scion Of The Mages",
       "folder": "Youngest Scion Of The Mages",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "27fcbdee-e093-48d4-bcc4-b3066606809d",
-      "cover": "https://cdn.shinigami.gg/assets/cover/84eebfe1ea83.jpeg",
+      "cover": "api/komik/Youngest Scion Of The Mages/Label/cover.jpg",
       "total_chapters": 145,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -29166,12 +29195,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Isekai"
+      ],
+      "slug": "youngest-scion-of-the-mages",
+      "source_url": "https://s1.shinigami.mx/series/27fcbdee-e093-48d4-bcc4-b3066606809d",
+      "status": "Ongoing",
+      "latest_chapter": 145,
+      "updated_at": "2026-12-26T13:33:12Z",
+      "cover_url": "api/komik/Youngest Scion Of The Mages/Label/cover.jpg",
+      "description": "Ini adalah fiksi yang konyol yang membuatku malu untuk menyebutnya novel Namun di tempat itulah aku dipindahkan Larsen Mayton Aku menjadi karakter sampingan itu kecelakaan di umur 17 tahun Sekarang sebagai penulis dan pengarang aku akan mem"
     },
     {
       "title": "Archmage Streamer",
@@ -29199,9 +29235,9 @@
     {
       "title": "Reset Life Of Regression Police",
       "folder": "Reset Life Of Regression Police",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "130d7b66-f29e-4ace-8536-e8dddf7ba34f",
-      "cover": "https://cdn.shinigami.gg/assets/cover/fd18960e1594.jpeg",
+      "cover": "api/komik/Reset Life Of Regression Police/Label/cover.jpg",
       "total_chapters": 144,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -29210,12 +29246,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "crime"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Crime"
+      ],
+      "slug": "reset-life-of-regression-police",
+      "source_url": "https://s1.shinigami.mx/series/130d7b66-f29e-4ace-8536-e8dddf7ba34f",
+      "status": "Ongoing",
+      "latest_chapter": 144,
+      "updated_at": "2026-12-26T13:33:46Z",
+      "cover_url": "api/komik/Reset Life Of Regression Police/Label/cover.jpg",
+      "description": "Choi Jonghyuk ketua tim intelligent investigasi kejahatan dia dikenal karena karakter yang kejam Menyadari keberadaan organisasi kriminal besar yang melingkupi politik dan bisnis ia tidak menyerah pada segala macam tekanan dan dengan tegas "
     },
     {
       "title": "Underworld Restaurant",
@@ -29247,7 +29290,7 @@
     {
       "title": "I Killed An Academy Player",
       "folder": "I Killed An Academy Player",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "e113cf28-241b-46f8-b27c-deb8e17b15eb",
       "cover": "api/komik/I Killed An Academy Player/Label/cover.jpg",
       "total_chapters": 142,
@@ -29256,7 +29299,25 @@
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "8.5",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "i-killed-an-academy-player",
+      "source_url": "https://s1.shinigami.mx/series/e113cf28-241b-46f8-b27c-deb8e17b15eb",
+      "status": "Ongoing",
+      "genres": [
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "School Life",
+        "Isekai",
+        "Psychological"
+      ],
+      "latest_chapter": 141,
+      "updated_at": "2026-12-26T13:34:04Z",
+      "cover_url": "api/komik/I Killed An Academy Player/Label/cover.jpg",
+      "description": "Dari author series The Knight King Who Returned with a God Aku sudah membunuh sang player Dia adalah bajingan yang sangat menyebalkan"
     },
     {
       "manga_id": "8be4fde1-29aa-4a8b-a599-944c39220704",
@@ -29322,7 +29383,7 @@
     {
       "title": "Killing Killer",
       "folder": "Killing Killer",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "61260fa8-c933-4dc6-9602-b694e95d22a5",
       "cover": "api/komik/Killing Killer/Label/cover.jpg",
       "total_chapters": 141,
@@ -29333,21 +29394,28 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "drama",
-        "supernatural",
-        "tragedy",
-        "psychological",
-        "mystery"
-      ]
+        "Action",
+        "Adventure",
+        "Drama",
+        "Supernatural",
+        "Tragedy",
+        "Psychological",
+        "Mystery"
+      ],
+      "slug": "killing-killer",
+      "source_url": "https://s1.shinigami.mx/series/61260fa8-c933-4dc6-9602-b694e95d22a5",
+      "status": "Ongoing",
+      "latest_chapter": 141,
+      "updated_at": "2026-12-26T13:34:23Z",
+      "cover_url": "api/komik/Killing Killer/Label/cover.jpg",
+      "description": "Sang karakter utama Siwoo Lee kehilangan orang tuanya karena seorang pembunuh sepuluh tahun yang lalu Akhirnya dia bertemu Jack pembunuh yang membunuh orang tuanya dan memenggalnya Bukan aku yang membunuh orang tuamu Setelah mengetahui bahw"
     },
     {
       "title": "This Villain Has Some Conscience, but Not Much!",
       "folder": "This Villain Has Some Conscience, but Not Much!",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "e0c462a1-5cbb-450a-9e80-188db9250824",
-      "cover": "https://cdn.shinigami.gg/assets/cover/c99723f60376.jpeg",
+      "cover": "api/komik/This Villain Has Some Conscience, but Not Much!/Label/cover.jpg",
       "total_chapters": 141,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -29356,21 +29424,28 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "ecchi",
-        "historical"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Ecchi",
+        "Historical"
+      ],
+      "slug": "this-villain-has-some-conscience-but-not-much",
+      "source_url": "https://s1.shinigami.mx/series/e0c462a1-5cbb-450a-9e80-188db9250824",
+      "status": "Ongoing",
+      "latest_chapter": 141,
+      "updated_at": "2026-12-26T13:35:04Z",
+      "cover_url": "api/komik/This Villain Has Some Conscience, but Not Much!/Label/cover.jpg",
+      "description": "Qing Feng secara tidak sengaja bertransmigrasi ke zaman kuno dan menjadi tuan penguasa keluarga Qing Dia berpikir bahwa dia akhirnya bisa menjalani kehidupan di mana dia memiliki segalanya hanya dengan berbaring Siapa yang tahu bahwa saudar"
     },
     {
       "title": "The Little Brother Is the Academy’s Hotshot",
       "folder": "The Little Brother Is the Academy’s Hotshot",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "a3b1455d-569b-41b6-848a-cead759ce611",
-      "cover": "https://cdn.shinigami.gg/assets/cover/12826de36081.jpeg",
+      "cover": "api/Komik1/The Little Brother Is the Academy’s Hotshot/Kode/cover.jpg",
       "total_chapters": 141,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -29380,19 +29455,25 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "school life",
-        "mystery"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Mystery"
+      ],
+      "slug": "the-little-brother-is-the-academys-hotshot",
+      "source_url": "https://s1.shinigami.mx/series/a3b1455d-569b-41b6-848a-cead759ce611",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:34:43Z",
+      "cover_url": "api/Komik1/The Little Brother Is the Academy’s Hotshot/Kode/cover.jpg",
+      "description": "Manhwa The Little Brother Is the Academys Hotshot dalam pertarungan terakhir dengan raja dari ras naga yang membunuh ribuan manusia rudd denatos kehilangan teman dan kakak kandungnya aesir denatos pada saat dia membunuh naga tak dikenal yan"
     },
     {
       "title": "The Nebula’s Civilization",
       "folder": "The Nebula’s Civilization",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "c2883115-5b48-41d2-92b6-04e43056d66b",
-      "cover": "https://cdn.shinigami.gg/assets/cover/e57c49ade0e3.webp",
+      "cover": "api/komik/The Nebula’s Civilization/Label/cover.jpg",
       "total_chapters": 140,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -29401,12 +29482,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "the-nebulas-civilization",
+      "source_url": "https://s1.shinigami.mx/series/c2883115-5b48-41d2-92b6-04e43056d66b",
+      "status": "Ongoing",
+      "latest_chapter": 140,
+      "updated_at": "2026-12-26T13:35:48Z",
+      "cover_url": "api/komik/The Nebula’s Civilization/Label/cover.jpg",
+      "description": "Choi Sungwoon berhasil menyelesaikan semua pencapaian dalam game Perished World sebagai pemain No 1 di peringkat game tersebut Setelah beberapa saat gembira karena pencapaiannya Sungwoon menerima email yang mencurigakan dan dipanggil ke ver"
     },
     {
       "title": "Genius Martial Arts Trainer",
@@ -52055,5 +52143,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T13:32:34Z"
+  "updated_at": "2026-12-26T13:35:59Z"
 }
