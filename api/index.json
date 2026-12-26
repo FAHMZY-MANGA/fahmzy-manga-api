@@ -53786,9 +53786,9 @@
     {
       "title": "The Final Case",
       "folder": "The Final Case",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d7e305be-c118-4dda-be17-2724363d4637",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1773040271163_0k9mzt.jpg",
+      "cover": "api/komik/The Final Case/Label/cover.jpg",
       "total_chapters": 12,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -53797,19 +53797,26 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "seinen",
-        "mature",
-        "psychological",
-        "mystery"
-      ]
+        "Action",
+        "Seinen",
+        "Mature",
+        "Psychological",
+        "Mystery"
+      ],
+      "slug": "the-final-case",
+      "source_url": "https://s1.shinigami.mx/series/d7e305be-c118-4dda-be17-2724363d4637",
+      "status": "Ongoing",
+      "latest_chapter": 12,
+      "updated_at": "2026-12-26T15:32:27Z",
+      "cover_url": "api/komik/The Final Case/Label/cover.jpg",
+      "description": "Kanker stadium lanjut. 3 bulan lagi untuk hidup. Bagaimana detektif pensiunan Insu Kang akan memanfaatkan waktu ini sebaik-baiknya? Ketika melihat para narapidana hukuman mati yang pernah ditangkapnya melarikan diri dari mobil tahanan, ia m"
     },
     {
       "title": "The Knight of Balance",
       "folder": "The Knight of Balance",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "44678c69-fb0d-4653-b0be-f751b4d33b59",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1790090126919_lf25kt.webp",
+      "cover": "api/komik/The Knight of Balance/Label/cover.jpg",
       "total_chapters": 12,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -53818,17 +53825,24 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "the-knight-of-balance",
+      "source_url": "https://s1.shinigami.mx/series/44678c69-fb0d-4653-b0be-f751b4d33b59",
+      "status": "Ongoing",
+      "latest_chapter": 12,
+      "updated_at": "2026-12-26T15:32:34Z",
+      "cover_url": "api/komik/The Knight of Balance/Label/cover.jpg",
+      "description": "Di dunia kacau di mana keseimbangan antara dewi, penyihir, dan manusia telah runtuh, makhluk-makhluk mengerikan yang disebut Doom meneror negeri tersebut. Demi memenuhi keinginan terakhir gurunya, Amos Taylor—seorang kontraktor penyihir—per"
     },
     {
       "title": "Villain at Work! Is Crushing the Boss My KPI",
       "folder": "Villain at Work! Is Crushing the Boss My KPI",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "a7115706-c155-4461-846c-ddb7a45fcffe",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1781420654493_rf7ijd.jpg",
+      "cover": "api/Komik1/Villain at Work! Is Crushing the Boss My KPI/Kode/cover.jpg",
       "total_chapters": 12,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -53838,18 +53852,24 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "comedy",
-        "fantasy",
-        "isekai",
-        "shoujo"
-      ]
+        "Comedy",
+        "Fantasy",
+        "Isekai",
+        "Shoujo"
+      ],
+      "slug": "villain-at-work-is-crushing-the-boss-my-kpi",
+      "source_url": "https://s1.shinigami.mx/series/a7115706-c155-4461-846c-ddb7a45fcffe",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:32:41Z",
+      "cover_url": "api/Komik1/Villain at Work! Is Crushing the Boss My KPI/Kode/cover.jpg",
+      "description": "Wen Xiaoxi, seorang pekerja kantoran modern yang setiap hari tersiksa oleh tingkah mesum dan sikap menyebalkan atasannya, tiba-tiba mengalami kejadian aneh saat membuka pintu kantor sang bos. Tanpa diduga, ia justru terlempar ke berbagai du"
     },
     {
       "title": "Wonder Land (Kyeonghan)",
       "folder": "Wonder Land (Kyeonghan)",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "4c42bd70-6bcb-42bf-b55d-ed812409e079",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787842545579_me9in7.jpg",
+      "cover": "api/komik/Wonder Land (Kyeonghan)/Label/cover.jpg",
       "total_chapters": 12,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -53858,18 +53878,25 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "seinen",
-        "horror",
-        "psychological",
-        "mystery"
-      ]
+        "Seinen",
+        "Horror",
+        "Psychological",
+        "Mystery"
+      ],
+      "slug": "wonder-land-kyeonghan",
+      "source_url": "https://s1.shinigami.mx/series/4c42bd70-6bcb-42bf-b55d-ed812409e079",
+      "status": "Ongoing",
+      "latest_chapter": 12,
+      "updated_at": "2026-12-26T15:32:49Z",
+      "cover_url": "api/komik/Wonder Land (Kyeonghan)/Label/cover.jpg",
+      "description": "“Di sini, fantasi terliar Anda menjadi kenyataan! Itu pun… jika Anda berhasil selamat.” Demi melacak keberadaan putrinya yang hilang, seorang ayah tiba di sebuah taman hiburan aneh yang bagaikan mimpi buruk. Di sana, ia disambut oleh monste"
     },
     {
       "title": "Memoirs of a Mage",
       "folder": "Memoirs of a Mage",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "8f7962fb-f188-4fcf-afa0-603914e02215",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795780352577_25hcu3.jpg",
+      "cover": "api/komik/Memoirs of a Mage/Kode/cover.jpg",
       "total_chapters": 12,
       "base": "komik",
       "bucket": "komik",
@@ -53879,11 +53906,17 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "memoirs-of-a-mage",
+      "source_url": "https://s1.shinigami.mx/series/8f7962fb-f188-4fcf-afa0-603914e02215",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:32:19Z",
+      "cover_url": "api/komik/Memoirs of a Mage/Kode/cover.jpg",
+      "description": "Di dunia tempat petualangan telah diakui sebagai sebuah profesi dan guild beroperasi layaknya perusahaan raksasa, banyak kota berkembang pesat berkat aktivitas penjelajahan wilayah misterius. Di tengah kehidupan yang sibuk ini, seorang peny"
     },
     {
       "folder": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu",
@@ -53920,20 +53953,28 @@
       "manga_id": "7aded9e3-57e5-4b47-a0bc-94b05ca5dbd8",
       "title": "The Unrequited Love Obsession Club",
       "folder": "The Unrequited Love Obsession Club",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789727095659_jv2ovy.jpg",
+      "cover": "api/Komik1/The Unrequited Love Obsession Club/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Drama",
+        "School Life",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 11,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "latest_chapter": 11
+      "latest_chapter": 11,
+      "slug": "the-unrequited-love-obsession-club",
+      "source_url": "https://s1.shinigami.mx/series/7aded9e3-57e5-4b47-a0bc-94b05ca5dbd8",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:32:04Z",
+      "cover_url": "api/Komik1/The Unrequited Love Obsession Club/kode/cover.jpg",
+      "description": "Sebuah klub diskusi film yang tanpa sengaja berubah menjadi wadah untuk mencurahkan isi hati soal cinta bertepuk sebelah tangan. Namun, ketua klubnya, Ban Ha-ri, adalah seorang realis berhati dingin yang menganggap romansa sebagai buang-bua"
     },
     {
       "title": "Apocalypse Smuggler Trading Spicy Strips for Gold Bars",
@@ -54060,9 +54101,9 @@
     {
       "title": "The Strongest Priest There’s Nothing Wrong with Wielding a Hammer, Right",
       "folder": "The Strongest Priest There’s Nothing Wrong with Wielding a Hammer, Right",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "74fad394-e797-465a-98ad-06906ecc5456",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789054437394_2fwtlj.jpg",
+      "cover": "api/komik/The Strongest Priest There’s Nothing Wrong with Wielding a Hammer, Right/Label/cover.jpg",
       "total_chapters": 11,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -54071,17 +54112,24 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "the-strongest-priest-theres-nothing-wrong-with-wielding-a-hammer-right",
+      "source_url": "https://s1.shinigami.mx/series/74fad394-e797-465a-98ad-06906ecc5456",
+      "status": "Ongoing",
+      "latest_chapter": 11,
+      "updated_at": "2026-12-26T15:31:58Z",
+      "cover_url": "api/komik/The Strongest Priest There’s Nothing Wrong with Wielding a Hammer, Right/Label/cover.jpg",
+      "description": "Bai Jiu, seorang siswa SMA yang kehidupannya jauh dari kata biasa bahkan sebelum dia memasuki dunia lain. Di balik identitasnya sebagai pelajar biasa, Bai Jiu diam-diam memiliki pekerjaan berbahaya, menjalankan berbagai macam pekerjaan yang"
     },
     {
       "title": "Zombie Horde",
       "folder": "Zombie Horde",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "cd4897a0-adae-468c-a637-15d91caff089",
-      "cover": "https://cdn.shinigami.gg/assets/image/b9063481-ff10-4f2a-aa9b-6e892489ed66.jpg",
+      "cover": "api/komik/Zombie Horde/Label/cover.jpg",
       "total_chapters": 11,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -54090,10 +54138,17 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "mature"
-      ]
+        "Action",
+        "Fantasy",
+        "Mature"
+      ],
+      "slug": "zombie-horde",
+      "source_url": "https://s1.shinigami.mx/series/cd4897a0-adae-468c-a637-15d91caff089",
+      "status": "Ongoing",
+      "latest_chapter": 11,
+      "updated_at": "2026-12-26T15:32:12Z",
+      "cover_url": "api/komik/Zombie Horde/Label/cover.jpg",
+      "description": "Koo Seong-Hwan adalah mantan Juara Dunia Jiu-Jitsu. Saat ia membuka matanya, dunia telah hancur. Meskipun tubuhnya telah terinfeksi, ia harus menemukan putrinya…!"
     },
     {
       "title": "Man Of The Aftermath",
@@ -54169,19 +54224,27 @@
       "manga_id": "65613ac7-5dc1-40f4-985a-bb22678cc021",
       "title": "The Timing of Falling in Love",
       "folder": "The Timing of Falling in Love",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1784711365148_e4oocx.jpg",
+      "cover": "api/komik/The Timing of Falling in Love/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 10,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-timing-of-falling-in-love",
+      "source_url": "https://s1.shinigami.mx/series/65613ac7-5dc1-40f4-985a-bb22678cc021",
+      "status": "Ongoing",
+      "latest_chapter": 10,
+      "updated_at": "2026-12-26T15:31:51Z",
+      "cover_url": "api/komik/The Timing of Falling in Love/Label/cover.jpg",
+      "description": "Lee Ba-Da, bisa melihat “Sappatam” (waktu yang dibutuhkan untuk jatuh cinta). Saat menggunakan kemampuannya untuk membantu orang lain menemukan cinta, dia akhirnya jatuh cinta pada teman masa kecilnya selama sepuluh tahun, Hyun-Jae. Karena "
     },
     {
       "title": "A Million-Sub Gym Influencer Becomes a Webtoon Loser",
@@ -54248,9 +54311,9 @@
     {
       "title": "The Cannon-Fodder Concubine’s Daughter Just Wants to Survive by Being Adorable",
       "folder": "The Cannon-Fodder Concubine’s Daughter Just Wants to Survive by Being Adorable",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ef4ae6a7-d319-45e3-ac50-236222ccf088",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780918554938_8q08fo.jpg",
+      "cover": "api/Komik1/The Cannon-Fodder Concubine’s Daughter Just Wants to Survive by Being Adorable/Kode/cover.jpg",
       "total_chapters": 10,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -54260,10 +54323,16 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "fantasy",
-        "shoujo",
-        "historical"
-      ]
+        "Fantasy",
+        "Shoujo",
+        "Historical"
+      ],
+      "slug": "the-cannon-fodder-concubines-daughter-just-wants-to-survive-by-being-adorable",
+      "source_url": "https://s1.shinigami.mx/series/ef4ae6a7-d319-45e3-ac50-236222ccf088",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:31:43Z",
+      "cover_url": "api/Komik1/The Cannon-Fodder Concubine’s Daughter Just Wants to Survive by Being Adorable/Kode/cover.jpg",
+      "description": "Cerdas, mudah beradaptasi, dan sangat menggemaskan—bertahan hidup adalah keahliannya! Setelah mendapati dirinya berada di dalam kisah intrik mansion mewah yang melodramatis, Gu Nianya awalnya adalah anak perempuan haram yang malang dan tida"
     },
     {
       "title": "The Prodigy's Return The World's Strongest Regresses To Shatter The Doomsday Ending",
@@ -55862,5 +55931,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:31:35Z"
+  "updated_at": "2026-12-26T15:32:57Z"
 }
