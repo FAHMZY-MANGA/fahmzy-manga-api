@@ -2,11 +2,12 @@
   "manga_id": "a97b5ec1-a9ce-4ea2-aca4-b880b784fd54",
   "title": "The Oracle of the Villainous Baby",
   "folder": "The Oracle of the Villainous Baby",
-  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1798042806572_928ch4.jpg",
+  "cover": "api/Komik1/The Oracle of the Villainous Baby/kode/cover.jpg",
   "country_id": "KR",
   "genres": [
-    "thriller",
-    "romance"
+    "Romance",
+    "Fantasy",
+    "Shoujo"
   ],
   "rating": "7",
   "description": "Bunny, 4 tahun, tinggal di panti asuhan. Kelihatannya sih anak biasa… tapi aslinya dia anak campuran antara Raja Iblis dan manusia, sekaligus “pewaris Raja Iblis” yang sah. Saat lagi berada di dunia manusia demi jadi Raja Iblis, dia dengar kabar kalau dirinya bakal diangkat jadi anak keluarga bangsawan (keluarga adipati). Masih bengong bentar, dia langsung keinget nasihat pengasuh dari dunia iblis, Ruri: “Kalau mau jadi Raja Iblis, kamu harus punya wali manusia yang hebat!” “Iya! Manusia gampang dimanfaatin!” Tanpa mikir panjang dia nerima… tapi ternyata zonk. Bukan keluarga adipati biasa, melainkan keluarga Yudia—musuh bebuyutan dunia iblis, yang punya kekuatan suci. Masuk tempat segitu seremnya? Bunny langsung ngerasa hidupnya hancur. Tapi yaudah, nangis bentar doang. Dengan bantuan \\[Buku Ramalan] dari Ruri dan modal imutnya, dia bertekad buat “menaklukkan” keluarga adipati itu. Tujuannya jelas: ngubah jalan susah jadi mulus demi jadi Raja Iblis. Jadi, apakah Bunny bisa dapet wali manusia dan berhasil jadi Raja Iblis? Ikutin aja perjalanan panjang si bocah ini.",
@@ -17,289 +18,380 @@
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/3eb35d8a-2440-4e04-a0a2-762d59499194",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "5296f54b-7066-4b62-8459-59e85c732298",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/5296f54b-7066-4b62-8459-59e85c732298",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "9aa2a584-68b7-46c8-8b32-65519e87840c",
       "chapter_number": 3,
       "label": "Chapter 3",
       "folder": "cp3",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/9aa2a584-68b7-46c8-8b32-65519e87840c",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "b7fb3711-8573-45d3-8dcb-4ece264b7748",
       "chapter_number": 4,
       "label": "Chapter 4",
       "folder": "cp4",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/b7fb3711-8573-45d3-8dcb-4ece264b7748",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "01cd368c-f936-4aba-aeb9-0b74643ec34d",
       "chapter_number": 5,
       "label": "Chapter 5",
       "folder": "cp5",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/01cd368c-f936-4aba-aeb9-0b74643ec34d",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "012ef9dc-42e2-4359-b375-ac104da30784",
       "chapter_number": 6,
       "label": "Chapter 6",
       "folder": "cp6",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/012ef9dc-42e2-4359-b375-ac104da30784",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "f98d4340-6c15-46f2-b3d5-80e60c1412a4",
       "chapter_number": 7,
       "label": "Chapter 7",
       "folder": "cp7",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/f98d4340-6c15-46f2-b3d5-80e60c1412a4",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "2eada474-937d-48d6-a6e9-dbe041112524",
       "chapter_number": 8,
       "label": "Chapter 8",
       "folder": "cp8",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/2eada474-937d-48d6-a6e9-dbe041112524",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "f25c2120-3087-4ea7-94be-86527c95e4ec",
       "chapter_number": 9,
       "label": "Chapter 9",
       "folder": "cp9",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/f25c2120-3087-4ea7-94be-86527c95e4ec",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "276912b0-c97a-4646-b0f8-caca36d78215",
       "chapter_number": 10,
       "label": "Chapter 10",
       "folder": "cp10",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/276912b0-c97a-4646-b0f8-caca36d78215",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "757f8e4c-18a6-4ef9-b691-587f6cc9398b",
       "chapter_number": 11,
       "label": "Chapter 11",
       "folder": "cp11",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/757f8e4c-18a6-4ef9-b691-587f6cc9398b",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "8507bb6a-7bb5-4daa-9077-60d2466f9458",
       "chapter_number": 12,
       "label": "Chapter 12",
       "folder": "cp12",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/8507bb6a-7bb5-4daa-9077-60d2466f9458",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "8fce4d2e-3871-4064-bacc-68a74c3b53f6",
       "chapter_number": 13,
       "label": "Chapter 13",
       "folder": "cp13",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/8fce4d2e-3871-4064-bacc-68a74c3b53f6",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "4be5c6da-6d1a-41cf-ab68-688ddad35d47",
       "chapter_number": 14,
       "label": "Chapter 14",
       "folder": "cp14",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/4be5c6da-6d1a-41cf-ab68-688ddad35d47",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "23427943-1ed9-431a-9bd5-9c43baad7d63",
       "chapter_number": 15,
       "label": "Chapter 15",
       "folder": "cp15",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/23427943-1ed9-431a-9bd5-9c43baad7d63",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "280d72f2-6796-4d07-ba9e-6985672cfb26",
       "chapter_number": 16,
       "label": "Chapter 16",
       "folder": "cp16",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/280d72f2-6796-4d07-ba9e-6985672cfb26",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "2607b1af-69f7-4f46-ae38-1913f42a9ad2",
       "chapter_number": 17,
       "label": "Chapter 17",
       "folder": "cp17",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/2607b1af-69f7-4f46-ae38-1913f42a9ad2",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "bf57aab8-3965-4977-9af5-a007c6f2b130",
       "chapter_number": 18,
       "label": "Chapter 18",
       "folder": "cp18",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/bf57aab8-3965-4977-9af5-a007c6f2b130",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "baeacf19-1fe4-43ad-98de-61c0d7ca3e44",
       "chapter_number": 19,
       "label": "Chapter 19",
       "folder": "cp19",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/baeacf19-1fe4-43ad-98de-61c0d7ca3e44",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "edec23d5-6627-4df9-ba1c-199492572430",
       "chapter_number": 20,
       "label": "Chapter 20",
       "folder": "cp20",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/edec23d5-6627-4df9-ba1c-199492572430",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "bce07566-80c8-47f3-8a21-ead6229d006e",
       "chapter_number": 21,
       "label": "Chapter 21",
       "folder": "cp21",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/bce07566-80c8-47f3-8a21-ead6229d006e",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "7b7efad0-68c2-4fba-af92-18c09d8e964d",
       "chapter_number": 22,
       "label": "Chapter 22",
       "folder": "cp22",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/7b7efad0-68c2-4fba-af92-18c09d8e964d",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "2c669b8e-4bf0-4044-a37b-048b2da11d00",
       "chapter_number": 23,
       "label": "Chapter 23",
       "folder": "cp23",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/2c669b8e-4bf0-4044-a37b-048b2da11d00",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "4d3cf422-ac55-4eee-b88c-c3fd3fe7ba62",
       "chapter_number": 24,
       "label": "Chapter 24",
       "folder": "cp24",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/4d3cf422-ac55-4eee-b88c-c3fd3fe7ba62",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "279a0c1f-64af-48e2-bb2f-5c2456a94941",
       "chapter_number": 25,
       "label": "Chapter 25",
       "folder": "cp25",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/279a0c1f-64af-48e2-bb2f-5c2456a94941",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "bc1eee2b-c375-4947-827e-d0dd79ba36bd",
       "chapter_number": 26,
       "label": "Chapter 26",
       "folder": "cp26",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/bc1eee2b-c375-4947-827e-d0dd79ba36bd",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "e087d099-a601-4492-907c-02e457014a34",
       "chapter_number": 27,
       "label": "Chapter 27",
       "folder": "cp27",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/e087d099-a601-4492-907c-02e457014a34",
+      "date": "2026-07-03"
     },
     {
       "chapter_id": "d91dec0a-c4cd-4a2f-83fe-d729b4944bed",
       "chapter_number": 28,
       "label": "Chapter 28",
       "folder": "cp28",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/d91dec0a-c4cd-4a2f-83fe-d729b4944bed",
+      "date": "2026-07-12"
     },
     {
       "chapter_id": "49345368-300c-407b-9b51-e94b581f83e8",
       "chapter_number": 29,
       "label": "Chapter 29",
       "folder": "cp29",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/49345368-300c-407b-9b51-e94b581f83e8",
+      "date": "2026-07-17"
     },
     {
       "chapter_id": "f2b83426-21aa-473a-a1e0-9211bbb827a2",
       "chapter_number": 30,
       "label": "Chapter 30",
       "folder": "cp30",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/f2b83426-21aa-473a-a1e0-9211bbb827a2",
+      "date": "2026-07-31"
     },
     {
       "chapter_id": "2857f486-74c1-4194-ae0d-df1037e96005",
       "chapter_number": 31,
       "label": "Chapter 31",
       "folder": "cp31",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/2857f486-74c1-4194-ae0d-df1037e96005",
+      "date": "2026-08-07"
     },
     {
       "chapter_id": "4cf4c8d3-0c98-4c55-8718-bec289f15dfe",
       "chapter_number": 32,
       "label": "Chapter 32",
       "folder": "cp32",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/4cf4c8d3-0c98-4c55-8718-bec289f15dfe",
+      "date": "2026-08-16"
     },
     {
       "chapter_id": "3bac1962-b131-46bd-8663-bb9f303d229c",
       "chapter_number": 33,
       "label": "Chapter 33",
       "folder": "cp33",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/3bac1962-b131-46bd-8663-bb9f303d229c",
+      "date": "2026-08-22"
     },
     {
       "chapter_id": "74e277cb-02cd-454b-805c-0ec4d3744f18",
       "chapter_number": 34,
       "label": "Chapter 34",
       "folder": "cp34",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/74e277cb-02cd-454b-805c-0ec4d3744f18",
+      "date": "2026-09-12"
     },
     {
       "chapter_id": "b745d571-d5c5-4f6d-a9ba-2f3e1fb3c982",
       "chapter_number": 35,
       "label": "Chapter 35",
       "folder": "cp35",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/b745d571-d5c5-4f6d-a9ba-2f3e1fb3c982",
+      "date": "2026-09-26"
     },
     {
       "chapter_id": "f69c7c6d-2ac2-4b92-bac9-127504067e12",
       "chapter_number": 36,
       "label": "Chapter 36",
       "folder": "cp36",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/f69c7c6d-2ac2-4b92-bac9-127504067e12",
+      "date": "2026-11-06"
     },
     {
       "chapter_id": "f750ab19-b568-40f2-aa84-2bfeeea93575",
       "chapter_number": 37,
       "label": "Chapter 37",
       "folder": "cp37",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/f750ab19-b568-40f2-aa84-2bfeeea93575",
+      "date": "2026-11-12"
     },
     {
       "chapter_id": "c4a1c766-5b01-4c8f-80ff-e4630097c0a1",
       "chapter_number": 38,
       "label": "Chapter 38",
       "folder": "cp38",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/c4a1c766-5b01-4c8f-80ff-e4630097c0a1",
+      "date": "2026-11-28"
     },
     {
       "chapter_id": "20bc16c4-9371-470c-b7d1-65ed2458c219",
       "chapter_number": 39,
       "label": "Chapter 39",
       "folder": "cp39",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/20bc16c4-9371-470c-b7d1-65ed2458c219",
+      "date": "2026-12-18"
     },
     {
       "chapter_id": "44530e19-2631-48bc-b409-c4f4396bc141",
       "chapter_number": 40,
       "label": "Chapter 40",
       "folder": "cp40",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/44530e19-2631-48bc-b409-c4f4396bc141",
+      "date": "2026-12-18"
     },
     {
       "chapter_id": "d217e374-cd6d-47df-8029-2fcdbf9b0c9a",
       "chapter_number": 41,
       "label": "Chapter 41",
       "folder": "cp41",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/d217e374-cd6d-47df-8029-2fcdbf9b0c9a",
+      "date": "2026-12-18"
     }
   ],
   "source": "shinigami",
-  "updated_at": "2026-12-25T21:08:09Z"
+  "updated_at": "2026-12-26T16:07:37Z",
+  "slug": "the-oracle-of-the-villainous-baby",
+  "source_url": "https://s1.shinigami.mx/series/a97b5ec1-a9ce-4ea2-aca4-b880b784fd54",
+  "bucket": "Komik1",
+  "base": "Komik1",
+  "kode_dir": "kode",
+  "kind": "Manhwa",
+  "status": "Ongoing",
+  "synopsis": "Bunny, 4 tahun, tinggal di panti asuhan. Kelihatannya sih anak biasa… tapi aslinya dia anak campuran antara Raja Iblis dan manusia, sekaligus “pewaris Raja Iblis” yang sah. Saat lagi berada di dunia manusia demi jadi Raja Iblis, dia dengar kabar kalau dirinya bakal diangkat jadi anak keluarga bangsawan (keluarga adipati). Masih bengong bentar, dia langsung keinget nasihat pengasuh dari dunia iblis, Ruri: “Kalau mau jadi Raja Iblis, kamu harus punya wali manusia yang hebat!” “Iya! Manusia gampang dimanfaatin!” Tanpa mikir panjang dia nerima… tapi ternyata zonk. Bukan keluarga adipati biasa, melainkan keluarga Yudia—musuh bebuyutan dunia iblis, yang punya kekuatan suci. Masuk tempat segitu seremnya? Bunny langsung ngerasa hidupnya hancur. Tapi yaudah, nangis bentar doang. Dengan bantuan \\[Buku Ramalan] dari Ruri dan modal imutnya, dia bertekad buat “menaklukkan” keluarga adipati itu. Tujuannya jelas: ngubah jalan susah jadi mulus demi jadi Raja Iblis. Jadi, apakah Bunny bisa dapet wali manusia dan berhasil jadi Raja Iblis? Ikutin aja perjalanan panjang si bocah ini.",
+  "cover_url": "api/Komik1/The Oracle of the Villainous Baby/kode/cover.jpg"
 }
