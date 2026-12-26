@@ -2,11 +2,11 @@
   "manga_id": "d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c",
   "title": "Nano Machine",
   "folder": "Nano Machine",
-  "cover": "api/komik/Nano Machine/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795918941952_8332ku.jpg",
   "country_id": "KR",
   "rating": "9.4",
   "description": "Setelah direndahkan dan menghabiskan hidupnya dalam bahaya seorang yatim piatu dari pemuja iblis YeoWoon mendapatkan kunjungan tak terduga dari keturunannya dari masa depan yang memasukkan sebuah mesin nano ke dalam tubuh CheonWoon yang mengubah hidup Cheon Yeo Woon setelah aktivasi Ikuti Cerita tentang perjalanan Cheon YeoWoon di reaperscansid melewati pemujaan setan dan naik menjadi yang ahli beladiri terbaik baru saja dimulai",
-  "total_chapters": 342,
+  "total_chapters": 343,
   "chapters": [
     {
       "chapter_id": "779413b9-4041-46db-9f6c-6d187a81f63a",
@@ -2401,6 +2401,15 @@
       "label": "Chapter 342",
       "folder": "cp342",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "19629118-2ce9-4678-8069-7c2b5deeffeb",
+      "chapter_number": 343,
+      "label": "Chapter 343",
+      "folder": "cp343",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T10:49:49Z"
 }
