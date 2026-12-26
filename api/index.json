@@ -2539,10 +2539,22 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/jako-ni-wa-kaji-ga-oniaida-www-to-iwareta-kaji-level-9999-no-ore-tsuihousareta-no-de-boukensha-ni-tenshoku-suru-saikyou-de-musou-shinagara-guild-de-tanoshiku-kurashimasu/",
-      "cover": "https://i1.wp.com/komiknesia.web.id/wp-content/uploads/2026/11/cover-77-1795873540.jpg",
-      "total_chapters": 24,
+      "cover": "api/Komik1/“Jako ni wa Kaji ga Oniaida www” to Iwareta Kaji Level 9999 no Ore, Tsuihousareta no de Boukensha ni Tenshoku suru – Sai/kode/cover.jpg",
+      "total_chapters": 35,
       "latest_chapter": 24,
-      "updated_at": "2026-12-26T05:24:26Z"
+      "updated_at": "2026-12-26T09:09:02Z",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Harem",
+        "Seinen"
+      ],
+      "cover_url": "api/Komik1/“Jako ni wa Kaji ga Oniaida www” to Iwareta Kaji Level 9999 no Ore, Tsuihousareta no de Boukensha ni Tenshoku suru – Sai/kode/cover.jpg",
+      "description": "Di dunia yang mengandalkan level kekuatan untuk menentukan status, Aku dianggap memiliki level kebakaran Infinit karena kekuatan anehku. Namun, aku malah dihukum dan diusir dari komunitas asalku. Dengan tekad kuat, aku memulai kehidupan bar"
     },
     {
       "title": "Demonic Emperor",
@@ -8008,46 +8020,93 @@
     {
       "title": "Shihai Shoujo Kubaru-chan",
       "folder": "Shihai Shoujo Kubaru-chan",
-      "cover": "https://img.mangaku.top/upload5/shihai-shoujo-kubaru-chan/25/2026-12-12/1.webp",
+      "cover": "api/Komik1/Shihai Shoujo Kubaru-chan/kode/cover.jpg",
       "total_chapters": 25,
-      "source": "komiknesia.web.id",
-      "updated_at": "2026-12-17T17:35:29Z",
+      "source": "komiknesia",
+      "updated_at": "2026-12-26T09:09:18Z",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/shihai-shoujo-kubaru-chan/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Romance",
+        "School Life",
+        "Shounen"
+      ],
+      "cover_url": "api/Komik1/Shihai Shoujo Kubaru-chan/kode/cover.jpg",
+      "description": "Cerita ini mengikuti kehidupan Kubaru-chan, seorang gadis yang secara tiba-tiba mendapatkan kekuatan luar biasa untuk mengendalikan berbagai hal di sekitarnya. Ketika kekuatan tersebut muncul, Kubaru-chan harus belajar memahami dan mengelol"
     },
     {
       "title": "Tonari no Seki no Inkya Joshi ga Oshi Utaite Datta – Ore no Kyoku wo Uttatekure!",
       "folder": "Tonari no Seki no Inkya Joshi ga Oshi Utaite Datta – Ore no Kyoku wo Uttatekure!",
-      "cover": "https://img.mangaku.top/upload5/tonari-no-seki-no-inkya-joshi-ga-os/24/2026-12-15/1.webp",
-      "total_chapters": 24,
-      "source": "komiknesia.web.id",
-      "updated_at": "2026-12-17T17:35:29Z",
+      "cover": "api/Komik1/Tonari no Seki no Inkya Joshi ga Oshi Utaite Datta – Ore no Kyoku wo Uttatekure!/kode/cover.jpg",
+      "total_chapters": 45,
+      "source": "komiknesia",
+      "updated_at": "2026-12-26T09:08:46Z",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/tonari-no-seki-no-inkya-joshi-ga-oshi-utaite-datta-ore-no-kyoku-wo-uttatekure/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "School Life",
+        "Seinen",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/Komik1/Tonari no Seki no Inkya Joshi ga Oshi Utaite Datta – Ore no Kyoku wo Uttatekure!/kode/cover.jpg",
+      "description": "Cerita ini mengikuti kehidupan seorang siswa SMA yang tanpa sengaja menemukan bahwa tetangga sebelahnya, seorang gadis pendiam dan misterius, ternyata adalah penyanyi online yang sangat populer. Walaupun dia terlihat seperti anak biasa deng"
     },
     {
       "title": "Immune to Corruption, I Wield a Cataclysmic Demon Sword",
       "folder": "Immune to Corruption, I Wield a Cataclysmic Demon Sword",
-      "source": "komik",
-      "cover": "https://images.komiknesia.biz.id/komiku/upload5/immune-to-corruption-i-wield-a-cata/25/2026-12-07/1_part1_61641f.webp",
+      "source": "komiknesia",
+      "cover": "api/komik/Immune to Corruption, I Wield a Cataclysmic Demon Sword/kode/cover.jpg",
       "total_chapters": 24,
-      "updated_at": "2026-12-17T17:35:29Z",
+      "updated_at": "2026-12-26T09:08:35Z",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/immune-to-corruption-i-wield-a-cataclysmic-demon-sword/",
+      "kind": "Manhua",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "cover_url": "api/komik/Immune to Corruption, I Wield a Cataclysmic Demon Sword/kode/cover.jpg",
+      "description": "Di dunia yang dipenuhi energi korupsi, seorang pemuda menemukan dirinya memiliki kemampuan langka untuk menahan pengaruh kegelapan. Ketika manusia lain perlahan kehilangan akal dan berubah menjadi monster, ia justru mampu menggunakan kekuat"
     },
     {
       "title": "Senchi Kara Kaette kita Takashi-kun. Futsuu ni Koukou Seikatsu wo Okuritai",
       "folder": "Senchi Kara Kaette kita Takashi-kun. Futsuu ni Koukou Seikatsu wo Okuritai",
-      "cover": "https://img.mangaku.top/upload5/senchi-kara-kaette-kita-takashi-kun/21/2026-12-14/1_part1.webp",
+      "cover": "api/Komik1/Senchi Kara Kaette kita Takashi-kun. Futsuu ni Koukou Seikatsu wo Okuritai/kode/cover.jpg",
       "total_chapters": 21,
-      "source": "komiknesia.web.id",
-      "updated_at": "2026-12-17T17:35:29Z",
+      "source": "komiknesia",
+      "updated_at": "2026-12-26T09:08:27Z",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/senchi-kara-kaette-kita-takashi-kun-futsuu-ni-koukou-seikatsu-wo-okuritai/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Harem",
+        "Romance"
+      ],
+      "cover_url": "api/Komik1/Senchi Kara Kaette kita Takashi-kun. Futsuu ni Koukou Seikatsu wo Okuritai/kode/cover.jpg",
+      "description": "Takashi akhirnya kembali dari medan perang yang keras dan asing, lalu mencoba mengatur ulang hidupnya sebagai siswa SMA biasa. Masalahnya, refleks tempur, insting waspada, dan kebiasaan taktisnya kebawa sampai ke kelas. Dari cara duduk yang"
     },
     {
       "title": "Uketsukejo ni Kokuhaku Shitakute Girudo ni Kayoitsumetara Eiyu ni Natteta",
@@ -38516,6 +38575,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T09:08:19Z",
+  "updated_at": "2026-12-26T09:09:34Z",
   "home_new_highlight": true
 }
