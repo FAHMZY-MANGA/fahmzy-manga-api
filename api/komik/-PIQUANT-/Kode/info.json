@@ -1,9 +1,6 @@
 {
   "title": "-PIQUANT-",
-  "manga_id": "",
-  "source": "komiknesia",
-  "source_url": "https://komiknesia.web.id/manga/piquant/",
-  "cover": "https://i0.wp.com/komiknesia.web.id/wp-content/uploads/2026/11/1795910093-5389-76362873-eb44-4dce-ad1e-5d0330e81d4c-725x1024.jpg",
+  "folder": "-PIQUANT-",
   "chapters": [
     {
       "chapter_id": "https://komiknesia.web.id/piquant-chapter-1/",
@@ -12,7 +9,7 @@
       "label": "Chapter 1",
       "folder": "cp1",
       "source": "komiknesia",
-      "total_pages": 13
+      "total_pages": 0
     },
     {
       "chapter_id": "https://komiknesia.web.id/piquant-chapter-2/",
@@ -21,10 +18,12 @@
       "label": "Chapter 2",
       "folder": "cp2",
       "source": "komiknesia",
-      "total_pages": 9
+      "total_pages": 0
     }
   ],
   "total_chapters": 2,
-  "updated_at": "2026-12-25T15:29:31Z",
-  "folder": "-PIQUANT-"
+  "source": "komiknesia",
+  "source_url": "https://komiknesia.web.id/manga/piquant/",
+  "cover": "https://i0.wp.com/komiknesia.web.id/wp-content/uploads/2026/11/1795910093-5389-76362873-eb44-4dce-ad1e-5d0330e81d4c-725x1024.jpg",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
