@@ -2,11 +2,14 @@
   "manga_id": "1e9861a2-5ec5-45e9-a5ba-d80229b0c39e",
   "title": "Time Healer Ceres",
   "folder": "Time Healer Ceres",
-  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787070527182_d6lfq1.jpg",
+  "cover": "api/Komik1/Time Healer Ceres/kode/cover.jpg",
   "country_id": "KR",
   "genres": [
-    "thriller",
-    "romance"
+    "Romance",
+    "Comedy",
+    "Slice Of Life",
+    "Fantasy",
+    "Shoujo"
   ],
   "rating": "7",
   "description": "Grace, kepala keluarga Ellisia Count, memiliki kemampuan misterius untuk memutar waktu dan dikenal sebagai santo sekaligus iblis. Meskipun ia menyelamatkan banyak nyawa di seluruh dunia, ia tidak bisa menyembuhkan penyakitnya sendiri. Karena dia hampir mati karena penyakit yang tak bisa disembuhkan, ada satu kekhawatiran terakhir yang dia miliki. Dia khawatir Kai akan melampiaskan kemarahannya pada murid-muridnya karena diam tentang kematiannya. “Kalau Kai datang… Bawa anak-anak dan lari.” Dengan keras, pintu itu terlepas dari engselnya, dan Adipati Persia masuk terlambat. Tapi— ‘Aku lelah, aku hanya ingin beristirahat sekarang.’ Maka, Grace Ellesia, yang telah menyembuhkan banyak orang dan mencapai prestasi besar, menutup matanya untuk terakhir kalinya. \\* Ini tempat yang akan aku tinggali mulai sekarang? Tempat di mana dia membuka matanya lagi setelah meninggalkan dunia di usia muda adalah— “Jadi, ini yang mereka sebut kamar putri yang terabaikan?” “Omong kosong! Keluarganya baru saja bangkrut, itu saja .” Dalam sekejap mata, Grace… tidak, Ceres, telah menjadi putri sulung dari keluarga yang hancur. Selain itu… ‘Tiga ratus tahun telah berlalu sejak aku mati? ‘ Wow, ini gila. ‘Yah, terserah….’ Tiga ratus tahun atau tidak, itu semua tidak masalah. Tapi sekarang— “Bukankah aku harus mengurus surat utang ini dulu?” Satu-satunya sumber uang di keluarga terkutuk dan hancur ini adalah toko semur. Tempat yang menjual makanan jiwa tentara bayaran, ‘Where Your Feet Rest.’ Tapi resep supnya terasa anehnya familiar. … Bukankah aku pencipta asli ini? “Itu masakanku!” “Siapa cepat dia dapat!” “Pergi sana!” … Ini benar-benar berantakan, bencana total. Pertama-tama, saya harus membersihkan ini. Tapi, omong-omong… “Permisi. Apakah kamu melihat Bluey-ku di mana pun?” “Bisakah kau pastikan Duke setidaknya bisa makan dengan benar?” … Kenapa semua orang aneh ini terus muncul? Tidak bisakah aku hidup tenang sekali saja?",
@@ -17,296 +20,389 @@
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/4cc5b5d1-8b22-40c2-b836-79e836d20803",
+      "date": "2026-08-18"
     },
     {
       "chapter_id": "ab443b13-a78c-44e2-bb50-c7f034b8c996",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/ab443b13-a78c-44e2-bb50-c7f034b8c996",
+      "date": "2026-08-18"
     },
     {
       "chapter_id": "03cf268e-a325-4810-9350-bdab90ad0096",
       "chapter_number": 3,
       "label": "Chapter 3",
       "folder": "cp3",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/03cf268e-a325-4810-9350-bdab90ad0096",
+      "date": "2026-08-18"
     },
     {
       "chapter_id": "790f77a5-8773-4b8e-9bba-e34e9075624d",
       "chapter_number": 4,
       "label": "Chapter 4",
       "folder": "cp4",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/790f77a5-8773-4b8e-9bba-e34e9075624d",
+      "date": "2026-08-18"
     },
     {
       "chapter_id": "83473344-ac25-498e-b234-44f80df84d11",
       "chapter_number": 5,
       "label": "Chapter 5",
       "folder": "cp5",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/83473344-ac25-498e-b234-44f80df84d11",
+      "date": "2026-08-18"
     },
     {
       "chapter_id": "eaf5b88c-7453-4c4d-8ce3-008e3b7ccbd2",
       "chapter_number": 6,
       "label": "Chapter 6",
       "folder": "cp6",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/eaf5b88c-7453-4c4d-8ce3-008e3b7ccbd2",
+      "date": "2026-08-18"
     },
     {
       "chapter_id": "2b10265a-f0d4-4fe6-b1a5-bada97530a08",
       "chapter_number": 7,
       "label": "Chapter 7",
       "folder": "cp7",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/2b10265a-f0d4-4fe6-b1a5-bada97530a08",
+      "date": "2026-08-18"
     },
     {
       "chapter_id": "402b6702-ba10-4e6e-b7a9-ded41a5562e5",
       "chapter_number": 8,
       "label": "Chapter 8",
       "folder": "cp8",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/402b6702-ba10-4e6e-b7a9-ded41a5562e5",
+      "date": "2026-08-18"
     },
     {
       "chapter_id": "2d90650c-1d57-4a69-9c37-03e06b07a3b3",
       "chapter_number": 9,
       "label": "Chapter 9",
       "folder": "cp9",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/2d90650c-1d57-4a69-9c37-03e06b07a3b3",
+      "date": "2026-08-18"
     },
     {
       "chapter_id": "f633514f-4c87-4d3f-bba7-815d40216611",
       "chapter_number": 10,
       "label": "Chapter 10",
       "folder": "cp10",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/f633514f-4c87-4d3f-bba7-815d40216611",
+      "date": "2026-08-18"
     },
     {
       "chapter_id": "412dec8d-4d1b-466e-9a77-61e93005bfcc",
       "chapter_number": 11,
       "label": "Chapter 11",
       "folder": "cp11",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/412dec8d-4d1b-466e-9a77-61e93005bfcc",
+      "date": "2026-08-18"
     },
     {
       "chapter_id": "ae4e3701-fb7e-41f2-9bd2-47ded8086c60",
       "chapter_number": 12,
       "label": "Chapter 12",
       "folder": "cp12",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/ae4e3701-fb7e-41f2-9bd2-47ded8086c60",
+      "date": "2026-08-18"
     },
     {
       "chapter_id": "dcfc83f4-5c4b-4a43-81ba-13a4237cb9e0",
       "chapter_number": 13,
       "label": "Chapter 13",
       "folder": "cp13",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/dcfc83f4-5c4b-4a43-81ba-13a4237cb9e0",
+      "date": "2026-08-18"
     },
     {
       "chapter_id": "9a82edf0-f5da-43bf-b292-ce9a1d916846",
       "chapter_number": 14,
       "label": "Chapter 14",
       "folder": "cp14",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/9a82edf0-f5da-43bf-b292-ce9a1d916846",
+      "date": "2026-08-18"
     },
     {
       "chapter_id": "05d4bce7-a302-4746-a780-25a08302b80f",
       "chapter_number": 15,
       "label": "Chapter 15",
       "folder": "cp15",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/05d4bce7-a302-4746-a780-25a08302b80f",
+      "date": "2026-08-18"
     },
     {
       "chapter_id": "dfd9fc68-ec42-43bc-974d-21506b22237e",
       "chapter_number": 16,
       "label": "Chapter 16",
       "folder": "cp16",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/dfd9fc68-ec42-43bc-974d-21506b22237e",
+      "date": "2026-08-18"
     },
     {
       "chapter_id": "91e82e6a-9085-43d0-ad46-3c232db8fff9",
       "chapter_number": 17,
       "label": "Chapter 17",
       "folder": "cp17",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/91e82e6a-9085-43d0-ad46-3c232db8fff9",
+      "date": "2026-08-18"
     },
     {
       "chapter_id": "5292709b-7729-4600-8f0f-c02df21c341a",
       "chapter_number": 18,
       "label": "Chapter 18",
       "folder": "cp18",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/5292709b-7729-4600-8f0f-c02df21c341a",
+      "date": "2026-08-18"
     },
     {
       "chapter_id": "6ff53323-a6ce-4bdd-b114-37f7d67033a4",
       "chapter_number": 19,
       "label": "Chapter 19",
       "folder": "cp19",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/6ff53323-a6ce-4bdd-b114-37f7d67033a4",
+      "date": "2026-08-18"
     },
     {
       "chapter_id": "5ec921a6-1c21-4e64-95f1-6b3d1a67a884",
       "chapter_number": 20,
       "label": "Chapter 20",
       "folder": "cp20",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/5ec921a6-1c21-4e64-95f1-6b3d1a67a884",
+      "date": "2026-08-18"
     },
     {
       "chapter_id": "04e13248-2d18-4856-90e8-946d689da597",
       "chapter_number": 21,
       "label": "Chapter 21",
       "folder": "cp21",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/04e13248-2d18-4856-90e8-946d689da597",
+      "date": "2026-08-18"
     },
     {
       "chapter_id": "37667add-1040-4ea9-b923-1bebf13a3a60",
       "chapter_number": 22,
       "label": "Chapter 22",
       "folder": "cp22",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/37667add-1040-4ea9-b923-1bebf13a3a60",
+      "date": "2026-08-22"
     },
     {
       "chapter_id": "f122cf5f-a43e-4007-9c01-f50eb5547650",
       "chapter_number": 23,
       "label": "Chapter 23",
       "folder": "cp23",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/f122cf5f-a43e-4007-9c01-f50eb5547650",
+      "date": "2026-08-28"
     },
     {
       "chapter_id": "bbc9ea6d-7a28-49ab-af70-40516aac6cfe",
       "chapter_number": 24,
       "label": "Chapter 24",
       "folder": "cp24",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/bbc9ea6d-7a28-49ab-af70-40516aac6cfe",
+      "date": "2026-09-03"
     },
     {
       "chapter_id": "3ed11008-6fdc-4554-866a-84560b20d74c",
       "chapter_number": 25,
       "label": "Chapter 25",
       "folder": "cp25",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/3ed11008-6fdc-4554-866a-84560b20d74c",
+      "date": "2026-09-11"
     },
     {
       "chapter_id": "a65e229e-818e-439b-831f-5a4a30f3c94f",
       "chapter_number": 26,
       "label": "Chapter 26",
       "folder": "cp26",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/a65e229e-818e-439b-831f-5a4a30f3c94f",
+      "date": "2026-09-17"
     },
     {
       "chapter_id": "8edd0aef-95e4-4962-b777-e26e7a83f3d7",
       "chapter_number": 27,
       "label": "Chapter 27",
       "folder": "cp27",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/8edd0aef-95e4-4962-b777-e26e7a83f3d7",
+      "date": "2026-09-24"
     },
     {
       "chapter_id": "f0b7d254-8712-4d6d-89a2-4f022f926d5d",
       "chapter_number": 28,
       "label": "Chapter 28",
       "folder": "cp28",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/f0b7d254-8712-4d6d-89a2-4f022f926d5d",
+      "date": "2026-10-02"
     },
     {
       "chapter_id": "9bcb0982-39dc-49d5-9970-596e5acf165b",
       "chapter_number": 29,
       "label": "Chapter 29",
       "folder": "cp29",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/9bcb0982-39dc-49d5-9970-596e5acf165b",
+      "date": "2026-10-02"
     },
     {
       "chapter_id": "a4dd7c5f-6398-4789-a62a-ea63edffc833",
       "chapter_number": 30,
       "label": "Chapter 30",
       "folder": "cp30",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/a4dd7c5f-6398-4789-a62a-ea63edffc833",
+      "date": "2026-10-09"
     },
     {
       "chapter_id": "e49fc75b-ac89-4b58-a26f-71a4dedcc506",
       "chapter_number": 31,
       "label": "Chapter 31",
       "folder": "cp31",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/e49fc75b-ac89-4b58-a26f-71a4dedcc506",
+      "date": "2026-10-16"
     },
     {
       "chapter_id": "53329c50-7905-456b-8049-02f29bf1503a",
       "chapter_number": 32,
       "label": "Chapter 32",
       "folder": "cp32",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/53329c50-7905-456b-8049-02f29bf1503a",
+      "date": "2026-10-22"
     },
     {
       "chapter_id": "3e3b1643-f719-4c18-b5af-7f01509fbeaf",
       "chapter_number": 33,
       "label": "Chapter 33",
       "folder": "cp33",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/3e3b1643-f719-4c18-b5af-7f01509fbeaf",
+      "date": "2026-10-30"
     },
     {
       "chapter_id": "79ed1d24-3bd0-46c4-8398-f56e66849a73",
       "chapter_number": 34,
       "label": "Chapter 34",
       "folder": "cp34",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/79ed1d24-3bd0-46c4-8398-f56e66849a73",
+      "date": "2026-11-05"
     },
     {
       "chapter_id": "4340a06a-ffc4-4183-a2c8-a25fd276895d",
       "chapter_number": 35,
       "label": "Chapter 35",
       "folder": "cp35",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/4340a06a-ffc4-4183-a2c8-a25fd276895d",
+      "date": "2026-11-13"
     },
     {
       "chapter_id": "e848642f-2c8f-42fa-90f4-0da45cc1b850",
       "chapter_number": 36,
       "label": "Chapter 36",
       "folder": "cp36",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/e848642f-2c8f-42fa-90f4-0da45cc1b850",
+      "date": "2026-11-13"
     },
     {
       "chapter_id": "7d1b481d-d236-4afe-a49f-f5e0c6caa2e1",
       "chapter_number": 37,
       "label": "Chapter 37",
       "folder": "cp37",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/7d1b481d-d236-4afe-a49f-f5e0c6caa2e1",
+      "date": "2026-11-19"
     },
     {
       "chapter_id": "2d55ca64-eede-4829-b50d-c8e7bf18aa11",
       "chapter_number": 38,
       "label": "Chapter 38",
       "folder": "cp38",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/2d55ca64-eede-4829-b50d-c8e7bf18aa11",
+      "date": "2026-11-27"
     },
     {
       "chapter_id": "af1ef10e-0587-4471-bf86-924e25b91155",
       "chapter_number": 39,
       "label": "Chapter 39",
       "folder": "cp39",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/af1ef10e-0587-4471-bf86-924e25b91155",
+      "date": "2026-12-03"
     },
     {
       "chapter_id": "58969c89-0fe5-4ecf-a166-062a428bc041",
       "chapter_number": 40,
       "label": "Chapter 40",
       "folder": "cp40",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/58969c89-0fe5-4ecf-a166-062a428bc041",
+      "date": "2026-12-11"
     },
     {
       "chapter_id": "2a0f4fd0-9ecc-4d46-86ac-9af29f044a2b",
       "chapter_number": 41,
       "label": "Chapter 41",
       "folder": "cp41",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/2a0f4fd0-9ecc-4d46-86ac-9af29f044a2b",
+      "date": "2026-12-19"
     },
     {
       "chapter_id": "0cad087b-51b8-4ad5-ac88-2ea604d5b763",
       "chapter_number": 42,
       "label": "Chapter 42",
       "folder": "cp42",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/0cad087b-51b8-4ad5-ac88-2ea604d5b763",
+      "date": "2026-12-25"
     }
   ],
   "source": "shinigami",
-  "updated_at": "2026-12-25T21:08:09Z"
+  "updated_at": "2026-12-26T16:08:41Z",
+  "slug": "time-healer-ceres",
+  "source_url": "https://s1.shinigami.mx/series/1e9861a2-5ec5-45e9-a5ba-d80229b0c39e",
+  "bucket": "Komik1",
+  "base": "Komik1",
+  "kode_dir": "kode",
+  "kind": "Manhwa",
+  "status": "Ongoing",
+  "synopsis": "Grace, kepala keluarga Ellisia Count, memiliki kemampuan misterius untuk memutar waktu dan dikenal sebagai santo sekaligus iblis. Meskipun ia menyelamatkan banyak nyawa di seluruh dunia, ia tidak bisa menyembuhkan penyakitnya sendiri. Karena dia hampir mati karena penyakit yang tak bisa disembuhkan, ada satu kekhawatiran terakhir yang dia miliki. Dia khawatir Kai akan melampiaskan kemarahannya pada murid-muridnya karena diam tentang kematiannya. “Kalau Kai datang… Bawa anak-anak dan lari.” Dengan keras, pintu itu terlepas dari engselnya, dan Adipati Persia masuk terlambat. Tapi— ‘Aku lelah, aku hanya ingin beristirahat sekarang.’ Maka, Grace Ellesia, yang telah menyembuhkan banyak orang dan mencapai prestasi besar, menutup matanya untuk terakhir kalinya. \\* Ini tempat yang akan aku tinggali mulai sekarang? Tempat di mana dia membuka matanya lagi setelah meninggalkan dunia di usia muda adalah— “Jadi, ini yang mereka sebut kamar putri yang terabaikan?” “Omong kosong! Keluarganya baru saja bangkrut, itu saja .” Dalam sekejap mata, Grace… tidak, Ceres, telah menjadi putri sulung dari keluarga yang hancur. Selain itu… ‘Tiga ratus tahun telah berlalu sejak aku mati? ‘ Wow, ini gila. ‘Yah, terserah….’ Tiga ratus tahun atau tidak, itu semua tidak masalah. Tapi sekarang— “Bukankah aku harus mengurus surat utang ini dulu?” Satu-satunya sumber uang di keluarga terkutuk dan hancur ini adalah toko semur. Tempat yang menjual makanan jiwa tentara bayaran, ‘Where Your Feet Rest.’ Tapi resep supnya terasa anehnya familiar. … Bukankah aku pencipta asli ini? “Itu masakanku!” “Siapa cepat dia dapat!” “Pergi sana!” … Ini benar-benar berantakan, bencana total. Pertama-tama, saya harus membersihkan ini. Tapi, omong-omong… “Permisi. Apakah kamu melihat Bluey-ku di mana pun?” “Bisakah kau pastikan Duke setidaknya bisa makan dengan benar?” … Kenapa semua orang aneh ini terus muncul? Tidak bisakah aku hidup tenang sekali saja?",
+  "cover_url": "api/Komik1/Time Healer Ceres/kode/cover.jpg"
 }
