@@ -1,21 +1,7 @@
 {
-  "manga_id": "ac818e20-a537-4eee-9b17-aa238d6fdf2e",
   "title": "Kalli The Champion",
   "folder": "Kalli The Champion",
-  "cover": "api/komik/Kalli The Champion/Label/cover.jpg",
-  "country_id": "KR",
-  "genres": [
-    "sports",
-    "action",
-    "adventure",
-    "fantasy",
-    "martial arts",
-    "drama",
-    "isekai"
-  ],
-  "rating": "7",
-  "description": "Setelah merelakan mimpinya menjadi seorang boxer Park Kangtae bergabung dengan sebuah geng Dia terkenal baik di geng itu tapi pada akhirnya dibunuh Dia hanya nemiliki satu penyesalan ketika dia matiMerelakan mimpinya menjadi boxer Apa Tuhan mengetahui penyesalannya Di dunia yang di mana boxing ada sebagai sebuah permainan berbayar Park Kangtae mengejar mimpinya yang tak terpenuhi",
-  "total_chapters": 81,
+  "manga_id": "ac818e20-a537-4eee-9b17-aa238d6fdf2e",
   "chapters": [
     {
       "chapter_id": "33b52f84-9a10-4127-8f4d-8741050dabae",
@@ -584,5 +570,9 @@
       "folder": "cp81",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 81,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/cover/46494b3f0aca.jpeg"
 }
