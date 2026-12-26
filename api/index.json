@@ -19387,7 +19387,7 @@
       "manga_id": "e9a591f3-5068-4c2c-b1e0-ee9d6999b652",
       "title": "Standard Of Reincarnation",
       "folder": "Standard Of Reincarnation",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1774204916781_7ihq70.jpg",
+      "cover": "api/Komik1/Standard Of Reincarnation/kode/cover.jpg",
       "country_id": "KR",
       "rating": "7",
       "total_chapters": 203,
@@ -19397,7 +19397,20 @@
       "kode_dir": "kode",
       "kind": "Manhwa",
       "latest_chapter": 203,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T13:01:35Z",
+      "slug": "standard-of-reincarnation",
+      "source_url": "https://s1.shinigami.mx/series/e9a591f3-5068-4c2c-b1e0-ee9d6999b652",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural"
+      ],
+      "cover_url": "api/Komik1/Standard Of Reincarnation/kode/cover.jpg",
+      "description": "Keluarga bela diri terbesar Samion Daven anggota keluarga Samion adalah seorang Ahli Bela diri berlengan satu Terlepas dari ejekan dan penghinaan yang dia dapatkan karena hanya memiliki lengan kiri dia melampaui garis keturunan langsung kel"
     },
     {
       "title": "Highest Level Returnee",
@@ -21876,16 +21889,31 @@
       "folder": "Chronicles Of The Demon Faction",
       "source": "shinigami",
       "manga_id": "4a0b6c8f-1500-4e14-b2ed-364c72fa2963",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795912161924_s78aoq.jpg",
+      "cover": "api/komik/Chronicles Of The Demon Faction/kode/cover.jpg",
       "total_chapters": 202,
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 202,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T13:01:56Z",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "8.7",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "chronicles-of-the-demon-faction",
+      "source_url": "https://s1.shinigami.mx/series/4a0b6c8f-1500-4e14-b2ed-364c72fa2963",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Murim",
+        "Drama",
+        "Historical"
+      ],
+      "cover_url": "api/komik/Chronicles Of The Demon Faction/kode/cover.jpg",
+      "description": "Chun Hajin pembunuh terkuat Aliansi Heavenly Righteous dari Murim Ortodoks Hajin terbunuh ketika berusaha melarikan diri demi meraih kebebasan Kemudian Kultus  Divine kekal selamanya semua Demonic tunduk Selamat atas kepulihan anda tuan mud"
     },
     {
       "title": "Infinite Mage",
@@ -25517,9 +25545,9 @@
     {
       "title": "Solo Necromancy",
       "folder": "Solo Necromancy",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "17c63b94-fbdc-499a-a779-156bba18b39e",
-      "cover": "https://cdn.shinigami.gg/assets/cover/5370c18faa51.jpeg",
+      "cover": "api/komik/Solo Necromancy/Label/cover.jpg",
       "total_chapters": 213,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -25528,12 +25556,19 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "solo-necromancy",
+      "source_url": "https://s1.shinigami.mx/series/17c63b94-fbdc-499a-a779-156bba18b39e",
+      "status": "Ongoing",
+      "latest_chapter": 213,
+      "updated_at": "2026-12-26T12:59:10Z",
+      "cover_url": "api/komik/Solo Necromancy/Label/cover.jpg",
+      "description": "Dunia ini berakhir Monster dari legenda muncul di manamana Mereka memakan manusia mengambil alih dunia dan mulai membuat dungeon di gedunggedung dan kereta bawah tanah Kalau dapat memilih satu job di dunia yang akan berakhir ini apa yang ak"
     },
     {
       "title": "Evil Dragon Is Reincarnated! Revenge Begins at the Age of Five!",
@@ -25629,7 +25664,7 @@
     {
       "title": "Leveling Up, By Only Eating!",
       "folder": "Leveling Up, By Only Eating!",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "dc6a68e7-ada3-4558-9448-bf806e359791",
       "cover": "api/komik/Leveling Up, By Only Eating!/Label/cover.jpg",
       "total_chapters": 207,
@@ -25640,20 +25675,27 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "game"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Game"
+      ],
+      "slug": "leveling-up-by-only-eating",
+      "source_url": "https://s1.shinigami.mx/series/dc6a68e7-ada3-4558-9448-bf806e359791",
+      "status": "Ongoing",
+      "latest_chapter": 208,
+      "updated_at": "2026-12-26T12:59:33Z",
+      "cover_url": "api/komik/Leveling Up, By Only Eating!/Label/cover.jpg",
+      "description": "Karakter utama terserang oleh kondisi langka yang hanya mempengaruhi dua orang di seluruh dunia defisiensi bulimia kondisi semacam gangguan jiwa dimana suka makan tapi gak mau gemuk pokoknya setelah makan dia sengaja muntahkan makanannya na"
     },
     {
       "title": "Seoul Station Druid",
       "folder": "Seoul Station Druid",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "fbcc081d-1868-4052-9baa-3f23395a7357",
-      "cover": "https://cdn.shinigami.gg/assets/cover/302d4cd61ad7.jpeg",
+      "cover": "api/Komik1/Seoul Station Druid/Kode/cover.jpg",
       "total_chapters": 207,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -25662,15 +25704,21 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "supernatural",
-        "isekai",
-        "sci-fi"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Supernatural",
+        "Isekai",
+        "Sci-Fi"
       ],
-      "latest_chapter": 207
+      "latest_chapter": 207,
+      "slug": "seoul-station-druid",
+      "source_url": "https://s1.shinigami.mx/series/fbcc081d-1868-4052-9baa-3f23395a7357",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T12:59:58Z",
+      "cover_url": "api/Komik1/Seoul Station Druid/Kode/cover.jpg",
+      "description": "Park Sooho kembali ke bumi setelah menghilang ke dunia lain selama seribu tahun sementara itu bumi sudah berubah menjadi dunia tempat orang yang kuat bertahan hidup dikarenakan kumunculan monster druid sang raja para monster yang berhasil s"
     },
     {
       "manga_id": "496c3d55-e2b3-42ea-b224-415cd6568ecd",
@@ -25698,37 +25746,68 @@
       "cover": "api/komik/I’m Really Not The Demon God’s Lackey/Label/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Horror",
+        "Supernatural",
+        "Isekai",
+        "Psychological",
+        "Sci-Fi",
+        "Mystery",
+        "Thriller"
       ],
       "rating": "8.8",
       "total_chapters": 206,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "im-really-not-the-demon-gods-lackey",
+      "source_url": "https://s1.shinigami.mx/series/1eb59f95-f4e4-4488-a935-79dbaa27ddb8",
+      "status": "Ongoing",
+      "latest_chapter": 203,
+      "updated_at": "2026-12-26T13:00:26Z",
+      "cover_url": "api/komik/I’m Really Not The Demon God’s Lackey/Label/cover.jpg",
+      "description": "Lin Jie seorang transmigran adalah pemilik toko buku di dunia lain Dia baik dan berhati hangat sering merekomendasikan buku penyembuhan kepada pelanggan yang mengalami masa sulit Dari waktu ke waktu dia diamdiam mempromosikan karyanya sendi"
     },
     {
       "manga_id": "5ddf5f28-d316-4327-9db6-126db7d754fa",
       "title": "The Dark Magician Transmigrates After 66666 Years",
       "folder": "The Dark Magician Transmigrates After 66666 Years",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795925536809_4314qw.jpg",
+      "cover": "api/komik/The Dark Magician Transmigrates After 66666 Years/Label/cover.jpg",
       "country_id": "KR",
       "rating": "8.8",
       "total_chapters": 205,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-dark-magician-transmigrates-after-66666-years",
+      "source_url": "https://s1.shinigami.mx/series/5ddf5f28-d316-4327-9db6-126db7d754fa",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural",
+        "Shounen"
+      ],
+      "latest_chapter": 205,
+      "updated_at": "2026-12-26T13:00:47Z",
+      "cover_url": "api/komik/The Dark Magician Transmigrates After 66666 Years/Label/cover.jpg",
+      "description": "Diablo Volfir seorang penyihir terhebat disegel selama ribuan tahun karena dijebak oleh 12 Dewa tetapi 66666 tahun telah berlalu sejak saat itu dan dia sekali lagi turun ke bumi."
     },
     {
       "title": "The Strong Man From the Mental Hospital",
       "folder": "The Strong Man From the Mental Hospital",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "08d2e715-843c-453f-b476-f54ca1840bda",
-      "cover": "https://cdn.shinigami.gg/assets/cover/142d2ed17f79.jpeg",
+      "cover": "api/komik/The Strong Man From the Mental Hospital/Label/cover.jpg",
       "total_chapters": 204,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -25737,13 +25816,20 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "shounen"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "the-strong-man-from-the-mental-hospital",
+      "source_url": "https://s1.shinigami.mx/series/08d2e715-843c-453f-b476-f54ca1840bda",
+      "status": "Ongoing",
+      "latest_chapter": 204,
+      "updated_at": "2026-12-26T13:01:13Z",
+      "cover_url": "api/komik/The Strong Man From the Mental Hospital/Label/cover.jpg",
+      "description": "Ini adalah dunia di mana makhluk jahat secara bertahap mengamuk Namun makhluk jahat itu kuat mereka semua menghilang setelah rumah sakit jiwa ini dan bahkan tanpa martabat mereka direduksi menjadi bahan dan hewan peliharaan Ini adalah rumah"
     },
     {
       "title": "Archmage Transcending Through Regression",
@@ -25796,7 +25882,7 @@
     {
       "title": "Legend of Northern Blade",
       "folder": "Legend of Northern Blade",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "57e1ddf3-50c4-4baa-9685-85cb53c7f5fb",
       "cover": "api/komik/Legend of Northern Blade/Label/cover.jpg",
       "total_chapters": 202,
@@ -25805,7 +25891,23 @@
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "9.2",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "legend-of-northern-blade",
+      "source_url": "https://s1.shinigami.mx/series/57e1ddf3-50c4-4baa-9685-85cb53c7f5fb",
+      "status": "Completed",
+      "genres": [
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Wuxia"
+      ],
+      "latest_chapter": 202,
+      "updated_at": "2026-12-26T13:02:14Z",
+      "cover_url": "api/komik/Legend of Northern Blade/Label/cover.jpg",
+      "description": "Ketika dunia diliputi kegelapan oleh Malam Sunyi Seniman Bela Diri dari seluruh tempat berkumpul untuk membentuk Sekte Surgawi Utara Dengan kekuatan luar biasa dari Sekte Surgawi Utara Silent Night didesak mundur jauh dan orangorang mulai m"
     },
     {
       "title": "This Is The Law",
@@ -29506,20 +29608,36 @@
       "manga_id": "73d10ae7-88c0-4c36-8e52-3d61dd94570c",
       "title": "Shuumatsu no Valkyrie",
       "folder": "Shuumatsu no Valkyrie",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771063351787_y0znoc.webp",
+      "cover": "api/Komik1/Shuumatsu no Valkyrie/kode/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Seinen",
+        "Supernatural",
+        "Mature",
+        "Tragedy",
+        "Psychological",
+        "Mystery",
+        "Thriller"
       ],
       "rating": "7.5",
       "total_chapters": 202,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 128,
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "shuumatsu-no-valkyrie",
+      "source_url": "https://s1.shinigami.mx/series/73d10ae7-88c0-4c36-8e52-3d61dd94570c",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:02:38Z",
+      "cover_url": "api/Komik1/Shuumatsu no Valkyrie/kode/cover.jpg",
+      "description": "13 manusia terhebat dalam sejarah umat manusia akan melawan 13 dewa untuk menentukan nasib umat manusia apakah akan dimusnahkan atau tetap dibiarkan hidup dalam pertarungan ragnarok satu lawan satu antara manusia dengan dewa. Bagaimanakah h"
     },
     {
       "title": "I Work Nine To Five In The Immortal Cultivation World",
@@ -51276,5 +51394,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T12:58:49Z"
+  "updated_at": "2026-12-26T13:02:49Z"
 }
