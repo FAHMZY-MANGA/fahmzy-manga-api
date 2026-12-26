@@ -1,6 +1,6 @@
 {
   "title": "Black but Pure White",
-  "cover": "api/komik/Black but Pure White/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789725569891_nqp1a4.jpg",
   "sinopsis": "Baca Black but Pure White terbaru di FAHMZY.",
   "status": "Ongoing",
   "type": "Manhwa",
@@ -136,7 +136,16 @@
       "label": "Chapter 18",
       "folder": "cp18",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "4509b617-dd8a-4efd-8008-658fe0a75bc9",
+      "chapter_number": 19,
+      "label": "Chapter 19",
+      "folder": "cp19",
+      "total_pages": 0
     }
   ],
-  "total_chapters": 18
+  "total_chapters": 19,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T21:26:46Z"
 }
