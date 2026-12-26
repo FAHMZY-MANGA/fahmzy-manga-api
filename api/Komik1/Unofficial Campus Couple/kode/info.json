@@ -10,7 +10,7 @@
   ],
   "rating": "7",
   "description": "Seorang mahasiswa diam-diam berkencan dengan salah satu pria paling populer di kampus, tetapi dia menyembunyikan rahasia. Ketika dia terjerat dengan orang lain yang tahu kebenaran, hubungannya mulai terurai. Saat keinginan yang saling bertentangan dan perasaan tersembunyi bertabrakan, romansa kampus yang berantakan mulai terungkap.",
-  "total_chapters": 31,
+  "total_chapters": 32,
   "chapters": [
     {
       "chapter_id": "2decfaef-b742-40d3-954e-3b50afe9124a",
@@ -228,6 +228,15 @@
       "label": "Chapter 32",
       "folder": "cp32",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "a4c9808a-6d57-4459-925d-e3d124aafd0e",
+      "chapter_number": 33,
+      "label": "Chapter 33",
+      "folder": "cp33",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
