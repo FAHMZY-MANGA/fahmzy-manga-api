@@ -1,6 +1,6 @@
 {
   "title": "Anyone Beats the Original",
-  "cover": "api/komik/Anyone Beats the Original/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1798042343490_p95hbj.jpg",
   "sinopsis": "Baca Anyone Beats the Original terbaru di FAHMZY.",
   "status": "Ongoing",
   "type": "Manhwa",
@@ -717,7 +717,16 @@
       "label": "Chapter 101",
       "folder": "cp101",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "a10c38ed-967c-49fe-baac-d5f0fc66cfaf",
+      "chapter_number": 102,
+      "label": "Chapter 102",
+      "folder": "cp102",
+      "total_pages": 0
     }
   ],
-  "total_chapters": 101
+  "total_chapters": 102,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
