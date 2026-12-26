@@ -1,20 +1,7 @@
 {
-  "manga_id": "e642a7f7-003b-4e14-9bec-8fe125f5db65",
   "title": "A Small World Full Of Fun",
   "folder": "A Small World Full Of Fun",
-  "cover": "api/komik/A Small World Full Of Fun/Label/cover.jpg",
-  "country_id": "CN",
-  "genres": [
-    "comedy",
-    "action",
-    "adventure",
-    "fantasy",
-    "drama",
-    "shounen"
-  ],
-  "rating": "7",
-  "description": "Makhluk-makhluk luar biasa menghancurkan kesunyian dunia, dan sejak saat itu pohon teknologi menyimpang dari jalurnya. Sementara umat manusia meraba-raba dalam kegelapan mencari jalan menuju evolusi, aku merobek tulang rusukku, membakar hatiku, dan menghabiskan malam-malam tanpa tidur untuk menjadi garda terdepan mereka. Inilah perjalanan seperti permainan seorang pemain yang mempermainkan seluruh dunia. Di dunia-dunia kecil ini, kesenangan benar-benar tidak pernah berakhir.",
-  "total_chapters": 43,
+  "manga_id": "e642a7f7-003b-4e14-9bec-8fe125f5db65",
   "chapters": [
     {
       "chapter_id": "50202b6b-f71e-4546-8ef0-1b60866153a0",
@@ -318,7 +305,8 @@
       "total_pages": 0
     }
   ],
-  "sinopsis": "Baca A Small World Full Of Fun dengan update chapter terbaru di FAHMZY.",
-  "status": "Ongoing",
-  "type": "Manhwa"
+  "total_chapters": 43,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1782209919853_qo7pjz.webp"
 }
