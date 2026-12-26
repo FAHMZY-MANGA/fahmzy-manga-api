@@ -1,6 +1,6 @@
 {
   "title": "Aching",
-  "cover": "api/komik/Aching/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1781019662062_vb226m.jpg",
   "sinopsis": "Baca Aching terbaru di FAHMZY.",
   "status": "Ongoing",
   "type": "Manhwa",
@@ -276,7 +276,16 @@
       "label": "Chapter 38",
       "folder": "cp38",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "974d43a7-789c-43f8-9f2e-7bf50c51e71d",
+      "chapter_number": 39,
+      "label": "Chapter 39",
+      "folder": "cp39",
+      "total_pages": 0
     }
   ],
-  "total_chapters": 38
+  "total_chapters": 39,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:24:26Z"
 }
