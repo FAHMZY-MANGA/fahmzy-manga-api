@@ -6823,7 +6823,7 @@
       "manga_id": "73a836fe-373e-4645-a5d9-a517922be4d3",
       "title": "SSS-Class Suicide Hunter",
       "folder": "SSS-Class Suicide Hunter",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795918548338_0loy37.jpg",
+      "cover": "api/komik/SSS-Class Suicide Hunter/Label/cover.jpg",
       "country_id": "KR",
       "rating": "9.7",
       "total_chapters": 165,
@@ -6833,7 +6833,25 @@
       "kode_dir": "kode",
       "kind": "Manhwa",
       "latest_chapter": 164,
-      "updated_at": "2026-12-26T06:08:48Z"
+      "updated_at": "2026-12-26T10:12:42Z",
+      "slug": "sss-class-suicide-hunter",
+      "source_url": "https://s1.shinigami.mx/series/73a836fe-373e-4645-a5d9-a517922be4d3",
+      "status": "Ongoing",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Tragedy",
+        "Isekai",
+        "Psychological"
+      ],
+      "cover_url": "api/komik/SSS-Class Suicide Hunter/Label/cover.jpg",
+      "description": "Di Menara misterius yang mirip dengan dungeon RPG Kim Gongja menjalani kehidupan duniawi yang membuat iri semua star hunter Suatu hari ketamakannya dikabulkan dengan legendary skill untuk menyalin kemampuan orang lain dengan mengorbankan ny"
     },
     {
       "folder": "Mayonaka Heart Tune",
@@ -43778,6 +43796,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T10:11:59Z",
+  "updated_at": "2026-12-26T10:13:00Z",
   "home_new_highlight": true
 }
