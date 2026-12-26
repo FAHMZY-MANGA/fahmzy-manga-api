@@ -22871,11 +22871,11 @@
     {
       "title": "The Demon God",
       "folder": "The Demon God",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "9ca53068-027e-499c-8ec7-fc0c8a95c252",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1770949462525_h3p4ko.jpg",
-      "total_chapters": 61,
-      "updated_at": "2026-12-18T07:13:15Z",
+      "cover": "api/komik/The Demon God/Label/cover.jpg",
+      "total_chapters": 62,
+      "updated_at": "2026-12-26T12:13:06Z",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -22883,14 +22883,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "murim",
-        "historical",
-        "wuxia"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Murim",
+        "Historical",
+        "Wuxia"
+      ],
+      "slug": "the-demon-god",
+      "source_url": "https://s1.shinigami.mx/series/9ca53068-027e-499c-8ec7-fc0c8a95c252",
+      "status": "Ongoing",
+      "latest_chapter": 62,
+      "cover_url": "api/komik/The Demon God/Label/cover.jpg",
+      "description": "\\[Dari Penulis yang mengerjakan \\<The Heavenly Demon Wants a Quiet Life>! dan dari Studio yang mengerjakan \\<Absolute Regression>, \\<The Return of the Crazy Demon>, \\<The Heavenly Demon Wants a Quiet Life>, dan masih banyak lagi!] Seratus a"
     },
     {
       "title": "Kichiku Eiyuu",
@@ -37593,10 +37599,10 @@
     {
       "title": "I Start With 13 Hidden Traits",
       "folder": "I Start With 13 Hidden Traits",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "15495a79-526d-4349-b23d-ba2fa866a6bd",
       "cover": "api/komik/I Start With 13 Hidden Traits/Label/cover.jpg",
-      "total_chapters": 59,
+      "total_chapters": 60,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -37604,12 +37610,19 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "i-start-with-13-hidden-traits",
+      "source_url": "https://s1.shinigami.mx/series/15495a79-526d-4349-b23d-ba2fa866a6bd",
+      "status": "Ongoing",
+      "latest_chapter": 60,
+      "updated_at": "2026-12-26T12:13:18Z",
+      "cover_url": "api/komik/I Start With 13 Hidden Traits/Label/cover.jpg",
+      "description": "Dunia di mana permainan dan kenyataan menyatu. Kisah seorang pria yang awalnya memiliki 13 sifat tersembunyi."
     },
     {
       "title": "I’m Going to Steal Again Today",
@@ -38175,16 +38188,31 @@
       "cover": "api/komik/Noble Lady Reformation Guide/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Isekai",
+        "Historical",
+        "Boys' Love"
       ],
       "rating": "8.6",
-      "total_chapters": 55,
-      "source": "komik",
+      "total_chapters": 56,
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "noble-lady-reformation-guide",
+      "source_url": "https://s1.shinigami.mx/series/9f61db45-0b4f-4cf5-94e7-66df6af0d1b2",
+      "status": "Ongoing",
+      "latest_chapter": 56,
+      "updated_at": "2026-12-26T12:13:31Z",
+      "cover_url": "api/komik/Noble Lady Reformation Guide/Label/cover.jpg",
+      "description": "\\[Oleh Penulis yang menghadirkan \\<The Extra’s Academy Survival Guide>! dan oleh Studio yang mengerjakan \\<The Greatest Estate Developer dan Eternally Regressing Knight serta masih banyak lagi!>!] Para nona bangsawan entah bersikap kasar da"
     },
     {
       "title": "Admission is a Waste of Time",
@@ -38480,10 +38508,10 @@
     {
       "title": "The Devil Classroom",
       "folder": "The Devil Classroom",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d5286959-2922-4bd7-bbd4-11f873c7c255",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771108450538_ndsu47.jpg",
-      "total_chapters": 54,
+      "cover": "api/komik/The Devil Classroom/Label/cover.jpg",
+      "total_chapters": 55,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -38491,11 +38519,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "drama",
-        "seinen",
-        "school life"
-      ]
+        "Action",
+        "Drama",
+        "Seinen",
+        "School Life"
+      ],
+      "slug": "the-devil-classroom",
+      "source_url": "https://s1.shinigami.mx/series/d5286959-2922-4bd7-bbd4-11f873c7c255",
+      "status": "Ongoing",
+      "latest_chapter": 55,
+      "updated_at": "2026-12-26T12:13:43Z",
+      "cover_url": "api/komik/The Devil Classroom/Label/cover.jpg",
+      "description": "Kim Sangan adalah seorang lintah darat berdarah dingin. Ketika adiknya yang merupakan seorang guru bunuh diri setelah disiksa bertubi-tubi oleh muridnya… Dia menjadi wali kelas baru mereka untuk menagih “utang” nyawa adiknya. Seorang renten"
     },
     {
       "title": "The Turn-Bound Mage",
@@ -38978,10 +39013,10 @@
     {
       "title": "Resurrection Boy",
       "folder": "Resurrection Boy",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d4c27128-b457-4e45-85a8-8be3f5a98971",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1772180179984_r7i825.jpg",
-      "total_chapters": 52,
+      "cover": "api/komik/Resurrection Boy/Label/cover.jpg",
+      "total_chapters": 53,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -38989,12 +39024,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "supernatural",
-        "tragedy",
-        "psychological",
-        "mystery"
-      ]
+        "Action",
+        "Supernatural",
+        "Tragedy",
+        "Psychological",
+        "Mystery"
+      ],
+      "slug": "resurrection-boy",
+      "source_url": "https://s1.shinigami.mx/series/d4c27128-b457-4e45-85a8-8be3f5a98971",
+      "status": "Ongoing",
+      "latest_chapter": 53,
+      "updated_at": "2026-12-26T12:13:56Z",
+      "cover_url": "api/komik/Resurrection Boy/Label/cover.jpg",
+      "description": "Ini adalah kisah seorang anak pemilik Jantung Kebangkitan. Seratus kematian sekalipun tidak mampu membunuhnya. Sekarang, Jio mengincar laboratorium yang telah menahan dia dan teman-temannya seumur hidup mereka."
     },
     {
       "title": "Seian",
@@ -40770,10 +40812,10 @@
     {
       "title": "Rebirth_ Monarch of the Dead",
       "folder": "Rebirth_ Monarch of the Dead",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "9f908437-bac2-46fe-86c6-f80c311795ad",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795572341587_314g79.jpg",
-      "total_chapters": 46,
+      "cover": "api/komik/Rebirth_ Monarch of the Dead/Label/cover.jpg",
+      "total_chapters": 47,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -40781,10 +40823,17 @@
       "rating": "7.5",
       "kind": "Manga",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "rebirth-monarch-of-the-dead",
+      "source_url": "https://s1.shinigami.mx/series/9f908437-bac2-46fe-86c6-f80c311795ad",
+      "status": "Ongoing",
+      "latest_chapter": 47,
+      "updated_at": "2026-12-26T12:14:08Z",
+      "cover_url": "api/komik/Rebirth_ Monarch of the Dead/Label/cover.jpg",
+      "description": "Setelah gugur di medan perang, Kaelan terbangun di ambang kematian dan menerima tawaran misterius untuk menjadi penguasa baru para arwah. Ia kembali ke dunia yang porak-poranda dengan ingatan utuh, membawa kendali atas tulang, bayangan, dan"
     },
     {
       "title": "The More I Die the More Invincible I Become",
@@ -41297,10 +41346,10 @@
     {
       "title": "The SS-Rank Freshman at Dawn Academy",
       "folder": "The SS-Rank Freshman at Dawn Academy",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "2e272315-660d-4f0c-90fb-251b998e9323",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1774683263103_5sax90.png",
-      "total_chapters": 44,
+      "cover": "api/komik/The SS-Rank Freshman at Dawn Academy/Label/cover.jpg",
+      "total_chapters": 45,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -41308,13 +41357,20 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "school life",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Shounen"
+      ],
+      "slug": "the-ss-rank-freshman-at-dawn-academy",
+      "source_url": "https://s1.shinigami.mx/series/2e272315-660d-4f0c-90fb-251b998e9323",
+      "status": "Ongoing",
+      "latest_chapter": 45,
+      "updated_at": "2026-12-26T12:14:19Z",
+      "cover_url": "api/komik/The SS-Rank Freshman at Dawn Academy/Label/cover.jpg",
+      "description": "sebuah surat penerimaan tanpa pengirim memaksa xiao lin masuk ke sebuah akademi misterius bernama dawn academy. di sana, belajar merasakan elemen dan menguasai ilmu pedang hanyalah dasar. meracik ramuan yang mematikan atau yang bisa menyela"
     },
     {
       "title": "Master Of The Martial Arts Library",
@@ -41561,10 +41617,10 @@
     {
       "title": "The Ruler Of Darkness",
       "folder": "The Ruler Of Darkness",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "58967980-ead5-416e-9740-705fd2fb6fff",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785847911442_zsxyws.jpg",
-      "total_chapters": 43,
+      "cover": "api/komik/The Ruler Of Darkness/Label/cover.jpg",
+      "total_chapters": 44,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -41572,11 +41628,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "murim"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Murim"
+      ],
+      "slug": "the-ruler-of-darkness",
+      "source_url": "https://s1.shinigami.mx/series/58967980-ead5-416e-9740-705fd2fb6fff",
+      "status": "Ongoing",
+      "latest_chapter": 44,
+      "updated_at": "2026-12-26T12:14:31Z",
+      "cover_url": "api/komik/The Ruler Of Darkness/Label/cover.jpg",
+      "description": "Terlahir di bawah takdir buruk Heavenly Killing Star, ditakdirkan untuk membawa pertumpahan darah ke mana pun ia melangkah, ia menolak untuk menghunus pedangnya, takut akan malapetaka yang akan ditimbulkannya pada dunia. Meskipun ia mengeta"
     },
     {
       "manga_id": "ade3367d-f2ac-48f4-85d9-cb8e0f5bf476",
@@ -41692,16 +41755,31 @@
     {
       "title": "Immortal's Way Of Life",
       "folder": "Immortal's Way Of Life",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "76ed94ae-9d0e-4004-a034-590a55de568d",
       "cover": "api/komik/Immortal's Way Of Life/Label/cover.jpg",
-      "total_chapters": 42,
+      "total_chapters": 43,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "8.6",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "immortals-way-of-life",
+      "source_url": "https://s1.shinigami.mx/series/76ed94ae-9d0e-4004-a034-590a55de568d",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Historical",
+        "Mystery"
+      ],
+      "latest_chapter": 42,
+      "updated_at": "2026-12-26T12:14:42Z",
+      "cover_url": "api/komik/Immortal's Way Of Life/Label/cover.jpg",
+      "description": "\\[DariStudio yang mengerjakan \\<The Regressed Mercenary's Machinations dan A Regressor’s Tale of Cultivation>] Roberta, seorang pendeta wanita gereja, ditunjuk sebagai kepala pendeta wanita di wilayah terpencil di ujung utara—Dithmar. Karen"
     },
     {
       "title": "The Indomitable Wanderer",
@@ -41975,19 +42053,27 @@
       "manga_id": "ef65f963-878c-4201-bc96-432f8c5d73d2",
       "title": "You’re the Only One I Can See",
       "folder": "You’re the Only One I Can See",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780387354511_7irykv.jpg",
+      "cover": "api/komik/You’re the Only One I Can See/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life"
       ],
       "rating": "7",
-      "total_chapters": 41,
-      "source": "Komik1",
+      "total_chapters": 42,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "youre-the-only-one-i-can-see",
+      "source_url": "https://s1.shinigami.mx/series/ef65f963-878c-4201-bc96-432f8c5d73d2",
+      "status": "Ongoing",
+      "latest_chapter": 42,
+      "updated_at": "2026-12-26T12:14:54Z",
+      "cover_url": "api/komik/You’re the Only One I Can See/Label/cover.jpg",
+      "description": "Mengikuti saran dari teman khayalannya, Jason, yang memberitahunya, “Perlakukan semua cewek seperti batu,” Park Jin-yong mulai melihat setiap perempuan sebagai batu. Namun kemudian Sunwoo, seorang siswi yang sama sekali tidak terlihat seper"
     },
     {
       "manga_id": "3f44620b-53ed-41ca-adf7-10b500ffb5e7",
@@ -50500,5 +50586,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T12:12:54Z"
+  "updated_at": "2026-12-26T12:15:03Z"
 }
