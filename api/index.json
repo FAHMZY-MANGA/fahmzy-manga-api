@@ -26564,7 +26564,7 @@
     {
       "title": "Legendary Youngest Son Of The Marquis House",
       "folder": "Legendary Youngest Son Of The Marquis House",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "e2477ced-4af6-48f8-9a35-b0d6bd55dc36",
       "cover": "api/komik/Legendary Youngest Son Of The Marquis House/Label/cover.jpg",
       "total_chapters": 187,
@@ -26575,11 +26575,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "legendary-youngest-son-of-the-marquis-house",
+      "source_url": "https://s1.shinigami.mx/series/e2477ced-4af6-48f8-9a35-b0d6bd55dc36",
+      "status": "Ongoing",
+      "latest_chapter": 187,
+      "updated_at": "2026-12-26T13:11:08Z",
+      "cover_url": "api/komik/Legendary Youngest Son Of The Marquis House/Label/cover.jpg",
+      "description": "Aku datang ke sini hanya dengan tujuan balas dendam Menggulingkan Kekaisaran Tulkan satu negara yang mendominasi benua Aku selalu berhasil meraih kemenangan dan telah mencapai semua yang kubutuhkan dan merasa puas Itu sebabnya aku menerima "
     },
     {
       "title": "Great Doctor Ling Ran",
@@ -26674,9 +26681,9 @@
     {
       "title": "The Hero Returns",
       "folder": "The Hero Returns",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "657bf10d-b72d-4ba6-9a43-a4381e8a10b3",
-      "cover": "https://cdn.shinigami.gg/assets/cover/17b79986e109.jpeg",
+      "cover": "api/Komik1/The Hero Returns/Kode/cover.jpg",
       "total_chapters": 180,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -26685,29 +26692,48 @@
       "rating": "8.1",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "shounen"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Shounen"
       ],
-      "latest_chapter": 180
+      "latest_chapter": 180,
+      "slug": "the-hero-returns",
+      "source_url": "https://s1.shinigami.mx/series/657bf10d-b72d-4ba6-9a43-a4381e8a10b3",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:11:50Z",
+      "cover_url": "api/Komik1/The Hero Returns/Kode/cover.jpg",
+      "description": "Dari Author Leveling with the Gods Pahlawan manusia terkuat Kim Sung In Dia telah bertarung dan mempertaruhkan segalanya tapi Dia masih tidak bisa mencegah kehancuran dunia Tapi kisah legendanya baru saja dimulai saat ia kembali 20 tahun ke"
     },
     {
       "manga_id": "5c612573-fe38-42df-8618-dc3de1c9d04a",
       "title": "Solo Leveling",
       "folder": "Solo Leveling",
-      "cover": "https://cdn.shinigami.gg/assets/cover/048dbc142b97.png",
+      "cover": "api/komik/Solo Leveling/Label/cover.jpg",
       "country_id": "KR",
       "rating": "9.9",
       "total_chapters": 180,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "latest_chapter": 179
+      "latest_chapter": 179,
+      "slug": "solo-leveling",
+      "source_url": "https://s1.shinigami.mx/series/5c612573-fe38-42df-8618-dc3de1c9d04a",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
+      ],
+      "updated_at": "2026-12-26T13:11:29Z",
+      "cover_url": "api/komik/Solo Leveling/Label/cover.jpg",
+      "description": "Manhwa Solo Leveling yang dibuat oleh komikus bernama Chugong ini bercerita tentang 10 tahun yang lalu setelah Gerbang yang menghubungkan dunia nyata dengan dunia monster terbuka beberapa orang biasa setiap hari menerima kekuatan untuk berb"
     },
     {
       "manga_id": "663a860f-a115-49ae-bb92-ec0e6fb47272",
@@ -26788,9 +26814,9 @@
     {
       "title": "The Constellation That Returned From Hell",
       "folder": "The Constellation That Returned From Hell",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "11cdd8fa-9fad-4d16-a9ef-d5fd68f3a2d1",
-      "cover": "https://cdn.shinigami.gg/assets/cover/ef6afaca09a2.jpeg",
+      "cover": "api/Komik1/The Constellation That Returned From Hell/Kode/cover.jpg",
       "total_chapters": 176,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -26800,20 +26826,26 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "supernatural"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Supernatural"
+      ],
+      "slug": "the-constellation-that-returned-from-hell",
+      "source_url": "https://s1.shinigami.mx/series/11cdd8fa-9fad-4d16-a9ef-d5fd68f3a2d1",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:12:16Z",
+      "cover_url": "api/Komik1/The Constellation That Returned From Hell/Kode/cover.jpg",
+      "description": "Aku akhirnya kembali dari neraka setelah ribuan tahun untuk melindungi umat manusia"
     },
     {
       "title": "The Live",
       "folder": "The Live",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d9db1a8f-fb3f-4dbd-a934-43c3329717ad",
-      "cover": "https://cdn.shinigami.gg/assets/cover/3b3aa5560197.webp",
+      "cover": "api/Komik1/The Live/Kode/cover.jpg",
       "total_chapters": 175,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -26823,12 +26855,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "the-live",
+      "source_url": "https://s1.shinigami.mx/series/d9db1a8f-fb3f-4dbd-a934-43c3329717ad",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:12:40Z",
+      "cover_url": "api/Komik1/The Live/Kode/cover.jpg",
+      "description": "Setelah kehilangan istri dan putrinya dalam kecelakaan mengerikan YunJae menemukan dirinya terjebak dalam rutinitasnya sampai ia menerima buku harian dari diri masa depannya Aku bisa melihat istriku dan anak perempuanku lagi Dengan memenang"
     },
     {
       "title": "Demon Lord’s Martial Arts Ascension",
@@ -26880,7 +26918,7 @@
     {
       "title": "Quest Supremacy",
       "folder": "Quest Supremacy",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "89e78480-bdb4-437e-b31e-a9043aecb26c",
       "cover": "api/komik/Quest Supremacy/Label/cover.jpg",
       "total_chapters": 174,
@@ -26891,18 +26929,25 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "drama",
-        "school life",
-        "supernatural"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Supernatural"
+      ],
+      "slug": "quest-supremacy",
+      "source_url": "https://s1.shinigami.mx/series/89e78480-bdb4-437e-b31e-a9043aecb26c",
+      "status": "Ongoing",
+      "latest_chapter": 174,
+      "updated_at": "2026-12-26T13:13:02Z",
+      "cover_url": "api/komik/Quest Supremacy/Label/cover.jpg",
+      "description": "im SooHyun adalah siswa sekolah menengah biasa yang tidak pandai belajar berkelahi atau menjadi menarik Tibatiba dia dihadapkan dengan jendela pencarian tepat di depan matanya Setelah diberi kekuatan sistem game entah dari mana bagaimana pa"
     },
     {
       "title": "I’ll Resign and Have a Fresh Start in This World",
       "folder": "I’ll Resign and Have a Fresh Start in This World",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "2f2ec945-04fd-4434-8a98-52e847e889da",
       "cover": "api/komik/I’ll Resign and Have a Fresh Start in This World/Label/cover.jpg",
       "total_chapters": 173,
@@ -26913,14 +26958,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen",
-        "isekai"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen",
+        "Isekai"
+      ],
+      "slug": "ill-resign-and-have-a-fresh-start-in-this-world",
+      "source_url": "https://s1.shinigami.mx/series/2f2ec945-04fd-4434-8a98-52e847e889da",
+      "status": "Ongoing",
+      "latest_chapter": 170.5,
+      "updated_at": "2026-12-26T13:13:23Z",
+      "cover_url": "api/komik/I’ll Resign and Have a Fresh Start in This World/Label/cover.jpg",
+      "description": "Karakter utama Cho Isu menjalani kehidupan biasa tapi bahagia Lima tahun yang lalu dia tibatiba kehilangan orang tuanya dan menjadi pria yang hancur saat dia berjuang setiap hari Ketika dia kelelahan dari kehidupan seharihari yang menyesakk"
     },
     {
       "title": "Lazy Prince Becomes A Genius",
@@ -27047,9 +27099,9 @@
     {
       "title": "Savior of Divine Blood ~Draw Out 0.00000001% To Become the Strongest~",
       "folder": "Savior of Divine Blood ~Draw Out 0.00000001% To Become the Strongest~",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "21c7fbf8-479a-47fc-be3a-f3f1f04f6af0",
-      "cover": "https://cdn.shinigami.gg/assets/image/91871b50-10e7-495f-ab22-104f22ffc3fd.jpg",
+      "cover": "api/komik/Savior of Divine Blood ~Draw Out 0.00000001% To Become the Strongest~/Label/cover.jpg",
       "total_chapters": 172,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -27058,11 +27110,18 @@
       "rating": "7.5",
       "kind": "Manga",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "savior-of-divine-blood-draw-out-0-00000001-to-become-the-strongest",
+      "source_url": "https://s1.shinigami.mx/series/21c7fbf8-479a-47fc-be3a-f3f1f04f6af0",
+      "status": "Ongoing",
+      "latest_chapter": 170,
+      "updated_at": "2026-12-26T13:14:27Z",
+      "cover_url": "api/komik/Savior of Divine Blood ~Draw Out 0.00000001% To Become the Strongest~/Label/cover.jpg",
+      "description": "Seorang pemain yang bisa melawan makhluk dari keajaiban dunia lain. Karakter utama, Ariake Subaru, orang yang dirundung dan dipilih sebagai pemain dengan rank “Rainbow”, bukan Gold, Silver, ataupun Copper. Dia memperoleh skill untuk bebas m"
     },
     {
       "title": "To Hell With Being A Saint, I’m a Doctor",
@@ -27113,7 +27172,7 @@
     {
       "title": "Lord of Summons! Sudden Mutation",
       "folder": "Lord of Summons! Sudden Mutation",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "34ffe330-1ce5-4e53-afb0-ebf3d8f15dfc",
       "cover": "api/komik/Lord of Summons! Sudden Mutation/Label/cover.jpg",
       "total_chapters": 172,
@@ -27124,11 +27183,18 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "lord-of-summons-sudden-mutation",
+      "source_url": "https://s1.shinigami.mx/series/34ffe330-1ce5-4e53-afb0-ebf3d8f15dfc",
+      "status": "Ongoing",
+      "latest_chapter": 172,
+      "updated_at": "2026-12-26T13:14:06Z",
+      "cover_url": "api/komik/Lord of Summons! Sudden Mutation/Label/cover.jpg",
+      "description": "Kiamat pun datang. Monster-monster di dalam game menerobos penghalang dimensi dan memulai pembantaian, mendorong peradaban manusia di Planet Biru ke ambang kehancuran. Di saat-saat terakhir kehancuran, waktunya tiba-tiba diputar kembali ke "
     },
     {
       "title": "I Took Over The System Player",
@@ -27186,9 +27252,9 @@
     {
       "title": "Kill The Dragon",
       "folder": "Kill The Dragon",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "171dbddc-2dbf-4610-add6-fbbfd8fd2eec",
-      "cover": "https://cdn.shinigami.gg/assets/cover/37d0283140b3.jpeg",
+      "cover": "api/komik/Kill The Dragon/Kode/cover.jpg",
       "total_chapters": 172,
       "base": "komik",
       "bucket": "komik",
@@ -27197,16 +27263,22 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "school life",
-        "supernatural",
-        "tragedy",
-        "shounen"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Supernatural",
+        "Tragedy",
+        "Shounen"
       ],
-      "latest_chapter": 170.5
+      "latest_chapter": 170.5,
+      "slug": "kill-the-dragon",
+      "source_url": "https://s1.shinigami.mx/series/171dbddc-2dbf-4610-add6-fbbfd8fd2eec",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:13:44Z",
+      "cover_url": "api/komik/Kill The Dragon/Kode/cover.jpg",
+      "description": "Selamat apapun yang terjadi Umat manusia mengalami kehancuran akibat para dragon Untuk melindungi dunia di ambang kehancuran Anak Yatim akibat perang Lee Han Awaken sebagai Psyker Selamat apapun yang terjadi Umat manusia mengalami kehancura"
     },
     {
       "manga_id": "53e97c67-a1af-4c15-a60c-5577aa0f5a4d",
@@ -51570,5 +51642,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T13:10:48Z"
+  "updated_at": "2026-12-26T13:14:38Z"
 }
