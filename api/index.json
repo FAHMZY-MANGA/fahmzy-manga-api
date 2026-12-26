@@ -37322,32 +37322,71 @@
     {
       "title": "OBAKE OVER CARE",
       "folder": "OBAKE OVER CARE",
-      "cover": "https://img.mangaku.top/upload5/obake-over-care/3/2026-12-15/1.webp",
-      "total_chapters": 2,
-      "source": "komiknesia.web.id",
+      "cover": "api/komik/OBAKE OVER CARE/kode/cover.jpg",
+      "total_chapters": 3,
+      "source": "komiknesia",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/obake-over-care/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Ghosts",
+        "Romance",
+        "School Life",
+        "Slice Of Life",
+        "Supernatural"
+      ],
+      "updated_at": "2026-12-26T08:54:55Z",
+      "cover_url": "api/komik/OBAKE OVER CARE/kode/cover.jpg",
+      "description": "Belum ada isi. \n Belum ada isi."
     },
     {
       "title": "Koori no Jouheki",
       "folder": "Koori no Jouheki",
-      "cover": "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/1.webp",
-      "total_chapters": 2,
-      "source": "komiknesia.web.id",
+      "cover": "api/komik/Koori no Jouheki/kode/cover.jpg",
+      "total_chapters": 6,
+      "source": "komiknesia",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/koori-no-jouheki/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Drama",
+        "Josei",
+        "Romance",
+        "School"
+      ],
+      "updated_at": "2026-12-26T08:54:21Z",
+      "cover_url": "api/komik/Koori no Jouheki/kode/cover.jpg",
+      "description": "Koyuki dikenal sebagai siswi yang sulit didekati. Ia cenderung menjaga jarak dari orang lain, terutama laki-laki, sehingga banyak orang menganggapnya dingin dan tidak ramah. Di balik sikap tersebut, Koyuki sebenarnya menyimpan kesulitan dal"
     },
     {
       "title": "Netoge no Yome ga Ninki Idol datta",
       "folder": "Netoge no Yome ga Ninki Idol datta",
-      "cover": "https://img.mangaku.top/upload5/netoge-no-yome-ga-ninki-idol-datta/48/2026-12-16/1.webp",
-      "total_chapters": 2,
-      "source": "komiknesia.web.id",
+      "cover": "api/komik/Netoge no Yome ga Ninki Idol datta/kode/cover.jpg",
+      "total_chapters": 49,
+      "source": "komiknesia",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/netoge-no-yome-ga-ninki-idol-datta/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "School Life",
+        "Shounen",
+        "Slice Of Life"
+      ],
+      "updated_at": "2026-12-26T08:54:46Z",
+      "cover_url": "api/komik/Netoge no Yome ga Ninki Idol datta/kode/cover.jpg",
+      "description": "Cerita ini mengikuti Hideki Nishimura yang menemukan bahwa istrinya dalam game online adalah seorang idol populer bernama Ako Tamaki. Meskipun awalnya penuh kejutan dan kekaguman, Hideki berusaha menyeimbangkan hubungan virtual mereka denga"
     },
     {
       "title": "Game Chishiki de Saikyou ni Natta Mob Heishi wa, Shin no Jitsuryoku wo Kakushitai",
@@ -37441,22 +37480,53 @@
     {
       "title": "Makenshi no Maken Niyoru Maken no Tame no Harem Life",
       "folder": "Makenshi no Maken Niyoru Maken no Tame no Harem Life",
-      "source": "komik",
-      "cover": "https://img.mangaku.top/upload5/makenshi-no-maken-niyoru-maken-no-t/40/2026-12-12/1.webp",
-      "total_chapters": 2,
+      "source": "komiknesia",
+      "cover": "api/komik/Makenshi no Maken Niyoru Maken no Tame no Harem Life/kode/cover.jpg",
+      "total_chapters": 53,
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/makenshi-no-maken-niyoru-maken-no-tame-no-harem-life/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Ecchi",
+        "Fantasy",
+        "Harem",
+        "Isekai",
+        "Romance",
+        "Seinen",
+        "Slice Of Life"
+      ],
+      "updated_at": "2026-12-26T08:54:34Z",
+      "cover_url": "api/komik/Makenshi no Maken Niyoru Maken no Tame no Harem Life/kode/cover.jpg",
+      "description": "Cerita ini mengikuti petualangan seorang pemuda yang tiba-tiba terlibat dalam dunia yang dipenuhi dengan makhluk dan kekuatan magis. Ia mendapatkan kemampuan unik untuk mengendalikan berbagai senjata sihir bernama Maken yang membuatnya menj"
     },
     {
       "title": "Ochikobore Datta Ani Ga Jitsuha Saikyou Shijou Saikyou No Yuusha Wa Tensei-shi, Gakuen De Mujikaku Ni Musou Suru",
       "folder": "Ochikobore Datta Ani Ga Jitsuha Saikyou Shijou Saikyou No Yuusha Wa Tensei-shi, Gakuen De Mujikaku Ni Musou Suru",
-      "source": "komik",
-      "cover": "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/1_part1.webp",
-      "total_chapters": 2,
+      "source": "komiknesia",
+      "cover": "api/komik/Ochikobore Datta Ani Ga Jitsuha Saikyou Shijou Saikyou No Yuusha Wa Tensei-shi, Gakuen De Mujikaku Ni Musou Suru/kode/cover.jpg",
+      "total_chapters": 45,
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Harem",
+        "Reincarnation",
+        "Shounen"
+      ],
+      "updated_at": "2026-12-26T08:55:05Z",
+      "cover_url": "api/komik/Ochikobore Datta Ani Ga Jitsuha Saikyou Shijou Saikyou No Yuusha Wa Tensei-shi, Gakuen De Mujikaku Ni Musou Suru/kode/cover.jpg",
+      "description": "Cerita ini mengikuti kehidupan seorang pahlawan terkuat yang telah bereinkarnasi ke dunia baru setelah mengalahkan kegelapan. Di dunia barunya, dia masuk ke sebuah akademi sihir di mana dia menjelajahi kemampuan luar biasanya tanpa batas da"
     },
     {
       "title": "Reincarnated with Divine Titles",
@@ -37555,6 +37625,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T08:54:15Z",
+  "updated_at": "2026-12-26T08:55:16Z",
   "home_new_highlight": true
 }
