@@ -20551,7 +20551,7 @@
       "folder": "I Became a Munchkin Skill Thief",
       "source": "shinigami",
       "manga_id": "3dbdf431-218f-492a-ae7e-85b8b885ac1b",
-      "cover": "api/komik/I Became a Munchkin Skill Thief/Kode/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1770013842437_xlyq1o.jpg",
       "total_chapters": 55,
       "base": "komik",
       "bucket": "komik",
@@ -20560,20 +20560,15 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "Comedy",
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Drama",
-        "Historical"
+        "comedy",
+        "action",
+        "adventure",
+        "fantasy",
+        "drama",
+        "historical"
       ],
       "latest_chapter": 55,
-      "updated_at": "2026-12-26T14:59:19Z",
-      "slug": "i-became-a-munchkin-skill-thief",
-      "source_url": "https://s1.shinigami.mx/series/3dbdf431-218f-492a-ae7e-85b8b885ac1b",
-      "status": "Ongoing",
-      "cover_url": "api/komik/I Became a Munchkin Skill Thief/Kode/cover.jpg",
-      "description": "Dahulu kala, seorang pemuda bernama Krash dipandang rendah sebagai \"orang gagal\" dan dikhianati oleh orang-orang yang ia sebut sekutu. Namun di ambang kematian, ia memperoleh sebuah keajaiban: sebuah \"Regresi\" sekali pakai. Ia tidak akan pe"
+      "updated_at": "2026-12-26T05:07:12Z"
     },
     {
       "manga_id": "c23f9955-eeb8-4092-adb0-873adb669535",
@@ -22828,55 +22823,45 @@
       "folder": "The Ordinary Lawyer's Subspace",
       "source": "shinigami",
       "manga_id": "716d806a-53ed-4a76-85ab-45f3d56dc4a4",
-      "cover": "api/Komik1/The Ordinary Lawyer's Subspace/Kode/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/image/768a0f00-b439-43a1-8468-8b5758b5bc1f.jpg",
       "total_chapters": 56,
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 56,
-      "updated_at": "2026-12-26T14:59:05Z",
+      "updated_at": "2026-12-25T15:29:31Z",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "Fantasy",
-        "Drama"
-      ],
-      "slug": "the-ordinary-lawyers-subspace",
-      "source_url": "https://s1.shinigami.mx/series/716d806a-53ed-4a76-85ab-45f3d56dc4a4",
-      "status": "Ongoing",
-      "cover_url": "api/Komik1/The Ordinary Lawyer's Subspace/Kode/cover.jpg",
-      "description": "Sebuah pintu aneh muncul di hadapan pengacara Han Beom-sang. Di balik pintu itu terdapat ruang di mana waktu tidak mengalir."
+        "fantasy",
+        "drama"
+      ]
     },
     {
       "title": "Psychopath in Murim",
       "folder": "Psychopath in Murim",
       "source": "shinigami",
       "manga_id": "9d296a7e-6e6c-4908-a172-87d5239b2ba4",
-      "cover": "api/komik/Psychopath in Murim/Kode/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1772180040546_z1vfs6.jpg",
       "total_chapters": 55,
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 55,
-      "updated_at": "2026-12-26T14:59:41Z",
+      "updated_at": "2026-12-25T15:29:31Z",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Martial Arts",
-        "Mature",
-        "Isekai",
-        "Psychological"
-      ],
-      "slug": "psychopath-in-murim",
-      "source_url": "https://s1.shinigami.mx/series/9d296a7e-6e6c-4908-a172-87d5239b2ba4",
-      "status": "Ongoing",
-      "cover_url": "api/komik/Psychopath in Murim/Kode/cover.jpg",
-      "description": "\\[Selamat datang di Murim Online, dunia tempat para terkuat berada.] \\[Perangkatmu mengalami kerusakan, dan keluar dari sistem gagal.] \\[Apakah kamu ingin mencoba untuk keluar sekali lagi?] \\[Ya atau Tidak] Ketika dia mencoba kembali ke rea"
+        "action",
+        "adventure",
+        "fantasy",
+        "martial arts",
+        "mature",
+        "isekai",
+        "psychological"
+      ]
     },
     {
       "manga_id": "7928491f-078a-470d-b12c-ebcb85b7ddae",
@@ -41349,9 +41334,9 @@
     {
       "title": "Overlord Of Sichuan",
       "folder": "Overlord Of Sichuan",
-      "source": "shinigami",
+      "source": "komik",
       "manga_id": "8016654b-7b26-4bc2-be36-bf1b5dd92fe1",
-      "cover": "api/komik/Overlord Of Sichuan/Kode/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1769625862904_cc6ubb.jpg",
       "total_chapters": 57,
       "base": "komik",
       "bucket": "komik",
@@ -41361,20 +41346,14 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Martial Arts",
-        "Murim",
-        "Drama",
-        "Historical"
-      ],
-      "slug": "overlord-of-sichuan",
-      "source_url": "https://s1.shinigami.mx/series/8016654b-7b26-4bc2-be36-bf1b5dd92fe1",
-      "status": "Ongoing",
-      "updated_at": "2026-12-26T14:58:29Z",
-      "cover_url": "api/komik/Overlord Of Sichuan/Kode/cover.jpg",
-      "description": "Pada hari ketika era Jalan Iblis menguasai dunia.&#x20; Sang Blacksmith yang dijuluki paling ganas di bawah langit.&#x20; Demonic Blacksmithh, Tang Sewoon menemui ajalnya."
+        "action",
+        "adventure",
+        "fantasy",
+        "martial arts",
+        "murim",
+        "drama",
+        "historical"
+      ]
     },
     {
       "title": "Top Medical Surgeon",
@@ -41454,29 +41433,19 @@
       "manga_id": "7ab6de94-db4a-44b0-a243-13bed74c5164",
       "title": "The Laws of Cultivation",
       "folder": "The Laws of Cultivation",
-      "cover": "api/komik/The Laws of Cultivation/Label/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/image/d0b04daf-0585-4949-9aca-42788fe3a188.jpg",
       "country_id": "KR",
       "genres": [
-        "Romance",
-        "Action",
-        "Fantasy",
-        "Martial Arts",
-        "Sci-Fi"
+        "thriller",
+        "romance"
       ],
       "rating": "7.5",
       "total_chapters": 56,
-      "source": "shinigami",
+      "source": "Komik1",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa",
-      "slug": "the-laws-of-cultivation",
-      "source_url": "https://s1.shinigami.mx/series/7ab6de94-db4a-44b0-a243-13bed74c5164",
-      "status": "Ongoing",
-      "latest_chapter": 56,
-      "updated_at": "2026-12-26T14:58:55Z",
-      "cover_url": "api/komik/The Laws of Cultivation/Label/cover.jpg",
-      "description": "Lu Jie terbangun di dunia yang dipenuhi sekte-sekte licik, tuan-tuan muda yang sombong, dan pengejaran gila-gilaan akan surga abadi. Dia tidak menginginkan semua itu. Namun rencananya untuk melarikan diri dari sekte itu terganggu oleh pil-p"
+      "kind": "Manhwa"
     },
     {
       "manga_id": "d62e901f-7882-4ca9-9915-4a82f0de971f",
@@ -41562,9 +41531,9 @@
     {
       "title": "Single Dad in Another World",
       "folder": "Single Dad in Another World",
-      "source": "shinigami",
+      "source": "Komik1",
       "manga_id": "98ee0c70-3feb-4442-811b-50ddb0d57fed",
-      "cover": "api/komik/Single Dad in Another World/Label/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/image/aa566f10-26ee-4868-b4ef-a68ea7ceda21.jpg",
       "total_chapters": 56,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -41573,20 +41542,13 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "Slice Of Life",
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Drama",
-        "Isekai"
-      ],
-      "slug": "single-dad-in-another-world",
-      "source_url": "https://s1.shinigami.mx/series/98ee0c70-3feb-4442-811b-50ddb0d57fed",
-      "status": "Ongoing",
-      "latest_chapter": 56,
-      "updated_at": "2026-12-26T14:58:43Z",
-      "cover_url": "api/komik/Single Dad in Another World/Label/cover.jpg",
-      "description": "Suatu hari, istriku menghilang. Putriku yang masih kecil menderita penyakit langka yang belum ditemukan obatnya, dan hidup seakan tak memberi kesempatan untuk bernapas. Tepat ketika aku hampir menyerah pada segalanya—tiba-tiba aku mendapati"
+        "slice of life",
+        "action",
+        "adventure",
+        "fantasy",
+        "drama",
+        "isekai"
+      ]
     },
     {
       "title": "The 18 Year Old Spy",
@@ -41778,7 +41740,7 @@
     {
       "title": "I’m Not A Regressor",
       "folder": "I’m Not A Regressor",
-      "source": "shinigami",
+      "source": "komik",
       "manga_id": "164f1d1d-cd64-4c9e-be6a-0fb58379211f",
       "cover": "api/komik/I’m Not A Regressor/Label/cover.jpg",
       "total_chapters": 55,
@@ -41789,19 +41751,12 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Drama",
-        "Shounen"
-      ],
-      "slug": "im-not-a-regressor",
-      "source_url": "https://s1.shinigami.mx/series/164f1d1d-cd64-4c9e-be6a-0fb58379211f",
-      "status": "Ongoing",
-      "latest_chapter": 54,
-      "updated_at": "2026-12-26T14:59:31Z",
-      "cover_url": "api/komik/I’m Not A Regressor/Label/cover.jpg",
-      "description": "Dari penulis yang membawakan kalian Player Who Returned 10000 Years Later Suatu hari seorang dewi berambut perak muncul di hadapanku Unheavenly Star Orang yang melawan takdir Penyelamat satusatunya dunia yang sudah ditakdirkan untuk hancur "
+        "action",
+        "adventure",
+        "fantasy",
+        "drama",
+        "shounen"
+      ]
     },
     {
       "title": "Legend of the Emperor",
@@ -41850,9 +41805,9 @@
     {
       "title": "The Concept-Grasping Magical Genius",
       "folder": "The Concept-Grasping Magical Genius",
-      "source": "shinigami",
+      "source": "Komik1",
       "manga_id": "23f49c2e-cf89-44f6-b39a-773e65cfcd60",
-      "cover": "api/komik/The Concept-Grasping Magical Genius/Label/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/image/3a007c4d-a963-48f6-85af-3197003e6551.jpg",
       "total_chapters": 55,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -41861,19 +41816,12 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Drama",
-        "Supernatural"
-      ],
-      "slug": "the-concept-grasping-magical-genius",
-      "source_url": "https://s1.shinigami.mx/series/23f49c2e-cf89-44f6-b39a-773e65cfcd60",
-      "status": "Ongoing",
-      "latest_chapter": 55,
-      "updated_at": "2026-12-26T14:59:55Z",
-      "cover_url": "api/komik/The Concept-Grasping Magical Genius/Label/cover.jpg",
-      "description": "Pauline menjadi sosok ibu bagi Rowan, yang telah kehilangan segalanya. Setelah Pauline pergi, Rowan berduka dan membangkitkan kekuatan yang disebut ‘Mana’. Terlebih lagi, Rowan bahkan dapat melihat Mana orang lain! Melalui mana, meskipun ia"
+        "action",
+        "adventure",
+        "fantasy",
+        "drama",
+        "supernatural"
+      ]
     },
     {
       "manga_id": "114819ed-ad1d-44bf-a93e-74a2d5b6f72d",
@@ -41996,9 +41944,9 @@
     {
       "title": "Night of the Soulless Heathens",
       "folder": "Night of the Soulless Heathens",
-      "source": "shinigami",
+      "source": "komik",
       "manga_id": "c55fd95a-f029-45c0-afb7-039af716294c",
-      "cover": "api/komik/Night of the Soulless Heathens/Kode/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/image/5d3eced2-146f-4a49-9626-0009b96a0f32.jpg",
       "total_chapters": 54,
       "base": "komik",
       "bucket": "komik",
@@ -42008,17 +41956,11 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "Action",
-        "Fantasy",
-        "Drama",
-        "Shounen"
-      ],
-      "slug": "night-of-the-soulless-heathens",
-      "source_url": "https://s1.shinigami.mx/series/c55fd95a-f029-45c0-afb7-039af716294c",
-      "status": "Ongoing",
-      "updated_at": "2026-12-26T15:00:08Z",
-      "cover_url": "api/komik/Night of the Soulless Heathens/Kode/cover.jpg",
-      "description": "Klan Herald merupakan klan kaum tak tersentuh, yang dianiaya sebagai penganut bidah yang tak berjiwa. Untuk melepaskan diri dari kutukan yang mereka warisi, mereka menjelajahi benua untuk mengumpulkan Koin Emas Kaisar. Dan bahkan di antara "
+        "action",
+        "fantasy",
+        "drama",
+        "shounen"
+      ]
     },
     {
       "title": "The Devil Classroom",
@@ -47615,9 +47557,9 @@
     {
       "title": "On the Way to See Mom",
       "folder": "On the Way to See Mom",
-      "source": "shinigami",
+      "source": "komik",
       "manga_id": "2b826da7-3787-4370-95ad-7da2dd7d44b2",
-      "cover": "api/komik/On the Way to See Mom/Kode/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/image/4e7e73ab-fbbc-48ba-99c5-6c1f040e6860.jpg",
       "total_chapters": 54,
       "base": "komik",
       "bucket": "komik",
@@ -47627,21 +47569,15 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "Comedy",
-        "Slice Of Life",
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Shounen",
-        "Psychological",
-        "Sci-Fi"
-      ],
-      "slug": "on-the-way-to-see-mom",
-      "source_url": "https://s1.shinigami.mx/series/2b826da7-3787-4370-95ad-7da2dd7d44b2",
-      "status": "Ongoing",
-      "updated_at": "2026-12-26T15:00:21Z",
-      "cover_url": "api/komik/On the Way to See Mom/Kode/cover.jpg",
-      "description": "Anak yang ditemukan di rumah kosong, Mori, terbangun di panti setelah diselamatkan oleh tim penyelamat. Suatu hari, saat ia mulai beradaptasi dengan kehidupan yang asing, ia merasakan cinta tanpa syarat dari sang dermawan… Temannya yang sel"
+        "comedy",
+        "slice of life",
+        "action",
+        "adventure",
+        "fantasy",
+        "shounen",
+        "psychological",
+        "sci-fi"
+      ]
     },
     {
       "title": "Big Shining",
@@ -54274,17 +54210,17 @@
       "folder": "Mother's Contract Marriage",
       "slug": "mother-s-contract-marriage",
       "source": "webtoon_id",
-      "source_url": "https://www.webtoons.com/id/romantic-fantasy/mothers-contract-marriage/list?title_no=8289",
+      "source_url": "https://www.webtoons.com/id/fantasy/series/list?title_no=11683",
       "bucket": "komik2",
       "base": "komik2",
       "kode_dir": "kode",
       "kind": "Comic",
       "status": "Ongoing",
       "genres": [],
-      "total_chapters": 0,
+      "total_chapters": 8,
       "cover": "api/komik2/Mother's Contract Marriage/kode/cover.jpg",
       "cover_url": "api/komik2/Mother's Contract Marriage/kode/cover.jpg",
-      "titleNo": null,
+      "titleNo": 11683,
       "is_new": true
     },
     {
@@ -54292,17 +54228,17 @@
       "folder": "My Villainous Family Won't Let Me Be",
       "slug": "my-villainous-family-won-t-let-me-be",
       "source": "webtoon_id",
-      "source_url": "https://www.webtoons.com/id/romantic-fantasy/my-villainous-family-wont-let-me-be/list?title_no=5933",
+      "source_url": "https://www.webtoons.com/id/fantasy/series/list?title_no=6569",
       "bucket": "komik2",
       "base": "komik2",
       "kode_dir": "kode",
       "kind": "Comic",
       "status": "Ongoing",
       "genres": [],
-      "total_chapters": 0,
+      "total_chapters": 7,
       "cover": "api/komik2/My Villainous Family Won't Let Me Be/kode/cover.jpg",
       "cover_url": "api/komik2/My Villainous Family Won't Let Me Be/kode/cover.jpg",
-      "titleNo": null,
+      "titleNo": 6569,
       "is_new": true
     },
     {
@@ -54328,17 +54264,17 @@
       "folder": "The Beast Won't Let Me Sleep",
       "slug": "the-beast-won-t-let-me-sleep",
       "source": "webtoon_id",
-      "source_url": "https://www.webtoons.com/id/romantic-fantasy/the-beast-wont-let-me-sleep/list?title_no=7738",
+      "source_url": "https://www.webtoons.com/id/fantasy/series/list?title_no=6569",
       "bucket": "komik2",
       "base": "komik2",
       "kode_dir": "kode",
       "kind": "Comic",
       "status": "Ongoing",
       "genres": [],
-      "total_chapters": 0,
+      "total_chapters": 7,
       "cover": "api/komik2/The Beast Won't Let Me Sleep/kode/cover.jpg",
       "cover_url": "api/komik2/The Beast Won't Let Me Sleep/kode/cover.jpg",
-      "titleNo": null,
+      "titleNo": 6569,
       "is_new": true
     },
     {
@@ -54371,7 +54307,7 @@
       "kind": "Comic",
       "status": "Ongoing",
       "genres": [],
-      "total_chapters": 0,
+      "total_chapters": 1,
       "cover": "api/komik2/Black Chains/kode/cover.jpg",
       "cover_url": "api/komik2/Black Chains/kode/cover.jpg",
       "titleNo": 6893,
@@ -54905,5 +54841,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:00:55Z"
+  "updated_at": "2026-12-26T14:58:18Z"
 }
