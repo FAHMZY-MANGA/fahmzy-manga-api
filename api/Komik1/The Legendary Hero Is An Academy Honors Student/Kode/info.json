@@ -2,7 +2,7 @@
   "manga_id": "103ec374-ff4d-411f-96f2-bbd30629e3d1",
   "title": "The Legendary Hero Is An Academy Honors Student",
   "folder": "The Legendary Hero Is An Academy Honors Student",
-  "cover": "api/komik/The Legendary Hero Is An Academy Honors Student/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795909390668_smh32v.jpg",
   "country_id": "KR",
   "genres": [
     "action",
@@ -11,7 +11,7 @@
   ],
   "rating": "8.6",
   "description": "Aku adalah Hero yang Hebat, Tapi kenapa hanya aku saja yang tidak tercatat dalam sejarah? Saat di Age of Despair, Zaman Keputusasaan, Kyle berhasil mengalahkan Erebos, sang awal mula kejahatan. Kemudian 5000 tahun berlalu, dia bereinkarnasi sebagai Leo bersama dengan ingatan masa lalunya yang masih utuh. Rekan-rekannya ada, The Brave Arron, The Divine Blacksmith Dweno, The Poet of Stars Luna, dan The Wise King Lysinas. Mereka semua disebut-sebut sebagai Hero yang hebat. Akan tetapi pada “Hero Record”, pemberian langit yang mencatat pencapaian para Hero selama berabad-abad, sama sekali tidak mencantumkan nama Kyle, dan orang-orang masa kini menganggapnya sebagai karakter fiksi. Tidak terima dengan kenyataan yang dihadapinya, Leo mendaftar di Akademi Lumene, Akademi Hero yang menyimpan “Hero Record”. “Baiklah. Sepertinya aku akan menjadi siswa terbaik untuk mencari tahu kenapa aku dihapuss dari sejarah.”",
-  "total_chapters": 118,
+  "total_chapters": 119,
   "chapters": [
     {
       "chapter_id": "e8f79d94-acf0-4652-99c5-1094bdfebbac",
@@ -838,6 +838,15 @@
       "label": "Chapter 117",
       "folder": "cp117",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "83c7ded7-c086-41e0-8e01-ac289af1f69d",
+      "chapter_number": 118,
+      "label": "Chapter 118",
+      "folder": "cp118",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T06:08:48Z"
 }
