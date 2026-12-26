@@ -2,11 +2,11 @@
   "manga_id": "799eb33b-c086-47a6-b4e0-4516cb87bc77",
   "title": "Omniscient Reader’s Viewpoint",
   "folder": "Omniscient Reader’s Viewpoint",
-  "cover": "api/komik/Omniscient Reader’s Viewpoint/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795920099150_qta9q7.jpg",
   "country_id": "KR",
   "rating": "9.4",
   "description": "Kim Dokja adalah pekerja kantoran biasa yang minat satusatunya adalah membaca novel web favoritnya Tiga Cara untuk Bertahan dari Kiamat Tetapi ketika novel itu tibatiba menjadi kenyataan dia adalah satusatunya orang yang tahu bagaimana dunia akan berakhir Berbekal hal tersebut Dokja menggunakan pemahamannya untuk mengubah jalannya cerita dan dunia seperti yang dia tahu",
-  "total_chapters": 320,
+  "total_chapters": 322,
   "chapters": [
     {
       "chapter_id": "56279305-3852-4ab2-b33a-a695f76e0f06",
@@ -2247,6 +2247,22 @@
       "label": "Chapter 319",
       "folder": "cp319",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "32e54378-4cbd-49fa-a1e9-64e856f79c60",
+      "chapter_number": 320,
+      "label": "Chapter 320",
+      "folder": "cp320",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6384594d-942a-4ccf-876c-f52e0d41becf",
+      "chapter_number": 321,
+      "label": "Chapter 321",
+      "folder": "cp321",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T06:08:48Z"
 }
