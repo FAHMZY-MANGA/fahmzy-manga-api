@@ -15777,29 +15777,62 @@
       "manga_id": "f166beb7-67d8-47ea-9fa2-54aea1df6dd7",
       "title": "The Villain Of Destiny",
       "folder": "The Villain Of Destiny",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795922123169_oq6qyv.jpg",
+      "cover": "api/Komik1/The Villain Of Destiny/kode/cover.jpg",
       "country_id": "CN",
       "rating": "8.7",
-      "total_chapters": 375,
-      "source": "Komik1",
+      "total_chapters": 378,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "the-villain-of-destiny",
+      "source_url": "https://s1.shinigami.mx/series/f166beb7-67d8-47ea-9fa2-54aea1df6dd7",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Isekai",
+        "Psychological",
+        "Wuxia"
+      ],
+      "latest_chapter": 378,
+      "updated_at": "2026-12-26T10:31:34Z",
+      "cover_url": "api/Komik1/The Villain Of Destiny/kode/cover.jpg",
+      "description": "Begitu Gu Changge menyadari dia telah masuk ke sebuah dunia fantasi protagonis dunia itu yang dengan beruntungnya terpilih bersumpah untuk melakukan balas dendam terhadapnya Semua orang sangat iri pada Protagonis itu karena bukan hanya kara"
     },
     {
       "title": "Leveling In The Future",
       "folder": "Leveling In The Future",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "27eaf36a-fb72-4a73-b5f9-d53c03f88dd0",
       "cover": "api/komik/Leveling In The Future/Label/cover.jpg",
-      "total_chapters": 375,
+      "total_chapters": 378,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "country_id": "CN",
       "rating": "8.8",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "leveling-in-the-future",
+      "source_url": "https://s1.shinigami.mx/series/27eaf36a-fb72-4a73-b5f9-d53c03f88dd0",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Isekai",
+        "Wuxia"
+      ],
+      "latest_chapter": 378,
+      "updated_at": "2026-12-26T10:30:47Z",
+      "cover_url": "api/komik/Leveling In The Future/Label/cover.jpg",
+      "description": "Pada awal dao bela diri binatang buas yang tidak normal menyerbu dunia Bela diri umat manusia harus mundur dalam kekalahan berkalikali Lu Sheng bertransmigrasi ke masa itu tetapi dalam mimpinya dia memasuki dunia 10000 tahun kemudian Metode"
     },
     {
       "title": "Skeleton Soldier Couldn't Protect the Dungeon",
@@ -16279,16 +16312,29 @@
     {
       "title": "The Apex of Dragon Mastery",
       "folder": "The Apex of Dragon Mastery",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb",
-      "cover": "https://cdn.shinigami.gg/assets/image/fb89b546-ae21-4812-a572-9f996750bcb4.jpg",
-      "total_chapters": 283,
+      "cover": "api/komik/The Apex of Dragon Mastery/Label/cover.jpg",
+      "total_chapters": 286,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "country_id": "CN",
       "rating": "7.5",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "the-apex-of-dragon-mastery",
+      "source_url": "https://s1.shinigami.mx/series/5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "latest_chapter": 286,
+      "updated_at": "2026-12-26T10:32:34Z",
+      "cover_url": "api/komik/The Apex of Dragon Mastery/Label/cover.jpg",
+      "description": "Combining reality with a gaming world where ferocious beasts roam freely, filled with numerous mysteries and dungeons. In order to defend against the onslaught of these beasts, everyone undergoes class transfers and crazily levels up. On th"
     },
     {
       "manga_id": "382c9001-1710-4bfa-83fc-0636142df6ec",
@@ -16998,10 +17044,10 @@
     {
       "title": "Jungle Juice",
       "folder": "Jungle Juice",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "36792fc1-3169-4b69-9ff1-51399a6d82bb",
       "cover": "api/komik/Jungle Juice/Label/cover.jpg",
-      "total_chapters": 231,
+      "total_chapters": 234,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -17009,13 +17055,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "supernatural",
-        "sci-fi"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural",
+        "Sci-Fi"
+      ],
+      "slug": "jungle-juice",
+      "source_url": "https://s1.shinigami.mx/series/36792fc1-3169-4b69-9ff1-51399a6d82bb",
+      "status": "Ongoing",
+      "latest_chapter": 233,
+      "updated_at": "2026-12-26T10:33:34Z",
+      "cover_url": "api/komik/Jungle Juice/Label/cover.jpg",
+      "description": "Obat serangga misterius Jungle Juice membuatnya menjadi manusia serangga Jang Suchan seorang mahasiswi yang dulu sering menyembunyikan giginya suatu saat dia terlihat seperti itu Anda akan dilihat oleh semua orang dan Anda akan berada di du"
     },
     {
       "title": "Pick Me Up",
@@ -18782,19 +18835,32 @@
       "manga_id": "bbc2b327-2a67-4fe0-908d-46b381a40d8b",
       "title": "Survive As A Barbarian In The Game",
       "folder": "Survive As A Barbarian In The Game",
-      "cover": "https://cdn.shinigami.gg/assets/cover/5fd9f65821ce.jpeg",
+      "cover": "api/komik/Survive As A Barbarian In The Game/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Isekai"
       ],
       "rating": "8.3",
-      "total_chapters": 172,
-      "source": "Komik1",
+      "total_chapters": 175,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "survive-as-a-barbarian-in-the-game",
+      "source_url": "https://s1.shinigami.mx/series/bbc2b327-2a67-4fe0-908d-46b381a40d8b",
+      "status": "Ongoing",
+      "latest_chapter": 174,
+      "updated_at": "2026-12-26T10:33:58Z",
+      "cover_url": "api/komik/Survive As A Barbarian In The Game/Label/cover.jpg",
+      "description": "Protagonis Lee Hansoo mencapai tahap bos terakhir setelah memainkan game Dungeon Stoneselama 9 tahun yang belum pernah dibersihkan sebelumnya Namun saat memasuki kamar bos dia dirasuki oleh Bjorn Jandel seorang barbar di Dungeons Stones den"
     },
     {
       "title": "FFF-Class Trashero",
@@ -45561,6 +45627,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T10:32:51Z",
+  "updated_at": "2026-12-26T10:34:10Z",
   "home_new_highlight": true
 }
