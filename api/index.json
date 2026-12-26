@@ -72,7 +72,7 @@
       "total_chapters": 111,
       "cover": "api/komik2/The Guide/kode/cover.jpg",
       "cover_url": "api/komik2/The Guide/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T11:20:05Z",
       "added_at": "2026-12-26T11:20:05Z"
     },
@@ -148,7 +148,7 @@
       "total_chapters": 4,
       "cover": "api/komik2/Nobody/kode/cover.jpg",
       "cover_url": "api/komik2/Nobody/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T11:19:25Z",
       "added_at": "2026-12-26T11:19:25Z"
     },
@@ -360,7 +360,7 @@
       "total_chapters": 30,
       "cover": "api/komik2/The Husband Thief/kode/cover.jpg",
       "cover_url": "api/komik2/The Husband Thief/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T11:17:46Z",
       "added_at": "2026-12-26T11:17:46Z",
       "titleNo": 10359
@@ -935,7 +935,7 @@
       "total_chapters": 3,
       "cover": "api/komik2/Classmate/kode/cover.jpg",
       "cover_url": "api/komik2/Classmate/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T11:12:38Z",
       "added_at": "2026-12-26T11:12:38Z"
     },
@@ -995,7 +995,7 @@
       "total_chapters": 55,
       "cover": "api/komik2/Surviving at the Cursed School/kode/cover.jpg",
       "cover_url": "api/komik2/Surviving at the Cursed School/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T11:12:00Z",
       "added_at": "2026-12-26T11:12:00Z",
       "titleNo": 6776
@@ -2144,7 +2144,7 @@
       "total_chapters": 42,
       "cover": "api/komik2/Brother Knows Best/kode/cover.jpg",
       "cover_url": "api/komik2/Brother Knows Best/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:59:01Z",
       "added_at": "2026-12-26T10:59:01Z",
       "titleNo": 9724
@@ -2224,7 +2224,7 @@
       "total_chapters": 53,
       "cover": "api/komik2/Miyeon/kode/cover.jpg",
       "cover_url": "api/komik2/Miyeon/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:57:57Z",
       "added_at": "2026-12-26T10:57:57Z",
       "titleNo": 8097
@@ -2263,7 +2263,7 @@
       "total_chapters": 41,
       "cover": "api/komik2/A Delinquent's First Love/kode/cover.jpg",
       "cover_url": "api/komik2/A Delinquent's First Love/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:57:37Z",
       "added_at": "2026-12-26T10:57:37Z"
     },
@@ -2323,7 +2323,7 @@
       "total_chapters": 32,
       "cover": "api/komik2/For Your Perfect Ending/kode/cover.jpg",
       "cover_url": "api/komik2/For Your Perfect Ending/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:57:02Z",
       "added_at": "2026-12-26T10:57:02Z",
       "titleNo": 9522
@@ -2851,7 +2851,7 @@
       "folder": "The Butler of the Swordmaster Family Was the Hero Emperor",
       "source": "shinigami",
       "manga_id": "7f51d250-38be-43f9-bea9-a68e30cb5465",
-      "cover": "api/Komik1/The Butler of the Swordmaster Family Was the Hero Emperor/Kode/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795780089994_pxxtqf.webp",
       "total_chapters": 36,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -2860,17 +2860,12 @@
       "rating": "7.5",
       "kind": "Manga",
       "genres": [
-        "Action",
-        "Fantasy",
-        "Shounen"
+        "action",
+        "fantasy",
+        "shounen"
       ],
       "latest_chapter": 36,
-      "updated_at": "2026-12-26T15:56:43Z",
-      "slug": "the-butler-of-the-swordmaster-family-was-the-hero-emperor",
-      "source_url": "https://s1.shinigami.mx/series/7f51d250-38be-43f9-bea9-a68e30cb5465",
-      "status": "Ongoing",
-      "cover_url": "api/Komik1/The Butler of the Swordmaster Family Was the Hero Emperor/Kode/cover.jpg",
-      "description": "Kaisar Pahlawan Crowley adalah pejuang terkuat umat manusia. Setelah mengalahkan para iblis dan memperoleh keabadian dari buah Pohon Dunia, ia tiba-tiba dikhianati dan dibunuh oleh sahabat terbaiknya, Penyihir Agung Raphael. Dua ratus tahun"
+      "updated_at": "2026-12-26T10:49:49Z"
     },
     {
       "title": "Futoku no Guild",
@@ -3181,7 +3176,7 @@
       "total_chapters": 46,
       "cover": "api/komik2/Moral-less Scandal/kode/cover.jpg",
       "cover_url": "api/komik2/Moral-less Scandal/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:48:57Z",
       "added_at": "2026-12-26T10:48:57Z",
       "titleNo": 6449
@@ -3444,7 +3439,7 @@
       "total_chapters": 32,
       "cover": "api/komik2/The Merman Trapped in My Lake/kode/cover.jpg",
       "cover_url": "api/komik2/The Merman Trapped in My Lake/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:46:41Z",
       "added_at": "2026-12-26T10:46:41Z",
       "titleNo": 7438
@@ -3493,7 +3488,7 @@
       "total_chapters": 57,
       "cover": "api/komik2/Holding You Captive/kode/cover.jpg",
       "cover_url": "api/komik2/Holding You Captive/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:46:15Z",
       "added_at": "2026-12-26T10:46:15Z",
       "titleNo": 9182
@@ -3582,7 +3577,7 @@
       "total_chapters": 3,
       "cover": "api/komik2/The Reaper Duke's Substitute Bride/kode/cover.jpg",
       "cover_url": "api/komik2/The Reaper Duke's Substitute Bride/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:45:42Z",
       "added_at": "2026-12-26T10:45:42Z",
       "titleNo": 7441
@@ -4011,7 +4006,7 @@
       "total_chapters": 39,
       "cover": "api/komik2/Welcome to Rose Manor/kode/cover.jpg",
       "cover_url": "api/komik2/Welcome to Rose Manor/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:41:49Z",
       "added_at": "2026-12-26T10:41:49Z",
       "titleNo": 9894
@@ -4447,7 +4442,7 @@
       "total_chapters": 71,
       "cover": "api/komik2/How to Send My Husband to the Abyss/kode/cover.jpg",
       "cover_url": "api/komik2/How to Send My Husband to the Abyss/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:38:27Z",
       "added_at": "2026-12-26T10:38:27Z",
       "titleNo": 8607
@@ -4679,7 +4674,7 @@
       "total_chapters": 30,
       "cover": "api/komik2/The Lady of the Devil/kode/cover.jpg",
       "cover_url": "api/komik2/The Lady of the Devil/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:36:12Z",
       "added_at": "2026-12-26T10:36:12Z",
       "titleNo": 10360
@@ -4702,7 +4697,7 @@
       "total_chapters": 25,
       "cover": "api/komik2/Reborn as a Hatchling/kode/cover.jpg",
       "cover_url": "api/komik2/Reborn as a Hatchling/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:36:04Z",
       "added_at": "2026-12-26T10:36:04Z",
       "titleNo": 10548
@@ -4812,7 +4807,7 @@
       "total_chapters": 156,
       "cover": "api/komik2/The Problematic Prince/kode/cover.jpg",
       "cover_url": "api/komik2/The Problematic Prince/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:35:07Z",
       "added_at": "2026-12-26T10:35:07Z",
       "titleNo": 5349
@@ -5133,7 +5128,7 @@
       "total_chapters": 3,
       "cover": "api/komik2/A Prince for You/kode/cover.jpg",
       "cover_url": "api/komik2/A Prince for You/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:32:19Z",
       "added_at": "2026-12-26T10:32:19Z",
       "titleNo": 9214
@@ -5309,7 +5304,7 @@
       "total_chapters": 8,
       "cover": "api/komik2/Let's Get Divorced, Your Majesty/kode/cover.jpg",
       "cover_url": "api/komik2/Let's Get Divorced, Your Majesty/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:30:46Z",
       "added_at": "2026-12-26T10:30:46Z",
       "titleNo": 4419
@@ -5799,7 +5794,7 @@
       "total_chapters": 27,
       "cover": "api/komik2/That's How I Became a Villainess/kode/cover.jpg",
       "cover_url": "api/komik2/That's How I Became a Villainess/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:26:11Z",
       "added_at": "2026-12-26T10:26:11Z",
       "titleNo": 10556
@@ -5867,7 +5862,7 @@
       "total_chapters": 5,
       "cover": "api/komik2/Let me sleep/kode/cover.jpg",
       "cover_url": "api/komik2/Let me sleep/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:25:30Z",
       "added_at": "2026-12-26T10:25:30Z"
     },
@@ -5889,7 +5884,7 @@
       "total_chapters": 119,
       "cover": "api/komik2/One Husband Is Enough/kode/cover.jpg",
       "cover_url": "api/komik2/One Husband Is Enough/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:25:17Z",
       "added_at": "2026-12-26T10:25:17Z",
       "titleNo": 6496
@@ -6531,7 +6526,7 @@
       "total_chapters": 91,
       "cover": "api/komik2/I Became the Youngest Member of Top Idol/kode/cover.jpg",
       "cover_url": "api/komik2/I Became the Youngest Member of Top Idol/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:20:24Z",
       "added_at": "2026-12-26T10:20:24Z",
       "titleNo": 6088
@@ -6801,7 +6796,7 @@
       "total_chapters": 2,
       "cover": "api/komik2/Camellia/kode/cover.jpg",
       "cover_url": "api/komik2/Camellia/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:16:51Z",
       "added_at": "2026-12-26T10:16:51Z"
     },
@@ -6918,7 +6913,7 @@
       "total_chapters": 63,
       "cover": "api/komik2/This Reincarnation Is Paid/kode/cover.jpg",
       "cover_url": "api/komik2/This Reincarnation Is Paid/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:15:35Z",
       "added_at": "2026-12-26T10:15:35Z",
       "titleNo": 9191
@@ -7017,7 +7012,7 @@
       "total_chapters": 218,
       "cover": "api/komik2/I'm the Queen in This Life/kode/cover.jpg",
       "cover_url": "api/komik2/I'm the Queen in This Life/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:14:27Z",
       "added_at": "2026-12-26T10:14:27Z",
       "titleNo": 4905
@@ -7059,7 +7054,7 @@
       "total_chapters": 12,
       "cover": "api/komik2/50 Ways to Leave a Psychopathic Villain/kode/cover.jpg",
       "cover_url": "api/komik2/50 Ways to Leave a Psychopathic Villain/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:14:00Z",
       "added_at": "2026-12-26T10:14:00Z",
       "titleNo": 11425
@@ -7246,7 +7241,7 @@
       "total_chapters": 32,
       "cover": "api/komik2/Cry, Even Better If You Beg/kode/cover.jpg",
       "cover_url": "api/komik2/Cry, Even Better If You Beg/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:12:03Z",
       "added_at": "2026-12-26T10:12:03Z",
       "titleNo": 5756
@@ -7266,7 +7261,7 @@
       "total_chapters": 1,
       "cover": "api/komik2/Black Chain/kode/cover.jpg",
       "cover_url": "api/komik2/Black Chain/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:11:44Z",
       "added_at": "2026-12-26T10:11:44Z",
       "titleNo": 6893
@@ -7498,7 +7493,7 @@
       "total_chapters": 44,
       "cover": "api/komik2/I Am the Villain/kode/cover.jpg",
       "cover_url": "api/komik2/I Am the Villain/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:09:12Z",
       "added_at": "2026-12-26T10:09:12Z",
       "titleNo": 5686
@@ -7753,7 +7748,7 @@
       "total_chapters": 46,
       "cover": "api/komik2/A Talented Maid/kode/cover.jpg",
       "cover_url": "api/komik2/A Talented Maid/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:06:31Z",
       "added_at": "2026-12-26T10:06:31Z",
       "titleNo": 9706
@@ -7792,7 +7787,7 @@
       "total_chapters": 11,
       "cover": "api/komik2/Marriage and Business 2 An Unforgettable Song/kode/cover.jpg",
       "cover_url": "api/komik2/Marriage and Business 2 An Unforgettable Song/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:06:00Z",
       "added_at": "2026-12-26T10:06:00Z"
     },
@@ -7811,7 +7806,7 @@
       "total_chapters": 38,
       "cover": "api/komik2/The Fantasie of a Stepmother/kode/cover.jpg",
       "cover_url": "api/komik2/The Fantasie of a Stepmother/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:05:36Z",
       "added_at": "2026-12-26T10:05:36Z"
     },
@@ -8042,7 +8037,7 @@
       "total_chapters": 2,
       "cover": "api/komik2/The Villainess Is a Marionette/kode/cover.jpg",
       "cover_url": "api/komik2/The Villainess Is a Marionette/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:03:04Z",
       "added_at": "2026-12-26T10:03:04Z",
       "titleNo": 9038
@@ -8161,7 +8156,7 @@
       "total_chapters": 5,
       "cover": "api/komik2/Your Majesty, I will raise you well in this life/kode/cover.jpg",
       "cover_url": "api/komik2/Your Majesty, I will raise you well in this life/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:01:52Z",
       "added_at": "2026-12-26T10:01:52Z"
     },
@@ -8297,7 +8292,7 @@
       "total_chapters": 21,
       "cover": "api/komik2/Royal Marriage/kode/cover.jpg",
       "cover_url": "api/komik2/Royal Marriage/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T10:00:06Z",
       "added_at": "2026-12-26T10:00:06Z",
       "titleNo": 10857
@@ -8433,7 +8428,7 @@
       "total_chapters": 63,
       "cover": "api/komik2/How to Survive in a Horror Game/kode/cover.jpg",
       "cover_url": "api/komik2/How to Survive in a Horror Game/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:58:42Z",
       "added_at": "2026-12-26T09:58:42Z"
     },
@@ -8493,7 +8488,7 @@
       "total_chapters": 63,
       "cover": "api/komik2/How to Survive as a Maid in a Horror Game/kode/cover.jpg",
       "cover_url": "api/komik2/How to Survive as a Maid in a Horror Game/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:57:59Z",
       "added_at": "2026-12-26T09:57:59Z",
       "titleNo": 8853
@@ -8612,7 +8607,7 @@
       "total_chapters": 3,
       "cover": "api/komik2/The Duke's Only Daughter/kode/cover.jpg",
       "cover_url": "api/komik2/The Duke's Only Daughter/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:56:43Z",
       "added_at": "2026-12-26T09:56:43Z",
       "titleNo": 7444
@@ -8635,7 +8630,7 @@
       "total_chapters": 75,
       "cover": "api/komik2/I Don't Trust My Twin/kode/cover.jpg",
       "cover_url": "api/komik2/I Don't Trust My Twin/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:56:32Z",
       "added_at": "2026-12-26T09:56:32Z",
       "titleNo": 8430
@@ -8812,7 +8807,7 @@
       "total_chapters": 149,
       "cover": "api/komik2/Operation True Love/kode/cover.jpg",
       "cover_url": "api/komik2/Operation True Love/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:54:41Z",
       "added_at": "2026-12-26T09:54:41Z",
       "titleNo": 4409
@@ -8953,7 +8948,7 @@
       "total_chapters": 41,
       "cover": "api/komik2/My Bias is Obsessed with Me/kode/cover.jpg",
       "cover_url": "api/komik2/My Bias is Obsessed with Me/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:53:24Z",
       "added_at": "2026-12-26T09:53:24Z",
       "titleNo": 9887
@@ -9013,7 +9008,7 @@
       "total_chapters": 66,
       "cover": "api/komik2/The 101st Love Confession/kode/cover.jpg",
       "cover_url": "api/komik2/The 101st Love Confession/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:52:42Z",
       "added_at": "2026-12-26T09:52:42Z",
       "titleNo": 8799
@@ -9207,7 +9202,7 @@
       "total_chapters": 38,
       "cover": "api/komik2/The Ruined Lady Becomes a Stepmother/kode/cover.jpg",
       "cover_url": "api/komik2/The Ruined Lady Becomes a Stepmother/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:50:26Z",
       "added_at": "2026-12-26T09:50:26Z",
       "titleNo": 9773
@@ -9325,7 +9320,7 @@
       "total_chapters": 76,
       "cover": "api/komik2/I Grabbed The Leash Of The Blind Beast/kode/cover.jpg",
       "cover_url": "api/komik2/I Grabbed The Leash Of The Blind Beast/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:48:59Z",
       "added_at": "2026-12-26T09:48:59Z",
       "titleNo": 7041
@@ -9364,7 +9359,7 @@
       "total_chapters": 52,
       "cover": "api/komik2/The Villainess Is Tired of Everything/kode/cover.jpg",
       "cover_url": "api/komik2/The Villainess Is Tired of Everything/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:48:27Z",
       "added_at": "2026-12-26T09:48:27Z",
       "titleNo": 9517
@@ -9444,7 +9439,7 @@
       "total_chapters": 78,
       "cover": "api/komik2/Mother's Contract Marriage/kode/cover.jpg",
       "cover_url": "api/komik2/Mother's Contract Marriage/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:47:31Z",
       "added_at": "2026-12-26T09:47:31Z",
       "titleNo": 8289
@@ -9808,7 +9803,7 @@
       "total_chapters": 56,
       "cover": "api/komik2/The Empresss Time Reversed Abducted Marriage/kode/cover.jpg",
       "cover_url": "api/komik2/The Empresss Time Reversed Abducted Marriage/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:42:31Z",
       "added_at": "2026-12-26T09:42:31Z",
       "titleNo": 7432
@@ -9961,7 +9956,7 @@
       "total_chapters": 39,
       "cover": "api/komik2/My Husband Possessed the Protagonist/kode/cover.jpg",
       "cover_url": "api/komik2/My Husband Possessed the Protagonist/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:40:18Z",
       "added_at": "2026-12-26T09:40:18Z"
     },
@@ -10153,7 +10148,7 @@
       "total_chapters": 59,
       "cover": "api/Komik1/The Archvillain's Dying Nanny/kode/cover.jpg",
       "cover_url": "api/Komik1/The Archvillain's Dying Nanny/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:37:47Z",
       "added_at": "2026-12-26T09:37:47Z"
     },
@@ -10232,7 +10227,7 @@
       "total_chapters": 102,
       "cover": "api/Komik1/I've Fallen for the Empire's Greatest Villainess/kode/cover.jpg",
       "cover_url": "api/Komik1/I've Fallen for the Empire's Greatest Villainess/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:36:53Z",
       "added_at": "2026-12-26T09:36:53Z",
       "titleNo": 7340
@@ -10314,7 +10309,7 @@
       "total_chapters": 12,
       "cover": "api/Komik1/Crowning a Spoiled Prince/kode/cover.jpg",
       "cover_url": "api/Komik1/Crowning a Spoiled Prince/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:35:46Z",
       "added_at": "2026-12-26T09:35:46Z",
       "titleNo": 11419
@@ -10353,7 +10348,7 @@
       "total_chapters": 49,
       "cover": "api/Komik1/The Villainess Flips the Script/kode/cover.jpg",
       "cover_url": "api/Komik1/The Villainess Flips the Script/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:35:15Z",
       "added_at": "2026-12-26T09:35:15Z",
       "titleNo": 9514
@@ -10430,7 +10425,7 @@
       "total_chapters": 56,
       "cover": "api/Komik1/The Tower Master Who Became the Grand Duchess/kode/cover.jpg",
       "cover_url": "api/Komik1/The Tower Master Who Became the Grand Duchess/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:34:12Z",
       "added_at": "2026-12-26T09:34:12Z",
       "titleNo": 9217
@@ -10469,7 +10464,7 @@
       "total_chapters": 64,
       "cover": "api/Komik1/I'm a Villainess, but I Imprinted with the Male Lead/kode/cover.jpg",
       "cover_url": "api/Komik1/I'm a Villainess, but I Imprinted with the Male Lead/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:33:47Z",
       "added_at": "2026-12-26T09:33:47Z",
       "titleNo": 8850
@@ -10508,7 +10503,7 @@
       "total_chapters": 110,
       "cover": "api/Komik1/The Price is Everything to You/kode/cover.jpg",
       "cover_url": "api/Komik1/The Price is Everything to You/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:33:13Z",
       "added_at": "2026-12-26T09:33:13Z",
       "titleNo": 5935
@@ -10837,7 +10832,7 @@
       "total_chapters": 3,
       "cover": "api/Komik1/Anything But Marriage, Mr. Villain!/kode/cover.jpg",
       "cover_url": "api/Komik1/Anything But Marriage, Mr. Villain!/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:28:54Z",
       "added_at": "2026-12-26T09:28:54Z",
       "titleNo": 9730
@@ -10995,7 +10990,7 @@
       "total_chapters": 3,
       "cover": "api/Komik1/My Farm by the Palace/kode/cover.jpg",
       "cover_url": "api/Komik1/My Farm by the Palace/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:26:32Z",
       "added_at": "2026-12-26T09:26:32Z",
       "titleNo": 10364
@@ -11148,7 +11143,7 @@
       "total_chapters": 166,
       "cover": "api/Komik1/Another Typical Fantasy Romance/kode/cover.jpg",
       "cover_url": "api/Komik1/Another Typical Fantasy Romance/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:24:26Z",
       "added_at": "2026-12-26T09:24:26Z"
     },
@@ -11195,7 +11190,7 @@
       "total_chapters": 70,
       "cover": "api/Komik1/Debut or Die!/kode/cover.jpg",
       "cover_url": "api/Komik1/Debut or Die!/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:23:40Z",
       "added_at": "2026-12-26T09:23:40Z",
       "titleNo": 8627
@@ -11328,7 +11323,7 @@
       "total_chapters": 1,
       "cover": "api/Komik1/I Don't Want to Work!/kode/cover.jpg",
       "cover_url": "api/Komik1/I Don't Want to Work!/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:22:21Z",
       "added_at": "2026-12-26T09:22:21Z"
     },
@@ -11389,7 +11384,7 @@
       "total_chapters": 7,
       "cover": "api/Komik1/My Wish Is Two Separate Beds/kode/cover.jpg",
       "cover_url": "api/Komik1/My Wish Is Two Separate Beds/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:21:41Z",
       "added_at": "2026-12-26T09:21:41Z",
       "titleNo": 11723
@@ -11438,7 +11433,7 @@
       "total_chapters": 50,
       "cover": "api/Komik1/I Will Protect My Tyrant Dad!/kode/cover.jpg",
       "cover_url": "api/Komik1/I Will Protect My Tyrant Dad!/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:21:21Z",
       "added_at": "2026-12-26T09:21:21Z",
       "titleNo": 7625
@@ -11633,7 +11628,7 @@
       "total_chapters": 7,
       "cover": "api/Komik1/Not Your Typical Reincarnation Story/kode/cover.jpg",
       "cover_url": "api/Komik1/Not Your Typical Reincarnation Story/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:19:21Z",
       "added_at": "2026-12-26T09:19:21Z",
       "titleNo": 5502
@@ -11870,7 +11865,7 @@
       "total_chapters": 22,
       "cover": "api/Komik1/Resetting Lady/kode/cover.jpg",
       "cover_url": "api/Komik1/Resetting Lady/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:17:15Z",
       "added_at": "2026-12-26T09:17:15Z",
       "titleNo": 11166
@@ -12103,7 +12098,7 @@
       "total_chapters": 121,
       "cover": "api/Komik1/Adopted by a Murderous Duke Family/kode/cover.jpg",
       "cover_url": "api/Komik1/Adopted by a Murderous Duke Family/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:15:00Z",
       "added_at": "2026-12-26T09:15:00Z",
       "titleNo": 6356
@@ -12497,7 +12492,7 @@
       "total_chapters": 23,
       "cover": "api/Komik1/The Secretly Strong Child is Looking for Her Dad/kode/cover.jpg",
       "cover_url": "api/Komik1/The Secretly Strong Child is Looking for Her Dad/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:12:32Z",
       "added_at": "2026-12-26T09:12:32Z",
       "titleNo": 10836
@@ -13379,7 +13374,7 @@
       "total_chapters": 59,
       "cover": "api/Komik1/The Archvillain's Daughter in Law/kode/cover.jpg",
       "cover_url": "api/Komik1/The Archvillain's Daughter in Law/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:05:56Z",
       "added_at": "2026-12-26T09:05:56Z",
       "titleNo": 9048
@@ -13399,7 +13394,7 @@
       "total_chapters": 101,
       "cover": "api/Komik1/The Blooming Violet in the Back Garden/kode/cover.jpg",
       "cover_url": "api/Komik1/The Blooming Violet in the Back Garden/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:05:42Z",
       "added_at": "2026-12-26T09:05:42Z"
     },
@@ -13560,7 +13555,7 @@
       "total_chapters": 7,
       "cover": "api/Komik1/The Tyrant Wants to Be Good/kode/cover.jpg",
       "cover_url": "api/Komik1/The Tyrant Wants to Be Good/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T09:04:47Z",
       "added_at": "2026-12-26T09:04:47Z",
       "titleNo": 5327
@@ -15207,7 +15202,7 @@
       "total_chapters": 17,
       "cover": "api/Komik1/An Extra Stole the Male Leads/kode/cover.jpg",
       "cover_url": "api/Komik1/An Extra Stole the Male Leads/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T08:51:47Z",
       "added_at": "2026-12-26T08:51:47Z",
       "titleNo": 11710
@@ -15479,7 +15474,7 @@
       "total_chapters": 130,
       "cover": "api/Komik1/My In-Laws Are Obsessed With Me/kode/cover.jpg",
       "cover_url": "api/Komik1/My In-Laws Are Obsessed With Me/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T08:48:23Z",
       "added_at": "2026-12-26T08:48:23Z",
       "titleNo": 4408
@@ -15654,7 +15649,7 @@
       "total_chapters": 88,
       "cover": "api/Komik1/The Villainess Lives Again/kode/cover.jpg",
       "cover_url": "api/Komik1/The Villainess Lives Again/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T08:46:18Z",
       "added_at": "2026-12-26T08:46:18Z",
       "titleNo": 9679
@@ -15693,7 +15688,7 @@
       "total_chapters": 26,
       "cover": "api/Komik1/The Villain's Daughter Plans to Run Away/kode/cover.jpg",
       "cover_url": "api/Komik1/The Villain's Daughter Plans to Run Away/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T08:45:44Z",
       "added_at": "2026-12-26T08:45:44Z"
     },
@@ -15753,7 +15748,7 @@
       "total_chapters": 104,
       "cover": "api/Komik1/My Villainous Family Won't Let Me Be/kode/cover.jpg",
       "cover_url": "api/Komik1/My Villainous Family Won't Let Me Be/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T08:45:02Z",
       "added_at": "2026-12-26T08:45:02Z",
       "titleNo": 5933
@@ -15909,7 +15904,7 @@
       "total_chapters": 84,
       "cover": "api/Komik1/The Incognito Princess/kode/cover.jpg",
       "cover_url": "api/Komik1/The Incognito Princess/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T08:43:05Z",
       "added_at": "2026-12-26T08:43:05Z",
       "titleNo": 8072
@@ -16145,7 +16140,7 @@
       "total_chapters": 42,
       "cover": "api/Komik1/I Will Become the Villain's Poison Detector/kode/cover.jpg",
       "cover_url": "api/Komik1/I Will Become the Villain's Poison Detector/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T08:39:55Z",
       "added_at": "2026-12-26T08:39:55Z",
       "titleNo": 9723
@@ -16168,7 +16163,7 @@
       "total_chapters": 37,
       "cover": "api/Komik1/Secret Lady/kode/cover.jpg",
       "cover_url": "api/Komik1/Secret Lady/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T08:39:30Z",
       "added_at": "2026-12-26T08:39:30Z",
       "titleNo": 9774
@@ -16416,7 +16411,7 @@
       "total_chapters": 6,
       "cover": "api/Komik1/The White Tiger Clan's Baby Fluffball/kode/cover.jpg",
       "cover_url": "api/Komik1/The White Tiger Clan's Baby Fluffball/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T08:34:54Z",
       "added_at": "2026-12-26T08:34:54Z",
       "titleNo": 11908
@@ -16474,7 +16469,7 @@
       "total_chapters": 75,
       "cover": "api/Komik1/Male Lead Is Obsessed With My Health/kode/cover.jpg",
       "cover_url": "api/Komik1/Male Lead Is Obsessed With My Health/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T08:34:04Z",
       "added_at": "2026-12-26T08:34:04Z",
       "titleNo": 7012
@@ -16674,7 +16669,7 @@
       "total_chapters": 49,
       "cover": "api/Komik1/My Daddy Hides His Power/kode/cover.jpg",
       "cover_url": "api/Komik1/My Daddy Hides His Power/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T08:31:10Z",
       "added_at": "2026-12-26T08:31:10Z",
       "titleNo": 9516
@@ -16756,7 +16751,7 @@
       "total_chapters": 13,
       "cover": "api/Komik1/The Beloved Bashful Villainess/kode/cover.jpg",
       "cover_url": "api/Komik1/The Beloved Bashful Villainess/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T08:30:04Z",
       "added_at": "2026-12-26T08:30:04Z",
       "titleNo": 11418
@@ -16817,7 +16812,7 @@
       "total_chapters": 123,
       "cover": "api/Komik1/I Became a Tyrant's Maid/kode/cover.jpg",
       "cover_url": "api/Komik1/I Became a Tyrant's Maid/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T08:29:10Z",
       "added_at": "2026-12-26T08:29:10Z",
       "titleNo": 5297
@@ -16916,7 +16911,7 @@
       "total_chapters": 3,
       "cover": "api/Komik1/The Perks of Being a Villainess/kode/cover.jpg",
       "cover_url": "api/Komik1/The Perks of Being a Villainess/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T08:27:23Z",
       "added_at": "2026-12-26T08:27:23Z",
       "titleNo": 10473
@@ -16936,7 +16931,7 @@
       "total_chapters": 10,
       "cover": "api/Komik1/The Remarried Empress/kode/cover.jpg",
       "cover_url": "api/Komik1/The Remarried Empress/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T08:27:03Z",
       "added_at": "2026-12-26T08:27:03Z"
     },
@@ -16974,7 +16969,7 @@
       "total_chapters": 71,
       "cover": "api/Komik1/How to Win My Husband Over/kode/cover.jpg",
       "cover_url": "api/Komik1/How to Win My Husband Over/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T08:26:27Z",
       "added_at": "2026-12-26T08:26:27Z"
     },
@@ -17036,7 +17031,7 @@
       "total_chapters": 129,
       "cover": "api/Komik1/How to Hide the Emperor's Child/kode/cover.jpg",
       "cover_url": "api/Komik1/How to Hide the Emperor's Child/kode/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T08:25:36Z",
       "added_at": "2026-12-26T08:25:36Z",
       "titleNo": 8290
@@ -17062,7 +17057,7 @@
       "source_url": "https://www.webtoons.com/id/romantic-fantasy/duchess-in-ruins/list?title_no=7019",
       "status": "Hiatus",
       "cover_url": "api/komik/Duchess in Ruins/Label/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T08:25:21Z",
       "titleNo": 7019
     },
@@ -18570,7 +18565,7 @@
       "source_url": "https://www.webtoons.com/id/drama/dark-moon-two-moons/list?title_no=9057",
       "status": "Completed",
       "cover_url": "api/komik/Dark Moon Two Moons/Label/cover.jpg",
-      "is_new": true,
+      "is_new": false,
       "updated_at": "2026-12-26T08:15:00Z",
       "titleNo": 9057
     },
@@ -18722,7 +18717,7 @@
       "source_url": "https://www.webtoons.com/id/fantasy/hero-killer/list?title_no=3083",
       "status": "Ongoing",
       "cover_url": "https://cdn.shinigami.gg/assets/cover/e99b34fdb266.jpeg",
-      "is_new": true,
+      "is_new": false,
       "titleNo": 3083
     },
     {
@@ -20846,7 +20841,7 @@
       "folder": "The Female Lead Does It All",
       "source": "shinigami",
       "manga_id": "301d8ee1-fd62-4fb5-9963-af7368c7a752",
-      "cover": "api/Komik1/The Female Lead Does It All/Kode/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789725463289_pi0xi0.jpg",
       "total_chapters": 35,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -20855,27 +20850,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "Fantasy",
-        "Shoujo"
+        "fantasy",
+        "shoujo"
       ],
       "latest_chapter": 34,
-      "updated_at": "2026-12-26T15:54:49Z",
-      "slug": "the-female-lead-does-it-all",
-      "source_url": "https://s1.shinigami.mx/series/301d8ee1-fd62-4fb5-9963-af7368c7a752",
-      "status": "Ongoing",
-      "cover_url": "api/Komik1/The Female Lead Does It All/Kode/cover.jpg",
-      "description": "Nivelia Deamor. Usianya 4 tahun. Di kehidupan sebelumnya, dia adalah kucing milik sang santa. Di kehidupan ini, dia adalah cucu perempuan sang santa.  “Nini akan jadi wanita yang menghasilkan banyak uang!”  Tujuan masa depannya adalah mengu"
+      "updated_at": "2026-12-26T05:07:12Z"
     },
     {
       "manga_id": "26566d44-01bc-404e-bbfa-ce7e5333b58c",
       "title": "Unofficial Campus Couple",
       "folder": "Unofficial Campus Couple",
-      "cover": "api/Komik1/Unofficial Campus Couple/kode/cover.jpg",
+      "cover": "https://assets.shngm.id/thumbnail/cover/banner_1781074278985_nxz293.png",
       "country_id": "KR",
       "genres": [
-        "Romance",
-        "Drama",
-        "Josei"
+        "thriller",
+        "romance"
       ],
       "rating": "7",
       "total_chapters": 32,
@@ -20885,20 +20874,16 @@
       "latest_chapter": 33,
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "updated_at": "2026-12-26T15:54:37Z",
+      "updated_at": "2026-12-26T05:07:12Z",
       "titleNo": 11163,
-      "source_url": "https://s1.shinigami.mx/series/26566d44-01bc-404e-bbfa-ce7e5333b58c",
-      "slug": "unofficial-campus-couple",
-      "status": "Ongoing",
-      "cover_url": "api/Komik1/Unofficial Campus Couple/kode/cover.jpg",
-      "description": "Seorang mahasiswa diam-diam berkencan dengan salah satu pria paling populer di kampus, tetapi dia menyembunyikan rahasia. Ketika dia terjerat dengan orang lain yang tahu kebenaran, hubungannya mulai terurai. Saat keinginan yang saling berte"
+      "source_url": "https://www.webtoons.com/id/romance/unofficial-campus-couple/list?title_no=11163&sort=NEWEST"
     },
     {
       "title": "Money Keeps Piling Up No Matter How Much I Spend",
       "folder": "Money Keeps Piling Up No Matter How Much I Spend",
       "source": "shinigami",
       "manga_id": "56fba5b2-6e4c-420c-b687-f1c98994e1df",
-      "cover": "api/komik/Money Keeps Piling Up No Matter How Much I Spend/Kode/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795607821947_t0lt3m.jpg",
       "total_chapters": 32,
       "base": "komik",
       "bucket": "komik",
@@ -20907,17 +20892,12 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "Fantasy",
-        "Drama",
-        "Shounen"
+        "fantasy",
+        "drama",
+        "shounen"
       ],
       "latest_chapter": 32,
-      "updated_at": "2026-12-26T15:52:30Z",
-      "slug": "money-keeps-piling-up-no-matter-how-much-i-spend",
-      "source_url": "https://s1.shinigami.mx/series/56fba5b2-6e4c-420c-b687-f1c98994e1df",
-      "status": "Ongoing",
-      "cover_url": "api/komik/Money Keeps Piling Up No Matter How Much I Spend/Kode/cover.jpg",
-      "description": "Di era di mana angka pengangguran mencapai satu juta orang, Jung Jinho hanyalah seorang pengangguran tanpa kualifikasi.\n\n“Kau, masuklah ke perusahaanku.”\n\nBerawal dari tawaran sang CEO sebuah perusahaan sekuritas—yang ternyata adalah Guild "
+      "updated_at": "2026-12-26T05:07:12Z"
     },
     {
       "manga_id": "02a204f8-41dc-4138-9ed9-c74ef8ab6bed",
@@ -47807,9 +47787,9 @@
     {
       "title": "Prison Guard Zero",
       "folder": "Prison Guard Zero",
-      "source": "shinigami",
+      "source": "komik",
       "manga_id": "5f3a3dc4-8ebd-48f0-b7b9-29a499efdf07",
-      "cover": "api/komik/Prison Guard Zero/Kode/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/image/49967baf-70a0-440e-8fc9-62426a2377ba.jpg",
       "total_chapters": 35,
       "base": "komik",
       "bucket": "komik",
@@ -47819,27 +47799,22 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "Action",
-        "Fantasy",
-        "Drama",
-        "Seinen",
-        "Mystery",
-        "Crime"
+        "action",
+        "fantasy",
+        "drama",
+        "seinen",
+        "mystery",
+        "crime"
       ],
       "titleNo": 8827,
-      "source_url": "https://s1.shinigami.mx/series/5f3a3dc4-8ebd-48f0-b7b9-29a499efdf07",
-      "slug": "prison-guard-zero",
-      "status": "Ongoing",
-      "updated_at": "2026-12-26T15:56:11Z",
-      "cover_url": "api/komik/Prison Guard Zero/Kode/cover.jpg",
-      "description": "Ji-hoon, mantan anggota unit pasukan khusus rahasia di bawah Kantor Perencanaan Operasi Khusus Markas Besar Angkatan Darat Republik Korea’, kembali dari penempatan lama di luar negeri hanya untuk menerima berita buruk: adik perempuannya Ji-"
+      "source_url": "https://www.webtoons.com/id/action/prison-guard-zero/list?title_no=8827&sort=NEWEST"
     },
     {
       "title": "Secret Player",
       "folder": "Secret Player",
-      "source": "shinigami",
+      "source": "Komik1",
       "manga_id": "a074b082-706e-4899-aab3-b7c0b17bf93f",
-      "cover": "api/komik/Secret Player/Label/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/cover/20a130e432ed.jpeg",
       "total_chapters": 35,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -47848,26 +47823,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Drama",
-        "Sci-Fi"
-      ],
-      "slug": "secret-player",
-      "source_url": "https://s1.shinigami.mx/series/a074b082-706e-4899-aab3-b7c0b17bf93f",
-      "status": "Ongoing",
-      "latest_chapter": 35,
-      "updated_at": "2026-12-26T15:56:23Z",
-      "cover_url": "api/komik/Secret Player/Label/cover.jpg",
-      "description": "Authornya sama dengan yang nulis lek gunawan dari Disasterclass Hero PulangPulang Kerumah Keluarga dibantai orang tak dikenal tibatiba dapat telpon kalau mau keluarga kembali disuruh jadi player Moonton bercanda Yawes lah tunggu apa lagi Ga"
+        "action",
+        "adventure",
+        "fantasy",
+        "drama",
+        "sci-fi"
+      ]
     },
     {
       "title": "Start by changing your job to the God of Wealth and taming billions of divine pets!",
       "folder": "Start by changing your job to the God of Wealth and taming billions of divine pets!",
-      "source": "shinigami",
+      "source": "Komik1",
       "manga_id": "cc913e1f-a980-4a53-be80-749c5333fb19",
-      "cover": "api/komik/Start by changing your job to the God of Wealth and taming billions of divine pets!/Label/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/image/f39165df-da5e-49ee-aa96-2bdb6bcaa4a0.jpg",
       "total_chapters": 35,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -47876,27 +47844,20 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "Comedy",
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Drama",
-        "Supernatural"
-      ],
-      "slug": "start-by-changing-your-job-to-the-god-of-wealth-and-taming-billions-of-divine-pets",
-      "source_url": "https://s1.shinigami.mx/series/cc913e1f-a980-4a53-be80-749c5333fb19",
-      "status": "Ongoing",
-      "latest_chapter": 35,
-      "updated_at": "2026-12-26T15:56:35Z",
-      "cover_url": "api/komik/Start by changing your job to the God of Wealth and taming billions of divine pets!/Label/cover.jpg",
-      "description": "Permainan apokaliptik telah melanda dunia, menyatu dengan dunia nyata, dan tatanan telah runtuh. Dalam kehidupan terakhir, Ye Xiao mencoba yang terbaik untuk menempatkan tunangannya Liu Ruyan di altar. Tanpa diduga, pada hari pertunangan me"
+        "comedy",
+        "action",
+        "adventure",
+        "fantasy",
+        "drama",
+        "supernatural"
+      ]
     },
     {
       "title": "The Genius Girl Who Hides the Martial World’s Public Enemy",
       "folder": "The Genius Girl Who Hides the Martial World’s Public Enemy",
-      "source": "shinigami",
+      "source": "Komik1",
       "manga_id": "3034fbf8-513b-4506-a5f4-ab1d52b09a25",
-      "cover": "api/Komik1/The Genius Girl Who Hides the Martial World’s Public Enemy/Kode/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771245224748_cexepg.jpg",
       "total_chapters": 35,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -47905,25 +47866,19 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "Action",
-        "Adventure",
-        "Martial Arts",
-        "Shoujo"
+        "action",
+        "adventure",
+        "martial arts",
+        "shoujo"
       ],
-      "latest_chapter": 35,
-      "slug": "the-genius-girl-who-hides-the-martial-worlds-public-enemy",
-      "source_url": "https://s1.shinigami.mx/series/3034fbf8-513b-4506-a5f4-ab1d52b09a25",
-      "status": "Ongoing",
-      "updated_at": "2026-12-26T15:56:54Z",
-      "cover_url": "api/Komik1/The Genius Girl Who Hides the Martial World’s Public Enemy/Kode/cover.jpg",
-      "description": "Petualangan Wuxia Imut dan Menggemaskan Seorang Gadis Jenius yang Menyembunyikan Statusnya sebagai Musuh Publik Murim! Di hadapan pendekar pedang Dokgo Hyeon, yang kehilangan kekuatan dalam dan hidup terisolasi dari dunia, tiba-tiba muncul "
+      "latest_chapter": 35
     },
     {
       "title": "The Main Characters That Only I Know",
       "folder": "The Main Characters That Only I Know",
-      "source": "shinigami",
+      "source": "Komik1",
       "manga_id": "cde509ad-1a15-4292-9fdc-9321695ac3d8",
-      "cover": "api/Komik1/The Main Characters That Only I Know/Kode/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/cover/da51b00b9047.png",
       "total_chapters": 35,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -47933,16 +47888,10 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "slug": "the-main-characters-that-only-i-know",
-      "source_url": "https://s1.shinigami.mx/series/cde509ad-1a15-4292-9fdc-9321695ac3d8",
-      "status": "Ongoing",
-      "updated_at": "2026-12-26T15:57:06Z",
-      "cover_url": "api/Komik1/The Main Characters That Only I Know/Kode/cover.jpg",
-      "description": "Oleh Penulis yang membawakanmu academys undercover professor Jika aku diberi kesempatan lagi 10 tahun setelah kiamat dimulai di Bumi sementara dia menghadapi kematian yang akan segera terjadi Yoohyun dipenuhi dengan penyesalan Saat itu sebu"
+        "action",
+        "adventure",
+        "fantasy"
+      ]
     },
     {
       "title": "The Margrave’s Worthless Mage",
@@ -48001,9 +47950,9 @@
     {
       "title": "Zensei wa Ken Mikado. Konjou Kuzu Ouji",
       "folder": "Zensei wa Ken Mikado. Konjou Kuzu Ouji",
-      "source": "shinigami",
+      "source": "Komik1",
       "manga_id": "f5734852-7612-4057-be70-23b4b3b040b7",
-      "cover": "api/Komik1/Zensei wa Ken Mikado. Konjou Kuzu Ouji/Kode/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/cover/15f4be5c4dc4.webp",
       "total_chapters": 32,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -48013,17 +47962,11 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "Comedy",
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "slug": "zensei-wa-ken-mikado-konjou-kuzu-ouji",
-      "source_url": "https://s1.shinigami.mx/series/f5734852-7612-4057-be70-23b4b3b040b7",
-      "status": "Ongoing",
-      "updated_at": "2026-12-26T15:57:18Z",
-      "cover_url": "api/Komik1/Zensei wa Ken Mikado. Konjou Kuzu Ouji/Kode/cover.jpg",
-      "description": "Dahulu kala ada seorang pendekar pedang yang memegang pedang hidup dengan pedang dan mati oleh pedang Setelah berharihari dan berbulanbulan pertempuran pendekar pedang itu memilih kematian atas kehendaknya sendiri tetapi terlahir kembali se"
+        "comedy",
+        "action",
+        "adventure",
+        "fantasy"
+      ]
     },
     {
       "title": "Gods’ Gambit",
@@ -48050,9 +47993,9 @@
     {
       "title": "The Tale of the Skeleton Messenger",
       "folder": "The Tale of the Skeleton Messenger",
-      "source": "shinigami",
+      "source": "Komik1",
       "manga_id": "469efd85-0c74-41cd-9ead-2f25e5085716",
-      "cover": "api/Komik1/The Tale of the Skeleton Messenger/Kode/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1769246395478_iczhqb.jpg",
       "total_chapters": 35,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -48062,21 +48005,15 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Drama",
-        "Seinen",
-        "Horror",
-        "Supernatural",
-        "Tragedy"
-      ],
-      "slug": "the-tale-of-the-skeleton-messenger",
-      "source_url": "https://s1.shinigami.mx/series/469efd85-0c74-41cd-9ead-2f25e5085716",
-      "status": "Ongoing",
-      "updated_at": "2026-12-26T15:55:39Z",
-      "cover_url": "api/Komik1/The Tale of the Skeleton Messenger/Kode/cover.jpg",
-      "description": "120 tahun setelah kematian Kaisar, utusan Kaisar dan mantan anggota kelompok pahlawan, Benrira, terbangun. Setelah kehilangan murid kesayangannya karena tanah air yang korup, ia memutuskan untuk menyampaikan pesan terakhir Kaisar. \"Akulah u"
+        "action",
+        "adventure",
+        "fantasy",
+        "drama",
+        "seinen",
+        "horror",
+        "supernatural",
+        "tragedy"
+      ]
     },
     {
       "title": "Artifact Reading Appraiser",
@@ -48216,9 +48153,9 @@
     {
       "title": "Revenger Apocalypse of Vengeance",
       "folder": "Revenger Apocalypse of Vengeance",
-      "source": "shinigami",
+      "source": "Komik1",
       "manga_id": "8eb4bea5-177b-4273-b618-c72d3f1a249c",
-      "cover": "api/Komik1/Revenger Apocalypse of Vengeance/Kode/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771577226681_8lijyx.jpg",
       "total_chapters": 34,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -48227,18 +48164,12 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "Action",
-        "Fantasy",
-        "Drama",
-        "Shounen"
+        "action",
+        "fantasy",
+        "drama",
+        "shounen"
       ],
-      "latest_chapter": 34,
-      "slug": "revenger-apocalypse-of-vengeance",
-      "source_url": "https://s1.shinigami.mx/series/8eb4bea5-177b-4273-b618-c72d3f1a249c",
-      "status": "Ongoing",
-      "updated_at": "2026-12-26T15:55:51Z",
-      "cover_url": "api/Komik1/Revenger Apocalypse of Vengeance/Kode/cover.jpg",
-      "description": "Lima tahun lalu, sebuah bencana besar menghancurkan kehidupan damai umat manusia hanya dalam satu hari. Sejak saat itu, muncullah “Zona Khusus” misterius di berbagai penjuru dunia, masing-masing dengan tingkat kesulitannya sendiri. Maya Ich"
+      "latest_chapter": 34
     },
     {
       "title": "Sandmancer Of The Scorched Desert",
@@ -48300,10 +48231,10 @@
     {
       "title": "The Return of the Scorned Genius",
       "folder": "The Return of the Scorned Genius",
-      "source": "shinigami",
+      "source": "Komik1",
       "manga_id": "eae1154c-2bf1-44db-9e53-7dc1f42ed959",
-      "cover": "api/komik/The Return of the Scorned Genius/Label/cover.jpg",
-      "total_chapters": 36,
+      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795780638933_7przuk.jpg",
+      "total_chapters": 34,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -48311,17 +48242,10 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "Action",
-        "Fantasy",
-        "Shounen"
-      ],
-      "slug": "the-return-of-the-scorned-genius",
-      "source_url": "https://s1.shinigami.mx/series/eae1154c-2bf1-44db-9e53-7dc1f42ed959",
-      "status": "Ongoing",
-      "latest_chapter": 36,
-      "updated_at": "2026-12-26T15:56:02Z",
-      "cover_url": "api/komik/The Return of the Scorned Genius/Label/cover.jpg",
-      "description": "Di dunia di mana kemampuan khusus yang disebut \\*\\*“Job”\\*\\* menentukan seluruh nasib seseorang, Chiyuan Suou pernah dikenal sebagai seorang jenius tak tertandingi setelah berhasil mencapai tingkat resonansi yang bahkan melampaui 100%. Namu"
+        "action",
+        "fantasy",
+        "shounen"
+      ]
     },
     {
       "manga_id": "125c60ef-f4dc-4e7d-96ed-abea699f8b75",
@@ -48461,9 +48385,9 @@
     {
       "title": "The Boss Is Too Strong",
       "folder": "The Boss Is Too Strong",
-      "source": "shinigami",
+      "source": "Komik1",
       "manga_id": "4374a0a3-bfee-4b52-8aef-dc1e9a0fc3c0",
-      "cover": "api/komik/The Boss Is Too Strong/Label/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1770006715116_4hzllw.jpg",
       "total_chapters": 33,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -48472,24 +48396,17 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "Action",
-        "Fantasy",
-        "Shounen"
-      ],
-      "slug": "the-boss-is-too-strong",
-      "source_url": "https://s1.shinigami.mx/series/4374a0a3-bfee-4b52-8aef-dc1e9a0fc3c0",
-      "status": "Ongoing",
-      "latest_chapter": 33,
-      "updated_at": "2026-12-26T15:53:24Z",
-      "cover_url": "api/komik/The Boss Is Too Strong/Label/cover.jpg",
-      "description": "Pemilik bar di sebuah pub lokal favorit ternyata adalah mantan pemburu legendaris. Para pelanggan biasa terkejut ketika \"bos\" mereka yang sederhana mengungkapkan kekuatan dan keterampilan luar biasa yang jauh melampaui kemampuan bartender b"
+        "action",
+        "fantasy",
+        "shounen"
+      ]
     },
     {
       "title": "The Modern Life of the Absolute",
       "folder": "The Modern Life of the Absolute",
-      "source": "shinigami",
+      "source": "Komik1",
       "manga_id": "54915a34-9daa-43b2-8c63-e45b12e9c40d",
-      "cover": "api/komik/The Modern Life of the Absolute/Label/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1774598420186_krfoi2.jpg",
       "total_chapters": 33,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -48498,16 +48415,9 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "Fantasy",
-        "Seinen"
-      ],
-      "slug": "the-modern-life-of-the-absolute",
-      "source_url": "https://s1.shinigami.mx/series/54915a34-9daa-43b2-8c63-e45b12e9c40d",
-      "status": "Ongoing",
-      "latest_chapter": 33,
-      "updated_at": "2026-12-26T15:53:34Z",
-      "cover_url": "api/komik/The Modern Life of the Absolute/Label/cover.jpg",
-      "description": "Sinopsis by TS : seorang awakend yang pensi karna piaraannya jadi telur dan hidup di kutub utara dan tepat di tahun baru piaraannya terlahir kembali. Sinopsis by TL : Bukan jadi telur jir, tapi piaraannya mati terus ada telur (anaknya) pas "
+        "fantasy",
+        "seinen"
+      ]
     },
     {
       "title": "The Sword Emperor’s Path To Namgung",
@@ -48541,9 +48451,9 @@
     {
       "title": "Tiki-Taka",
       "folder": "Tiki-Taka",
-      "source": "shinigami",
+      "source": "Komik1",
       "manga_id": "82e193cd-146e-4eeb-a651-cfdd2d156861",
-      "cover": "api/Komik1/Tiki-Taka/Kode/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/image/7e052821-9ecd-476d-9cc6-99b1249d45c3.jpg",
       "total_chapters": 33,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -48552,16 +48462,10 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "Sports",
-        "School Life"
+        "sports",
+        "school life"
       ],
-      "latest_chapter": 33,
-      "slug": "tiki-taka",
-      "source_url": "https://s1.shinigami.mx/series/82e193cd-146e-4eeb-a651-cfdd2d156861",
-      "status": "Ongoing",
-      "updated_at": "2026-12-26T15:54:25Z",
-      "cover_url": "api/Komik1/Tiki-Taka/Kode/cover.jpg",
-      "description": "Dia berhenti bermain Handball karena cedera bahu, tetapi kakinya baik-baik saja, bukan? Kali ini, dia menerima tantangan itu dengan menggunakan kakinya, bukan tangannya! Kisah Harang, yang memiliki 100% kecerdasan tetapi 0% kekuatan fisik, "
+      "latest_chapter": 33
     },
     {
       "title": "Destined Murderer",
@@ -48607,28 +48511,20 @@
       "manga_id": "74cb4887-9176-4759-882d-575d6c62f5b2",
       "title": "The Obsessive Male Leads Want to Eat Me Alive",
       "folder": "The Obsessive Male Leads Want to Eat Me Alive",
-      "cover": "api/Komik1/The Obsessive Male Leads Want to Eat Me Alive/kode/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1784711998252_rv37bl.jpg",
       "country_id": "KR",
       "genres": [
-        "Romance",
-        "Fantasy",
-        "Isekai",
-        "Shoujo"
+        "thriller",
+        "romance"
       ],
       "rating": "7",
       "total_chapters": 32,
-      "source": "shinigami",
+      "source": "Komik1",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "latest_chapter": 32,
-      "slug": "the-obsessive-male-leads-want-to-eat-me-alive",
-      "source_url": "https://s1.shinigami.mx/series/74cb4887-9176-4759-882d-575d6c62f5b2",
-      "status": "Ongoing",
-      "updated_at": "2026-12-26T15:53:13Z",
-      "cover_url": "api/Komik1/The Obsessive Male Leads Want to Eat Me Alive/kode/cover.jpg",
-      "description": "Aku bertemu dengan seorang seme muda yang obsesif di dalam sebuah novel BL dewasa yang gelap. Namanya Sislein, seme putra mahkota, yang akhirnya menjadi jahat setelah disiksa oleh uke dan melakukan berbagai macam perbuatan buruk. “Jika dia "
+      "latest_chapter": 32
     },
     {
       "title": "Contract Killer Enrollment",
@@ -48668,9 +48564,9 @@
     {
       "title": "The Corrupt Official Hides the Status Window",
       "folder": "The Corrupt Official Hides the Status Window",
-      "source": "shinigami",
+      "source": "Komik1",
       "manga_id": "0a6d4236-3c87-4720-b0aa-a108fa2b5a05",
-      "cover": "api/komik/The Corrupt Official Hides the Status Window/Label/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1772180414520_jj0h8p.jpg",
       "total_chapters": 32,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -48679,21 +48575,14 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "Comedy",
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Drama",
-        "Shounen",
-        "Historical"
-      ],
-      "slug": "the-corrupt-official-hides-the-status-window",
-      "source_url": "https://s1.shinigami.mx/series/0a6d4236-3c87-4720-b0aa-a108fa2b5a05",
-      "status": "Ongoing",
-      "latest_chapter": 32,
-      "updated_at": "2026-12-26T15:52:41Z",
-      "cover_url": "api/komik/The Corrupt Official Hides the Status Window/Label/cover.jpg",
-      "description": "Kim Woon Haeng menjalani hidup yang ditentukan oleh satu tujuan: lulus ujian pegawai negeri. Pada suatu malam, saat berjalan di jalanan Noryangjin yang sudah dikenalnya, dia mampir ke sebuah kedai untuk makan malam. Namun, pemilik kedai men"
+        "comedy",
+        "action",
+        "adventure",
+        "fantasy",
+        "drama",
+        "shounen",
+        "historical"
+      ]
     },
     {
       "title": "Heavenly Demon Goes to High School",
@@ -48723,28 +48612,19 @@
       "manga_id": "710b1878-9e42-4d18-a523-c6e690a98426",
       "title": "The Little Sprout Who Bloomed in the Villainous Duke’s Family",
       "folder": "The Little Sprout Who Bloomed in the Villainous Duke’s Family",
-      "cover": "api/komik/The Little Sprout Who Bloomed in the Villainous Duke’s Family/Label/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1788540643122_efbj4a.webp",
       "country_id": "KR",
       "genres": [
-        "Romance",
-        "Fantasy",
-        "Drama",
-        "Shoujo"
+        "thriller",
+        "romance"
       ],
       "rating": "7",
-      "total_chapters": 33,
-      "source": "shinigami",
+      "total_chapters": 32,
+      "source": "Komik1",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa",
-      "slug": "the-little-sprout-who-bloomed-in-the-villainous-dukes-family",
-      "source_url": "https://s1.shinigami.mx/series/710b1878-9e42-4d18-a523-c6e690a98426",
-      "status": "Ongoing",
-      "latest_chapter": 33,
-      "updated_at": "2026-12-26T15:53:02Z",
-      "cover_url": "api/komik/The Little Sprout Who Bloomed in the Villainous Duke’s Family/Label/cover.jpg",
-      "description": "Terlahir tanpa kekuatan khusus seperti keluarganya, Clover diasingkan untuk tinggal bersama kerabat dari pihak ibu, di mana ia harus menanggung perlakuan kejam dari bibi dan sepupunya. Meskipun terus disiksa, Clover tidak pernah menyerah; i"
+      "kind": "Manhwa"
     },
     {
       "manga_id": "3d5b4d4e-0793-41dc-9d41-96e390a57aa7",
@@ -48777,28 +48657,20 @@
       "manga_id": "a6053ad2-808c-4690-b4af-62308bd2bbf8",
       "title": "The Grand Duke’s New Daughter-in-Law Is a Little Fierce",
       "folder": "The Grand Duke’s New Daughter-in-Law Is a Little Fierce",
-      "cover": "api/Komik1/The Grand Duke’s New Daughter-in-Law Is a Little Fierce/kode/cover.jpg",
+      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1782396030835_ndiwem.jpg",
       "country_id": "KR",
       "genres": [
-        "Romance",
-        "Drama",
-        "Isekai",
-        "Shoujo"
+        "thriller",
+        "romance"
       ],
       "rating": "7",
       "total_chapters": 32,
-      "source": "shinigami",
+      "source": "Komik1",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "latest_chapter": 32,
-      "slug": "the-grand-dukes-new-daughter-in-law-is-a-little-fierce",
-      "source_url": "https://s1.shinigami.mx/series/a6053ad2-808c-4690-b4af-62308bd2bbf8",
-      "status": "Ongoing",
-      "updated_at": "2026-12-26T15:52:51Z",
-      "cover_url": "api/Komik1/The Grand Duke’s New Daughter-in-Law Is a Little Fierce/kode/cover.jpg",
-      "description": "Setelah meninggal sebagai prajurit pasukan khusus yang tak terkalahkan, saya terbangun bereinkarnasi di dunia lain sebagai anak berusia lima tahun. Lebih buruk lagi, kehidupan baru ini sudah menuju masa depan yang tidak bahagia. Sekarang te"
+      "latest_chapter": 32
     },
     {
       "manga_id": "53d9418c-acac-4332-8539-aa0685b56415",
@@ -55881,7 +55753,7 @@
       "cover": "api/komik2/Amongst the Tainted/kode/cover.jpg",
       "cover_url": "api/komik2/Amongst the Tainted/kode/cover.jpg",
       "titleNo": 7965,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Shadow Queen",
@@ -55901,7 +55773,7 @@
       "cover": "api/komik2/Shadow Queen/kode/cover.jpg",
       "cover_url": "api/komik2/Shadow Queen/kode/cover.jpg",
       "titleNo": 9405,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "The Emperor's Puppy",
@@ -55921,7 +55793,7 @@
       "cover": "api/komik2/The Emperor's Puppy/kode/cover.jpg",
       "cover_url": "api/komik2/The Emperor's Puppy/kode/cover.jpg",
       "titleNo": 7962,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "I Became the Mother of the Evil Male Lead",
@@ -55941,7 +55813,7 @@
       "cover": "api/komik2/I Became the Mother of the Evil Male Lead/kode/cover.jpg",
       "cover_url": "api/komik2/I Became the Mother of the Evil Male Lead/kode/cover.jpg",
       "titleNo": 5943,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Contract Marriage with the Second Lead",
@@ -55961,7 +55833,7 @@
       "cover": "api/komik2/Contract Marriage with the Second Lead/kode/cover.jpg",
       "cover_url": "api/komik2/Contract Marriage with the Second Lead/kode/cover.jpg",
       "titleNo": 10420,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Lottery Princess",
@@ -55981,7 +55853,7 @@
       "cover": "api/komik2/Lottery Princess/kode/cover.jpg",
       "cover_url": "api/komik2/Lottery Princess/kode/cover.jpg",
       "titleNo": 6099,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "This Wasn't in My Adoption Plan",
@@ -56001,7 +55873,7 @@
       "cover": "api/komik2/This Wasn't in My Adoption Plan/kode/cover.jpg",
       "cover_url": "api/komik2/This Wasn't in My Adoption Plan/kode/cover.jpg",
       "titleNo": 7618,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "10th Dimension Boys",
@@ -56022,7 +55894,7 @@
       "cover": "api/komik/10th Dimension Boys/kode/cover.jpg",
       "cover_url": "api/komik/10th Dimension Boys/kode/cover.jpg",
       "titleNo": 431,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "For the Sake of Sita",
@@ -56043,7 +55915,7 @@
       "cover": "api/komik2/For the Sake of Sita/kode/cover.jpg",
       "cover_url": "api/komik2/For the Sake of Sita/kode/cover.jpg",
       "titleNo": 435,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Tales of the Unusual",
@@ -56064,7 +55936,7 @@
       "cover": "api/komik2/Tales of the Unusual/kode/cover.jpg",
       "cover_url": "api/komik2/Tales of the Unusual/kode/cover.jpg",
       "titleNo": 439,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "DICE",
@@ -56085,7 +55957,7 @@
       "cover": "api/komik2/DICE/kode/cover.jpg",
       "cover_url": "api/komik2/DICE/kode/cover.jpg",
       "titleNo": 440,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Smile Brush",
@@ -56106,7 +55978,7 @@
       "cover": "api/komik2/Smile Brush/kode/cover.jpg",
       "cover_url": "api/komik2/Smile Brush/kode/cover.jpg",
       "titleNo": 441,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Noblesse",
@@ -56127,7 +55999,7 @@
       "cover": "api/komik2/Noblesse/kode/cover.jpg",
       "cover_url": "api/komik2/Noblesse/kode/cover.jpg",
       "titleNo": 442,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Friday: Forbidden Tales",
@@ -56148,7 +56020,7 @@
       "cover": "api/komik2/Friday Forbidden Tales/kode/cover.jpg",
       "cover_url": "api/komik2/Friday Forbidden Tales/kode/cover.jpg",
       "titleNo": 444,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "My Kitty and Old Dog",
@@ -56169,7 +56041,7 @@
       "cover": "api/komik2/My Kitty and Old Dog/kode/cover.jpg",
       "cover_url": "api/komik2/My Kitty and Old Dog/kode/cover.jpg",
       "titleNo": 445,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "New Normal: Class 8",
@@ -56190,7 +56062,7 @@
       "cover": "api/komik2/New Normal Class 8/kode/cover.jpg",
       "cover_url": "api/komik2/New Normal Class 8/kode/cover.jpg",
       "titleNo": 446,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Si Juki: LIKA LIKU ANAK KOS",
@@ -56211,7 +56083,7 @@
       "cover": "api/komik2/Si Juki LIKA LIKU ANAK KOS/kode/cover.jpg",
       "cover_url": "api/komik2/Si Juki LIKA LIKU ANAK KOS/kode/cover.jpg",
       "titleNo": 447,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Just for Flat Jokes",
@@ -56232,7 +56104,7 @@
       "cover": "api/komik2/Just for Flat Jokes/kode/cover.jpg",
       "cover_url": "api/komik2/Just for Flat Jokes/kode/cover.jpg",
       "titleNo": 448,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Piraku x Piraku",
@@ -56253,7 +56125,7 @@
       "cover": "api/komik2/Piraku x Piraku/kode/cover.jpg",
       "cover_url": "api/komik2/Piraku x Piraku/kode/cover.jpg",
       "titleNo": 449,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Family Over Flowers",
@@ -56274,7 +56146,7 @@
       "cover": "api/komik2/Family Over Flowers/kode/cover.jpg",
       "cover_url": "api/komik2/Family Over Flowers/kode/cover.jpg",
       "titleNo": 452,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Shadow",
@@ -56295,7 +56167,7 @@
       "cover": "api/komik2/Shadow/kode/cover.jpg",
       "cover_url": "api/komik2/Shadow/kode/cover.jpg",
       "titleNo": 453,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "The Cliff",
@@ -56316,7 +56188,7 @@
       "cover": "api/komik2/The Cliff/kode/cover.jpg",
       "cover_url": "api/komik2/The Cliff/kode/cover.jpg",
       "titleNo": 454,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "unTouchable",
@@ -56337,7 +56209,7 @@
       "cover": "api/komik2/unTouchable/kode/cover.jpg",
       "cover_url": "api/komik2/unTouchable/kode/cover.jpg",
       "titleNo": 475,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "GUDANG CERITA HOROR: KOLEKSI MIMPI-MIMPI BURUK",
@@ -56358,7 +56230,7 @@
       "cover": "api/komik2/GUDANG CERITA HOROR KOLEKSI MIMPI-MIMPI BURUK/kode/cover.jpg",
       "cover_url": "api/komik2/GUDANG CERITA HOROR KOLEKSI MIMPI-MIMPI BURUK/kode/cover.jpg",
       "titleNo": 476,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Cheese in the Trap",
@@ -56379,7 +56251,7 @@
       "cover": "api/komik2/Cheese in the Trap/kode/cover.jpg",
       "cover_url": "api/komik2/Cheese in the Trap/kode/cover.jpg",
       "titleNo": 480,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "The Gamer",
@@ -56400,7 +56272,7 @@
       "cover": "api/komik2/The Gamer/kode/cover.jpg",
       "cover_url": "api/komik2/The Gamer/kode/cover.jpg",
       "titleNo": 495,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Nostalgia Ramadhan Si Juki Kecil",
@@ -56421,7 +56293,7 @@
       "cover": "api/komik2/Nostalgia Ramadhan Si Juki Kecil/kode/cover.jpg",
       "cover_url": "api/komik2/Nostalgia Ramadhan Si Juki Kecil/kode/cover.jpg",
       "titleNo": 496,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "About Death",
@@ -56442,7 +56314,7 @@
       "cover": "api/komik2/About Death/kode/cover.jpg",
       "cover_url": "api/komik2/About Death/kode/cover.jpg",
       "titleNo": 501,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "God of Bath",
@@ -56463,7 +56335,7 @@
       "cover": "api/komik2/God of Bath/kode/cover.jpg",
       "cover_url": "api/komik2/God of Bath/kode/cover.jpg",
       "titleNo": 510,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Dead Days",
@@ -56484,7 +56356,7 @@
       "cover": "api/komik2/Dead Days/kode/cover.jpg",
       "cover_url": "api/komik2/Dead Days/kode/cover.jpg",
       "titleNo": 516,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Kumpulan Kisah Misteri Korea",
@@ -56505,7 +56377,7 @@
       "cover": "api/komik2/Kumpulan Kisah Misteri Korea/kode/cover.jpg",
       "cover_url": "api/komik2/Kumpulan Kisah Misteri Korea/kode/cover.jpg",
       "titleNo": 519,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "DISTANT SKY",
@@ -56526,7 +56398,7 @@
       "cover": "api/komik2/DISTANT SKY/kode/cover.jpg",
       "cover_url": "api/komik2/DISTANT SKY/kode/cover.jpg",
       "titleNo": 529,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "WE JUST BROKE UP",
@@ -56547,7 +56419,7 @@
       "cover": "api/komik2/WE JUST BROKE UP/kode/cover.jpg",
       "cover_url": "api/komik2/WE JUST BROKE UP/kode/cover.jpg",
       "titleNo": 530,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "HIVE",
@@ -56568,7 +56440,7 @@
       "cover": "api/komik2/HIVE/kode/cover.jpg",
       "cover_url": "api/komik2/HIVE/kode/cover.jpg",
       "titleNo": 538,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Tahilalats",
@@ -56589,7 +56461,7 @@
       "cover": "api/komik2/Tahilalats/kode/cover.jpg",
       "cover_url": "api/komik2/Tahilalats/kode/cover.jpg",
       "titleNo": 542,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Super Santai",
@@ -56610,7 +56482,7 @@
       "cover": "api/komik2/Super Santai/kode/cover.jpg",
       "cover_url": "api/komik2/Super Santai/kode/cover.jpg",
       "titleNo": 543,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Summer Miracle",
@@ -56631,7 +56503,7 @@
       "cover": "api/komik2/Summer Miracle/kode/cover.jpg",
       "cover_url": "api/komik2/Summer Miracle/kode/cover.jpg",
       "titleNo": 556,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Shiver",
@@ -56652,7 +56524,7 @@
       "cover": "api/komik2/Shiver/kode/cover.jpg",
       "cover_url": "api/komik2/Shiver/kode/cover.jpg",
       "titleNo": 558,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "My Heart Is Beating",
@@ -56673,7 +56545,7 @@
       "cover": "api/komik2/My Heart Is Beating/kode/cover.jpg",
       "cover_url": "api/komik2/My Heart Is Beating/kode/cover.jpg",
       "titleNo": 564,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Only You Don't Know",
@@ -56694,7 +56566,7 @@
       "cover": "api/komik2/Only You Don't Know/kode/cover.jpg",
       "cover_url": "api/komik2/Only You Don't Know/kode/cover.jpg",
       "titleNo": 565,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Possessed",
@@ -56715,7 +56587,7 @@
       "cover": "api/komik2/Possessed/kode/cover.jpg",
       "cover_url": "api/komik2/Possessed/kode/cover.jpg",
       "titleNo": 581,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Prince of Prince",
@@ -56736,7 +56608,7 @@
       "cover": "api/komik2/Prince of Prince/kode/cover.jpg",
       "cover_url": "api/komik2/Prince of Prince/kode/cover.jpg",
       "titleNo": 582,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "The God of High School",
@@ -56757,7 +56629,7 @@
       "cover": "api/komik2/The God of High School/kode/cover.jpg",
       "cover_url": "api/komik2/The God of High School/kode/cover.jpg",
       "titleNo": 583,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Yumi's Cells",
@@ -56778,7 +56650,7 @@
       "cover": "api/komik2/Yumi's Cells/kode/cover.jpg",
       "cover_url": "api/komik2/Yumi's Cells/kode/cover.jpg",
       "titleNo": 586,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "My Pre-Wedding",
@@ -56799,7 +56671,7 @@
       "cover": "api/komik2/My Pre-Wedding/kode/cover.jpg",
       "cover_url": "api/komik2/My Pre-Wedding/kode/cover.jpg",
       "titleNo": 588,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Ojek Story",
@@ -56820,7 +56692,7 @@
       "cover": "api/komik2/Ojek Story/kode/cover.jpg",
       "cover_url": "api/komik2/Ojek Story/kode/cover.jpg",
       "titleNo": 589,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Si Juki : Kisah Kusut Dunia Dongeng",
@@ -56841,7 +56713,7 @@
       "cover": "api/komik2/Si Juki  Kisah Kusut Dunia Dongeng/kode/cover.jpg",
       "cover_url": "api/komik2/Si Juki  Kisah Kusut Dunia Dongeng/kode/cover.jpg",
       "titleNo": 591,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Eggnoid",
@@ -56862,7 +56734,7 @@
       "cover": "api/komik2/Eggnoid/kode/cover.jpg",
       "cover_url": "api/komik2/Eggnoid/kode/cover.jpg",
       "titleNo": 593,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Flawless",
@@ -56883,7 +56755,7 @@
       "cover": "api/komik2/Flawless/kode/cover.jpg",
       "cover_url": "api/komik2/Flawless/kode/cover.jpg",
       "titleNo": 595,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Nusantara Droid War",
@@ -56904,7 +56776,7 @@
       "cover": "api/komik2/Nusantara Droid War/kode/cover.jpg",
       "cover_url": "api/komik2/Nusantara Droid War/kode/cover.jpg",
       "titleNo": 596,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "No Homo",
@@ -56925,7 +56797,7 @@
       "cover": "api/komik2/No Homo/kode/cover.jpg",
       "cover_url": "api/komik2/No Homo/kode/cover.jpg",
       "titleNo": 597,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Wonderwall",
@@ -56946,7 +56818,7 @@
       "cover": "api/komik2/Wonderwall/kode/cover.jpg",
       "cover_url": "api/komik2/Wonderwall/kode/cover.jpg",
       "titleNo": 602,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Noblesse spin-off",
@@ -56967,7 +56839,7 @@
       "cover": "api/komik2/Noblesse spin-off/kode/cover.jpg",
       "cover_url": "api/komik2/Noblesse spin-off/kode/cover.jpg",
       "titleNo": 606,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Soekirman",
@@ -56988,7 +56860,7 @@
       "cover": "api/komik2/Soekirman/kode/cover.jpg",
       "cover_url": "api/komik2/Soekirman/kode/cover.jpg",
       "titleNo": 611,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "The Normies",
@@ -57009,7 +56881,7 @@
       "cover": "api/komik2/The Normies/kode/cover.jpg",
       "cover_url": "api/komik2/The Normies/kode/cover.jpg",
       "titleNo": 612,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Born from Death",
@@ -57030,7 +56902,7 @@
       "cover": "api/komik2/Born from Death/kode/cover.jpg",
       "cover_url": "api/komik2/Born from Death/kode/cover.jpg",
       "titleNo": 615,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "304th Study Room",
@@ -57051,7 +56923,7 @@
       "cover": "api/komik2/304th Study Room/kode/cover.jpg",
       "cover_url": "api/komik2/304th Study Room/kode/cover.jpg",
       "titleNo": 617,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Ecstasy Hearts",
@@ -57072,7 +56944,7 @@
       "cover": "api/komik2/Ecstasy Hearts/kode/cover.jpg",
       "cover_url": "api/komik2/Ecstasy Hearts/kode/cover.jpg",
       "titleNo": 621,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Girl's World",
@@ -57093,7 +56965,7 @@
       "cover": "api/komik2/Girl's World/kode/cover.jpg",
       "cover_url": "api/komik2/Girl's World/kode/cover.jpg",
       "titleNo": 627,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "MAYAGO",
@@ -57110,11 +56982,11 @@
         "Horror",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 33,
       "cover": "api/komik2/MAYAGO/kode/cover.jpg",
       "cover_url": "api/komik2/MAYAGO/kode/cover.jpg",
       "titleNo": 628,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Smile Brush: My Old Pictures",
@@ -57131,11 +57003,11 @@
         "Slice-Of-Life",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 55,
       "cover": "api/komik2/Smile Brush My Old Pictures/kode/cover.jpg",
       "cover_url": "api/komik2/Smile Brush My Old Pictures/kode/cover.jpg",
       "titleNo": 634,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Bastard",
@@ -57152,11 +57024,11 @@
         "Horror",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 5,
       "cover": "api/komik2/Bastard/kode/cover.jpg",
       "cover_url": "api/komik2/Bastard/kode/cover.jpg",
       "titleNo": 636,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Alice",
@@ -57173,11 +57045,11 @@
         "Romance",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 10,
       "cover": "api/komik2/Alice/kode/cover.jpg",
       "cover_url": "api/komik2/Alice/kode/cover.jpg",
       "titleNo": 639,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Bisikan",
@@ -57194,11 +57066,11 @@
         "Horror",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 24,
       "cover": "api/komik2/Bisikan/kode/cover.jpg",
       "cover_url": "api/komik2/Bisikan/kode/cover.jpg",
       "titleNo": 640,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Siren's Lament",
@@ -57215,11 +57087,11 @@
         "Romance",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 6,
       "cover": "api/komik2/Siren's Lament/kode/cover.jpg",
       "cover_url": "api/komik2/Siren's Lament/kode/cover.jpg",
       "titleNo": 650,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "NANO LIST",
@@ -57236,11 +57108,11 @@
         "Fantasy",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 12,
       "cover": "api/komik2/NANO LIST/kode/cover.jpg",
       "cover_url": "api/komik2/NANO LIST/kode/cover.jpg",
       "titleNo": 654,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Lazy Cooking",
@@ -57257,11 +57129,11 @@
         "Slice-Of-Life",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 4,
       "cover": "api/komik2/Lazy Cooking/kode/cover.jpg",
       "cover_url": "api/komik2/Lazy Cooking/kode/cover.jpg",
       "titleNo": 657,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Dr. Frost",
@@ -57278,11 +57150,11 @@
         "Drama",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 122,
       "cover": "api/komik2/Dr. Frost/kode/cover.jpg",
       "cover_url": "api/komik2/Dr. Frost/kode/cover.jpg",
       "titleNo": 659,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Serba Salah",
@@ -57299,11 +57171,11 @@
         "Slice-Of-Life",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 5,
       "cover": "api/komik2/Serba Salah/kode/cover.jpg",
       "cover_url": "api/komik2/Serba Salah/kode/cover.jpg",
       "titleNo": 664,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Si Udin",
@@ -57320,11 +57192,11 @@
         "Comedy",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 632,
       "cover": "api/komik2/Si Udin/kode/cover.jpg",
       "cover_url": "api/komik2/Si Udin/kode/cover.jpg",
       "titleNo": 668,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "STALKER",
@@ -57341,11 +57213,11 @@
         "Horror",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 39,
       "cover": "api/komik2/STALKER/kode/cover.jpg",
       "cover_url": "api/komik2/STALKER/kode/cover.jpg",
       "titleNo": 669,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Terlambat Jatuh Cinta",
@@ -57362,11 +57234,11 @@
         "Romance",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 12,
       "cover": "api/komik2/Terlambat Jatuh Cinta/kode/cover.jpg",
       "cover_url": "api/komik2/Terlambat Jatuh Cinta/kode/cover.jpg",
       "titleNo": 673,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Recycle",
@@ -57383,11 +57255,11 @@
         "Fantasy",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 49,
       "cover": "api/komik2/Recycle/kode/cover.jpg",
       "cover_url": "api/komik2/Recycle/kode/cover.jpg",
       "titleNo": 678,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "GHOSTY's COMIC",
@@ -57404,11 +57276,11 @@
         "Comedy",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 462,
       "cover": "api/komik2/GHOSTY's COMIC/kode/cover.jpg",
       "cover_url": "api/komik2/GHOSTY's COMIC/kode/cover.jpg",
       "titleNo": 682,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "LUCKY ROMANCE",
@@ -57425,11 +57297,11 @@
         "Romance",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 41,
       "cover": "api/komik2/LUCKY ROMANCE/kode/cover.jpg",
       "cover_url": "api/komik2/LUCKY ROMANCE/kode/cover.jpg",
       "titleNo": 683,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Creep",
@@ -57446,11 +57318,11 @@
         "Horror",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 5,
       "cover": "api/komik2/Creep/kode/cover.jpg",
       "cover_url": "api/komik2/Creep/kode/cover.jpg",
       "titleNo": 684,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "DARK SPIRITS",
@@ -57467,11 +57339,11 @@
         "Horror",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 15,
       "cover": "api/komik2/DARK SPIRITS/kode/cover.jpg",
       "cover_url": "api/komik2/DARK SPIRITS/kode/cover.jpg",
       "titleNo": 686,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Super Santai: Operasi Ramadhan",
@@ -57488,11 +57360,11 @@
         "Fantasy",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 9,
       "cover": "api/komik2/Super Santai Operasi Ramadhan/kode/cover.jpg",
       "cover_url": "api/komik2/Super Santai Operasi Ramadhan/kode/cover.jpg",
       "titleNo": 687,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Nostalgia Ramadhan Si Juki Kecil Season2",
@@ -57509,11 +57381,11 @@
         "Comedy",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 13,
       "cover": "api/komik2/Nostalgia Ramadhan Si Juki Kecil Season2/kode/cover.jpg",
       "cover_url": "api/komik2/Nostalgia Ramadhan Si Juki Kecil Season2/kode/cover.jpg",
       "titleNo": 688,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Soekirman: Ramadhan di Kampung Halaman",
@@ -57530,11 +57402,11 @@
         "Comedy",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 12,
       "cover": "api/komik2/Soekirman Ramadhan di Kampung Halaman/kode/cover.jpg",
       "cover_url": "api/komik2/Soekirman Ramadhan di Kampung Halaman/kode/cover.jpg",
       "titleNo": 689,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Sweet EscapE",
@@ -57551,11 +57423,11 @@
         "Romance",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 12,
       "cover": "api/komik2/Sweet EscapE/kode/cover.jpg",
       "cover_url": "api/komik2/Sweet EscapE/kode/cover.jpg",
       "titleNo": 690,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "In A Dream",
@@ -57572,11 +57444,11 @@
         "Fantasy",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 10,
       "cover": "api/komik2/In A Dream/kode/cover.jpg",
       "cover_url": "api/komik2/In A Dream/kode/cover.jpg",
       "titleNo": 694,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Aegis Orta",
@@ -57593,11 +57465,11 @@
         "Fantasy",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 15,
       "cover": "api/komik2/Aegis Orta/kode/cover.jpg",
       "cover_url": "api/komik2/Aegis Orta/kode/cover.jpg",
       "titleNo": 695,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "#moments",
@@ -57614,11 +57486,11 @@
         "Romance",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 29,
       "cover": "api/komik2/#moments/kode/cover.jpg",
       "cover_url": "api/komik2/#moments/kode/cover.jpg",
       "titleNo": 698,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "7 Wonders",
@@ -57635,11 +57507,11 @@
         "Fantasy",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 10,
       "cover": "api/komik2/7 Wonders/kode/cover.jpg",
       "cover_url": "api/komik2/7 Wonders/kode/cover.jpg",
       "titleNo": 699,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "The Golden Spoon",
@@ -57656,11 +57528,11 @@
         "Drama",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 6,
       "cover": "api/komik2/The Golden Spoon/kode/cover.jpg",
       "cover_url": "api/komik2/The Golden Spoon/kode/cover.jpg",
       "titleNo": 702,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Dracko Diary",
@@ -57677,11 +57549,11 @@
         "Slice-Of-Life",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 624,
       "cover": "api/komik2/Dracko Diary/kode/cover.jpg",
       "cover_url": "api/komik2/Dracko Diary/kode/cover.jpg",
       "titleNo": 710,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "GLOOMY SUNDAY",
@@ -57698,11 +57570,11 @@
         "Horror",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 531,
       "cover": "api/komik2/GLOOMY SUNDAY/kode/cover.jpg",
       "cover_url": "api/komik2/GLOOMY SUNDAY/kode/cover.jpg",
       "titleNo": 711,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Curious Date",
@@ -57719,11 +57591,11 @@
         "Drama",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 55,
       "cover": "api/komik2/Curious Date/kode/cover.jpg",
       "cover_url": "api/komik2/Curious Date/kode/cover.jpg",
       "titleNo": 721,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Deadly 7 Inside Me",
@@ -57740,11 +57612,11 @@
         "Fantasy",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 202,
       "cover": "api/komik2/Deadly 7 Inside Me/kode/cover.jpg",
       "cover_url": "api/komik2/Deadly 7 Inside Me/kode/cover.jpg",
       "titleNo": 722,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "My Ghost Roomie",
@@ -57761,11 +57633,11 @@
         "Romance",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 5,
       "cover": "api/komik2/My Ghost Roomie/kode/cover.jpg",
       "cover_url": "api/komik2/My Ghost Roomie/kode/cover.jpg",
       "titleNo": 744,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Love Revolution",
@@ -57782,11 +57654,11 @@
         "Romance",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 51,
       "cover": "api/komik2/Love Revolution/kode/cover.jpg",
       "cover_url": "api/komik2/Love Revolution/kode/cover.jpg",
       "titleNo": 748,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Spirit Fingers",
@@ -57803,11 +57675,11 @@
         "Romance",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 6,
       "cover": "api/komik2/Spirit Fingers/kode/cover.jpg",
       "cover_url": "api/komik2/Spirit Fingers/kode/cover.jpg",
       "titleNo": 751,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "School Attack (All of Us Are Dead)",
@@ -57824,11 +57696,11 @@
         "Horror",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 14,
       "cover": "api/komik2/School Attack (All of Us Are Dead)/kode/cover.jpg",
       "cover_url": "api/komik2/School Attack (All of Us Are Dead)/kode/cover.jpg",
       "titleNo": 771,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "The Call",
@@ -57845,11 +57717,11 @@
         "Horror",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 3,
       "cover": "api/komik2/The Call/kode/cover.jpg",
       "cover_url": "api/komik2/The Call/kode/cover.jpg",
       "titleNo": 773,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Sepulang Sekolah",
@@ -57866,11 +57738,11 @@
         "Comedy",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 360,
       "cover": "api/komik2/Sepulang Sekolah/kode/cover.jpg",
       "cover_url": "api/komik2/Sepulang Sekolah/kode/cover.jpg",
       "titleNo": 788,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Pasutri Gaje",
@@ -57887,11 +57759,11 @@
         "Romance",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 52,
       "cover": "api/komik2/Pasutri Gaje/kode/cover.jpg",
       "cover_url": "api/komik2/Pasutri Gaje/kode/cover.jpg",
       "titleNo": 790,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Love Warp",
@@ -57908,11 +57780,11 @@
         "Fantasy",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 60,
       "cover": "api/komik2/Love Warp/kode/cover.jpg",
       "cover_url": "api/komik2/Love Warp/kode/cover.jpg",
       "titleNo": 793,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Minus Hand",
@@ -57929,11 +57801,11 @@
         "Action",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 110,
       "cover": "api/komik2/Minus Hand/kode/cover.jpg",
       "cover_url": "api/komik2/Minus Hand/kode/cover.jpg",
       "titleNo": 794,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Si Ocong",
@@ -57950,11 +57822,11 @@
         "Comedy",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 1062,
       "cover": "api/komik2/Si Ocong/kode/cover.jpg",
       "cover_url": "api/komik2/Si Ocong/kode/cover.jpg",
       "titleNo": 795,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Haunted Station",
@@ -57971,11 +57843,11 @@
         "Horror",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 46,
       "cover": "api/komik2/Haunted Station/kode/cover.jpg",
       "cover_url": "api/komik2/Haunted Station/kode/cover.jpg",
       "titleNo": 796,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Komik Faktap",
@@ -57992,11 +57864,11 @@
         "Comedy",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 253,
       "cover": "api/komik2/Komik Faktap/kode/cover.jpg",
       "cover_url": "api/komik2/Komik Faktap/kode/cover.jpg",
       "titleNo": 798,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "SCREAM",
@@ -58013,11 +57885,11 @@
         "Horror",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 18,
       "cover": "api/komik2/SCREAM/kode/cover.jpg",
       "cover_url": "api/komik2/SCREAM/kode/cover.jpg",
       "titleNo": 821,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "We Are Pharmacists",
@@ -58034,11 +57906,11 @@
         "Drama",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 7,
       "cover": "api/komik2/We Are Pharmacists/kode/cover.jpg",
       "cover_url": "api/komik2/We Are Pharmacists/kode/cover.jpg",
       "titleNo": 828,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Mantradeva",
@@ -58055,11 +57927,11 @@
         "Fantasy",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 155,
       "cover": "api/komik2/Mantradeva/kode/cover.jpg",
       "cover_url": "api/komik2/Mantradeva/kode/cover.jpg",
       "titleNo": 829,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "KOSAN 95!",
@@ -58076,11 +57948,11 @@
         "Drama",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 344,
       "cover": "api/komik2/KOSAN 95!/kode/cover.jpg",
       "cover_url": "api/komik2/KOSAN 95!/kode/cover.jpg",
       "titleNo": 840,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "90 Days",
@@ -58097,11 +57969,11 @@
         "Drama",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 8,
       "cover": "api/komik2/90 Days/kode/cover.jpg",
       "cover_url": "api/komik2/90 Days/kode/cover.jpg",
       "titleNo": 861,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "GO-CEK",
@@ -58118,11 +57990,11 @@
         "Slice-Of-Life",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 85,
       "cover": "api/komik2/GO-CEK/kode/cover.jpg",
       "cover_url": "api/komik2/GO-CEK/kode/cover.jpg",
       "titleNo": 862,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Masdimboy",
@@ -58139,11 +58011,11 @@
         "Comedy",
         "Manhwa"
       ],
-      "total_chapters": 0,
+      "total_chapters": 271,
       "cover": "api/komik2/Masdimboy/kode/cover.jpg",
       "cover_url": "api/komik2/Masdimboy/kode/cover.jpg",
       "titleNo": 864,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Trickster",
@@ -87868,5 +87740,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:57:30Z"
+  "updated_at": "2026-12-26T15:52:21Z"
 }
