@@ -19743,7 +19743,7 @@
       "folder": "Strength Through Adversity, My Cultivation Knows No Limits",
       "source": "shinigami",
       "manga_id": "baf70243-ef4c-482d-be77-441e5c790a84",
-      "cover": "https://cdn.shinigami.gg/assets/image/0f0d6862-9a93-4786-b4e6-e9ac7660fd84.jpg",
+      "cover": "api/Komik1/Strength Through Adversity, My Cultivation Knows No Limits/Kode/cover.jpg",
       "total_chapters": 131,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -19752,17 +19752,22 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "isekai",
-        "wuxia"
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Isekai",
+        "Wuxia"
       ],
       "latest_chapter": 130,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T13:41:31Z",
+      "slug": "strength-through-adversity-my-cultivation-knows-no-limits",
+      "source_url": "https://s1.shinigami.mx/series/baf70243-ef4c-482d-be77-441e5c790a84",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Strength Through Adversity, My Cultivation Knows No Limits/Kode/cover.jpg",
+      "description": "Ye Junlin, yang dipersenjatai dengan sistem “Kekuatan Melalui Kesulitan”, mendapati dirinya di ambang kematian, hanya untuk memulai perjalanan kultivasi yang tak tertandingi tanpa batas. Kaisar Abadi? Orang Bijak? Dao Surgawi? Mereka semua "
     },
     {
       "title": "Heavenly Demon Instructor",
@@ -30007,7 +30012,7 @@
     {
       "title": "Martial Wild West",
       "folder": "Martial Wild West",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "b44c8129-8c85-4f76-815e-991ea53df37c",
       "cover": "api/komik/Martial Wild West/Label/cover.jpg",
       "total_chapters": 132,
@@ -30018,22 +30023,29 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "murim",
-        "drama",
-        "shounen",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Murim",
+        "Drama",
+        "Shounen",
+        "Isekai"
+      ],
+      "slug": "martial-wild-west",
+      "source_url": "https://s1.shinigami.mx/series/b44c8129-8c85-4f76-815e-991ea53df37c",
+      "status": "Ongoing",
+      "latest_chapter": 129,
+      "updated_at": "2026-12-26T13:40:29Z",
+      "cover_url": "api/komik/Martial Wild West/Label/cover.jpg",
+      "description": "Di Dimensi Alternatif dimana Dinasti Han tidak pernah jatuh seni bela diri adalah kekuatan yang digunakan untuk memeras rakyat kecil namun ketika sebuah benua baru ditemukan orang baik dan jahat samasama Berlomba untuk menetap di sana dan m"
     },
     {
       "title": "Ticket Hero",
       "folder": "Ticket Hero",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "1fec6f1d-0af4-481c-9fb3-1d87dea9cfe1",
-      "cover": "https://cdn.shinigami.gg/assets/cover/743fb8451471.jpeg",
+      "cover": "api/komik/Ticket Hero/Label/cover.jpg",
       "total_chapters": 132,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -30042,13 +30054,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "school life",
-        "shounen",
-        "psychological",
-        "shoujo"
-      ]
+        "Action",
+        "Fantasy",
+        "School Life",
+        "Shounen",
+        "Psychological",
+        "Shoujo"
+      ],
+      "slug": "ticket-hero",
+      "source_url": "https://s1.shinigami.mx/series/1fec6f1d-0af4-481c-9fb3-1d87dea9cfe1",
+      "status": "Completed",
+      "latest_chapter": 132,
+      "updated_at": "2026-12-26T13:40:47Z",
+      "cover_url": "api/komik/Ticket Hero/Label/cover.jpg",
+      "description": "Siswa yang lemah ini berubah menjadi kuat dengan cara meminjamkan kekuatan dari para arwah orang kuat yang sudah mati"
     },
     {
       "manga_id": "93799d56-7611-4de3-be74-05cea259195a",
@@ -30115,7 +30134,7 @@
     {
       "title": "In The Night Consumed By Blades, I Walk",
       "folder": "In The Night Consumed By Blades, I Walk",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "c8b5a4b9-3100-49b8-8f54-1a2c42d02908",
       "cover": "api/komik/In The Night Consumed By Blades, I Walk/Label/cover.jpg",
       "total_chapters": 131,
@@ -30126,23 +30145,30 @@
       "rating": "8.3",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "murim",
-        "drama",
-        "historical",
-        "wuxia"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Murim",
+        "Drama",
+        "Historical",
+        "Wuxia"
+      ],
+      "slug": "in-the-night-consumed-by-blades-i-walk",
+      "source_url": "https://s1.shinigami.mx/series/c8b5a4b9-3100-49b8-8f54-1a2c42d02908",
+      "status": "Ongoing",
+      "latest_chapter": 131,
+      "updated_at": "2026-12-26T13:41:12Z",
+      "cover_url": "api/komik/In The Night Consumed By Blades, I Walk/Label/cover.jpg",
+      "description": "Dari studio Mercenary Enrollment dan penulis yang sama dengan Return of the Mad Demon Meskipun yatim piatu Jin SoHan dibawa oleh kelompok Crescent Moon Sword Dance dan menghabiskan masa kecilnya bersama para wanita itu Tetapi suatu hari Poi"
     },
     {
       "title": "Updater",
       "folder": "Updater",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d67e49b4-1bec-4e55-8e9e-26e2d6cc9f7c",
-      "cover": "https://cdn.shinigami.gg/assets/cover/8b5b7675ccc9.jpeg",
+      "cover": "api/komik/Updater/Label/cover.jpg",
       "total_chapters": 131,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -30151,14 +30177,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "game",
-        "supernatural",
-        "sci-fi"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Game",
+        "Supernatural",
+        "Sci-Fi"
+      ],
+      "slug": "updater",
+      "source_url": "https://s1.shinigami.mx/series/d67e49b4-1bec-4e55-8e9e-26e2d6cc9f7c",
+      "status": "Ongoing",
+      "latest_chapter": 136,
+      "updated_at": "2026-12-26T13:41:49Z",
+      "cover_url": "api/komik/Updater/Label/cover.jpg",
+      "description": "Sih pandai beli dari seorang NPC bernama Aidan Suatu hari desanya dihapus oleh tangan moderator sistem dan adik perempuannya Elise binasa sejak saat itu ia bersumpah pada dirinya Aku akan menghancurkan sistem ini dengan tanganku sendiri Tet"
     },
     {
       "title": "I have An SSS-rank Trait",
@@ -30186,20 +30219,33 @@
       "manga_id": "523524b4-cc87-4c2d-a91f-3d96b445a72f",
       "title": "I Transmigrated Into Demon King Of Harem",
       "folder": "I Transmigrated Into Demon King Of Harem",
-      "cover": "https://cdn.shinigami.gg/assets/image/2d2dc576-e629-41e9-8838-2aa09442270f.jpg",
+      "cover": "api/komik/I Transmigrated Into Demon King Of Harem/kode/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Ecchi",
+        "Shounen",
+        "Isekai"
       ],
       "rating": "7.5",
       "total_chapters": 132,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "kind": "Manga",
-      "latest_chapter": 131
+      "latest_chapter": 131,
+      "slug": "i-transmigrated-into-demon-king-of-harem",
+      "source_url": "https://s1.shinigami.mx/series/523524b4-cc87-4c2d-a91f-3d96b445a72f",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:40:08Z",
+      "cover_url": "api/komik/I Transmigrated Into Demon King Of Harem/kode/cover.jpg",
+      "description": "Aku Lu Xiu, Raja Iblis, aku bertekad mengubah takdirku , Yang akan dihancurkan sebagai penjahat! Jadi kalian Holy maiden, putri dwarf, Dark elf, dan Valkyrie Tidak akan mampu melawanku! [Pov Holy Maiden] Aku Seorang Holy maiden, Bahkan jika"
     },
     {
       "title": "Apocalyptic Chef Awakening",
@@ -30269,7 +30315,7 @@
     {
       "title": "I Used To Be The Boss",
       "folder": "I Used To Be The Boss",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "51e2cfd0-4d34-4e8d-9a6b-9a200b41df86",
       "cover": "api/komik/I Used To Be The Boss/Label/cover.jpg",
       "total_chapters": 130,
@@ -30280,13 +30326,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "supernatural",
-        "tragedy"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural",
+        "Tragedy"
+      ],
+      "slug": "i-used-to-be-the-boss",
+      "source_url": "https://s1.shinigami.mx/series/51e2cfd0-4d34-4e8d-9a6b-9a200b41df86",
+      "status": "Ongoing",
+      "latest_chapter": 130,
+      "updated_at": "2026-12-26T13:42:08Z",
+      "cover_url": "api/komik/I Used To Be The Boss/Label/cover.jpg",
+      "description": "Baphomet bos dari Tower of Abyss menunggu seorang hunter kuat yang mampu bertarung setara melawannya Ketika dia sudah bosan dengan pertempuran yang berulangulang dia mulai tertarik pada dunia manusia karena Goblet yang dia peroleh dari para"
     },
     {
       "title": "My Wife Is a Heavenly Big Shot",
@@ -30312,9 +30365,9 @@
     {
       "title": "Reborn As The Enemy Prince",
       "folder": "Reborn As The Enemy Prince",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "a4fc389e-97f5-40ce-bfb1-b18c683b8aa0",
-      "cover": "https://cdn.shinigami.gg/assets/cover/ecf831dc9022.png",
+      "cover": "api/komik/Reborn As The Enemy Prince/Label/cover.jpg",
       "total_chapters": 130,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -30323,20 +30376,27 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "reborn-as-the-enemy-prince",
+      "source_url": "https://s1.shinigami.mx/series/a4fc389e-97f5-40ce-bfb1-b18c683b8aa0",
+      "status": "Ongoing",
+      "latest_chapter": 128,
+      "updated_at": "2026-12-26T13:42:36Z",
+      "cover_url": "api/komik/Reborn As The Enemy Prince/Label/cover.jpg",
+      "description": "Aku bisa mendengarkan suara senandung dari kehidupan di telingaku Sulit sekali yah untuk bernapas Aku mengangkat kepalaku dan menatap jauh dalam kejauhan Namun penglihatanku mulai buram hingga aku tidak bisa melihat apaapa Cahaya mulai meng"
     },
     {
       "title": "The Crown Prince That Sells Medicine",
       "folder": "The Crown Prince That Sells Medicine",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "69a86174-2a7c-46d7-ad3a-89d1df12d440",
-      "cover": "https://cdn.shinigami.gg/assets/cover/84884d8f4480.jpeg",
+      "cover": "api/komik/The Crown Prince That Sells Medicine/Label/cover.jpg",
       "total_chapters": 130,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -30345,12 +30405,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "the-crown-prince-that-sells-medicine",
+      "source_url": "https://s1.shinigami.mx/series/69a86174-2a7c-46d7-ad3a-89d1df12d440",
+      "status": "Ongoing",
+      "latest_chapter": 130,
+      "updated_at": "2026-12-26T13:42:54Z",
+      "cover_url": "api/komik/The Crown Prince That Sells Medicine/Label/cover.jpg",
+      "description": "Oleh Penulis yang membawakan Anda The Greatest Estate Developer Saya putra mahkota Putra mahkota yang lemah dan sakitsakitan dalam novel Tapi saya seorang dokter pengobatan tradisional Korea Kurasa mau bagaimana lagi Mereformasi konstitusi "
     },
     {
       "title": "Warrior Grandpa and Supreme Granddaughter",
@@ -30441,19 +30508,35 @@
       "manga_id": "42071267-f78d-4877-b929-68e484921f19",
       "title": "The New Gate",
       "folder": "The New Gate",
-      "cover": "https://cdn.shinigami.gg/assets/cover/63cb13dbf75f.jpeg",
+      "cover": "api/komik/The New Gate/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Seinen",
+        "Game",
+        "Supernatural",
+        "Isekai"
       ],
       "rating": "8.8",
       "total_chapters": 129,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "the-new-gate",
+      "source_url": "https://s1.shinigami.mx/series/42071267-f78d-4877-b929-68e484921f19",
+      "status": "Ongoing",
+      "latest_chapter": 129,
+      "updated_at": "2026-12-26T13:43:12Z",
+      "cover_url": "api/komik/The New Gate/Label/cover.jpg",
+      "description": "THE NEW GATE sebuah game online yang telah berubah menjadi permainan kematian kini melepaskan puluhan ribu pemain yang telah diseret ke dalamnya berkat upaya dari Shin salah satu pemain tertua Tapi setelah ia mengalahkan bos terakhir dan me"
     },
     {
       "manga_id": "73d10ae7-88c0-4c36-8e52-3d61dd94570c",
@@ -52245,5 +52328,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T13:42:08Z"
+  "updated_at": "2026-12-26T13:43:23Z"
 }
