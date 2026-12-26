@@ -1,6 +1,6 @@
 {
-  "title": "ATM Ojisan: Isekai de Mote-ki ga Tomaranai!",
-  "cover": "https://images.komiknesia.biz.id/komiku/upload5/atm-ojisan-isekai-de-mote-ki-ga-tom/30/2026-12-08/1.webp",
+  "title": "ATM Ojisan Isekai de Mote-ki ga Tomaranai!",
+  "cover": "api/komik/ATM Ojisan Isekai de Mote-ki ga Tomaranai!/kode/cover.jpg",
   "source": "komiknesia",
   "chapters": [
     {
@@ -272,10 +272,34 @@
       "folder": "cp30",
       "source": "komiknesia",
       "total_pages": 22
+    },
+    {
+      "chapter_number": 31,
+      "label": "Chapter 31",
+      "folder": "cp31",
+      "chapter_url": "https://komiknesia.web.id/atm-ojisan-isekai-de-mote-ki-ga-tomaranai-chapter-31/",
+      "date": "Desember 22, 2026"
     }
   ],
-  "total_chapters": 30,
+  "total_chapters": 31,
   "folder": "ATM Ojisan Isekai de Mote-ki ga Tomaranai!",
   "source_url": "https://komiknesia.web.id/manga/atm-ojisan-isekai-de-mote-ki-ga-tomaranai/",
-  "updated_at": "2026-12-17T17:35:29Z"
+  "updated_at": "2026-12-26T09:10:13Z",
+  "slug": "atm-ojisan-isekai-de-mote-ki-ga-tomaranai",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Adventure",
+    "Ecchi",
+    "Fantasy",
+    "Harem",
+    "Romance",
+    "Shounen"
+  ],
+  "description": "Seorang teknisi ATM paruh baya mendadak terpental ke dunia fantasi saat lembur. Alih-alih pedang atau sihir api, ia diberi skill unik bernama Arcane Transaction Magic, alias A.T.M., yang bisa mengonversi energi monster menjadi koin, voucher, hingga kontrak layanan. Di mata para petualang dan bangsawan, dia seperti mesin keberuntungan berjalan. Popularitasnya meledak, dari cewek-cewek guild sampai putri istana, semua berlomba mendekat demi akses ke “fasilitas” ekonomi miliknya.\n\nNamun cepat viral bukan berarti mudah. Sang paman sadar uang bukan solusi semua masalah. Dengan akal matang, humor bapak-bapak, dan prinsip keuangan sehat, ia membangun tim, menerapkan anggaran misi, serta sistem poin kepercayaan agar orang bergantung pada skill, bukan semata koin. Di tengah drama romansa, intrik dagang, dan ancaman kartel sihir, ia mengubah dunia isekai dari ekonomi asal-asalan menjadi ekosistem yang adil, sambil berjuang menjaga hati agar tidak kebobolan oleh popularitas yang tak ada remnya.",
+  "synopsis": "Seorang teknisi ATM paruh baya mendadak terpental ke dunia fantasi saat lembur. Alih-alih pedang atau sihir api, ia diberi skill unik bernama Arcane Transaction Magic, alias A.T.M., yang bisa mengonversi energi monster menjadi koin, voucher, hingga kontrak layanan. Di mata para petualang dan bangsawan, dia seperti mesin keberuntungan berjalan. Popularitasnya meledak, dari cewek-cewek guild sampai putri istana, semua berlomba mendekat demi akses ke “fasilitas” ekonomi miliknya.\n\nNamun cepat viral bukan berarti mudah. Sang paman sadar uang bukan solusi semua masalah. Dengan akal matang, humor bapak-bapak, dan prinsip keuangan sehat, ia membangun tim, menerapkan anggaran misi, serta sistem poin kepercayaan agar orang bergantung pada skill, bukan semata koin. Di tengah drama romansa, intrik dagang, dan ancaman kartel sihir, ia mengubah dunia isekai dari ekonomi asal-asalan menjadi ekosistem yang adil, sambil berjuang menjaga hati agar tidak kebobolan oleh popularitas yang tak ada remnya.",
+  "cover_url": "api/komik/ATM Ojisan Isekai de Mote-ki ga Tomaranai!/kode/cover.jpg"
 }
