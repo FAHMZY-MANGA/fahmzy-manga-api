@@ -2,7 +2,7 @@
   "manga_id": "943af057-0f0d-4fcc-8d04-aa5988db65a2",
   "title": "The World's Greatest Jegal Academy",
   "folder": "The World's Greatest Jegal Academy",
-  "cover": "api/komik/The World's Greatest Jegal Academy/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795920020217_idn6eg.jpg",
   "country_id": "KR",
   "genres": [
     "comedy",
@@ -13,7 +13,7 @@
   ],
   "rating": "8.5",
   "description": "Terkurung dalam formasi dan berlatih dalam pengasingan selama dua ratus tahun. Akhirnya dia kembali setelah menyempurnakan ilmu bela diri terkuat, tapi... \"Ada sedikit masalah.\" \"Apa itu?\" \"Kita tidak punya uang. Uang.\" Begitu pulang, klannya ternyata sudah bangkrut total?! Cara tercepat untuk membangkitkan kembali klan yang runtuh hanyalah membuka akademi dan menghasilkan uang! \"Leluhur, sebenarnya seberapa kuat ilmu bela diri anda?\" \"Ilmu bela diriku adalah yang terhebat di bawah langit.\" Bukan lagi Klan Jegal yang terkenal karena kecerdikan strateginya, tapi Klan Jegal yang terlahir kembali karena kekuatan bela dirinya! \"Aku akan membangkitkan kembali Klan Jegal. Bersamamu.\" Ilmu bela dirinya yang di luar nalar akan mengguncang seluruh dunia murim!",
-  "total_chapters": 17,
+  "total_chapters": 18,
   "chapters": [
     {
       "chapter_id": "4641ed3e-e67a-4c15-8481-4ae91d3b6018",
@@ -133,6 +133,15 @@
       "label": "Chapter 17",
       "folder": "cp17",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "1538f4c8-d917-4b5d-9f3d-07d2ae67a787",
+      "chapter_number": 18,
+      "label": "Chapter 18",
+      "folder": "cp18",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T06:08:48Z"
 }
