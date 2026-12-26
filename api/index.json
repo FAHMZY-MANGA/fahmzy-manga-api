@@ -40645,19 +40645,30 @@
       "manga_id": "44d9d71c-70a4-4049-8772-5bca74919cf0",
       "title": "The Regressed Demon Lord Is Kind",
       "folder": "The Regressed Demon Lord Is Kind",
-      "cover": "https://cdn.shinigami.gg/assets/cover/8482a6666b79.jpeg",
+      "cover": "api/komik/The Regressed Demon Lord Is Kind/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Mystery"
       ],
       "rating": "7.9",
       "total_chapters": 60,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-regressed-demon-lord-is-kind",
+      "source_url": "https://s1.shinigami.mx/series/44d9d71c-70a4-4049-8772-5bca74919cf0",
+      "status": "Ongoing",
+      "latest_chapter": 59,
+      "updated_at": "2026-12-26T14:56:35Z",
+      "cover_url": "api/komik/The Regressed Demon Lord Is Kind/Label/cover.jpg",
+      "description": "Dari studio yang merilis TalentSwallowing Magician and DragonDevouring Mage Raja iblis Zeke Mohr jadilah seseorang yang berbuat baik di kehidupanmu selanjutnya Pahlawan itu berteriak kepada sang Demon King of Power Zeke yang menemui ajalnya"
     },
     {
       "title": "A Tidal Wave of Glory",
@@ -40795,9 +40806,9 @@
     {
       "title": "The Fox-Eyed Villain Of The Demon Academy",
       "folder": "The Fox-Eyed Villain Of The Demon Academy",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "38ff1667-033d-4cfd-b5d8-4a7559ce1de5",
-      "cover": "https://cdn.shinigami.gg/assets/image/13e56d18-28e2-496d-bca0-4f4f455f43ec.jpg",
+      "cover": "api/komik/The Fox-Eyed Villain Of The Demon Academy/Label/cover.jpg",
       "total_chapters": 60,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -40806,21 +40817,28 @@
       "rating": "8.6",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "school life",
-        "supernatural",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Supernatural",
+        "Isekai"
+      ],
+      "slug": "the-fox-eyed-villain-of-the-demon-academy",
+      "source_url": "https://s1.shinigami.mx/series/38ff1667-033d-4cfd-b5d8-4a7559ce1de5",
+      "status": "Ongoing",
+      "latest_chapter": 60,
+      "updated_at": "2026-12-26T14:56:11Z",
+      "cover_url": "api/komik/The Fox-Eyed Villain Of The Demon Academy/Label/cover.jpg",
+      "description": "Saat-saat terakhir sebelum novel ini berakhir... Villain terkuat menemui nasib yang menyedihkan. Tapi itu bukan akhir dari segalanya. \"Jadi begini caraku mati.\" Aku yang dulunya adalah seorang penulis novel, terbangun sebagai villain bermat"
     },
     {
       "title": "The Great War",
       "folder": "The Great War",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "6f21d247-b7aa-4b57-b986-980cbd962a02",
-      "cover": "https://cdn.shinigami.gg/assets/cover/96235f3b167a.jpeg",
+      "cover": "api/komik/The Great War/Label/cover.jpg",
       "total_chapters": 60,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -40829,19 +40847,26 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "martial arts",
-        "drama",
-        "school life"
-      ]
+        "Action",
+        "Adventure",
+        "Martial Arts",
+        "Drama",
+        "School Life"
+      ],
+      "slug": "the-great-war",
+      "source_url": "https://s1.shinigami.mx/series/6f21d247-b7aa-4b57-b986-980cbd962a02",
+      "status": "Ongoing",
+      "latest_chapter": 60,
+      "updated_at": "2026-12-26T14:56:24Z",
+      "cover_url": "api/komik/The Great War/Label/cover.jpg",
+      "description": "Im Dajun yang ditinggalkan oleh keluarganya dan sekarang hidup sebagai pemimpin kelompok pelarian suatu hari secara kebetulan membawa pulang Yeonwoo Yeonwoo kemudian mengamuk dengan kejam di Incheon Yeonwoo yang mencoba membunuh ketua chaeb"
     },
     {
       "title": "The Reincarnated Cop Who Strikes With Wealth",
       "folder": "The Reincarnated Cop Who Strikes With Wealth",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "bd0d702d-8ab7-42d8-b66b-acbd44b21f61",
-      "cover": "https://cdn.shinigami.gg/assets/cover/e9f944022e53.webp",
+      "cover": "api/komik/The Reincarnated Cop Who Strikes With Wealth/Label/cover.jpg",
       "total_chapters": 60,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -40850,19 +40875,26 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "mystery",
-        "crime"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Mystery",
+        "Crime"
+      ],
+      "slug": "the-reincarnated-cop-who-strikes-with-wealth",
+      "source_url": "https://s1.shinigami.mx/series/bd0d702d-8ab7-42d8-b66b-acbd44b21f61",
+      "status": "Ongoing",
+      "latest_chapter": 59,
+      "updated_at": "2026-12-26T14:56:48Z",
+      "cover_url": "api/komik/The Reincarnated Cop Who Strikes With Wealth/Label/cover.jpg",
+      "description": "Aku bereinkarnasi sebagai anak seorang pemimpin konglomerat Tapi aku akan menjadi polisi"
     },
     {
       "title": "This Life Starts as a Child Actor",
       "folder": "This Life Starts as a Child Actor",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "dd487dba-1e8f-4f36-a498-c9a72089a77d",
-      "cover": "https://cdn.shinigami.gg/assets/cover/0a43e738b55b.jpeg",
+      "cover": "api/Komik1/This Life Starts as a Child Actor/Kode/cover.jpg",
       "total_chapters": 60,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -40872,18 +40904,24 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "slice of life",
-        "drama",
-        "supernatural",
-        "shounen"
-      ]
+        "Slice Of Life",
+        "Drama",
+        "Supernatural",
+        "Shounen"
+      ],
+      "slug": "this-life-starts-as-a-child-actor",
+      "source_url": "https://s1.shinigami.mx/series/dd487dba-1e8f-4f36-a498-c9a72089a77d",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:57:01Z",
+      "cover_url": "api/Komik1/This Life Starts as a Child Actor/Kode/cover.jpg",
+      "description": "Hidup ini sudah hancur katamu Menurutku ini baikbaik saja Setelah empat tahun menjalani kehidupan yang ditakdirkan untuk gagal apa pun yang terjadi Kang Soohyun berpikir dia akhirnya bisa bersinar sebagai seorang aktor Tepat ketika dia hend"
     },
     {
       "title": "Level 999 Goblin",
       "folder": "Level 999 Goblin",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "8209fc49-d5ff-4631-a6c5-a1ca26af9f81",
-      "cover": "https://cdn.shinigami.gg/assets/image/82fa1a14-74e6-48a4-80a1-bdf593da1cd4.jpg",
+      "cover": "api/komik/Level 999 Goblin/Kode/cover.jpg",
       "total_chapters": 59,
       "base": "komik",
       "bucket": "komik",
@@ -40893,12 +40931,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "shounen"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "level-999-goblin",
+      "source_url": "https://s1.shinigami.mx/series/8209fc49-d5ff-4631-a6c5-a1ca26af9f81",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:57:28Z",
+      "cover_url": "api/komik/Level 999 Goblin/Kode/cover.jpg",
+      "description": "Tokoh utama, Kim Chulsoo, bekerja mati-matian untuk mencari nafkah sebagai buruh kasar di dunia nyata dan dengan mengumpulkan serta menjual item di dalam game. Akhirnya, ia mendapatkan kesempatan untuk beralih ke kelas tersembunyi, berharap"
     },
     {
       "manga_id": "9a355838-8d1e-4158-9b43-1ea62513a29f",
@@ -41010,9 +41054,9 @@
     {
       "title": "I’m Going to Steal Again Today",
       "folder": "I’m Going to Steal Again Today",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "0d582377-45e2-4368-bc74-e914f6cffdc2",
-      "cover": "https://cdn.shinigami.gg/assets/cover/aaa4147f4cd9.jpeg",
+      "cover": "api/komik/I’m Going to Steal Again Today/Kode/cover.jpg",
       "total_chapters": 59,
       "base": "komik",
       "bucket": "komik",
@@ -41021,19 +41065,25 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "shounen"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen"
       ],
-      "latest_chapter": 59
+      "latest_chapter": 59,
+      "slug": "im-going-to-steal-again-today",
+      "source_url": "https://s1.shinigami.mx/series/0d582377-45e2-4368-bc74-e914f6cffdc2",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:57:14Z",
+      "cover_url": "api/komik/I’m Going to Steal Again Today/Kode/cover.jpg",
+      "description": "Luke pengguna yang ahli dalam membunuh orang lain dan mengambil harta mereka telah meraih gelar Penjahat Terburuk yang Pernah Ada ketika dia mencapai keburukan skor 1 juta Namun seperti kata pepatah bahkan orang jahat menerima berkat ilahi "
     },
     {
       "title": "Sword Devouring Swordmaster",
       "folder": "Sword Devouring Swordmaster",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "3f1c0e4c-0aa1-4606-b51a-d7cb24766479",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795922625422_yie8tu.jpg",
+      "cover": "api/komik/Sword Devouring Swordmaster/Label/cover.jpg",
       "total_chapters": 59,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -41042,13 +41092,20 @@
       "rating": "8.7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "tragedy",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Tragedy",
+        "Shounen"
+      ],
+      "slug": "sword-devouring-swordmaster",
+      "source_url": "https://s1.shinigami.mx/series/3f1c0e4c-0aa1-4606-b51a-d7cb24766479",
+      "status": "Ongoing",
+      "latest_chapter": 59,
+      "updated_at": "2026-12-26T14:57:42Z",
+      "cover_url": "api/komik/Sword Devouring Swordmaster/Label/cover.jpg",
+      "description": "Arhan, yang kehilangan segalanya di tangan seorang Sword Master bahkan tanpa memahami satu kata pun darinya. Di tengah keputusasaan yang terasa seperti kematian, leluhur yang selama ini hanya hidup dalam legenda—Liam Karavan—menampakkan dir"
     },
     {
       "manga_id": "db8dec25-87f8-4d07-b390-1906a7270a0c",
@@ -41199,20 +41256,30 @@
       "manga_id": "4bc52056-7f55-41c2-9001-d5baf439a636",
       "title": "My Desire Is Not a Sin",
       "folder": "My Desire Is Not a Sin",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1773211358386_eis0xv.webp",
+      "cover": "api/komik/My Desire Is Not a Sin/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Drama",
+        "Mature",
+        "Adult",
+        "Mystery",
+        "Josei"
       ],
       "rating": "7",
       "total_chapters": 58,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "latest_chapter": 58
+      "latest_chapter": 58,
+      "slug": "my-desire-is-not-a-sin",
+      "source_url": "https://s1.shinigami.mx/series/4bc52056-7f55-41c2-9001-d5baf439a636",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:57:55Z",
+      "cover_url": "api/komik/My Desire Is Not a Sin/kode/cover.jpg",
+      "description": "I-an dan Muyeol dikenal di kalangan teman-temannya sebagai pasangan yang penuh kasih sayang. Pada peringatan pernikahan ke-9 mereka, Muyeol memberi I-an sebuah gedung di Cheongdam-dong untuk memperluas galerinya. Mereka menghabiskan malam y"
     },
     {
       "title": "Hoarding in Hell",
@@ -41238,7 +41305,7 @@
     {
       "title": "Muscle Joseon",
       "folder": "Muscle Joseon",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "a472b193-8acc-4432-849d-808bf0fe0279",
       "cover": "api/komik/Muscle Joseon/Label/cover.jpg",
       "total_chapters": 57,
@@ -41249,13 +41316,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "sports",
-        "action",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "historical"
-      ]
+        "Sports",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Historical"
+      ],
+      "slug": "muscle-joseon",
+      "source_url": "https://s1.shinigami.mx/series/a472b193-8acc-4432-849d-808bf0fe0279",
+      "status": "Ongoing",
+      "latest_chapter": 57,
+      "updated_at": "2026-12-26T14:58:08Z",
+      "cover_url": "api/komik/Muscle Joseon/Label/cover.jpg",
+      "description": "Apa ini Kyaaaa Kkenapa aku tibatiba jadi kurus kering Choi YoungJik dulunya adalah penggila ilmu Makanan dan Nutrisi Penggemar fitness bersertifikat kualifikasi kelas pertama dalam Instruksi Gaya Hidup Olahraga Tapi kemudian Pada suatu pagi"
     },
     {
       "title": "Overlord Of Sichuan",
@@ -54767,5 +54841,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T14:56:01Z"
+  "updated_at": "2026-12-26T14:58:18Z"
 }
