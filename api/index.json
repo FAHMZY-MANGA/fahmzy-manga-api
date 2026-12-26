@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "title": "I'm Being Raised by Villains",
+      "folder": "I'm Being Raised by Villains",
+      "slug": "im-being-raised-by-villains",
+      "source": "luacomic",
+      "source_url": "https://luacomic.org/series/im-being-raised-by-villains",
+      "bucket": "Komik1",
+      "base": "Komik1",
+      "kode_dir": "kode",
+      "kind": "Comic",
+      "status": "Completed",
+      "genres": [],
+      "total_chapters": 170,
+      "cover": "api/Komik1/I'm Being Raised by Villains/kode/cover.jpg",
+      "cover_url": "api/Komik1/I'm Being Raised by Villains/kode/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:26:05Z",
+      "added_at": "2026-12-26T08:26:05Z"
+    },
+    {
+      "title": "The Male Lead's Little Lion Daughter",
+      "folder": "The Male Lead's Little Lion Daughter",
+      "slug": "the-male-leads-little-lion-daughter",
+      "source": "luacomic",
+      "source_url": "https://luacomic.org/series/the-male-leads-little-lion-daughter",
+      "bucket": "Komik1",
+      "base": "Komik1",
+      "kode_dir": "kode",
+      "kind": "Comic",
+      "status": "Hiatus",
+      "genres": [],
+      "total_chapters": 175,
+      "cover": "api/Komik1/The Male Lead's Little Lion Daughter/kode/cover.jpg",
+      "cover_url": "api/Komik1/The Male Lead's Little Lion Daughter/kode/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:25:46Z",
+      "added_at": "2026-12-26T08:25:46Z"
+    },
+    {
+      "title": "How to Hide the Emperor's Child",
+      "folder": "How to Hide the Emperor's Child",
+      "slug": "how-to-hide-the-emperors-child",
+      "source": "luacomic",
+      "source_url": "https://luacomic.org/series/how-to-hide-the-emperors-child",
+      "bucket": "Komik1",
+      "base": "Komik1",
+      "kode_dir": "kode",
+      "kind": "Comic",
+      "status": "Completed",
+      "genres": [],
+      "total_chapters": 129,
+      "cover": "api/Komik1/How to Hide the Emperor's Child/kode/cover.jpg",
+      "cover_url": "api/Komik1/How to Hide the Emperor's Child/kode/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:25:36Z",
+      "added_at": "2026-12-26T08:25:36Z"
+    },
+    {
       "title": "Forget My Husband, I’ll Go Make Money",
       "folder": "Forget My Husband, I’ll Go Make Money",
       "slug": "forget-my-husband-ill-go-make-money",
@@ -18032,12 +18089,18 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 77,
-      "source": "komik",
+      "total_chapters": 78,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "duchess-in-ruins",
+      "source_url": "https://luacomic.org/series/duchess-in-ruins",
+      "status": "Hiatus",
+      "cover_url": "api/komik/Duchess in Ruins/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:25:21Z"
     },
     {
       "manga_id": "c0556c6e-414e-4212-b7de-0f43ff8b5ec9",
@@ -28299,13 +28362,19 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 34,
-      "source": "komik",
+      "total_chapters": 36,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 33,
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "get-out-of-my-romance-fantasy",
+      "source_url": "https://luacomic.org/series/get-out-of-my-romance-fantasy",
+      "status": "Hiatus",
+      "cover_url": "https://cdn.shinigami.gg/assets/cover/banner_1787843288731_yjgtf6.png",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:25:13Z"
     },
     {
       "manga_id": "c7a85652-2438-4513-83d0-d808a1c828a6",
@@ -35580,13 +35649,13 @@
       "kode_dir": "kode"
     }
   ],
-  "total": 1785,
+  "total": 1788,
   "total_komik": 1785,
   "buckets": [
     "komik",
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T08:25:07Z",
+  "updated_at": "2026-12-26T08:26:21Z",
   "home_new_highlight": true
 }
