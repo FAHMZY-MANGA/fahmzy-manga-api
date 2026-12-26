@@ -1991,21 +1991,26 @@
       "manga_id": "f33095cb-4bae-42f3-bad0-a80106f2962b",
       "title": "Marriage with a Suspiciously Demure Husband",
       "folder": "Marriage with a Suspiciously Demure Husband",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1786378143373_v69kj5.jpg",
+      "cover": "api/komik/Marriage with a Suspiciously Demure Husband/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
         "thriller",
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 37,
-      "source": "shinigami",
+      "total_chapters": 39,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa",
+      "kind": "Comic",
       "latest_chapter": 39,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T08:19:48Z",
+      "slug": "marriage-with-a-suspiciously-demure-husband",
+      "source_url": "https://luacomic.org/series/marriage-with-a-suspiciously-demure-husband",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Marriage with a Suspiciously Demure Husband/Label/cover.jpg",
+      "is_new": true
     },
     {
       "title": "This Assassin is a Son-in-Law",
@@ -24064,19 +24069,25 @@
       "manga_id": "7beac381-36ac-40b8-8d1a-911f3a35442b",
       "title": "The Obsessive Maniac Is Trying to Confine Me",
       "folder": "The Obsessive Maniac Is Trying to Confine Me",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1781019783744_tytadz.jpg",
+      "cover": "api/komik/The Obsessive Maniac Is Trying to Confine Me/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
         "thriller",
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 47,
-      "source": "Komik1",
+      "total_chapters": 50,
+      "source": "luacomic",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "the-obsessive-maniac-is-trying-to-confine-me",
+      "source_url": "https://luacomic.org/series/the-obsessive-maniac-is-trying-to-confine-me",
+      "status": "Ongoing",
+      "cover_url": "api/komik/The Obsessive Maniac Is Trying to Confine Me/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:20:05Z"
     },
     {
       "title": "A Beast Hunter's Way Of Life",
@@ -24145,16 +24156,23 @@
     {
       "title": "I Stole the Trash Crown Prince’s First Night",
       "folder": "I Stole the Trash Crown Prince’s First Night",
-      "source": "komik",
+      "source": "luacomic",
       "manga_id": "dc4e01c6-c1ac-49bf-9515-9829a59f7783",
       "cover": "api/komik/I Stole the Trash Crown Prince’s First Night/Label/cover.jpg",
-      "total_chapters": 47,
+      "total_chapters": 51,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "7",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "i-stole-the-trash-crown-princes-first-night",
+      "source_url": "https://luacomic.org/series/i-stole-the-trash-crown-princes-first-night",
+      "status": "Ongoing",
+      "genres": [],
+      "cover_url": "api/komik/I Stole the Trash Crown Prince’s First Night/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:19:56Z"
     },
     {
       "title": "Monsters Fight Monsters",
@@ -25000,12 +25018,18 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 44,
-      "source": "komik",
+      "total_chapters": 47,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "lets-pretend-we-dont-know-each-other",
+      "source_url": "https://luacomic.org/series/lets-pretend-we-dont-know-each-other",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Let’s Pretend We Don’t Know Each Other/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:20:14Z"
     },
     {
       "manga_id": "d31aaaf2-6e2c-47a8-8c64-ac9c08e3583a",
@@ -26992,24 +27016,29 @@
     {
       "title": "About Perfect Revenge",
       "folder": "About Perfect Revenge",
-      "source": "komik",
+      "source": "luacomic",
       "manga_id": "431a2339-eb2c-4840-82c1-c00529fe9c3a",
       "cover": "api/komik/About Perfect Revenge/Label/cover.jpg",
-      "total_chapters": 36,
-      "status": "Ongoing",
+      "total_chapters": 40,
+      "status": "Hiatus",
       "type": "Manhwa",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "7",
-      "kind": "Manhwa",
+      "kind": "Comic",
       "genres": [
         "romance",
         "fantasy",
         "drama",
         "josei"
-      ]
+      ],
+      "slug": "about-perfect-revenge",
+      "source_url": "https://luacomic.org/series/about-perfect-revenge",
+      "cover_url": "api/komik/About Perfect Revenge/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:20:22Z"
     },
     {
       "title": "Blood Wing Hunter",
@@ -35412,6 +35441,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T08:19:42Z",
+  "updated_at": "2026-12-26T08:20:30Z",
   "home_new_highlight": true
 }
