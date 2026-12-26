@@ -1,6 +1,6 @@
 {
   "title": "Saijaku Maou no Shinimodori Saiseitan",
-  "cover": "api/Komik1/Saijaku Maou no Shinimodori Saiseitan/kode/cover.jpg",
+  "cover": "https://komiknesia.web.id/wp-content/uploads/2026/12/cover-16431-1797199803.webp",
   "source": "komiknesia",
   "chapters": [
     {
@@ -9,6 +9,15 @@
       "folder": "cp1",
       "chapter_url": "https://komiknesia.web.id/saijaku-maou-no-shinimodori-saiseitan-chapter-1/",
       "date": "Desember 13, 2026"
+    },
+    {
+      "chapter_id": "https://komiknesia.web.id/saijaku-maou-no-shinimodori-saiseitan-chapter-2-1/",
+      "chapter_url": "https://komiknesia.web.id/saijaku-maou-no-shinimodori-saiseitan-chapter-2-1/",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "source": "komiknesia",
+      "total_pages": 0
     },
     {
       "chapter_number": 2.1,
@@ -25,6 +34,15 @@
       "date": "Desember 13, 2026"
     },
     {
+      "chapter_id": "https://komiknesia.web.id/saijaku-maou-no-shinimodori-saiseitan-chapter-3-1/",
+      "chapter_url": "https://komiknesia.web.id/saijaku-maou-no-shinimodori-saiseitan-chapter-3-1/",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "source": "komiknesia",
+      "total_pages": 0
+    },
+    {
       "chapter_number": 3.1,
       "label": "Chapter 3.1",
       "folder": "cp3_1",
@@ -37,6 +55,15 @@
       "folder": "cp3_2",
       "chapter_url": "https://komiknesia.web.id/saijaku-maou-no-shinimodori-saiseitan-chapter-3-2/",
       "date": "Desember 25, 2026"
+    },
+    {
+      "chapter_id": "https://komiknesia.web.id/saijaku-maou-no-shinimodori-saiseitan-chapter-4-1/",
+      "chapter_url": "https://komiknesia.web.id/saijaku-maou-no-shinimodori-saiseitan-chapter-4-1/",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "source": "komiknesia",
+      "total_pages": 0
     },
     {
       "chapter_number": 4.1,
@@ -53,7 +80,7 @@
       "date": "Desember 25, 2026"
     }
   ],
-  "total_chapters": 7,
+  "total_chapters": 10,
   "folder": "Saijaku Maou no Shinimodori Saiseitan",
   "slug": "saijaku-maou-no-shinimodori-saiseitan",
   "source_url": "https://komiknesia.web.id/manga/saijaku-maou-no-shinimodori-saiseitan/",
@@ -72,6 +99,6 @@
   ],
   "description": "Setelah menjalani kehidupan sebagai Raja Iblis yang penuh kegagalan, seorang penguasa terlahir kembali dalam tubuh yang jauh lebih lemah. Ia kehilangan kekuatan, pengaruh, bahkan posisi yang dulu membuat semua makhluk tunduk kepadanya. Namun, kesempatan kedua ini memberinya peluang untuk memahami kesalahan masa lalu dan membangun kembali hidupnya dari titik paling rendah.",
   "synopsis": "Setelah menjalani kehidupan sebagai Raja Iblis yang penuh kegagalan, seorang penguasa terlahir kembali dalam tubuh yang jauh lebih lemah. Ia kehilangan kekuatan, pengaruh, bahkan posisi yang dulu membuat semua makhluk tunduk kepadanya. Namun, kesempatan kedua ini memberinya peluang untuk memahami kesalahan masa lalu dan membangun kembali hidupnya dari titik paling rendah.",
-  "updated_at": "2026-12-26T08:57:24Z",
+  "updated_at": "2026-12-26T10:49:49Z",
   "cover_url": "api/Komik1/Saijaku Maou no Shinimodori Saiseitan/kode/cover.jpg"
 }
