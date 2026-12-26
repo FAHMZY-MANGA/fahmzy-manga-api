@@ -2,7 +2,7 @@
   "manga_id": "06f81bef-3156-4781-b0d0-0008d916408d",
   "title": "Never Mind the Heir, I’ll Focus On Healing",
   "folder": "Never Mind the Heir, I’ll Focus On Healing",
-  "cover": "api/komik/Never Mind the Heir, I’ll Focus On Healing/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795694652240_uy3epj.jpg",
   "country_id": "KR",
   "genres": [
     "comedy",
@@ -14,7 +14,7 @@
   ],
   "rating": "7.5",
   "description": "Aku sengaja main game buat healing setelah keluar dari perusahaan yang toksik. Tapi, aku malah masuk dan terjebak di dalam dunia game itu! Kocaknya lagi, aku bukan masuk ke tubuh mage terkuat di game itu—yang bahkan Kaisar pun gak berani macem-macem sama dia. Aku malah masuk ke tubuh cucu pertamanya yang penyakitan, namanya ‘Lion Asteria’. Parahnya, dia udah kena mana shock sampai tiga kali tapi belum juga bisa awakening. Benar-benar dianggap beban keluarga. “Kalau begini terus, bukankah Tuan Muda Kedua yang benar-benar akan menjadi Kepala Keluarga?” “Ssst! Jaga bicaramu! Bagaimana kalau ada yang dengar?” Tapi bagiku, ini malah bagus! Biarin aja mereka ngomong apa. Lagian, begitu masuk ke tubuh tuan muda kaya raya yang pengangguran begini, aku sama sekali gak tertarik sama yang namanya takhta penerus keluarga. Pokoknya di kehidupan kali ini, aku cuma mau santai, leha-leha, dan menikmati hidup yang tenang!",
-  "total_chapters": 46,
+  "total_chapters": 48,
   "chapters": [
     {
       "chapter_id": "2b76dec0-bcb1-4b4e-b6f8-a38fee24cd49",
@@ -337,6 +337,22 @@
       "label": "Chapter 46",
       "folder": "cp46",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "70ee8003-c00d-4378-ae17-2251ad05f928",
+      "chapter_number": 47,
+      "label": "Chapter 47",
+      "folder": "cp47",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "bc0bed48-307c-443a-9de2-996e94d54656",
+      "chapter_number": 48,
+      "label": "Chapter 48",
+      "folder": "cp48",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T06:08:48Z"
 }
