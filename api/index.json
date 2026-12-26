@@ -17167,19 +17167,20 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 36,
-      "source": "luacomic",
+      "total_chapters": 35,
+      "source": "komiku",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 33,
       "kode_dir": "kode",
       "kind": "Comic",
       "slug": "get-out-of-my-romance-fantasy",
-      "source_url": "https://luacomic.org/series/get-out-of-my-romance-fantasy",
+      "source_url": "https://komiku.org/manga/get-out-of-my-romance-fantasy/",
       "status": "Hiatus",
       "cover_url": "https://cdn.shinigami.gg/assets/cover/banner_1787843288731_yjgtf6.png",
       "is_new": true,
-      "updated_at": "2026-12-26T08:25:13Z"
+      "updated_at": "2026-12-26T13:59:43Z",
+      "lang": "id"
     },
     {
       "manga_id": "fb324635-d138-451e-8e24-8feca0bb6380",
@@ -17244,19 +17245,20 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 45,
-      "source": "luacomic",
+      "total_chapters": 44,
+      "source": "komiku",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 44,
       "kode_dir": "kode",
       "kind": "Comic",
-      "updated_at": "2026-12-26T08:24:41Z",
+      "updated_at": "2026-12-26T13:59:34Z",
       "slug": "im-going-to-become-the-dark-dukes-family",
-      "source_url": "https://luacomic.org/series/im-going-to-become-the-dark-dukes-family",
+      "source_url": "https://komiku.org/manga/im-going-to-become-the-dark-dukes-family/",
       "status": "Ongoing",
       "cover_url": "https://assets.shngm.id/thumbnail/cover/banner_1782980007895_0qju03.jpg",
-      "is_new": true
+      "is_new": true,
+      "lang": "id"
     },
     {
       "manga_id": "bdfa64ce-9e83-4118-a472-7ea8e12bca7f",
@@ -17269,18 +17271,20 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 49,
-      "source": "luacomic",
+      "total_chapters": 48,
+      "source": "komiku",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "kind": "Comic",
       "slug": "i-faked-a-pregnancy-but-my-husband-returned",
-      "source_url": "https://luacomic.org/series/i-faked-a-pregnancy-but-my-husband-returned",
+      "source_url": "https://komiku.org/manga/i-faked-a-pregnancy-but-my-husband-returned/",
       "status": "Hiatus",
       "cover_url": "api/komik/I Faked a Pregnancy, but My Husband Returned/Label/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T08:24:30Z"
+      "updated_at": "2026-12-26T13:59:23Z",
+      "lang": "id",
+      "latest_chapter": 48
     },
     {
       "manga_id": "b94d5724-f5b0-40c1-933c-29c00353199a",
@@ -17369,18 +17373,20 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 36,
-      "source": "luacomic",
+      "total_chapters": 35,
+      "source": "komiku",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Comic",
       "slug": "the-baddest-villainess-is-back",
-      "source_url": "https://luacomic.org/series/the-baddest-villainess-is-back",
+      "source_url": "https://komiku.org/manga/the-baddest-villainess-is-back/",
       "status": "Ongoing",
       "cover_url": "api/komik/The Baddest Villainess Is Back/Label/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T08:23:44Z"
+      "updated_at": "2026-12-26T14:00:03Z",
+      "lang": "id",
+      "latest_chapter": 36
     },
     {
       "manga_id": "fdb57dfc-c699-4838-8e20-8ff2af9fd1f8",
@@ -17493,18 +17499,20 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 36,
-      "source": "luacomic",
+      "total_chapters": 35,
+      "source": "komiku",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "kind": "Comic",
       "slug": "marked-as-the-tyrants-daughter-in-law",
-      "source_url": "https://luacomic.org/series/marked-as-the-tyrants-daughter-in-law",
+      "source_url": "https://komiku.org/manga/marked-as-the-tyrants-daughter-in-law/",
       "status": "Ongoing",
       "cover_url": "api/komik/Marked as the Tyrant’s Daughter-in-law/Label/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T08:22:44Z"
+      "updated_at": "2026-12-26T13:59:53Z",
+      "lang": "id",
+      "latest_chapter": 35
     },
     {
       "manga_id": "d79bf910-8a51-4bdc-8ffa-3663d083b25e",
@@ -52694,5 +52702,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T13:59:14Z"
+  "updated_at": "2026-12-26T14:00:13Z"
 }
