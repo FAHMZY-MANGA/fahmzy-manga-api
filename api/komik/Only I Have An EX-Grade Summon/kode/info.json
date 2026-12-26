@@ -2,7 +2,7 @@
   "manga_id": "727a1e2e-73e9-4a21-a948-2ad2568243d3",
   "title": "Only I Have An EX-Grade Summon",
   "folder": "Only I Have An EX-Grade Summon",
-  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795918699494_7ya9p3.jpg",
+  "cover": "api/komik/Only I Have An EX-Grade Summon/kode/cover.jpg",
   "country_id": "KR",
   "rating": "8.5",
   "description": "Makhluk yang dipanggil memiliki peringkat, dari rank F terendah hingga peringkat S tertinggi... tetapi ada yang aneh. “Mengapa makhluk panggilanku EX-Rank?”",
@@ -14,7 +14,9 @@
       "label": "Chapter 1",
       "folder": "cp1",
       "label_image": "",
-      "total_pages": 25
+      "total_pages": 25,
+      "chapter_url": "https://s1.shinigami.mx/chapter/c39eb788-37a2-4d87-b495-ac5434ac93fd",
+      "date": "2026-04-05"
     },
     {
       "chapter_id": "475b1206-5848-4f8a-a973-b44710c9d296",
@@ -22,7 +24,9 @@
       "label": "Chapter 2",
       "folder": "cp2",
       "label_image": "",
-      "total_pages": 22
+      "total_pages": 22,
+      "chapter_url": "https://s1.shinigami.mx/chapter/475b1206-5848-4f8a-a973-b44710c9d296",
+      "date": "2026-04-10"
     },
     {
       "chapter_id": "99a46bc8-6831-47e0-9ff1-0c1b48da9d49",
@@ -30,7 +34,9 @@
       "label": "Chapter 3",
       "folder": "cp3",
       "label_image": "",
-      "total_pages": 23
+      "total_pages": 23,
+      "chapter_url": "https://s1.shinigami.mx/chapter/99a46bc8-6831-47e0-9ff1-0c1b48da9d49",
+      "date": "2026-04-10"
     },
     {
       "chapter_id": "8a848fa9-b6e4-49b9-9c48-ba558481d7de",
@@ -38,7 +44,9 @@
       "label": "Chapter 4",
       "folder": "cp4",
       "label_image": "",
-      "total_pages": 23
+      "total_pages": 23,
+      "chapter_url": "https://s1.shinigami.mx/chapter/8a848fa9-b6e4-49b9-9c48-ba558481d7de",
+      "date": "2026-04-10"
     },
     {
       "chapter_id": "8e5a2f81-dfb7-4703-a9f4-87061ab1c768",
@@ -46,7 +54,9 @@
       "label": "Chapter 5",
       "folder": "cp5",
       "label_image": "",
-      "total_pages": 19
+      "total_pages": 19,
+      "chapter_url": "https://s1.shinigami.mx/chapter/8e5a2f81-dfb7-4703-a9f4-87061ab1c768",
+      "date": "2026-04-11"
     },
     {
       "chapter_id": "41100b84-39d8-4818-bfc1-aca9f5f42bc3",
@@ -54,7 +64,9 @@
       "label": "Chapter 6",
       "folder": "cp6",
       "label_image": "",
-      "total_pages": 22
+      "total_pages": 22,
+      "chapter_url": "https://s1.shinigami.mx/chapter/41100b84-39d8-4818-bfc1-aca9f5f42bc3",
+      "date": "2026-04-11"
     },
     {
       "chapter_id": "7d08decf-3127-4547-b3fb-d36cd7a52052",
@@ -62,7 +74,9 @@
       "label": "Chapter 7",
       "folder": "cp7",
       "label_image": "",
-      "total_pages": 21
+      "total_pages": 21,
+      "chapter_url": "https://s1.shinigami.mx/chapter/7d08decf-3127-4547-b3fb-d36cd7a52052",
+      "date": "2026-04-11"
     },
     {
       "chapter_id": "63d3b868-efb5-44a2-a16f-01d5cb12df73",
@@ -70,7 +84,9 @@
       "label": "Chapter 8",
       "folder": "cp8",
       "label_image": "",
-      "total_pages": 23
+      "total_pages": 23,
+      "chapter_url": "https://s1.shinigami.mx/chapter/63d3b868-efb5-44a2-a16f-01d5cb12df73",
+      "date": "2026-04-11"
     },
     {
       "chapter_id": "533061ea-fced-4412-b8c8-008a2b7db125",
@@ -78,7 +94,9 @@
       "label": "Chapter 9",
       "folder": "cp9",
       "label_image": "",
-      "total_pages": 19
+      "total_pages": 19,
+      "chapter_url": "https://s1.shinigami.mx/chapter/533061ea-fced-4412-b8c8-008a2b7db125",
+      "date": "2026-04-11"
     },
     {
       "chapter_id": "2c595e2c-7b6e-4a15-b1f7-f70675483106",
@@ -86,7 +104,9 @@
       "label": "Chapter 10",
       "folder": "cp10",
       "label_image": "",
-      "total_pages": 18
+      "total_pages": 18,
+      "chapter_url": "https://s1.shinigami.mx/chapter/2c595e2c-7b6e-4a15-b1f7-f70675483106",
+      "date": "2026-04-11"
     },
     {
       "chapter_id": "507661dc-4431-4500-80fc-0098c2e283f3",
@@ -94,7 +114,9 @@
       "label": "Chapter 11",
       "folder": "cp11",
       "label_image": "",
-      "total_pages": 2
+      "total_pages": 2,
+      "chapter_url": "https://s1.shinigami.mx/chapter/507661dc-4431-4500-80fc-0098c2e283f3",
+      "date": "2026-04-11"
     },
     {
       "chapter_id": "18362fb3-4097-4a05-8238-3d641158486f",
@@ -102,280 +124,379 @@
       "label": "Chapter 12",
       "folder": "cp12",
       "label_image": "",
-      "total_pages": 21
+      "total_pages": 21,
+      "chapter_url": "https://s1.shinigami.mx/chapter/18362fb3-4097-4a05-8238-3d641158486f",
+      "date": "2026-04-11"
     },
     {
       "chapter_id": "ad189694-5670-4ae1-98d1-e04fb4d55e98",
       "chapter_number": 13,
       "label": "Chapter 13",
       "folder": "cp13",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/ad189694-5670-4ae1-98d1-e04fb4d55e98",
+      "date": "2026-04-11"
     },
     {
       "chapter_id": "7ca31945-d498-4108-9990-8b703d967a5c",
       "chapter_number": 14,
       "label": "Chapter 14",
       "folder": "cp14",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/7ca31945-d498-4108-9990-8b703d967a5c",
+      "date": "2026-04-11"
     },
     {
       "chapter_id": "fa14420c-0053-4986-ab0c-868887fdfc97",
       "chapter_number": 15,
       "label": "Chapter 15",
       "folder": "cp15",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/fa14420c-0053-4986-ab0c-868887fdfc97",
+      "date": "2026-04-11"
     },
     {
       "chapter_id": "1f9fca1b-6dd4-418d-a642-5d0b6ddf428c",
       "chapter_number": 16,
       "label": "Chapter 16",
       "folder": "cp16",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/1f9fca1b-6dd4-418d-a642-5d0b6ddf428c",
+      "date": "2026-04-11"
     },
     {
       "chapter_id": "8f61d487-719b-4a16-9a7f-98fcfc253d5c",
       "chapter_number": 17,
       "label": "Chapter 17",
       "folder": "cp17",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/8f61d487-719b-4a16-9a7f-98fcfc253d5c",
+      "date": "2026-04-11"
     },
     {
       "chapter_id": "d94083aa-a1cc-48c3-b062-c0e4ef4ea3e8",
       "chapter_number": 18,
       "label": "Chapter 18",
       "folder": "cp18",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/d94083aa-a1cc-48c3-b062-c0e4ef4ea3e8",
+      "date": "2026-04-12"
     },
     {
       "chapter_id": "161dfa78-b613-43de-a4bd-54060ae1e60e",
       "chapter_number": 19,
       "label": "Chapter 19",
       "folder": "cp19",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/161dfa78-b613-43de-a4bd-54060ae1e60e",
+      "date": "2026-04-12"
     },
     {
       "chapter_id": "8a35f428-6962-4d39-b33b-33ee17160791",
       "chapter_number": 20,
       "label": "Chapter 20",
       "folder": "cp20",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/8a35f428-6962-4d39-b33b-33ee17160791",
+      "date": "2026-04-12"
     },
     {
       "chapter_id": "be1286f0-c052-40cc-a050-77cf1ba40a80",
       "chapter_number": 21,
       "label": "Chapter 21",
       "folder": "cp21",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/be1286f0-c052-40cc-a050-77cf1ba40a80",
+      "date": "2026-04-18"
     },
     {
       "chapter_id": "e04c0ff7-c4c8-4d1c-b494-849c608951c3",
       "chapter_number": 22,
       "label": "Chapter 22",
       "folder": "cp22",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/e04c0ff7-c4c8-4d1c-b494-849c608951c3",
+      "date": "2026-04-24"
     },
     {
       "chapter_id": "d3008dfd-48d9-453c-8bee-ac476ea46307",
       "chapter_number": 23,
       "label": "Chapter 23",
       "folder": "cp23",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/d3008dfd-48d9-453c-8bee-ac476ea46307",
+      "date": "2026-05-02"
     },
     {
       "chapter_id": "186a1ca3-498b-4e6f-9cb2-67c6994f3dd9",
       "chapter_number": 24,
       "label": "Chapter 24",
       "folder": "cp24",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/186a1ca3-498b-4e6f-9cb2-67c6994f3dd9",
+      "date": "2026-05-08"
     },
     {
       "chapter_id": "bda59d76-1093-48bf-aae5-0f25d181e9c0",
       "chapter_number": 25,
       "label": "Chapter 25",
       "folder": "cp25",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/bda59d76-1093-48bf-aae5-0f25d181e9c0",
+      "date": "2026-05-16"
     },
     {
       "chapter_id": "e68eaf6e-ca9e-4871-81dd-ea76fa30f9ae",
       "chapter_number": 26,
       "label": "Chapter 26",
       "folder": "cp26",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/e68eaf6e-ca9e-4871-81dd-ea76fa30f9ae",
+      "date": "2026-05-30"
     },
     {
       "chapter_id": "037d40c3-d3ca-4543-9324-5151e4cbd7ab",
       "chapter_number": 27,
       "label": "Chapter 27",
       "folder": "cp27",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/037d40c3-d3ca-4543-9324-5151e4cbd7ab",
+      "date": "2026-06-06"
     },
     {
       "chapter_id": "dd563b47-f418-4ce9-8a2d-51f3f83fa275",
       "chapter_number": 28,
       "label": "Chapter 28",
       "folder": "cp28",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/dd563b47-f418-4ce9-8a2d-51f3f83fa275",
+      "date": "2026-06-13"
     },
     {
       "chapter_id": "896cdba3-2549-4337-8998-56584c81822d",
       "chapter_number": 29,
       "label": "Chapter 29",
       "folder": "cp29",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/896cdba3-2549-4337-8998-56584c81822d",
+      "date": "2026-06-20"
     },
     {
       "chapter_id": "c8672b6b-99eb-4ba3-9c64-998e3d0a72d1",
       "chapter_number": 30,
       "label": "Chapter 30",
       "folder": "cp30",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/c8672b6b-99eb-4ba3-9c64-998e3d0a72d1",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "37a8672d-5941-462c-948b-47dab77377a7",
       "chapter_number": 31,
       "label": "Chapter 31",
       "folder": "cp31",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/37a8672d-5941-462c-948b-47dab77377a7",
+      "date": "2026-07-11"
     },
     {
       "chapter_id": "8853a627-c987-4f1c-ad56-01f5f03a82ac",
       "chapter_number": 32,
       "label": "Chapter 32",
       "folder": "cp32",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/8853a627-c987-4f1c-ad56-01f5f03a82ac",
+      "date": "2026-07-18"
     },
     {
       "chapter_id": "d77b7d2f-c1c7-4710-8e22-d1ec7527dc1f",
       "chapter_number": 33,
       "label": "Chapter 33",
       "folder": "cp33",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/d77b7d2f-c1c7-4710-8e22-d1ec7527dc1f",
+      "date": "2026-07-24"
     },
     {
       "chapter_id": "94bec9f9-3e7e-4bbc-a69b-100d1e4ae42c",
       "chapter_number": 34,
       "label": "Chapter 34",
       "folder": "cp34",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/94bec9f9-3e7e-4bbc-a69b-100d1e4ae42c",
+      "date": "2026-08-01"
     },
     {
       "chapter_id": "ecd0ba8c-ee37-49e5-b3d4-b7b1448f9cf2",
       "chapter_number": 35,
       "label": "Chapter 35",
       "folder": "cp35",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/ecd0ba8c-ee37-49e5-b3d4-b7b1448f9cf2",
+      "date": "2026-08-08"
     },
     {
       "chapter_id": "18e45e93-961d-45c8-8afb-9aef12f08657",
       "chapter_number": 36,
       "label": "Chapter 36",
       "folder": "cp36",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/18e45e93-961d-45c8-8afb-9aef12f08657",
+      "date": "2026-08-20"
     },
     {
       "chapter_id": "720fc25f-b0a2-429c-9de5-d52f46ee5f41",
       "chapter_number": 37,
       "label": "Chapter 37",
       "folder": "cp37",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/720fc25f-b0a2-429c-9de5-d52f46ee5f41",
+      "date": "2026-08-27"
     },
     {
       "chapter_id": "46774753-503c-4010-8f2f-d29107166ace",
       "chapter_number": 38,
       "label": "Chapter 38",
       "folder": "cp38",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/46774753-503c-4010-8f2f-d29107166ace",
+      "date": "2026-09-03"
     },
     {
       "chapter_id": "11fc6cad-db08-4638-97ad-0827f519a0cd",
       "chapter_number": 39,
       "label": "Chapter 39",
       "folder": "cp39",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/11fc6cad-db08-4638-97ad-0827f519a0cd",
+      "date": "2026-09-10"
     },
     {
       "chapter_id": "2a887592-8b88-408e-8e4c-d287f180e2fe",
       "chapter_number": 40,
       "label": "Chapter 40",
       "folder": "cp40",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/2a887592-8b88-408e-8e4c-d287f180e2fe",
+      "date": "2026-09-17"
     },
     {
       "chapter_id": "99b8adf9-ad8e-4faa-abb9-adf02cdf360d",
       "chapter_number": 41,
       "label": "Chapter 41",
       "folder": "cp41",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/99b8adf9-ad8e-4faa-abb9-adf02cdf360d",
+      "date": "2026-10-01"
     },
     {
       "chapter_id": "5dfedbe8-6b0c-4855-8d29-fc3df4851bae",
       "chapter_number": 42,
       "label": "Chapter 42",
       "folder": "cp42",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/5dfedbe8-6b0c-4855-8d29-fc3df4851bae",
+      "date": "2026-10-08"
     },
     {
       "chapter_id": "814c35d4-ca10-4b15-99eb-683bcbb16048",
       "chapter_number": 43,
       "label": "Chapter 43",
       "folder": "cp43",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/814c35d4-ca10-4b15-99eb-683bcbb16048",
+      "date": "2026-10-15"
     },
     {
       "chapter_id": "06bee70d-ec3d-4288-b80c-e75e991b848d",
       "chapter_number": 44,
       "label": "Chapter 44",
       "folder": "cp44",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/06bee70d-ec3d-4288-b80c-e75e991b848d",
+      "date": "2026-10-22"
     },
     {
       "chapter_id": "54a71318-f6ac-4db0-8d73-018b4cbf27c1",
       "chapter_number": 45,
       "label": "Chapter 45",
       "folder": "cp45",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/54a71318-f6ac-4db0-8d73-018b4cbf27c1",
+      "date": "2026-10-29"
     },
     {
       "chapter_id": "2458a2ff-8bc6-4670-9a71-88d636c9d389",
       "chapter_number": 46,
       "label": "Chapter 46",
       "folder": "cp46",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/2458a2ff-8bc6-4670-9a71-88d636c9d389",
+      "date": "2026-11-12"
     },
     {
       "chapter_id": "e0727127-78ea-4df2-aaab-ed0194afe95f",
       "chapter_number": 47,
       "label": "Chapter 47",
       "folder": "cp47",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/e0727127-78ea-4df2-aaab-ed0194afe95f",
+      "date": "2026-11-19"
     },
     {
       "chapter_id": "8b9073ff-8edc-42c0-badb-48495d63cdfd",
       "chapter_number": 48,
       "label": "Chapter 48",
       "folder": "cp48",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/8b9073ff-8edc-42c0-badb-48495d63cdfd",
+      "date": "2026-11-26"
     },
     {
       "chapter_id": "0aa01de3-1ef7-4b5c-a271-53374b0b151a",
       "chapter_number": 49,
       "label": "Chapter 49",
       "folder": "cp49",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/0aa01de3-1ef7-4b5c-a271-53374b0b151a",
+      "date": "2026-12-03"
     },
     {
       "chapter_id": "800b27e6-01ca-45da-8bd9-761fc9405114",
       "chapter_number": 50,
       "label": "Chapter 50",
       "folder": "cp50",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/800b27e6-01ca-45da-8bd9-761fc9405114",
+      "date": "2026-12-10"
     },
     {
       "chapter_id": "c1537fc6-2c1c-464d-a6bf-6b20ee03441a",
       "chapter_number": 51,
       "label": "Chapter 51",
       "folder": "cp51",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/c1537fc6-2c1c-464d-a6bf-6b20ee03441a",
+      "date": "2026-12-17"
     }
-  ]
+  ],
+  "slug": "only-i-have-an-ex-grade-summon",
+  "source": "shinigami",
+  "source_url": "https://s1.shinigami.mx/series/727a1e2e-73e9-4a21-a948-2ad2568243d3",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manhwa",
+  "status": "Ongoing",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Drama",
+    "Supernatural",
+    "Mystery"
+  ],
+  "synopsis": "Makhluk yang dipanggil memiliki peringkat, dari rank F terendah hingga peringkat S tertinggi... tetapi ada yang aneh. “Mengapa makhluk panggilanku EX-Rank?”",
+  "updated_at": "2026-12-26T15:05:11Z",
+  "cover_url": "api/komik/Only I Have An EX-Grade Summon/kode/cover.jpg"
 }
