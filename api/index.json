@@ -2851,7 +2851,7 @@
       "folder": "The Butler of the Swordmaster Family Was the Hero Emperor",
       "source": "shinigami",
       "manga_id": "7f51d250-38be-43f9-bea9-a68e30cb5465",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795780089994_pxxtqf.webp",
+      "cover": "api/Komik1/The Butler of the Swordmaster Family Was the Hero Emperor/Kode/cover.jpg",
       "total_chapters": 36,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -2860,12 +2860,17 @@
       "rating": "7.5",
       "kind": "Manga",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen"
+        "Action",
+        "Fantasy",
+        "Shounen"
       ],
       "latest_chapter": 36,
-      "updated_at": "2026-12-26T10:49:49Z"
+      "updated_at": "2026-12-26T15:56:43Z",
+      "slug": "the-butler-of-the-swordmaster-family-was-the-hero-emperor",
+      "source_url": "https://s1.shinigami.mx/series/7f51d250-38be-43f9-bea9-a68e30cb5465",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Butler of the Swordmaster Family Was the Hero Emperor/Kode/cover.jpg",
+      "description": "Kaisar Pahlawan Crowley adalah pejuang terkuat umat manusia. Setelah mengalahkan para iblis dan memperoleh keabadian dari buah Pohon Dunia, ia tiba-tiba dikhianati dan dibunuh oleh sahabat terbaiknya, Penyihir Agung Raphael. Dua ratus tahun"
     },
     {
       "title": "Futoku no Guild",
@@ -47802,9 +47807,9 @@
     {
       "title": "Prison Guard Zero",
       "folder": "Prison Guard Zero",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "5f3a3dc4-8ebd-48f0-b7b9-29a499efdf07",
-      "cover": "https://cdn.shinigami.gg/assets/image/49967baf-70a0-440e-8fc9-62426a2377ba.jpg",
+      "cover": "api/komik/Prison Guard Zero/Kode/cover.jpg",
       "total_chapters": 35,
       "base": "komik",
       "bucket": "komik",
@@ -47814,22 +47819,27 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "seinen",
-        "mystery",
-        "crime"
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Seinen",
+        "Mystery",
+        "Crime"
       ],
       "titleNo": 8827,
-      "source_url": "https://www.webtoons.com/id/action/prison-guard-zero/list?title_no=8827&sort=NEWEST"
+      "source_url": "https://s1.shinigami.mx/series/5f3a3dc4-8ebd-48f0-b7b9-29a499efdf07",
+      "slug": "prison-guard-zero",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:56:11Z",
+      "cover_url": "api/komik/Prison Guard Zero/Kode/cover.jpg",
+      "description": "Ji-hoon, mantan anggota unit pasukan khusus rahasia di bawah Kantor Perencanaan Operasi Khusus Markas Besar Angkatan Darat Republik Korea’, kembali dari penempatan lama di luar negeri hanya untuk menerima berita buruk: adik perempuannya Ji-"
     },
     {
       "title": "Secret Player",
       "folder": "Secret Player",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "a074b082-706e-4899-aab3-b7c0b17bf93f",
-      "cover": "https://cdn.shinigami.gg/assets/cover/20a130e432ed.jpeg",
+      "cover": "api/komik/Secret Player/Label/cover.jpg",
       "total_chapters": 35,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -47838,19 +47848,26 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "sci-fi"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "slug": "secret-player",
+      "source_url": "https://s1.shinigami.mx/series/a074b082-706e-4899-aab3-b7c0b17bf93f",
+      "status": "Ongoing",
+      "latest_chapter": 35,
+      "updated_at": "2026-12-26T15:56:23Z",
+      "cover_url": "api/komik/Secret Player/Label/cover.jpg",
+      "description": "Authornya sama dengan yang nulis lek gunawan dari Disasterclass Hero PulangPulang Kerumah Keluarga dibantai orang tak dikenal tibatiba dapat telpon kalau mau keluarga kembali disuruh jadi player Moonton bercanda Yawes lah tunggu apa lagi Ga"
     },
     {
       "title": "Start by changing your job to the God of Wealth and taming billions of divine pets!",
       "folder": "Start by changing your job to the God of Wealth and taming billions of divine pets!",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "cc913e1f-a980-4a53-be80-749c5333fb19",
-      "cover": "https://cdn.shinigami.gg/assets/image/f39165df-da5e-49ee-aa96-2bdb6bcaa4a0.jpg",
+      "cover": "api/komik/Start by changing your job to the God of Wealth and taming billions of divine pets!/Label/cover.jpg",
       "total_chapters": 35,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -47859,20 +47876,27 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "start-by-changing-your-job-to-the-god-of-wealth-and-taming-billions-of-divine-pets",
+      "source_url": "https://s1.shinigami.mx/series/cc913e1f-a980-4a53-be80-749c5333fb19",
+      "status": "Ongoing",
+      "latest_chapter": 35,
+      "updated_at": "2026-12-26T15:56:35Z",
+      "cover_url": "api/komik/Start by changing your job to the God of Wealth and taming billions of divine pets!/Label/cover.jpg",
+      "description": "Permainan apokaliptik telah melanda dunia, menyatu dengan dunia nyata, dan tatanan telah runtuh. Dalam kehidupan terakhir, Ye Xiao mencoba yang terbaik untuk menempatkan tunangannya Liu Ruyan di altar. Tanpa diduga, pada hari pertunangan me"
     },
     {
       "title": "The Genius Girl Who Hides the Martial World’s Public Enemy",
       "folder": "The Genius Girl Who Hides the Martial World’s Public Enemy",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "3034fbf8-513b-4506-a5f4-ab1d52b09a25",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771245224748_cexepg.jpg",
+      "cover": "api/Komik1/The Genius Girl Who Hides the Martial World’s Public Enemy/Kode/cover.jpg",
       "total_chapters": 35,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -47881,19 +47905,25 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "martial arts",
-        "shoujo"
+        "Action",
+        "Adventure",
+        "Martial Arts",
+        "Shoujo"
       ],
-      "latest_chapter": 35
+      "latest_chapter": 35,
+      "slug": "the-genius-girl-who-hides-the-martial-worlds-public-enemy",
+      "source_url": "https://s1.shinigami.mx/series/3034fbf8-513b-4506-a5f4-ab1d52b09a25",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:56:54Z",
+      "cover_url": "api/Komik1/The Genius Girl Who Hides the Martial World’s Public Enemy/Kode/cover.jpg",
+      "description": "Petualangan Wuxia Imut dan Menggemaskan Seorang Gadis Jenius yang Menyembunyikan Statusnya sebagai Musuh Publik Murim! Di hadapan pendekar pedang Dokgo Hyeon, yang kehilangan kekuatan dalam dan hidup terisolasi dari dunia, tiba-tiba muncul "
     },
     {
       "title": "The Main Characters That Only I Know",
       "folder": "The Main Characters That Only I Know",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "cde509ad-1a15-4292-9fdc-9321695ac3d8",
-      "cover": "https://cdn.shinigami.gg/assets/cover/da51b00b9047.png",
+      "cover": "api/Komik1/The Main Characters That Only I Know/Kode/cover.jpg",
       "total_chapters": 35,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -47903,10 +47933,16 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "slug": "the-main-characters-that-only-i-know",
+      "source_url": "https://s1.shinigami.mx/series/cde509ad-1a15-4292-9fdc-9321695ac3d8",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:57:06Z",
+      "cover_url": "api/Komik1/The Main Characters That Only I Know/Kode/cover.jpg",
+      "description": "Oleh Penulis yang membawakanmu academys undercover professor Jika aku diberi kesempatan lagi 10 tahun setelah kiamat dimulai di Bumi sementara dia menghadapi kematian yang akan segera terjadi Yoohyun dipenuhi dengan penyesalan Saat itu sebu"
     },
     {
       "title": "The Margrave’s Worthless Mage",
@@ -47965,9 +48001,9 @@
     {
       "title": "Zensei wa Ken Mikado. Konjou Kuzu Ouji",
       "folder": "Zensei wa Ken Mikado. Konjou Kuzu Ouji",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "f5734852-7612-4057-be70-23b4b3b040b7",
-      "cover": "https://cdn.shinigami.gg/assets/cover/15f4be5c4dc4.webp",
+      "cover": "api/Komik1/Zensei wa Ken Mikado. Konjou Kuzu Ouji/Kode/cover.jpg",
       "total_chapters": 32,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -47977,11 +48013,17 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "slug": "zensei-wa-ken-mikado-konjou-kuzu-ouji",
+      "source_url": "https://s1.shinigami.mx/series/f5734852-7612-4057-be70-23b4b3b040b7",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:57:18Z",
+      "cover_url": "api/Komik1/Zensei wa Ken Mikado. Konjou Kuzu Ouji/Kode/cover.jpg",
+      "description": "Dahulu kala ada seorang pendekar pedang yang memegang pedang hidup dengan pedang dan mati oleh pedang Setelah berharihari dan berbulanbulan pertempuran pendekar pedang itu memilih kematian atas kehendaknya sendiri tetapi terlahir kembali se"
     },
     {
       "title": "Gods’ Gambit",
@@ -48008,9 +48050,9 @@
     {
       "title": "The Tale of the Skeleton Messenger",
       "folder": "The Tale of the Skeleton Messenger",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "469efd85-0c74-41cd-9ead-2f25e5085716",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1769246395478_iczhqb.jpg",
+      "cover": "api/Komik1/The Tale of the Skeleton Messenger/Kode/cover.jpg",
       "total_chapters": 35,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -48020,15 +48062,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "seinen",
-        "horror",
-        "supernatural",
-        "tragedy"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Seinen",
+        "Horror",
+        "Supernatural",
+        "Tragedy"
+      ],
+      "slug": "the-tale-of-the-skeleton-messenger",
+      "source_url": "https://s1.shinigami.mx/series/469efd85-0c74-41cd-9ead-2f25e5085716",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:55:39Z",
+      "cover_url": "api/Komik1/The Tale of the Skeleton Messenger/Kode/cover.jpg",
+      "description": "120 tahun setelah kematian Kaisar, utusan Kaisar dan mantan anggota kelompok pahlawan, Benrira, terbangun. Setelah kehilangan murid kesayangannya karena tanah air yang korup, ia memutuskan untuk menyampaikan pesan terakhir Kaisar. \"Akulah u"
     },
     {
       "title": "Artifact Reading Appraiser",
@@ -48168,9 +48216,9 @@
     {
       "title": "Revenger Apocalypse of Vengeance",
       "folder": "Revenger Apocalypse of Vengeance",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "8eb4bea5-177b-4273-b618-c72d3f1a249c",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771577226681_8lijyx.jpg",
+      "cover": "api/Komik1/Revenger Apocalypse of Vengeance/Kode/cover.jpg",
       "total_chapters": 34,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -48179,12 +48227,18 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "shounen"
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Shounen"
       ],
-      "latest_chapter": 34
+      "latest_chapter": 34,
+      "slug": "revenger-apocalypse-of-vengeance",
+      "source_url": "https://s1.shinigami.mx/series/8eb4bea5-177b-4273-b618-c72d3f1a249c",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:55:51Z",
+      "cover_url": "api/Komik1/Revenger Apocalypse of Vengeance/Kode/cover.jpg",
+      "description": "Lima tahun lalu, sebuah bencana besar menghancurkan kehidupan damai umat manusia hanya dalam satu hari. Sejak saat itu, muncullah “Zona Khusus” misterius di berbagai penjuru dunia, masing-masing dengan tingkat kesulitannya sendiri. Maya Ich"
     },
     {
       "title": "Sandmancer Of The Scorched Desert",
@@ -48246,10 +48300,10 @@
     {
       "title": "The Return of the Scorned Genius",
       "folder": "The Return of the Scorned Genius",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "eae1154c-2bf1-44db-9e53-7dc1f42ed959",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795780638933_7przuk.jpg",
-      "total_chapters": 34,
+      "cover": "api/komik/The Return of the Scorned Genius/Label/cover.jpg",
+      "total_chapters": 36,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -48257,10 +48311,17 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "the-return-of-the-scorned-genius",
+      "source_url": "https://s1.shinigami.mx/series/eae1154c-2bf1-44db-9e53-7dc1f42ed959",
+      "status": "Ongoing",
+      "latest_chapter": 36,
+      "updated_at": "2026-12-26T15:56:02Z",
+      "cover_url": "api/komik/The Return of the Scorned Genius/Label/cover.jpg",
+      "description": "Di dunia di mana kemampuan khusus yang disebut \\*\\*“Job”\\*\\* menentukan seluruh nasib seseorang, Chiyuan Suou pernah dikenal sebagai seorang jenius tak tertandingi setelah berhasil mencapai tingkat resonansi yang bahkan melampaui 100%. Namu"
     },
     {
       "manga_id": "125c60ef-f4dc-4e7d-96ed-abea699f8b75",
@@ -87807,5 +87868,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:55:29Z"
+  "updated_at": "2026-12-26T15:57:30Z"
 }
