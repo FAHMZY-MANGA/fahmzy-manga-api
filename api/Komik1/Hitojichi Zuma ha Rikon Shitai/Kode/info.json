@@ -3,7 +3,7 @@
   "manga_id": "",
   "source": "komiknesia",
   "source_url": "https://komiknesia.web.id/manga/hitojichi-zuma-ha-rikon-shitai/",
-  "cover": "https://komiknesia.web.id/wp-content/uploads/2026/11/cover-1557-1795941777.webp",
+  "cover": "api/Komik1/Hitojichi Zuma ha Rikon Shitai/Kode/cover.jpg",
   "chapters": [
     {
       "chapter_id": "https://komiknesia.web.id/hitojichi-zuma-ha-rikon-shitai-chapter-2/",
@@ -33,40 +33,32 @@
       "total_pages": 54
     },
     {
-      "chapter_id": "https://komiknesia.web.id/hitojichi-zuma-ha-rikon-shitai-chapter-10/",
-      "chapter_url": "https://komiknesia.web.id/hitojichi-zuma-ha-rikon-shitai-chapter-10/",
       "chapter_number": 10,
       "label": "Chapter 10",
       "folder": "cp10",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/hitojichi-zuma-ha-rikon-shitai-chapter-10/",
+      "date": "November 29, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/hitojichi-zuma-ha-rikon-shitai-chapter-11/",
-      "chapter_url": "https://komiknesia.web.id/hitojichi-zuma-ha-rikon-shitai-chapter-11/",
       "chapter_number": 11,
       "label": "Chapter 11",
       "folder": "cp11",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/hitojichi-zuma-ha-rikon-shitai-chapter-11/",
+      "date": "November 29, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/hitojichi-zuma-ha-rikon-shitai-chapter-12/",
-      "chapter_url": "https://komiknesia.web.id/hitojichi-zuma-ha-rikon-shitai-chapter-12/",
       "chapter_number": 12,
       "label": "Chapter 12",
       "folder": "cp12",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/hitojichi-zuma-ha-rikon-shitai-chapter-12/",
+      "date": "November 29, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/hitojichi-zuma-ha-rikon-shitai-chapter-13/",
-      "chapter_url": "https://komiknesia.web.id/hitojichi-zuma-ha-rikon-shitai-chapter-13/",
       "chapter_number": 13,
       "label": "Chapter 13",
       "folder": "cp13",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/hitojichi-zuma-ha-rikon-shitai-chapter-13/",
+      "date": "November 29, 2026"
     },
     {
       "chapter_id": "https://komiknesia.web.id/hitojichi-zuma-ha-rikon-shitai-chapter-14/",
@@ -97,6 +89,20 @@
     }
   ],
   "total_chapters": 10,
-  "updated_at": "2026-12-25T21:08:09Z",
-  "folder": "Hitojichi Zuma ha Rikon Shitai"
+  "updated_at": "2026-12-26T09:01:33Z",
+  "folder": "Hitojichi Zuma ha Rikon Shitai",
+  "slug": "hitojichi-zuma-ha-rikon-shitai",
+  "bucket": "Komik1",
+  "base": "Komik1",
+  "kode_dir": "Kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Fantasy",
+    "Josei",
+    "Romance"
+  ],
+  "description": "Seorang perempuan mendapati dirinya terjebak dalam pernikahan yang tidak pernah benar-benar ia inginkan. Karena keadaan tertentu, ia menjadi seperti sandera dalam hubungan tersebut dan harus menghadapi tekanan, rahasia, serta batasan yang membuatnya sulit mengambil keputusan sendiri. Di tengah situasi yang semakin rumit, perceraian menjadi satu-satunya jalan untuk merebut kembali kebebasannya.",
+  "synopsis": "Seorang perempuan mendapati dirinya terjebak dalam pernikahan yang tidak pernah benar-benar ia inginkan. Karena keadaan tertentu, ia menjadi seperti sandera dalam hubungan tersebut dan harus menghadapi tekanan, rahasia, serta batasan yang membuatnya sulit mengambil keputusan sendiri. Di tengah situasi yang semakin rumit, perceraian menjadi satu-satunya jalan untuk merebut kembali kebebasannya.",
+  "cover_url": "api/Komik1/Hitojichi Zuma ha Rikon Shitai/Kode/cover.jpg"
 }
