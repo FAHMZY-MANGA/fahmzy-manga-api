@@ -2,7 +2,7 @@
   "manga_id": "17a855c5-1763-417e-961d-968c8aaa6348",
   "title": "Obshchaka",
   "folder": "Obshchaka",
-  "cover": "api/komik/Obshchaka/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771062451138_ii1em5.jpg",
   "country_id": "KR",
   "genres": [
     "action",
@@ -10,7 +10,7 @@
   ],
   "rating": "7.5",
   "description": "Spin-off pertama dari Baek XXX Upaya pembunuhan terhadap Big Boss mafia Rusia. Pengkhianatan yang mengincar kekuasaan menghancurkan organisasi. Obshchak Boris memilih balas dendam di hadapan darah sahabat terdekatnya.",
-  "total_chapters": 47,
+  "total_chapters": 49,
   "chapters": [
     {
       "chapter_id": "0c61a882-40ca-498c-a009-0deb8eb45778",
@@ -340,6 +340,22 @@
       "label": "Chapter 48",
       "folder": "cp48",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "17b36073-7e64-49c2-a1d9-08b057e9f9ac",
+      "chapter_number": 49,
+      "label": "Chapter 49",
+      "folder": "cp49",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "adba868d-e97c-4ba7-977a-28a9623a77cd",
+      "chapter_number": 50,
+      "label": "Chapter 50",
+      "folder": "cp50",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
