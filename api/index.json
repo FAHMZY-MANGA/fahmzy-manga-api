@@ -23533,11 +23533,11 @@
     {
       "title": "Record of Lodoss War The Necromancer Queen",
       "folder": "Record of Lodoss War The Necromancer Queen",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "1ed6dbc1-aa49-4dce-9dd8-7791419ec1b5",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1779113906292_2qbnp9.jpg",
+      "cover": "api/Komik1/Record of Lodoss War The Necromancer Queen/Kode/cover.jpg",
       "total_chapters": 24,
-      "updated_at": "2026-12-24T21:40:28Z",
+      "updated_at": "2026-12-26T15:42:31Z",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 23,
@@ -23546,11 +23546,16 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "record-of-lodoss-war-the-necromancer-queen",
+      "source_url": "https://s1.shinigami.mx/series/1ed6dbc1-aa49-4dce-9dd8-7791419ec1b5",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Record of Lodoss War The Necromancer Queen/Kode/cover.jpg",
+      "description": "Nectrella, seorang ahli sihir necromancer keturunan dari darah Kastul. Untuk merebut kembali kekasihnya yang ditawan olehnya, Tain si berserker terjun ke dalam pertempuran hidup dan mati."
     },
     {
       "title": "The Wandering Knight’s Survival Manual",
@@ -51317,9 +51322,9 @@
     {
       "title": "The Heavenly Path’s Annihilation",
       "folder": "The Heavenly Path’s Annihilation",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "b4b8a03b-02d0-497b-b95b-d66042f55c1d",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1782980348282_ri333u.jpg",
+      "cover": "api/komik/The Heavenly Path’s Annihilation/Label/cover.jpg",
       "total_chapters": 23,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -51328,13 +51333,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "supernatural",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Shounen"
+      ],
+      "slug": "the-heavenly-paths-annihilation",
+      "source_url": "https://s1.shinigami.mx/series/b4b8a03b-02d0-497b-b95b-d66042f55c1d",
+      "status": "Ongoing",
+      "latest_chapter": 23,
+      "updated_at": "2026-12-26T15:42:41Z",
+      "cover_url": "api/komik/The Heavenly Path’s Annihilation/Label/cover.jpg",
+      "description": "Park Tae-woong, seorang siswa SMA berusia 17 tahun, menghadapi serangkaian peristiwa luar biasa yang mengubah total jalan hidupnya setelah ia mengalami kematian akibat situasi tertentu."
     },
     {
       "title": "Tenmaku no Jaadugar",
@@ -51444,9 +51456,9 @@
     {
       "title": "Immortal Maestro",
       "folder": "Immortal Maestro",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "56e081be-c400-4ba9-a28e-4669e2988cc4",
-      "cover": "https://cdn.shinigami.gg/assets/cover/a9991c0f7ecf.jpeg",
+      "cover": "api/komik/Immortal Maestro/Kode/cover.jpg",
       "total_chapters": 22,
       "base": "komik",
       "bucket": "komik",
@@ -51455,12 +51467,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "shounen"
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Shounen"
       ],
-      "latest_chapter": 22
+      "latest_chapter": 22,
+      "slug": "immortal-maestro",
+      "source_url": "https://s1.shinigami.mx/series/56e081be-c400-4ba9-a28e-4669e2988cc4",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:41:28Z",
+      "cover_url": "api/komik/Immortal Maestro/Kode/cover.jpg",
+      "description": "Orang yang menduduki peringkat No1 di peringkat dunia game AOS League of Infinity dan orang terkuat yang dijuluki iblis di medan perang Namun seorang pria yang mengenakan topeng emas muncul di hadapan orang terkuat yang mengalami kemunduran"
     },
     {
       "title": "Invincible in the Apocalypse Proposing Marriage at Your Doorstep",
@@ -51557,10 +51575,10 @@
     {
       "title": "Space Marines Now Have a Status Window",
       "folder": "Space Marines Now Have a Status Window",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "7bb79386-7a0e-442a-9c1c-11b1357e62f7",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795698168275_9e743y.jpg",
-      "total_chapters": 22,
+      "cover": "api/komik/Space Marines Now Have a Status Window/Label/cover.jpg",
+      "total_chapters": 23,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -51568,20 +51586,27 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "seinen",
-        "sci-fi"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Seinen",
+        "Sci-Fi"
+      ],
+      "slug": "space-marines-now-have-a-status-window",
+      "source_url": "https://s1.shinigami.mx/series/7bb79386-7a0e-442a-9c1c-11b1357e62f7",
+      "status": "Ongoing",
+      "latest_chapter": 23,
+      "updated_at": "2026-12-26T15:41:37Z",
+      "cover_url": "api/komik/Space Marines Now Have a Status Window/Label/cover.jpg",
+      "description": "Pada tahun 2126, umat manusia telah menguasai teknologi gerbang untuk mengolonisasi luar angkasa—sekaligus mengobarkan perang tiada henti melawan monster alien di seluruh galaksi. Marinir Luar Angkasa Kim Seo-jun mengira masa tugasnya telah"
     },
     {
       "title": "The Blood Knight’s Villains",
       "folder": "The Blood Knight’s Villains",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "e46c3b88-741c-4b06-85b1-e22ed0763957",
-      "cover": "https://cdn.shinigami.gg/assets/cover/7e4549944c91.jpeg",
+      "cover": "api/komik/The Blood Knight’s Villains/Label/cover.jpg",
       "total_chapters": 22,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -51590,19 +51615,26 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "the-blood-knights-villains",
+      "source_url": "https://s1.shinigami.mx/series/e46c3b88-741c-4b06-85b1-e22ed0763957",
+      "status": "Ongoing",
+      "latest_chapter": 22,
+      "updated_at": "2026-12-26T15:41:47Z",
+      "cover_url": "api/komik/The Blood Knight’s Villains/Label/cover.jpg",
+      "description": "Dunia Gelap permainan yang saya seorang pegawai kantoran berusia tiga puluh tahun telah mengabdikan seluruh masa muda saya Apaapaan ini Saat aku membuka mata Dunia Gelap telah menjadi kenyataanku Hujan deras darah panas yang menetes dan pis"
     },
     {
       "title": "The Dragon of Kunlun",
       "folder": "The Dragon of Kunlun",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "1ab9d689-8356-49a3-9314-fbebc90dc1f4",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787331109682_wii544.jpg",
+      "cover": "api/komik/The Dragon of Kunlun/Label/cover.jpg",
       "total_chapters": 22,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -51611,12 +51643,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Shounen"
+      ],
+      "slug": "the-dragon-of-kunlun",
+      "source_url": "https://s1.shinigami.mx/series/1ab9d689-8356-49a3-9314-fbebc90dc1f4",
+      "status": "Ongoing",
+      "latest_chapter": 22,
+      "updated_at": "2026-12-26T15:41:56Z",
+      "cover_url": "api/komik/The Dragon of Kunlun/Label/cover.jpg",
+      "description": "Terlahir sebagai murid baru Sekte Kunlun, Gyo-ha bermimpi menapaki jalan para pendekar legendaris. Namun kenyataan jauh dari harapan—sekte yang dulu termasuk dalam Sembilan Sekte dan Satu Aliansi kini nyaris runtuh, sementara para saudara s"
     },
     {
       "title": "The Regressed Former Sword Saint Becomes A Rebel Of The Necromancer House",
@@ -51646,9 +51685,9 @@
     {
       "title": "The Revenge of the Regressed S-Class Hero",
       "folder": "The Revenge of the Regressed S-Class Hero",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "634c8e10-abcd-4559-947f-af954066699b",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789374852700_gplmx7.jpg",
+      "cover": "api/komik/The Revenge of the Regressed S-Class Hero/Label/cover.jpg",
       "total_chapters": 22,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -51657,15 +51696,22 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "the-revenge-of-the-regressed-s-class-hero",
+      "source_url": "https://s1.shinigami.mx/series/634c8e10-abcd-4559-947f-af954066699b",
+      "status": "Ongoing",
+      "latest_chapter": 22,
+      "updated_at": "2026-12-26T15:42:05Z",
+      "cover_url": "api/komik/The Revenge of the Regressed S-Class Hero/Label/cover.jpg",
+      "description": "Saat asteroid misterius bernama “Hakon” menghantam Bumi, dunia berubah menjadi padang tandus apokaliptik yang dikuasai oleh zombi dan makhluk mutan. Setelah dikhianati dan dibiarkan mati oleh rekan yang ia percayai, Hirai Shu bersumpah akan"
     },
     {
       "title": "The Zero-Magic Savior Using My Unique Skill to Save the World",
       "folder": "The Zero-Magic Savior Using My Unique Skill to Save the World",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "a4c906fd-cf65-4e7d-8142-ead16386989c",
       "cover": "https://cdn.shinigami.gg/assets/cover/banner_1770534647261_o7dqsd.avif",
       "total_chapters": 22,
@@ -51676,19 +51722,25 @@
       "rating": "7.5",
       "kind": "Manga",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "school life"
+        "Action",
+        "Fantasy",
+        "Drama",
+        "School Life"
       ],
-      "latest_chapter": 22
+      "latest_chapter": 22,
+      "slug": "the-zero-magic-savior-using-my-unique-skill-to-save-the-world",
+      "source_url": "https://s1.shinigami.mx/series/a4c906fd-cf65-4e7d-8142-ead16386989c",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:42:13Z",
+      "cover_url": "https://cdn.shinigami.gg/assets/cover/banner_1770534647261_o7dqsd.avif",
+      "description": "Di dunia di mana sihir adalah hal yang biasa, Ikuta Kouki dicemooh karena konstitusi uniknya, yang membuatnya memiliki kekuatan sihir nol. Sementara itu, seorang penyihir besar meramalkan kedatangan “akhir dunia” dan keberadaan tujuh penyel"
     },
     {
       "title": "Unlimited Bacteria Magician",
       "folder": "Unlimited Bacteria Magician",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "7259a06d-fe9d-4be5-8936-9ebb3cbe24d8",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1788598065801_h2bmu9.jpg",
+      "cover": "api/Komik1/Unlimited Bacteria Magician/Kode/cover.jpg",
       "total_chapters": 22,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -51698,10 +51750,16 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "unlimited-bacteria-magician",
+      "source_url": "https://s1.shinigami.mx/series/7259a06d-fe9d-4be5-8936-9ebb3cbe24d8",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:42:22Z",
+      "cover_url": "api/Komik1/Unlimited Bacteria Magician/Kode/cover.jpg",
+      "description": "Di dunia tempat proses “kebangkitan” mengubah siapa saja menjadi pahlawan, seorang Necromancer “kelas sampah” memimpin pasukan \\*undead\\* mikroskopis yang akan membuat dunia bertekuk lutut."
     },
     {
       "title": "Another World Contractor",
@@ -52305,9 +52363,9 @@
     {
       "title": "Underworld Monarch I Am the Abyss",
       "folder": "Underworld Monarch I Am the Abyss",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "97b9e807-a363-4bba-a5dd-7ec883c18ab7",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1788540184939_o6854k.jpg",
+      "cover": "api/komik/Underworld Monarch I Am the Abyss/Label/cover.jpg",
       "total_chapters": 20,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -52316,12 +52374,19 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "supernatural",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural",
+        "Shounen"
+      ],
+      "slug": "underworld-monarch-i-am-the-abyss",
+      "source_url": "https://s1.shinigami.mx/series/97b9e807-a363-4bba-a5dd-7ec883c18ab7",
+      "status": "Ongoing",
+      "latest_chapter": 21,
+      "updated_at": "2026-12-26T15:41:20Z",
+      "cover_url": "api/komik/Underworld Monarch I Am the Abyss/Label/cover.jpg",
+      "description": "Iblis merajalela di seluruh Blue Star. Saat upacara kebangkitan kelasnya, seorang yatim piatu bernama Gu Qing secara tak terduga membangkitkan kelas langka \\*Nether Lord\\*, yang menguasai kekuatan jiwa tak tertandingi. Dengan membasmi monst"
     },
     {
       "title": "Voidman",
@@ -88386,5 +88451,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:41:11Z"
+  "updated_at": "2026-12-26T15:42:51Z"
 }
