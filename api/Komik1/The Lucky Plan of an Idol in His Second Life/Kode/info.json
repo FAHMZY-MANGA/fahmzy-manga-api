@@ -2,7 +2,7 @@
   "manga_id": "fa52a80c-0de4-42a3-a1df-a6add947dae2",
   "title": "The Lucky Plan of an Idol in His Second Life",
   "folder": "The Lucky Plan of an Idol in His Second Life",
-  "cover": "api/komik/The Lucky Plan of an Idol in His Second Life/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1769227610622_yl7634.jpg",
   "country_id": "KR",
   "genres": [
     "fantasy",
@@ -10,7 +10,7 @@
   ],
   "rating": "7",
   "description": "rainee Won Yuha kehilangan kesempatan untuk bergabung dalam acara survival terkenal dan akhirnya debut di grup idol yang gagal. Setelah enam tahun berjuang keras untuk mempertahankan timnya, serangkaian skandal dan kecelakaan mobil menghancurkan kariernya, membuatnya tidak lagi mampu tampil di atas panggung. Saat ia hampir menyerah pada hidupnya, sebuah suara misterius menawarkan sebuah kesepakatan melalui program bernama “Design Your Idol.” Ketika ia membuka matanya, Yuha mendapati dirinya kembali enam tahun ke masa lalu, tepat sebelum ia kehilangan kesempatan terbesarnya. Kini, sebuah layar sistem aneh muncul di hadapannya — dan mungkin, kali ini ia memiliki kesempatan untuk mengubah takdirnya.",
-  "total_chapters": 47,
+  "total_chapters": 48,
   "chapters": [
     {
       "chapter_id": "15339243-3b2c-427b-808c-03354758dadb",
@@ -340,6 +340,15 @@
       "label": "Chapter 47",
       "folder": "cp47",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "f785d55e-987a-445f-b71a-15c0010a0e50",
+      "chapter_number": 48,
+      "label": "Chapter 48",
+      "folder": "cp48",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T06:08:48Z"
 }
