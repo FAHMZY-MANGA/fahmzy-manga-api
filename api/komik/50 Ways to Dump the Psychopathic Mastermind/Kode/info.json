@@ -1,15 +1,7 @@
 {
   "title": "50 Ways to Dump the Psychopathic Mastermind",
-  "cover": "api/komik/50 Ways to Dump the Psychopathic Mastermind/Label/cover.jpg",
-  "sinopsis": "Baca 50 Ways to Dump the Psychopathic Mastermind terbaru di FAHMZY.",
-  "status": "Ongoing",
-  "type": "Manhwa",
-  "genres": [
-    "thriller",
-    "romance"
-  ],
-  "manga_id": "1bbc48a8-27b9-4389-be1c-30399d666003",
   "folder": "50 Ways to Dump the Psychopathic Mastermind",
+  "manga_id": "1bbc48a8-27b9-4389-be1c-30399d666003",
   "chapters": [
     {
       "chapter_id": "ec97e337-3923-4de3-af06-f89dac6889cf",
@@ -257,5 +249,8 @@
       "total_pages": 0
     }
   ],
-  "total_chapters": 35
+  "total_chapters": 35,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780387603777_bw5qya.png"
 }
