@@ -43427,11 +43427,13 @@
       "manga_id": "18bca7dc-f463-40bf-b4fb-75d3d45f315e",
       "title": "Genius Hitter Hits Fastball",
       "folder": "Genius Hitter Hits Fastball",
-      "cover": "https://cdn.shinigami.gg/assets/cover/2720be3a2c24.jpeg",
+      "cover": "api/komik/Genius Hitter Hits Fastball/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Sports",
+        "Drama",
+        "Shounen"
       ],
       "rating": "8.8",
       "total_chapters": 149,
@@ -43441,7 +43443,12 @@
       "kode_dir": "kode",
       "kind": "Manhwa",
       "latest_chapter": 149,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T17:49:21Z",
+      "slug": "genius-hitter-hits-fastball",
+      "source_url": "https://s1.shinigami.mx/series/18bca7dc-f463-40bf-b4fb-75d3d45f315e",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Genius Hitter Hits Fastball/Label/cover.jpg",
+      "description": "Gang Gunwoo seorang pemain liga utama yang jenius yang telah mendapatkan segalanya kecuali cinta Dia kembali ke masa lalu demi cinta yang dirindukan show the remaining"
     },
     {
       "title": "Han Dae Sung Returned From Hell",
@@ -44107,11 +44114,17 @@
       "manga_id": "cd36aacc-23a5-4900-a362-841647151da7",
       "title": "Blue Lock",
       "folder": "Blue Lock",
-      "cover": "https://cdn.shinigami.gg/assets/cover/9848f5698b1f.jpeg",
+      "cover": "api/komik/Blue Lock/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Slice Of Life",
+        "Sports",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Shounen",
+        "Psychological",
+        "Thriller"
       ],
       "rating": "8.8",
       "total_chapters": 381,
@@ -44119,9 +44132,14 @@
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 372,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T17:51:32Z",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "blue-lock",
+      "source_url": "https://s1.shinigami.mx/series/cd36aacc-23a5-4900-a362-841647151da7",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Blue Lock/Label/cover.jpg",
+      "description": "Cerita berawal dari persatuan sepak bola jepang yang memulai sebuah program pencarian bakat pemain sepak bola SMA yang mulai berlatih untuk piala dunia 2022 Isagi Youichi seorang pemain penyerang mendapatkan undangan untuk program ini setel"
     },
     {
       "title": "A Bad Person",
@@ -56792,16 +56810,26 @@
       "cover": "api/komik/Godeokchun’s Food Truck/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Drama",
+        "Shounen"
       ],
       "rating": "7",
-      "total_chapters": 59,
-      "source": "komik",
+      "total_chapters": 60,
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "godeokchuns-food-truck",
+      "source_url": "https://s1.shinigami.mx/series/db8dec25-87f8-4d07-b390-1906a7270a0c",
+      "status": "Ongoing",
+      "latest_chapter": 60,
+      "updated_at": "2026-12-26T17:49:36Z",
+      "cover_url": "api/komik/Godeokchun’s Food Truck/Label/cover.jpg",
+      "description": "Jun-ho mewarisi truk makanan milik mendiang pamannya, Deok-chun. Ia pun berkeliling negeri, memasak demi membuat nama “Go Deok-chun” dikenal secara nasional. Perjalanannya dimulai dengan Se-hee, pewaris keluarga konglomerat, dan berlanjut d"
     },
     {
       "title": "My Crush Got Possessed by the Duke",
@@ -59920,10 +59948,10 @@
     {
       "title": "Feasting Lord in Another world",
       "folder": "Feasting Lord in Another world",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "27e64a60-ecba-42cc-a2cb-afe92762a41c",
       "cover": "api/komik/Feasting Lord in Another world/Label/cover.jpg",
-      "total_chapters": 46,
+      "total_chapters": 47,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -59931,14 +59959,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "isekai"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "feasting-lord-in-another-world",
+      "source_url": "https://s1.shinigami.mx/series/27e64a60-ecba-42cc-a2cb-afe92762a41c",
+      "status": "Ongoing",
+      "latest_chapter": 47,
+      "updated_at": "2026-12-26T17:49:50Z",
+      "cover_url": "api/komik/Feasting Lord in Another world/Label/cover.jpg",
+      "description": "Terlahir kembali di alam baru, seorang ahli nutrisi jenius bangkit—bukan dengan pedang atau sihir, melainkan dengan pengetahuan, cita rasa, dan ambisi yang tak terbendung. Berbekal ilmu kuliner modern, ia siap mengubah bahan-bahan sederhana"
     },
     {
       "title": "Hyper Luck",
@@ -64094,10 +64129,10 @@
     {
       "title": "Healing at the Academy Convenience Store",
       "folder": "Healing at the Academy Convenience Store",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "879a3e03-80bd-4389-88a8-0d3619743454",
       "cover": "api/komik/Healing at the Academy Convenience Store/Label/cover.jpg",
-      "total_chapters": 27,
+      "total_chapters": 28,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -64105,11 +64140,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "fantasy",
-        "shounen",
-        "isekai"
-      ]
+        "Comedy",
+        "Fantasy",
+        "Shounen",
+        "Isekai"
+      ],
+      "slug": "healing-at-the-academy-convenience-store",
+      "source_url": "https://s1.shinigami.mx/series/879a3e03-80bd-4389-88a8-0d3619743454",
+      "status": "Ongoing",
+      "latest_chapter": 28,
+      "updated_at": "2026-12-26T17:50:07Z",
+      "cover_url": "api/komik/Healing at the Academy Convenience Store/Label/cover.jpg",
+      "description": "Lee Young-jin, pemilik minimarket berusia 29 tahun, tewas tertabrak truk tepat saat impiannya memiliki toko sendiri akhirnya terwujud. Namun, kematian ternyata bukanlah akhir baginya. Ia justru terbangun sebagai “Wolfram von Lohengrin,” pan"
     },
     {
       "title": "Green Skin",
@@ -64960,10 +65002,10 @@
     {
       "title": "Hell Login",
       "folder": "Hell Login",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "b47c7528-d1ae-439f-8b7c-d08d87647151",
       "cover": "api/komik/Hell Login/Label/cover.jpg",
-      "total_chapters": 23,
+      "total_chapters": 24,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -64971,12 +65013,19 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "psychological"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Psychological"
+      ],
+      "slug": "hell-login",
+      "source_url": "https://s1.shinigami.mx/series/b47c7528-d1ae-439f-8b7c-d08d87647151",
+      "status": "Ongoing",
+      "latest_chapter": 24,
+      "updated_at": "2026-12-26T17:50:37Z",
+      "cover_url": "api/komik/Hell Login/Label/cover.jpg",
+      "description": "Game yang menjadi satu-satunya pelarian Han Aram selama masa kecilnya 'Last Eden' Aram naik ke peringkat nomor satu bersama Eve, seorang NPC yang menyerupainya, tetapi kehilangan segalanya dengan dihentikannya layanan game tersebut. Saat ia"
     },
     {
       "title": "The Heavenly Path’s Annihilation",
@@ -65760,10 +65809,10 @@
     {
       "title": "I Became The Youngest Martial God",
       "folder": "I Became The Youngest Martial God",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "4f4db2f2-4e93-4c96-a992-86565da2cf0c",
       "cover": "api/komik/I Became The Youngest Martial God/Label/cover.jpg",
-      "total_chapters": 19,
+      "total_chapters": 20,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -65771,11 +65820,18 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama"
+      ],
+      "slug": "i-became-the-youngest-martial-god",
+      "source_url": "https://s1.shinigami.mx/series/4f4db2f2-4e93-4c96-a992-86565da2cf0c",
+      "status": "Ongoing",
+      "latest_chapter": 20,
+      "updated_at": "2026-12-26T17:50:46Z",
+      "cover_url": "api/komik/I Became The Youngest Martial God/Label/cover.jpg",
+      "description": "1. Apa yang akan dilakukan oleh kedua masterku? 2. “Jangan banyak tanya. Jangan pedulikan alasannya. Hancurkan saja kepala mereka.” 3. 4. “Ksatria sejati terletak pada pemberian belas kasih, walau hanya sedikit.” 5. 6. Cheon Woo-jin, murid "
     },
     {
       "title": "I Look Too Much Like The Boss And The World Actually Believes It",
@@ -65890,16 +65946,30 @@
       "cover": "api/komik/Got A Gallery In The Wild/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Isekai"
       ],
       "rating": "8.5",
-      "total_chapters": 18,
-      "source": "komik",
+      "total_chapters": 19,
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "got-a-gallery-in-the-wild",
+      "source_url": "https://s1.shinigami.mx/series/17bf4405-fc8e-4573-8140-c708f3d1937b",
+      "status": "Ongoing",
+      "latest_chapter": 18,
+      "updated_at": "2026-12-26T17:51:08Z",
+      "cover_url": "api/komik/Got A Gallery In The Wild/Label/cover.jpg",
+      "description": "\"Kupikir aku hanya pingsan setelah minum bersama teman-temanku, namun saat membuka mata...\" \"Aku berada di Hutan Empat Musim, tempat misterius di mana keempat musim ada secara bersamaan. Dan dihuni oleh monster yang tak terhitung jumlahnya."
     },
     {
       "manga_id": "3f69cbfe-5eae-4562-bc2e-eb0359c5c8f1",
@@ -65922,10 +65992,10 @@
     {
       "title": "Fighting Is Too Easy",
       "folder": "Fighting Is Too Easy",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "8d932279-c51c-4357-a291-3b08fb65a259",
       "cover": "api/komik/Fighting Is Too Easy/Label/cover.jpg",
-      "total_chapters": 18,
+      "total_chapters": 19,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -65933,10 +66003,17 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "fighting-is-too-easy",
+      "source_url": "https://s1.shinigami.mx/series/8d932279-c51c-4357-a291-3b08fb65a259",
+      "status": "Ongoing",
+      "latest_chapter": 19,
+      "updated_at": "2026-12-26T17:50:56Z",
+      "cover_url": "api/komik/Fighting Is Too Easy/Label/cover.jpg",
+      "description": "1. Lee Jae-ha, yang seumur hidupnya tidak pernah berurusan dengan perkelahian. Tanpa impian atau bakat khusus, Jae-ha tiba-tiba menyadari bahwa dirinya memiliki bakat bertarung yang luar biasa. \"Apa gunanya jago berkelahi...\" Namun, karena "
     },
     {
       "manga_id": "5aa6919c-c563-40cc-9bbc-7656a935d1bb",
@@ -66600,10 +66677,10 @@
     {
       "title": "Cyberpunk Swordsman",
       "folder": "Cyberpunk Swordsman",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "b7baac67-f6ce-4e8f-a7d0-cbf6c6c0f045",
       "cover": "api/komik/Cyberpunk Swordsman/Label/cover.jpg",
-      "total_chapters": 14,
+      "total_chapters": 15,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -66611,10 +66688,17 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "martial arts",
-        "murim"
-      ]
+        "Action",
+        "Martial Arts",
+        "Murim"
+      ],
+      "slug": "cyberpunk-swordsman",
+      "source_url": "https://s1.shinigami.mx/series/b7baac67-f6ce-4e8f-a7d0-cbf6c6c0f045",
+      "status": "Ongoing",
+      "latest_chapter": 15,
+      "updated_at": "2026-12-26T17:51:17Z",
+      "cover_url": "api/komik/Cyberpunk Swordsman/Label/cover.jpg",
+      "description": "Dari author yang mengerjakan Sichuan Tang Family. Setelah menuntaskan misi balas dendamnya, pendekar pedang yang dikenal sebagai \"Blood Immortal Kunlun\" memejamkan matanya untuk terakhir kali. Saat membuka mata kembali, ia mendapati dirinya"
     },
     {
       "title": "Dig or Die",
@@ -80679,5 +80763,5 @@
     "komik2",
     "komik3"
   ],
-  "updated_at": "2026-12-26T17:49:08Z"
+  "updated_at": "2026-12-26T17:52:02Z"
 }
