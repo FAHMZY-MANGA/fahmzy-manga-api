@@ -19879,7 +19879,7 @@
       "folder": "Heavenly Demon Instructor",
       "source": "shinigami",
       "manga_id": "bfd64eb0-c36c-4c78-b350-843d9451c9c6",
-      "cover": "https://cdn.shinigami.gg/assets/cover/f42f61a048c1.jpeg",
+      "cover": "api/komik/Heavenly Demon Instructor/Kode/cover.jpg",
       "total_chapters": 105,
       "base": "komik",
       "bucket": "komik",
@@ -19888,24 +19888,29 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "supernatural",
-        "isekai"
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Isekai"
       ],
       "latest_chapter": 105,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T14:11:02Z",
+      "slug": "heavenly-demon-instructor",
+      "source_url": "https://s1.shinigami.mx/series/bfd64eb0-c36c-4c78-b350-843d9451c9c6",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Heavenly Demon Instructor/Kode/cover.jpg",
+      "description": "Seperti manhwamanhwa yang sedang trend dengan latar belakang Dungeon dan Hunter 2 Tahun yang lalu Portal yang menghubungkan bumi dan dunia lain muncul di seluruh dunia MC seorang support ampas tanpa kekuatan bertarung yang selalu di Roastin"
     },
     {
       "title": "I’m Going To Destroy This Country",
       "folder": "I’m Going To Destroy This Country",
       "source": "shinigami",
       "manga_id": "b249609d-5c21-4c7d-ab8d-1f1c70b77ffe",
-      "cover": "https://cdn.shinigami.gg/assets/image/61c3d5b5-aded-4024-b2f0-6352fa19745e.jpg",
+      "cover": "api/komik/I’m Going To Destroy This Country/Kode/cover.jpg",
       "total_chapters": 105,
       "base": "komik",
       "bucket": "komik",
@@ -19914,14 +19919,19 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "drama",
-        "isekai"
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Isekai"
       ],
       "latest_chapter": 105,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T14:11:22Z",
+      "slug": "im-going-to-destroy-this-country",
+      "source_url": "https://s1.shinigami.mx/series/b249609d-5c21-4c7d-ab8d-1f1c70b77ffe",
+      "status": "Ongoing",
+      "cover_url": "api/komik/I’m Going To Destroy This Country/Kode/cover.jpg",
+      "description": "Pada suatu saat, aku menjadi Skeleton King yang ditakuti, Makhluk yang terbukti merepotkan bahkan bagi para dewa sekalipun.  \"Jika kau mau melakukan pekerjaan kami, kami akan mengubahmu menjadi manusia.\"  Akan tetapi setelahnya para dewa me"
     },
     {
       "title": "Irregular Of 1 In 7 Billion",
@@ -21477,40 +21487,57 @@
       "folder": "My Simulated Path to Immortality",
       "source": "shinigami",
       "manga_id": "a75decc3-b2f3-4643-8a5a-c175cac24817",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1769594379218_ehve9z.jpg",
+      "cover": "api/komik/My Simulated Path to Immortality/Kode/cover.jpg",
       "total_chapters": 109,
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 109,
-      "updated_at": "2026-12-25T21:08:09Z",
+      "updated_at": "2026-12-26T14:09:14Z",
       "kode_dir": "Kode",
       "country_id": "CN",
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "shounen",
-        "mystery"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Shounen",
+        "Mystery"
+      ],
+      "slug": "my-simulated-path-to-immortality",
+      "source_url": "https://s1.shinigami.mx/series/a75decc3-b2f3-4643-8a5a-c175cac24817",
+      "status": "Ongoing",
+      "cover_url": "api/komik/My Simulated Path to Immortality/Kode/cover.jpg",
+      "description": "Jalan menuju keabadian memang luar biasa sulit! Terlebih lagi di dunia kultivasi yang telah sepenuhnya berubah karena wabah mematikan! Manusia biasa membawa penyakit itu, dan bila seorang kultivator bersentuhan dengannya, paling ringan keku"
     },
     {
       "title": "Global Superpowers Awakening the Zixiao Divine Thunder at the Beginning",
       "folder": "Global Superpowers Awakening the Zixiao Divine Thunder at the Beginning",
       "source": "shinigami",
       "manga_id": "f631bb15-c9c2-4442-afc9-0e5bdb4e01e5",
-      "cover": "https://cdn.shinigami.gg/assets/image/6f897fed-39a9-425f-9537-c8246fa6deca.jpg",
+      "cover": "api/komik/Global Superpowers Awakening the Zixiao Divine Thunder at the Beginning/kode/cover.jpg",
       "total_chapters": 109,
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 109,
-      "updated_at": "2026-12-25T21:08:09Z",
+      "updated_at": "2026-12-26T14:08:54Z",
       "kode_dir": "kode",
       "country_id": "CN",
       "rating": "7.5",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "global-superpowers-awakening-the-zixiao-divine-thunder-at-the-beginning",
+      "source_url": "https://s1.shinigami.mx/series/f631bb15-c9c2-4442-afc9-0e5bdb4e01e5",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "cover_url": "api/komik/Global Superpowers Awakening the Zixiao Divine Thunder at the Beginning/kode/cover.jpg",
+      "description": "Di dunia Blue Star, Binatang Buas merajalela. Setiap orang bisa membangkitkan sebuah Kemampuan dan menjadi pembangkit tenaga listrik, menguasai wilayah mereka sendiri! Namun, Xu Jingming yang telah bertransmigrasi hanya memiliki Kemampuan P"
     },
     {
       "title": "Mount Hua Sect’s Genius Phantom Swordsman",
@@ -32662,9 +32689,9 @@
     {
       "title": "The Evil Alchemist Can’t Handle His Own Experiment",
       "folder": "The Evil Alchemist Can’t Handle His Own Experiment",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ea3911de-4e4a-4cee-8443-db4449336c2b",
-      "cover": "https://cdn.shinigami.gg/assets/image/04d69ba3-f49f-47e9-996a-25d82bc9ac70.jpg",
+      "cover": "api/komik/The Evil Alchemist Can’t Handle His Own Experiment/Label/cover.jpg",
       "total_chapters": 109,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -32673,13 +32700,20 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "drama",
-        "ecchi",
-        "shounen"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Ecchi",
+        "Shounen"
+      ],
+      "slug": "the-evil-alchemist-cant-handle-his-own-experiment",
+      "source_url": "https://s1.shinigami.mx/series/ea3911de-4e4a-4cee-8443-db4449336c2b",
+      "status": "Ongoing",
+      "latest_chapter": 108,
+      "updated_at": "2026-12-26T14:09:31Z",
+      "cover_url": "api/komik/The Evil Alchemist Can’t Handle His Own Experiment/Label/cover.jpg",
+      "description": "Hasil dari sebuah eksperimen dengan risiko tinggi harusnya untuk menaklukan dunia, bukan untuk dijadikan istri” – ucap isao percirad bertahun-tahun kemudian dengan wajah sedih"
     },
     {
       "title": "The Heavenly Demon Wants A Quiet Life",
@@ -32765,9 +32799,9 @@
     {
       "title": "The Lazy Swordmaster",
       "folder": "The Lazy Swordmaster",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "c1dc6833-9526-48ec-8d7d-471fc12d450a",
-      "cover": "https://cdn.shinigami.gg/assets/cover/b9f3bf5d50c5.jpeg",
+      "cover": "api/komik/The Lazy Swordmaster/Label/cover.jpg",
       "total_chapters": 108,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -32776,14 +32810,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "the-lazy-swordmaster",
+      "source_url": "https://s1.shinigami.mx/series/c1dc6833-9526-48ec-8d7d-471fc12d450a",
+      "status": "Ongoing",
+      "latest_chapter": 121,
+      "updated_at": "2026-12-26T14:09:49Z",
+      "cover_url": "api/komik/The Lazy Swordmaster/Label/cover.jpg",
+      "description": "Dia adalah seorang pejuang yang dipilih oleh Pedang Suci terlepas dari keinginannya demi umat manusia tetapi dia menjadi lelah hidup untuk orang lain Demi keselamatan dia mengalahkan musuh terakhir Raja Iblis dan memutuskan untuk mati Untuk"
     },
     {
       "title": "I Copy Talents",
@@ -32809,9 +32850,9 @@
     {
       "title": "Reincarnated as a Genius Prodigy of a Prestigious Family",
       "folder": "Reincarnated as a Genius Prodigy of a Prestigious Family",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "b2133cff-513e-44ac-86ba-6c1fc4c3f90c",
-      "cover": "https://cdn.shinigami.gg/assets/image/f51ed30a-8ac9-458c-8ae3-b5e38f8bd75d.jpg",
+      "cover": "api/Komik1/Reincarnated as a Genius Prodigy of a Prestigious Family/Kode/cover.jpg",
       "total_chapters": 107,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -32821,11 +32862,17 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "reincarnated-as-a-genius-prodigy-of-a-prestigious-family",
+      "source_url": "https://s1.shinigami.mx/series/b2133cff-513e-44ac-86ba-6c1fc4c3f90c",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:10:06Z",
+      "cover_url": "api/Komik1/Reincarnated as a Genius Prodigy of a Prestigious Family/Kode/cover.jpg",
+      "description": "Bakatnya ditempa di medan perang, tetapi sebelum ia dapat mengembangkannya sepenuhnya, ia meninggal. Namun, ketika ia membuka matanya lagi, ia menyadari bahwa ia telah terlahir kembali sebagai Dane Sogres, putra bungsu dari seorang bangsawa"
     },
     {
       "title": "The Regressed Genius Player’s Legendary Weapon Creation",
@@ -32950,9 +32997,9 @@
     {
       "title": "Worthless Regression",
       "folder": "Worthless Regression",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "786e1548-9a65-4d9a-8d30-9a2b440eea5c",
-      "cover": "https://cdn.shinigami.gg/assets/cover/88ea24df1463.jpeg",
+      "cover": "api/Komik1/Worthless Regression/Kode/cover.jpg",
       "total_chapters": 106,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -32962,13 +33009,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "worthless-regression",
+      "source_url": "https://s1.shinigami.mx/series/786e1548-9a65-4d9a-8d30-9a2b440eea5c",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:10:44Z",
+      "cover_url": "api/Komik1/Worthless Regression/Kode/cover.jpg",
+      "description": "Seorang anak SMP Lee Sungmin di summon ke dunia bernama Eriaini Dia bertahan selama bertahuntahun tanpa bakat maupun kekuatan dan melalui berbagai jenis kesulitan untuk bertahan hidup tapi dia meninggal dengan menyedihkan pada akhirnya Namu"
     },
     {
       "title": "The Miraculous Physical Therapist",
@@ -33067,9 +33120,9 @@
     {
       "title": "The Extra Is Too Strong",
       "folder": "The Extra Is Too Strong",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "05846e25-bf05-4dfe-aa64-4e2cfb82db0c",
-      "cover": "https://cdn.shinigami.gg/assets/cover/d48ab111e13e2a0df47b95e67bd6f61a.jpg",
+      "cover": "api/komik/The Extra Is Too Strong/Label/cover.jpg",
       "total_chapters": 105,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -33078,12 +33131,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "the-extra-is-too-strong",
+      "source_url": "https://s1.shinigami.mx/series/05846e25-bf05-4dfe-aa64-4e2cfb82db0c",
+      "status": "Ongoing",
+      "latest_chapter": 105,
+      "updated_at": "2026-12-26T14:11:39Z",
+      "cover_url": "api/komik/The Extra Is Too Strong/Label/cover.jpg",
+      "description": "Aku selalu mendapat pertanyaan yang sama setiap hari tetapi jawabannya tidak pernah berubah Satusatunya hal yang tersisa adalah tatapan simpatik dan tagihan asuransi bulanan Dan kenyataan kejam diriku yang menjadi setengah lumpuh Mereka bil"
     },
     {
       "manga_id": "32b7a093-773c-47dc-9a39-bfee47f66ccb",
@@ -34056,9 +34116,9 @@
     {
       "title": "Why I Quit Being The Demon King",
       "folder": "Why I Quit Being The Demon King",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "5e5d83a9-c77e-4c3a-9c51-ceefc652251b",
-      "cover": "https://cdn.shinigami.gg/assets/cover/b16a5938f43d.jpeg",
+      "cover": "api/Komik1/Why I Quit Being The Demon King/Kode/cover.jpg",
       "total_chapters": 107,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -34068,10 +34128,16 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "slug": "why-i-quit-being-the-demon-king",
+      "source_url": "https://s1.shinigami.mx/series/5e5d83a9-c77e-4c3a-9c51-ceefc652251b",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:10:26Z",
+      "cover_url": "api/Komik1/Why I Quit Being The Demon King/Kode/cover.jpg",
+      "description": "Di masa kekacauan Demon King melintasi 665 alam sebelum menyerang alam manusia Pahlawan pemberani lah yang menghentikan perang tersebut Berkat pengorbanan hebat mereka umat manusia pun berhasil bertahan hidup Namun hal tersebut mengarah pad"
     },
     {
       "title": "Absolute Necromancer",
@@ -52751,5 +52817,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T14:06:27Z"
+  "updated_at": "2026-12-26T14:11:51Z"
 }
