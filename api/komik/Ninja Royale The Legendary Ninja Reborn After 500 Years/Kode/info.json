@@ -1,18 +1,7 @@
 {
-  "manga_id": "ffff4ba1-4f4e-4ee9-9295-461f3eb2f84e",
   "title": "Ninja Royale The Legendary Ninja Reborn After 500 Years",
   "folder": "Ninja Royale The Legendary Ninja Reborn After 500 Years",
-  "cover": "api/komik/Ninja Royale The Legendary Ninja Reborn After 500 Years/Label/cover.jpg",
-  "country_id": "JP",
-  "genres": [
-    "action",
-    "adventure",
-    "fantasy",
-    "shounen"
-  ],
-  "rating": "7",
-  "description": "Ninja — para manusia super yang menguasai kemampuan bertarung khusus bernama ninjutsu dan hidup dalam bayang-bayang sejarah. Di era Perang Saudara Jepang, Gokō dikenal sebagai ninja terkuat yang tak terkalahkan. Setelah 500 tahun berlalu, Gokō bereinkarnasi ke dunia modern dan akhirnya bisa menikmati kehidupan damai di zaman sekarang. Namun ketenangan itu tidak berlangsung lama. Di balik gemerlap masyarakat modern, para ninja jahat kembali bergerak dalam kegelapan. Berbagai petarung mengerikan, master ninja, hingga monster kekuatan mulai bermunculan dan menantang Gokō satu demi satu. Pertarungan antara para kuat melawan yang terkuat pun tak terhindarkan, saling berbenturan secepat angin dengan kekuatan luar biasa. Aksi pertarungan ninja modern penuh ledakan kekuatan, kecepatan, dan duel epik kini resmi dimulai!",
-  "total_chapters": 20,
+  "manga_id": "ffff4ba1-4f4e-4ee9-9295-461f3eb2f84e",
   "chapters": [
     {
       "chapter_id": "cf757434-906e-444f-a6dd-0c66563fcb70",
@@ -154,5 +143,9 @@
       "folder": "cp21",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 20,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780568009410_0rkxje.jpg"
 }
