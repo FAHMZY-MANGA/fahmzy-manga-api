@@ -45982,9 +45982,9 @@
     {
       "title": "Requiem of Subdued Souls",
       "folder": "Requiem of Subdued Souls",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d071b704-9d0a-48aa-9b42-14bbd9eb994c",
-      "cover": "https://cdn.shinigami.gg/assets/cover/b5d7be8b50cd.webp",
+      "cover": "api/komik/Requiem of Subdued Souls/Label/cover.jpg",
       "total_chapters": 41,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -45993,16 +45993,23 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "seinen",
-        "supernatural",
-        "historical",
-        "mystery"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Seinen",
+        "Supernatural",
+        "Historical",
+        "Mystery"
+      ],
+      "slug": "requiem-of-subdued-souls",
+      "source_url": "https://s1.shinigami.mx/series/d071b704-9d0a-48aa-9b42-14bbd9eb994c",
+      "status": "Ongoing",
+      "latest_chapter": 40,
+      "updated_at": "2026-12-26T16:04:49Z",
+      "cover_url": "api/komik/Requiem of Subdued Souls/Label/cover.jpg",
+      "description": "Jika ada pertanda bencana di Hwarang siapa lagi orangnya selain Seol Yeongrang si pengendali roh Hwarang Seol Yeongrang dinubuatkan sebagai orang yang akan mendatangkan bencana Satusatunya cara agar dia bisa kembali ke jajarannya adalah den"
     },
     {
       "title": "Return Of The All-Time Genius Ranker",
@@ -46197,19 +46204,28 @@
       "manga_id": "c2d1f80e-82da-4cbf-837c-a9adf5f9b679",
       "title": "The Grand Duke Has Awakened in a Strange Place",
       "folder": "The Grand Duke Has Awakened in a Strange Place",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785513790165_djewef.jpg",
+      "cover": "api/komik/The Grand Duke Has Awakened in a Strange Place/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Isekai",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 40,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-grand-duke-has-awakened-in-a-strange-place",
+      "source_url": "https://s1.shinigami.mx/series/c2d1f80e-82da-4cbf-837c-a9adf5f9b679",
+      "status": "Ongoing",
+      "latest_chapter": 40,
+      "updated_at": "2026-12-26T16:05:48Z",
+      "cover_url": "api/komik/The Grand Duke Has Awakened in a Strange Place/Label/cover.jpg",
+      "description": "Mengapa— “Apa kau tidak akan mengatakan aku cantik hari ini?” Bagaimana dia berubah dari pria yang polos dan pendiam menjadi perayu yang berani dan terus terang?! “Berpura-puralah menjadi nona muda dan pertahankan pertunangan hanya selama t"
     },
     {
       "manga_id": "be341b42-3a9b-4ea5-9b45-d6bea06c38ec",
@@ -46252,37 +46268,55 @@
       "manga_id": "ae7ed314-6d33-432e-8712-b3702eb3e590",
       "title": "The Family’s Youngest Is This Household’s Savior",
       "folder": "The Family’s Youngest Is This Household’s Savior",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1784712121627_93yg04.png",
+      "cover": "api/komik/The Family’s Youngest Is This Household’s Savior/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Drama",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 40,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-familys-youngest-is-this-households-savior",
+      "source_url": "https://s1.shinigami.mx/series/ae7ed314-6d33-432e-8712-b3702eb3e590",
+      "status": "Ongoing",
+      "latest_chapter": 40,
+      "updated_at": "2026-12-26T16:05:37Z",
+      "cover_url": "api/komik/The Family’s Youngest Is This Household’s Savior/Label/cover.jpg",
+      "description": "Meskipun lahir di keluarga Arachne yang terkenal, Riersha yang malang dikucilkan oleh keluarganya karena tidak memiliki kekuatan seperti mereka. Tetapi ketika seorang ajudan yang sebelumnya setia mengkhianati keluarga Arachne, dia menyadari"
     },
     {
       "manga_id": "d6c5ecbf-240d-4114-837a-e04a23f47c23",
       "title": "Sister-in-law of the Heroine in a Childcare Novel",
       "folder": "Sister-in-law of the Heroine in a Childcare Novel",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780567894850_tv4y98.jpg",
+      "cover": "api/komik/Sister-in-law of the Heroine in a Childcare Novel/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Slice Of Life",
+        "Fantasy",
+        "Drama"
       ],
       "rating": "7",
       "total_chapters": 40,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "sister-in-law-of-the-heroine-in-a-childcare-novel",
+      "source_url": "https://s1.shinigami.mx/series/d6c5ecbf-240d-4114-837a-e04a23f47c23",
+      "status": "Ongoing",
+      "latest_chapter": 40,
+      "updated_at": "2026-12-26T16:05:26Z",
+      "cover_url": "api/komik/Sister-in-law of the Heroine in a Childcare Novel/Label/cover.jpg",
+      "description": "Aku bereinkarnasi sebagai karakter pendukung jahat dalam sebuah novel bergenre pengasuhan anak (childcare). Sebagai seorang putri kaisar sampah yang terobsesi dan terus memohon cinta pada kakak laki-laki tertua dari sang tokoh utama wanita "
     },
     {
       "title": "Boruto Two Blue Vortex",
@@ -46393,9 +46427,9 @@
     {
       "title": "Invincible With Only a Single Point of HP",
       "folder": "Invincible With Only a Single Point of HP",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "5753d450-3e85-4b32-87b1-2c986cfefceb",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1778653904640_yp04v3.jpg",
+      "cover": "api/komik/Invincible With Only a Single Point of HP/Kode/cover.jpg",
       "total_chapters": 40,
       "base": "komik",
       "bucket": "komik",
@@ -46405,12 +46439,18 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "invincible-with-only-a-single-point-of-hp",
+      "source_url": "https://s1.shinigami.mx/series/5753d450-3e85-4b32-87b1-2c986cfefceb",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T16:05:02Z",
+      "cover_url": "api/komik/Invincible With Only a Single Point of HP/Kode/cover.jpg",
+      "description": "Permainan Myriad Realms telah turun, memicu transmigrasi massal bagi seluruh umat manusia. Tapi Su Mubai? Dia ditikam dari belakang dan ditinggalkan di ambang kematian. Memang, Permainan menyelamatkan nyawanya, tetapi setelah memindai tubuh"
     },
     {
       "title": "Monarch Of Death",
@@ -46471,9 +46511,9 @@
     {
       "title": "Senior Brother Lee Hoe",
       "folder": "Senior Brother Lee Hoe",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "c1ef3f86-2c34-4157-98f4-b256732cdd97",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1778653594696_41fg0i.png",
+      "cover": "api/komik/Senior Brother Lee Hoe/Label/cover.jpg",
       "total_chapters": 40,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -46482,11 +46522,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Shounen"
+      ],
+      "slug": "senior-brother-lee-hoe",
+      "source_url": "https://s1.shinigami.mx/series/c1ef3f86-2c34-4157-98f4-b256732cdd97",
+      "status": "Ongoing",
+      "latest_chapter": 40,
+      "updated_at": "2026-12-26T16:05:15Z",
+      "cover_url": "api/komik/Senior Brother Lee Hoe/Label/cover.jpg",
+      "description": "Murid Lee Hoe, mulai sekarang akan hidup sesuka hati! Lee Hoe adalah seseorang yang sama sekali tidak memiliki bakat dalam seni bela diri. Meskipun dia berhasil menjadi pemimpin Perguruan Sungui, pada akhirnya dia mati mengenaskan di tangan"
     },
     {
       "title": "The Eldest Son of the Marquis House is a Martial Artist",
@@ -46521,9 +46568,9 @@
     {
       "title": "The Life of a Piano Genius",
       "folder": "The Life of a Piano Genius",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "4d897adf-4a04-40fd-9087-62c05c1f2f5f",
-      "cover": "https://cdn.shinigami.gg/assets/cover/3977d85cf03e.webp",
+      "cover": "api/Komik1/The Life of a Piano Genius/Kode/cover.jpg",
       "total_chapters": 40,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -46533,10 +46580,16 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "slice of life",
-        "drama",
-        "school life"
-      ]
+        "Slice Of Life",
+        "Drama",
+        "School Life"
+      ],
+      "slug": "the-life-of-a-piano-genius",
+      "source_url": "https://s1.shinigami.mx/series/4d897adf-4a04-40fd-9087-62c05c1f2f5f",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T16:06:00Z",
+      "cover_url": "api/Komik1/The Life of a Piano Genius/Kode/cover.jpg",
+      "description": "Hanya dalam kematian aku menyadari arti hidupku Daehwa Kim adalah seorang ahli piano yang putus sekolah dari sekolah menengah seni pertunjukan bergengsi karena kurangnya gairah Tepat ketika dia akhirnya menemukan kecintaannya pada piano pad"
     },
     {
       "title": "The Return of the Prodigious Swordmaster",
@@ -46764,19 +46817,28 @@
       "manga_id": "ed705e0a-3b5e-4afa-bb05-0d59777ffe84",
       "title": "The Peaceful Life of a Maid Who Hides Her Power and Enjoys It",
       "folder": "The Peaceful Life of a Maid Who Hides Her Power and Enjoys It",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1778828522828_m4t4w0.png",
+      "cover": "api/komik/The Peaceful Life of a Maid Who Hides Her Power and Enjoys It/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Fantasy",
+        "Josei"
       ],
       "rating": "7",
       "total_chapters": 39,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-peaceful-life-of-a-maid-who-hides-her-power-and-enjoys-it",
+      "source_url": "https://s1.shinigami.mx/series/ed705e0a-3b5e-4afa-bb05-0d59777ffe84",
+      "status": "Ongoing",
+      "latest_chapter": 39,
+      "updated_at": "2026-12-26T16:04:29Z",
+      "cover_url": "api/komik/The Peaceful Life of a Maid Who Hides Her Power and Enjoys It/Label/cover.jpg",
+      "description": "Sang Pahlawan Andert. Seorang pendekar pedang hebat yang mengakhiri Perang Besar dengan mengorbankan dirinya. Salah satu pahlawan langka… Tapi sebenarnya dia adalah seorang wanita yang menyamar sebagai adik laki-lakinya yang telah meninggal"
     },
     {
       "title": "Black Surge",
@@ -46962,9 +47024,9 @@
     {
       "title": "The Chosen SSS-Rank",
       "folder": "The Chosen SSS-Rank",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d3e65ab1-c613-41b7-af56-6d30c0ddada2",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1770557834197_c9ra7p.jpg",
+      "cover": "api/komik/The Chosen SSS-Rank/Label/cover.jpg",
       "total_chapters": 39,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -46973,11 +47035,18 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "seinen"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Seinen"
+      ],
+      "slug": "the-chosen-sss-rank",
+      "source_url": "https://s1.shinigami.mx/series/d3e65ab1-c613-41b7-af56-6d30c0ddada2",
+      "status": "Ongoing",
+      "latest_chapter": 39,
+      "updated_at": "2026-12-26T16:04:18Z",
+      "cover_url": "api/komik/The Chosen SSS-Rank/Label/cover.jpg",
+      "description": "Di dunia yang dipenuhin monster, cuma orang-orang pilihan yang bisa bertahan hidup. Pas Halloween tahun 2024, sebuah peristiwa mengerikan yang disebut “The Great Catastrophe” pecah dan ngerubah dunia jadi neraka. Monster-monster serem ada d"
     },
     {
       "title": "The Immortal Genius Spearman",
@@ -47008,9 +47077,9 @@
     {
       "title": "The Top Healer of the Offensive Magic Academy",
       "folder": "The Top Healer of the Offensive Magic Academy",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "775e3205-81c9-45e0-89dd-1dea094620a6",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1779958077925_4hvktf.jpg",
+      "cover": "api/komik/The Top Healer of the Offensive Magic Academy/Label/cover.jpg",
       "total_chapters": 39,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -47019,14 +47088,21 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "school life",
-        "shounen"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Shounen"
+      ],
+      "slug": "the-top-healer-of-the-offensive-magic-academy",
+      "source_url": "https://s1.shinigami.mx/series/775e3205-81c9-45e0-89dd-1dea094620a6",
+      "status": "Ongoing",
+      "latest_chapter": 39,
+      "updated_at": "2026-12-26T16:04:38Z",
+      "cover_url": "api/komik/The Top Healer of the Offensive Magic Academy/Label/cover.jpg",
+      "description": "Will dulunya adalah penyembuh terhebat di dunia, tetapi ia tak bisa menggunakan sihir serangan dan selalu harus bergantung pada rekan-rekannya dalam pertempuran. Meskipun ia menyembuhkan luka-luka mereka, semangat mereka pada akhirnya runtu"
     },
     {
       "manga_id": "b190df65-d0f4-4ecb-81ca-9253d72c1c8f",
@@ -87817,5 +87893,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T16:04:08Z"
+  "updated_at": "2026-12-26T16:06:11Z"
 }
