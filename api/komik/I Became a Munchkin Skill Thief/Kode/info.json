@@ -2,7 +2,7 @@
   "manga_id": "3dbdf431-218f-492a-ae7e-85b8b885ac1b",
   "title": "I Became a Munchkin Skill Thief",
   "folder": "I Became a Munchkin Skill Thief",
-  "cover": "api/komik/I Became a Munchkin Skill Thief/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1770013842437_xlyq1o.jpg",
   "country_id": "JP",
   "genres": [
     "comedy",
@@ -14,7 +14,7 @@
   ],
   "rating": "7",
   "description": "Dahulu kala, seorang pemuda bernama Krash dipandang rendah sebagai \"orang gagal\" dan dikhianati oleh orang-orang yang ia sebut sekutu. Namun di ambang kematian, ia memperoleh sebuah keajaiban: sebuah \"Regresi\" sekali pakai. Ia tidak akan pernah bisa menggunakan kekuatan itu lagi, tetapi dengan pengetahuannya tentang masa depan, ia memulai kehidupan keduanya. Untuk menyelamatkan dunia dari kehancuran—dan untuk membalas dendam kepada mereka yang pernah menginjak-injaknya—ia menjalankan rencananya. Mencuri keterampilan, menyempurnakannya, dan menumpuknya setinggi mungkin. Melampaui bahkan \"penipu\" terkuat sekalipun, \"Pencuri Keterampilan\" terhebat pun bangkit!",
-  "total_chapters": 54,
+  "total_chapters": 55,
   "chapters": [
     {
       "chapter_id": "b96d96d8-56c3-4f00-8a34-8a4579daa631",
@@ -393,6 +393,15 @@
       "label": "Chapter 54",
       "folder": "cp54",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "22f11a62-533c-45c6-b742-a4c5cc23adee",
+      "chapter_number": 55,
+      "label": "Chapter 55",
+      "folder": "cp55",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
