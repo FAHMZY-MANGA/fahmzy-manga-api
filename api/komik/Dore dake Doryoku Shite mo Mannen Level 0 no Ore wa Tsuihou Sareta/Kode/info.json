@@ -3,7 +3,7 @@
   "manga_id": "",
   "source": "komiknesia",
   "source_url": "https://komiknesia.web.id/manga/dore-dake-doryoku-shite-mo-mannen-level-0-no-ore-wa-tsuihou-sareta/",
-  "cover": "https://i3.wp.com/komiknesia.web.id/wp-content/uploads/2026/11/cover-44-1795869567.jpg",
+  "cover": "api/komik/Dore dake Doryoku Shite mo Mannen Level 0 no Ore wa Tsuihou Sareta/Kode/cover.jpg",
   "chapters": [
     {
       "chapter_id": "https://komiknesia.web.id/dore-dake-doryoku-shite-mo-mannen-level-0-no-ore-wa-tsuihou-sareta-chapter-1/",
@@ -178,6 +178,22 @@
     }
   ],
   "total_chapters": 19,
-  "updated_at": "2026-12-25T15:29:31Z",
-  "folder": "Dore dake Doryoku Shite mo Mannen Level 0 no Ore wa Tsuihou Sareta"
+  "updated_at": "2026-12-26T09:07:04Z",
+  "folder": "Dore dake Doryoku Shite mo Mannen Level 0 no Ore wa Tsuihou Sareta",
+  "slug": "dore-dake-doryoku-shite-mo-mannen-level-0-no-ore-wa-tsuihou-sareta",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "Kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Seinen"
+  ],
+  "description": "Cerita ini mengikuti perjalanan seorang pemuda yang meskipun telah berusaha keras, tetap berada di level nol dalam dunia di mana level menentukan segala sesuatu. Karena dianggap tidak memiliki potensi, ia dihukum dengan pengasingan dari masyarakat utama. Saat diasingkan, ia mulai menemukan sisi lain dari dunia yang sebelumnya tidak pernah ia lihat, serta kekuatan tersembunyi dalam dirinya sendiri.",
+  "synopsis": "Cerita ini mengikuti perjalanan seorang pemuda yang meskipun telah berusaha keras, tetap berada di level nol dalam dunia di mana level menentukan segala sesuatu. Karena dianggap tidak memiliki potensi, ia dihukum dengan pengasingan dari masyarakat utama. Saat diasingkan, ia mulai menemukan sisi lain dari dunia yang sebelumnya tidak pernah ia lihat, serta kekuatan tersembunyi dalam dirinya sendiri.",
+  "cover_url": "api/komik/Dore dake Doryoku Shite mo Mannen Level 0 no Ore wa Tsuihou Sareta/Kode/cover.jpg"
 }
