@@ -6,16 +6,28 @@
   "chapter_number": 10,
   "label": "Chapter 10",
   "chapter_label_image": "",
+  "images": [
+    "https://cdn.shinigami.gg/chapter/manga_3c495f42-03d3-4264-948d-4b0d0c093f6a/chapter_3f05bef4-dad4-4d9f-ad7c-ffdbcd0f729e/1-3b5c535ad289.webp",
+    "https://cdn.shinigami.gg/chapter/manga_3c495f42-03d3-4264-948d-4b0d0c093f6a/chapter_3f05bef4-dad4-4d9f-ad7c-ffdbcd0f729e/2-a39a77429378.webp",
+    "https://cdn.shinigami.gg/chapter/manga_3c495f42-03d3-4264-948d-4b0d0c093f6a/chapter_3f05bef4-dad4-4d9f-ad7c-ffdbcd0f729e/3-5e60342f8cd4.webp",
+    "https://cdn.shinigami.gg/chapter/manga_3c495f42-03d3-4264-948d-4b0d0c093f6a/chapter_3f05bef4-dad4-4d9f-ad7c-ffdbcd0f729e/4-db08d7496c3a.webp",
+    "https://cdn.shinigami.gg/chapter/manga_3c495f42-03d3-4264-948d-4b0d0c093f6a/chapter_3f05bef4-dad4-4d9f-ad7c-ffdbcd0f729e/5-a24aa800cb29.webp",
+    "https://cdn.shinigami.gg/chapter/manga_3c495f42-03d3-4264-948d-4b0d0c093f6a/chapter_3f05bef4-dad4-4d9f-ad7c-ffdbcd0f729e/6-a20c7ccb769c.webp",
+    "https://cdn.shinigami.gg/chapter/manga_3c495f42-03d3-4264-948d-4b0d0c093f6a/chapter_3f05bef4-dad4-4d9f-ad7c-ffdbcd0f729e/7-7c5f8ed7a7fe.webp",
+    "https://cdn.shinigami.gg/chapter/manga_3c495f42-03d3-4264-948d-4b0d0c093f6a/chapter_3f05bef4-dad4-4d9f-ad7c-ffdbcd0f729e/8-7e939856bb6d.webp",
+    "https://cdn.shinigami.gg/chapter/manga_3c495f42-03d3-4264-948d-4b0d0c093f6a/chapter_3f05bef4-dad4-4d9f-ad7c-ffdbcd0f729e/9-ffe8e9fd4dc0.webp",
+    "https://cdn.shinigami.gg/chapter/manga_3c495f42-03d3-4264-948d-4b0d0c093f6a/chapter_3f05bef4-dad4-4d9f-ad7c-ffdbcd0f729e/10-87a126b25db1.webp"
+  ],
   "pages": [
-    "api/komik/Martial Peak/Chapter/cp10/001.jpg",
-    "api/komik/Martial Peak/Chapter/cp10/002.jpg",
-    "api/komik/Martial Peak/Chapter/cp10/003.jpg",
-    "api/komik/Martial Peak/Chapter/cp10/004.jpg",
-    "api/komik/Martial Peak/Chapter/cp10/005.jpg",
-    "api/komik/Martial Peak/Chapter/cp10/006.jpg",
-    "api/komik/Martial Peak/Chapter/cp10/007.jpg",
-    "api/komik/Martial Peak/Chapter/cp10/008.jpg",
-    "api/komik/Martial Peak/Chapter/cp10/009.jpg",
-    "api/komik/Martial Peak/Chapter/cp10/010.jpg"
+    "https://cdn.shinigami.gg/chapter/manga_3c495f42-03d3-4264-948d-4b0d0c093f6a/chapter_3f05bef4-dad4-4d9f-ad7c-ffdbcd0f729e/1-3b5c535ad289.webp",
+    "https://cdn.shinigami.gg/chapter/manga_3c495f42-03d3-4264-948d-4b0d0c093f6a/chapter_3f05bef4-dad4-4d9f-ad7c-ffdbcd0f729e/2-a39a77429378.webp",
+    "https://cdn.shinigami.gg/chapter/manga_3c495f42-03d3-4264-948d-4b0d0c093f6a/chapter_3f05bef4-dad4-4d9f-ad7c-ffdbcd0f729e/3-5e60342f8cd4.webp",
+    "https://cdn.shinigami.gg/chapter/manga_3c495f42-03d3-4264-948d-4b0d0c093f6a/chapter_3f05bef4-dad4-4d9f-ad7c-ffdbcd0f729e/4-db08d7496c3a.webp",
+    "https://cdn.shinigami.gg/chapter/manga_3c495f42-03d3-4264-948d-4b0d0c093f6a/chapter_3f05bef4-dad4-4d9f-ad7c-ffdbcd0f729e/5-a24aa800cb29.webp",
+    "https://cdn.shinigami.gg/chapter/manga_3c495f42-03d3-4264-948d-4b0d0c093f6a/chapter_3f05bef4-dad4-4d9f-ad7c-ffdbcd0f729e/6-a20c7ccb769c.webp",
+    "https://cdn.shinigami.gg/chapter/manga_3c495f42-03d3-4264-948d-4b0d0c093f6a/chapter_3f05bef4-dad4-4d9f-ad7c-ffdbcd0f729e/7-7c5f8ed7a7fe.webp",
+    "https://cdn.shinigami.gg/chapter/manga_3c495f42-03d3-4264-948d-4b0d0c093f6a/chapter_3f05bef4-dad4-4d9f-ad7c-ffdbcd0f729e/8-7e939856bb6d.webp",
+    "https://cdn.shinigami.gg/chapter/manga_3c495f42-03d3-4264-948d-4b0d0c093f6a/chapter_3f05bef4-dad4-4d9f-ad7c-ffdbcd0f729e/9-ffe8e9fd4dc0.webp",
+    "https://cdn.shinigami.gg/chapter/manga_3c495f42-03d3-4264-948d-4b0d0c093f6a/chapter_3f05bef4-dad4-4d9f-ad7c-ffdbcd0f729e/10-87a126b25db1.webp"
   ]
 }
