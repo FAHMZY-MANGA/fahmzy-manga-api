@@ -1,162 +1,201 @@
 {
   "title": "Douyara Ore wa Imadoki Gal na Toshiue Osananajimi kara Gekiomo Kanjou wo Mukerareteiru Rashii",
-  "cover": "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/1.webp",
-  "source": "komiknesia.web.id",
+  "cover": "api/komik/Douyara Ore wa Imadoki Gal na Toshiue Osananajimi kara Gekiomo Kanjou wo Mukerareteiru Rashii/kode/cover.jpg",
+  "source": "komiknesia",
   "chapters": [
     {
-      "id": "cp18",
-      "no": 18,
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-1/",
+      "date": "Juni 16, 2025"
+    },
+    {
+      "chapter_number": 2.1,
+      "label": "Chapter 2.1",
+      "folder": "cp2_1",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-2-1/",
+      "date": "Juni 16, 2025"
+    },
+    {
+      "chapter_number": 2.2,
+      "label": "Chapter 2.2",
+      "folder": "cp2_2",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-2-2/",
+      "date": "Juni 16, 2025"
+    },
+    {
+      "chapter_number": 3.1,
+      "label": "Chapter 3.1",
+      "folder": "cp3_1",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-3-1/",
+      "date": "Juni 16, 2025"
+    },
+    {
+      "chapter_number": 3.2,
+      "label": "Chapter 3.2",
+      "folder": "cp3_2",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-3-2/",
+      "date": "Juni 16, 2025"
+    },
+    {
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-4/",
+      "date": "Juni 16, 2025"
+    },
+    {
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-5/",
+      "date": "Juni 16, 2025"
+    },
+    {
+      "chapter_number": 5.5,
+      "label": "Chapter 5.5",
+      "folder": "cp5_5",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-5-5/",
+      "date": "Juni 16, 2025"
+    },
+    {
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-6/",
+      "date": "Juni 16, 2025"
+    },
+    {
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-7/",
+      "date": "Juni 16, 2025"
+    },
+    {
+      "chapter_number": 7.5,
+      "label": "Chapter 7.5",
+      "folder": "cp7_5",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-7-5/",
+      "date": "Juni 30, 2025"
+    },
+    {
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-8/",
+      "date": "November 5, 2025"
+    },
+    {
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-9/",
+      "date": "November 6, 2025"
+    },
+    {
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-10/",
+      "date": "November 7, 2025"
+    },
+    {
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-11/",
+      "date": "November 8, 2025"
+    },
+    {
+      "chapter_number": 11.5,
+      "label": "Chapter 11.5",
+      "folder": "cp11_5",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-11-5/",
+      "date": "Januari 26, 2026"
+    },
+    {
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-12/",
+      "date": "Februari 23, 2026"
+    },
+    {
+      "chapter_number": 13,
+      "label": "Chapter 13",
+      "folder": "cp13",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-13/",
+      "date": "Maret 1, 2026"
+    },
+    {
+      "chapter_number": 14,
+      "label": "Chapter 14",
+      "folder": "cp14",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-14/",
+      "date": "Maret 7, 2026"
+    },
+    {
+      "chapter_number": 15,
+      "label": "Chapter 15",
+      "folder": "cp15",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-15/",
+      "date": "April 28, 2026"
+    },
+    {
+      "chapter_number": 16,
+      "label": "Chapter 16",
+      "folder": "cp16",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-16/",
+      "date": "Juni 6, 2026"
+    },
+    {
+      "chapter_number": 17,
+      "label": "Chapter 17",
+      "folder": "cp17",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-17/",
+      "date": "Agustus 2, 2026"
+    },
+    {
       "chapter_number": 18,
-      "title": "Chapter 18",
-      "date": "2026-12-08",
-      "thumb": "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/1.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/2.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/3.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/4.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/5.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/6.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/7.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/8.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/9.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/10.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/11.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/12.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/13.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/14.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/15.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/16.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/17.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/18.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/19.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/20.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/21.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/22.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/23.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/24.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/25.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/26.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/27.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/28.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/29.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/30_part1.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/30_part2.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/1.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/2.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/3.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/4.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/5.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/6.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/7.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/8.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/9.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/10.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/11.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/12.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/13.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/14.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/15.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/16.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/17.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/18.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/19.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/20.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/21.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/22.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/23.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/24.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/25.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/26.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/27.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/28.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/29.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/30_part1.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18/2026-12-08/30_part2.webp"
-      ]
+      "label": "Chapter 18",
+      "folder": "cp18",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-18/",
+      "date": "Desember 8, 2026"
     },
     {
-      "id": "cp18.5",
-      "no": 18.5,
       "chapter_number": 18.5,
-      "title": "Chapter 18.5",
-      "date": "2026-12-15",
-      "thumb": "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18.5/2026-12-15/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18.5/2026-12-15/1.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18.5/2026-12-15/2.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18.5/2026-12-15/3.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18.5/2026-12-15/4.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18.5/2026-12-15/5.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18.5/2026-12-15/6.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18.5/2026-12-15/1.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18.5/2026-12-15/2.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18.5/2026-12-15/3.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18.5/2026-12-15/4.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18.5/2026-12-15/5.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/18.5/2026-12-15/6.webp"
-      ]
+      "label": "Chapter 18.5",
+      "folder": "cp18_5",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-18-5/",
+      "date": "Desember 15, 2026"
     },
     {
-      "id": "cp19",
-      "no": 19,
       "chapter_number": 19,
-      "title": "Chapter 19",
-      "date": "2026-12-15",
-      "thumb": "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/1.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/2.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/3.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/4.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/5.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/6.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/7.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/8.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/9.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/10.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/11.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/12.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/13.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/14.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/15.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/16.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/17.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/18.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/19.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/20.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/21.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/22.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/1.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/2.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/3.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/4.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/5.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/6.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/7.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/8.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/9.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/10.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/11.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/12.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/13.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/14.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/15.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/16.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/17.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/18.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/19.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/20.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/21.webp",
-        "https://img.mangaku.top/upload5/douyara-ore-wa-imadoki-gal-na-toshi/19/2026-12-15/22.webp"
-      ]
+      "label": "Chapter 19",
+      "folder": "cp19",
+      "chapter_url": "https://komiknesia.web.id/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii-chapter-19/",
+      "date": "Desember 15, 2026"
     }
   ],
-  "total_chapters": 3
+  "total_chapters": 25,
+  "folder": "Douyara Ore wa Imadoki Gal na Toshiue Osananajimi kara Gekiomo Kanjou wo Mukerareteiru Rashii",
+  "slug": "douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii",
+  "source_url": "https://komiknesia.web.id/manga/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Comedy",
+    "Romance",
+    "School Life",
+    "Seinen"
+  ],
+  "description": "Cerita mengikuti kehidupan seorang gadis gal masa kini yang tampak berbeda dari teman masa kecilnya yang lebih tua. Meskipun mereka sudah lama saling mengenal, gadis tersebut mulai menyadari bahwa ada emosi kuat yang tersembunyi di dalam hubungan mereka yang selama ini tidak terlihat. Konflik batin dan perasaan yang mendalam mulai muncul ketika mereka mulai saling menghadapi realitas perasaan satu sama lain.\n\nDalam prosesnya, mereka harus belajar mengatasi perbedaan usia dan cara berpikir yang bertolak belakang. Kisah ini menggambarkan bagaimana dua pribadi dengan latar belakang berbeda dapat tumbuh dan memahami satu sama lain melalui perjuangan mengelola emosi dan kekacauan perasaan yang semakin intens di antara mereka.",
+  "synopsis": "Cerita mengikuti kehidupan seorang gadis gal masa kini yang tampak berbeda dari teman masa kecilnya yang lebih tua. Meskipun mereka sudah lama saling mengenal, gadis tersebut mulai menyadari bahwa ada emosi kuat yang tersembunyi di dalam hubungan mereka yang selama ini tidak terlihat. Konflik batin dan perasaan yang mendalam mulai muncul ketika mereka mulai saling menghadapi realitas perasaan satu sama lain.\n\nDalam prosesnya, mereka harus belajar mengatasi perbedaan usia dan cara berpikir yang bertolak belakang. Kisah ini menggambarkan bagaimana dua pribadi dengan latar belakang berbeda dapat tumbuh dan memahami satu sama lain melalui perjuangan mengelola emosi dan kekacauan perasaan yang semakin intens di antara mereka.",
+  "updated_at": "2026-12-26T08:56:46Z",
+  "cover_url": "api/komik/Douyara Ore wa Imadoki Gal na Toshiue Osananajimi kara Gekiomo Kanjou wo Mukerareteiru Rashii/kode/cover.jpg"
 }
