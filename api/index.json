@@ -4538,11 +4538,20 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/piquant/",
-      "cover": "https://i0.wp.com/komiknesia.web.id/wp-content/uploads/2026/11/1795910093-5389-76362873-eb44-4dce-ad1e-5d0330e81d4c-725x1024.jpg",
+      "cover": "api/komik/-PIQUANT-/Kode/cover.jpg",
       "total_chapters": 2,
       "latest_chapter": 2,
-      "updated_at": "2026-12-26T05:07:12Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T08:53:01Z",
+      "kode_dir": "Kode",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "School Life",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/komik/-PIQUANT-/Kode/cover.jpg",
+      "description": "Komik PIQUANT menggambarkan perjalanan seorang chef muda yang penuh semangat dalam menguasai seni memasak dengan cita rasa yang tajam dan unik. Dalam usahanya membuka restoran sendiri, ia menghadapi berbagai tantangan mulai dari persaingan "
     },
     {
       "folder": "Maou Taoshita Shi Kaeru Ka",
@@ -4551,12 +4560,22 @@
       "bucket": "komik2",
       "manga_id": "",
       "source": "komiknesia",
-      "cover": "https://i2.wp.com/komiknesia.web.id/wp-content/uploads/2026/11/cover-65-1795871608.jpg",
+      "cover": "api/komik2/Maou Taoshita Shi Kaeru Ka/Kode/cover.jpg",
       "total_chapters": 2,
       "latest_chapter": 2,
-      "updated_at": "2026-12-26T05:07:12Z",
+      "updated_at": "2026-12-26T08:52:54Z",
       "kode_dir": "Kode",
-      "source_url": "https://komiknesia.web.id/manga/maou-taoshita-shi-kaeru-ka/"
+      "source_url": "https://komiknesia.web.id/manga/maou-taoshita-shi-kaeru-ka/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Fantasy",
+        "Psychological",
+        "Seinen",
+        "Tragedy"
+      ],
+      "cover_url": "api/komik2/Maou Taoshita Shi Kaeru Ka/Kode/cover.jpg",
+      "description": "Setelah perjalanan panjang yang dipenuhi pertarungan, seorang pahlawan akhirnya berhasil mengalahkan Raja Iblis. Alih-alih merayakan kemenangan atau menerima pujian dari kerajaan, ia justru hanya ingin kembali ke rumah dan menjalani hidup y"
     },
     {
       "manga_id": "33cc968a-9769-4561-8dac-1f5f26f1ffe1",
@@ -4586,11 +4605,20 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/okoucha-of-the-living-dead/",
-      "cover": "https://i3.wp.com/komiknesia.web.id/wp-content/uploads/2026/11/1795941876-3585-cbd93f86-d93e-4878-9ef0-83e801aaa42c-720x1024.jpg",
+      "cover": "api/Komik1/Okoucha of the Living Dead/Kode/cover.jpg",
       "total_chapters": 1,
       "latest_chapter": 1,
-      "updated_at": "2026-12-26T05:07:12Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T08:52:31Z",
+      "kode_dir": "Kode",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Sci-Fi",
+        "Seinen"
+      ],
+      "cover_url": "api/Komik1/Okoucha of the Living Dead/Kode/cover.jpg"
     },
     {
       "manga_id": "2c9df56a-2139-489b-a57f-3643d9861407",
@@ -37372,12 +37400,24 @@
     {
       "title": "Reincarnated with Divine Titles",
       "folder": "Reincarnated with Divine Titles",
-      "cover": "https://images.komiknesia.biz.id/komiku/upload5/reincarnated-with-divine-titles/38/2026-12-07/1_part1.webp",
-      "total_chapters": 1,
-      "source": "komiknesia.web.id",
+      "cover": "api/Komik1/Reincarnated with Divine Titles/kode/cover.jpg",
+      "total_chapters": 38,
+      "source": "komiknesia",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/reincarnated-with-divine-titles/",
+      "kind": "Manhua",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Game"
+      ],
+      "updated_at": "2026-12-26T08:52:39Z",
+      "cover_url": "api/Komik1/Reincarnated with Divine Titles/kode/cover.jpg",
+      "description": "Setelah mengalami kematian yang tidak terduga, seorang tokoh utama terlahir kembali di dunia fantasi dengan kemampuan langka. Ia tidak hanya memperoleh kesempatan kedua dalam hidup, tetapi juga menerima berbagai gelar ilahi yang memberinya "
     },
     {
       "title": "Assassin’s Creed",
@@ -37427,12 +37467,24 @@
     {
       "title": "Ojousama Zunousen Ojousama wa Zunou Game no Kanzen Shouri wo Goshomou desu",
       "folder": "Ojousama Zunousen Ojousama wa Zunou Game no Kanzen Shouri wo Goshomou desu",
-      "source": "komik",
-      "cover": "https://img.mangaku.top/upload5/ojousama-zunousen-ojousama-wa-zunou/1.1/2026-12-12/1_part1.webp",
-      "total_chapters": 1,
+      "source": "komiknesia",
+      "cover": "api/komik/Ojousama Zunousen Ojousama wa Zunou Game no Kanzen Shouri wo Goshomou desu/kode/cover.jpg",
+      "total_chapters": 3,
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/ojousama-zunousen-ojousama-wa-zunou-game-no-kanzen-shouri-wo-goshomou-desu/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Psychological",
+        "Romance",
+        "Shounen"
+      ],
+      "updated_at": "2026-12-26T08:52:24Z",
+      "cover_url": "api/komik/Ojousama Zunousen Ojousama wa Zunou Game no Kanzen Shouri wo Goshomou desu/kode/cover.jpg",
+      "description": "Seorang nona bangsawan yang selalu unggul dalam segala hal memasuki dunia permainan kecerdasan. Baginya, kemenangan biasa tidak cukup. Ia ingin menaklukkan setiap teka-teki, strategi, dan tantangan mental dengan hasil sempurna, sambil mempe"
     }
   ],
   "total": 1882,
@@ -37442,6 +37494,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T08:52:34Z",
+  "updated_at": "2026-12-26T08:53:09Z",
   "home_new_highlight": true
 }
