@@ -1,23 +1,7 @@
 {
-  "manga_id": "56f967ce-e8e6-4b5e-be4c-7a0198f74855",
   "title": "The Primordial World Starting by Taking the Minghe as My Adopted Stepdaughter",
   "folder": "The Primordial World Starting by Taking the Minghe as My Adopted Stepdaughter",
-  "cover": "https://assets.shngm.id/thumbnail/image/bcb701b3-8b12-44dd-be14-760b762eb774.jpg",
-  "country_id": "CN",
-  "genres": [
-    "comedy",
-    "action",
-    "adventure",
-    "fantasy",
-    "martial arts",
-    "drama",
-    "ecchi",
-    "shounen",
-    "isekai"
-  ],
-  "rating": "7.5",
-  "description": "Yang Li, seorang pria modern, menemukan dirinya menyeberang ke Dunia Purba, tempat takdir berubah secara tak terduga. Apa yang dimulai sebagai perjalanan biasa segera menjadi legendaris saat ia mengalahkan makhluk surgawi, menaklukkan orang bijak, dan menyelamatkan dunia dari malapetaka. Sebuah kisah tentang kecerdasan, kekuatan, dan tekad yang tak tergoyahkan menanti!",
-  "total_chapters": 50,
+  "manga_id": "56f967ce-e8e6-4b5e-be4c-7a0198f74855",
   "chapters": [
     {
       "chapter_id": "d5905b77-37b6-42ae-a052-2422e9ad9e4e",
@@ -369,5 +353,8 @@
       "folder": "cp50",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 50,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
