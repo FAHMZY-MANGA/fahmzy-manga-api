@@ -2,7 +2,7 @@
   "manga_id": "d650d69f-152a-4444-83e7-93e83bfa5f4f",
   "title": "Sea of Blood, Mountain of Bones",
   "folder": "Sea of Blood, Mountain of Bones",
-  "cover": "api/komik/Sea of Blood, Mountain of Bones/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/9524d1c5-d442-47f4-8717-431a49d6819b.jpg",
   "country_id": "CN",
   "genres": [
     "thriller",
@@ -10,7 +10,7 @@
   ],
   "rating": "7.5",
   "description": "“Gron” adalah satu-satunya mimpi buruk sejati para iblis, seorang pahlawan yang kebrutalannya melampaui kebrutalan mereka sendiri. Ketika ia akhirnya gugur, kekuatan jahat bersukacita, menari-nari di atas makamnya, yakin bahwa terornya telah berakhir.",
-  "total_chapters": 45,
+  "total_chapters": 48,
   "chapters": [
     {
       "chapter_id": "ae8a6455-bb00-4730-932d-aeabc627ab83",
@@ -326,6 +326,29 @@
       "label": "Chapter 44",
       "folder": "cp44",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "f0499126-4e1b-4e0c-b18d-21837bfc8123",
+      "chapter_number": 45,
+      "label": "Chapter 45",
+      "folder": "cp45",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f7a61053-fcd8-492b-a6cb-35cf9d8ce4ee",
+      "chapter_number": 46,
+      "label": "Chapter 46",
+      "folder": "cp46",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "012f91e5-dcfc-4182-b015-3c36b233a325",
+      "chapter_number": 47,
+      "label": "Chapter 47",
+      "folder": "cp47",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T06:08:48Z"
 }
