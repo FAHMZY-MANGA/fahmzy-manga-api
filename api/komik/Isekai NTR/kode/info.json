@@ -2,11 +2,17 @@
   "manga_id": "isekai-ntr",
   "title": "Isekai NTR",
   "folder": "Isekai NTR",
-  "cover": "api/komik/Isekai NTR/Label/cover.jpg",
+  "cover": "api/komik/Isekai NTR/kode/cover.jpg",
   "country_id": "JP",
-  "genres": [],
+  "genres": [
+    "Action",
+    "Fantasy",
+    "Harem",
+    "Isekai",
+    "Romance"
+  ],
   "rating": "8.5",
-  "description": "Baca Isekai NTR bahasa Indonesia di FAHMZY.",
+  "description": "Cerita ini mengisahkan seorang pria muda yang tiba-tiba terjebak di dunia lain setelah mengalami pengkhianatan dari orang terdekatnya. Di dunia baru yang penuh misteri dan bahaya, ia harus berjuang untuk bertahan hidup sekaligus mencari cara untuk kembali ke dunia asalnya. Namun, konflik batin muncul saat ia menghadapi hubungan rumit dengan karakter lain di dunia tersebut.",
   "total_chapters": 68,
   "chapters": [
     {
@@ -488,5 +494,15 @@
   ],
   "sinopsis": "Baca Isekai NTR bahasa Indonesia di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manga"
+  "type": "Manga",
+  "slug": "isekai-ntr",
+  "source": "komiknesia",
+  "source_url": "https://komiknesia.web.id/manga/isekai-ntr/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "synopsis": "Cerita ini mengisahkan seorang pria muda yang tiba-tiba terjebak di dunia lain setelah mengalami pengkhianatan dari orang terdekatnya. Di dunia baru yang penuh misteri dan bahaya, ia harus berjuang untuk bertahan hidup sekaligus mencari cara untuk kembali ke dunia asalnya. Namun, konflik batin muncul saat ia menghadapi hubungan rumit dengan karakter lain di dunia tersebut.",
+  "updated_at": "2026-12-26T09:16:49Z",
+  "cover_url": "api/komik/Isekai NTR/kode/cover.jpg"
 }
