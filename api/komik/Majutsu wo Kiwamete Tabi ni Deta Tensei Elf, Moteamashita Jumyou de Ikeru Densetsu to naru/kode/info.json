@@ -2,11 +2,18 @@
   "manga_id": "majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru",
   "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to naru",
   "folder": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to naru",
-  "cover": "api/komik/Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to naru/Label/cover.jpg",
+  "cover": "api/komik/Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to naru/kode/cover.jpg",
   "country_id": "JP",
-  "genres": [],
+  "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Isekai",
+    "Magic",
+    "Reincarnation"
+  ],
   "rating": "8.5",
-  "description": "Baca Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to naru bahasa Indonesia di FAHMZY.",
+  "description": "Cerita ini mengikuti seorang elf yang terlahir kembali dengan umur panjang yang luar biasa dan kemampuan sihir yang hebat. Setelah mengasah keahliannya dalam sihir, ia memutuskan untuk meninggalkan tempat asalnya dan memulai perjalanan penuh petualangan demi menemukan legenda legendaris dan mengukir namanya sendiri di dunia. Dalam perjalanan ini, ia bertemu dengan berbagai karakter dan menghadapi tantangan yang semakin sulit, sambil terus berkembang menjadi sosok yang dihormati dan ditakuti.",
   "total_chapters": 20,
   "chapters": [
     {
@@ -152,5 +159,15 @@
   ],
   "sinopsis": "Baca Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to naru bahasa Indonesia di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manga"
+  "type": "Manga",
+  "slug": "majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru",
+  "source": "komiknesia",
+  "source_url": "https://komiknesia.web.id/manga/majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "synopsis": "Cerita ini mengikuti seorang elf yang terlahir kembali dengan umur panjang yang luar biasa dan kemampuan sihir yang hebat. Setelah mengasah keahliannya dalam sihir, ia memutuskan untuk meninggalkan tempat asalnya dan memulai perjalanan penuh petualangan demi menemukan legenda legendaris dan mengukir namanya sendiri di dunia. Dalam perjalanan ini, ia bertemu dengan berbagai karakter dan menghadapi tantangan yang semakin sulit, sambil terus berkembang menjadi sosok yang dihormati dan ditakuti.",
+  "updated_at": "2026-12-26T09:08:02Z",
+  "cover_url": "api/komik/Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to naru/kode/cover.jpg"
 }
