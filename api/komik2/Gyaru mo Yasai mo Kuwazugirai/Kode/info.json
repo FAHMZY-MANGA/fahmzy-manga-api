@@ -1,9 +1,6 @@
 {
   "title": "Gyaru mo Yasai mo Kuwazugirai",
-  "manga_id": "",
-  "source": "komiknesia",
-  "source_url": "https://komiknesia.web.id/manga/gyaru-mo-yasai-mo-kuwazugirai/",
-  "cover": "https://i2.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-27642-1798182535.jpg",
+  "folder": "Gyaru mo Yasai mo Kuwazugirai",
   "chapters": [
     {
       "chapter_id": "https://komiknesia.web.id/gyaru-mo-yasai-mo-kuwazugirai-chapter-1/",
@@ -12,7 +9,7 @@
       "label": "Chapter 1",
       "folder": "cp1",
       "source": "komiknesia",
-      "total_pages": 45
+      "total_pages": 0
     },
     {
       "chapter_id": "https://komiknesia.web.id/gyaru-mo-yasai-mo-kuwazugirai-chapter-2/",
@@ -21,7 +18,7 @@
       "label": "Chapter 2",
       "folder": "cp2",
       "source": "komiknesia",
-      "total_pages": 29
+      "total_pages": 0
     },
     {
       "chapter_id": "https://komiknesia.web.id/gyaru-mo-yasai-mo-kuwazugirai-chapter-3/",
@@ -30,7 +27,7 @@
       "label": "Chapter 3",
       "folder": "cp3",
       "source": "komiknesia",
-      "total_pages": 26
+      "total_pages": 0
     },
     {
       "chapter_id": "https://komiknesia.web.id/gyaru-mo-yasai-mo-kuwazugirai-chapter-4/",
@@ -120,10 +117,21 @@
       "label": "Chapter 14",
       "folder": "cp14",
       "source": "komiknesia",
-      "total_pages": 26
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "https://komiknesia.web.id/gyaru-mo-yasai-mo-kuwazugirai-chapter-15/",
+      "chapter_url": "https://komiknesia.web.id/gyaru-mo-yasai-mo-kuwazugirai-chapter-15/",
+      "chapter_number": 15,
+      "label": "Chapter 15",
+      "folder": "cp15",
+      "source": "komiknesia",
+      "total_pages": 0
     }
   ],
-  "total_chapters": 13,
-  "updated_at": "2026-12-25T07:28:58Z",
-  "folder": "Gyaru mo Yasai mo Kuwazugirai"
+  "total_chapters": 14,
+  "source": "komiknesia",
+  "source_url": "https://komiknesia.web.id/manga/gyaru-mo-yasai-mo-kuwazugirai/",
+  "cover": "https://i2.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-27642-1798182535.jpg",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
