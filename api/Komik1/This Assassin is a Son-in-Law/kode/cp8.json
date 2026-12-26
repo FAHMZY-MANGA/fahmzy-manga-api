@@ -6,17 +6,30 @@
   "chapter_number": 8,
   "label": "Chapter 8",
   "chapter_label_image": "",
+  "images": [
+    "https://cdn.shinigami.gg/chapter/manga_17d2e230-e887-481a-8cdd-16e2904702a1/chapter_70fd27c7-980a-492e-9c13-ab677f6835a1/1-b4c8ec.webp",
+    "https://cdn.shinigami.gg/chapter/manga_17d2e230-e887-481a-8cdd-16e2904702a1/chapter_70fd27c7-980a-492e-9c13-ab677f6835a1/2-e1798f.webp",
+    "https://cdn.shinigami.gg/chapter/manga_17d2e230-e887-481a-8cdd-16e2904702a1/chapter_70fd27c7-980a-492e-9c13-ab677f6835a1/3-9ee9c7.webp",
+    "https://cdn.shinigami.gg/chapter/manga_17d2e230-e887-481a-8cdd-16e2904702a1/chapter_70fd27c7-980a-492e-9c13-ab677f6835a1/4-a2ec94.webp",
+    "https://cdn.shinigami.gg/chapter/manga_17d2e230-e887-481a-8cdd-16e2904702a1/chapter_70fd27c7-980a-492e-9c13-ab677f6835a1/5-ee5563.webp",
+    "https://cdn.shinigami.gg/chapter/manga_17d2e230-e887-481a-8cdd-16e2904702a1/chapter_70fd27c7-980a-492e-9c13-ab677f6835a1/6-bd9884.webp",
+    "https://cdn.shinigami.gg/chapter/manga_17d2e230-e887-481a-8cdd-16e2904702a1/chapter_70fd27c7-980a-492e-9c13-ab677f6835a1/7-894280.webp",
+    "https://cdn.shinigami.gg/chapter/manga_17d2e230-e887-481a-8cdd-16e2904702a1/chapter_70fd27c7-980a-492e-9c13-ab677f6835a1/8-b3730d.webp",
+    "https://cdn.shinigami.gg/chapter/manga_17d2e230-e887-481a-8cdd-16e2904702a1/chapter_70fd27c7-980a-492e-9c13-ab677f6835a1/9-90cfdc.webp",
+    "https://cdn.shinigami.gg/chapter/manga_17d2e230-e887-481a-8cdd-16e2904702a1/chapter_70fd27c7-980a-492e-9c13-ab677f6835a1/10-3a678f.webp",
+    "https://cdn.shinigami.gg/chapter/manga_17d2e230-e887-481a-8cdd-16e2904702a1/chapter_70fd27c7-980a-492e-9c13-ab677f6835a1/11-3acba4.webp"
+  ],
   "pages": [
-    "api/komik/This Assassin is a Son-in-Law/Chapter/cp8/001.jpg",
-    "api/komik/This Assassin is a Son-in-Law/Chapter/cp8/002.jpg",
-    "api/komik/This Assassin is a Son-in-Law/Chapter/cp8/003.jpg",
-    "api/komik/This Assassin is a Son-in-Law/Chapter/cp8/004.jpg",
-    "api/komik/This Assassin is a Son-in-Law/Chapter/cp8/005.jpg",
-    "api/komik/This Assassin is a Son-in-Law/Chapter/cp8/006.jpg",
-    "api/komik/This Assassin is a Son-in-Law/Chapter/cp8/007.jpg",
-    "api/komik/This Assassin is a Son-in-Law/Chapter/cp8/008.jpg",
-    "api/komik/This Assassin is a Son-in-Law/Chapter/cp8/009.jpg",
-    "api/komik/This Assassin is a Son-in-Law/Chapter/cp8/010.jpg",
-    "api/komik/This Assassin is a Son-in-Law/Chapter/cp8/011.jpg"
+    "https://cdn.shinigami.gg/chapter/manga_17d2e230-e887-481a-8cdd-16e2904702a1/chapter_70fd27c7-980a-492e-9c13-ab677f6835a1/1-b4c8ec.webp",
+    "https://cdn.shinigami.gg/chapter/manga_17d2e230-e887-481a-8cdd-16e2904702a1/chapter_70fd27c7-980a-492e-9c13-ab677f6835a1/2-e1798f.webp",
+    "https://cdn.shinigami.gg/chapter/manga_17d2e230-e887-481a-8cdd-16e2904702a1/chapter_70fd27c7-980a-492e-9c13-ab677f6835a1/3-9ee9c7.webp",
+    "https://cdn.shinigami.gg/chapter/manga_17d2e230-e887-481a-8cdd-16e2904702a1/chapter_70fd27c7-980a-492e-9c13-ab677f6835a1/4-a2ec94.webp",
+    "https://cdn.shinigami.gg/chapter/manga_17d2e230-e887-481a-8cdd-16e2904702a1/chapter_70fd27c7-980a-492e-9c13-ab677f6835a1/5-ee5563.webp",
+    "https://cdn.shinigami.gg/chapter/manga_17d2e230-e887-481a-8cdd-16e2904702a1/chapter_70fd27c7-980a-492e-9c13-ab677f6835a1/6-bd9884.webp",
+    "https://cdn.shinigami.gg/chapter/manga_17d2e230-e887-481a-8cdd-16e2904702a1/chapter_70fd27c7-980a-492e-9c13-ab677f6835a1/7-894280.webp",
+    "https://cdn.shinigami.gg/chapter/manga_17d2e230-e887-481a-8cdd-16e2904702a1/chapter_70fd27c7-980a-492e-9c13-ab677f6835a1/8-b3730d.webp",
+    "https://cdn.shinigami.gg/chapter/manga_17d2e230-e887-481a-8cdd-16e2904702a1/chapter_70fd27c7-980a-492e-9c13-ab677f6835a1/9-90cfdc.webp",
+    "https://cdn.shinigami.gg/chapter/manga_17d2e230-e887-481a-8cdd-16e2904702a1/chapter_70fd27c7-980a-492e-9c13-ab677f6835a1/10-3a678f.webp",
+    "https://cdn.shinigami.gg/chapter/manga_17d2e230-e887-481a-8cdd-16e2904702a1/chapter_70fd27c7-980a-492e-9c13-ab677f6835a1/11-3acba4.webp"
   ]
 }
