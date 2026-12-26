@@ -6774,11 +6774,21 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/isekai-de-haishin-katsudou-wo-shitara-tairyou-no-yandere-shinja-wo-umidashite-shimatta-ken/",
-      "cover": "https://i1.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-19725-1797821874-720x1024.jpg",
+      "cover": "api/Komik1/Isekai de Haishin Katsudou wo Shitara Tairyou no Yandere Shinja wo Umidashite Shimatta Ken/Kode/cover.jpg",
       "total_chapters": 64,
       "latest_chapter": 64,
-      "updated_at": "2026-12-25T15:29:31Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T09:15:51Z",
+      "kode_dir": "Kode",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Harem",
+        "Isekai"
+      ],
+      "cover_url": "api/Komik1/Isekai de Haishin Katsudou wo Shitara Tairyou no Yandere Shinja wo Umidashite Shimatta Ken/Kode/cover.jpg",
+      "description": "Cerita ini berkisah tentang seorang remaja yang tiba-tiba terlempar ke dunia isekai dan memutuskan untuk memulai aktivitas streaming sebagai penyiar daring. Awalnya hanya mencoba mencari hiburan dan cara bertahan hidup, dia tidak menyadari "
     },
     {
       "manga_id": "0556c4f5-f85d-448a-8a6a-c7505dfc684c",
@@ -7267,11 +7277,20 @@
       "bucket": "komik2",
       "manga_id": "",
       "source": "komiknesia",
-      "cover": "https://i0.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-27658-1798182555.jpg",
-      "total_chapters": 69,
+      "cover": "api/komik2/A Story About Smoking at the Back of the Supermarket/Kode/cover.jpg",
+      "total_chapters": 97,
       "latest_chapter": 69,
-      "updated_at": "2026-12-25T07:28:58Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T09:17:18Z",
+      "kode_dir": "Kode",
+      "source_url": "https://komiknesia.web.id/manga/a-story-about-smoking-at-the-back-of-the-supermarket/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "cover_url": "api/komik2/A Story About Smoking at the Back of the Supermarket/Kode/cover.jpg",
+      "description": "Cerita ini mengikuti kehidupan sehari-hari seorang remaja yang sering mencari ketenangan dengan merokok di belakang supermarket. Seiring waktu, ia bertemu dengan berbagai orang yang mengubah pandangannya tentang kebiasaan tersebut dan kehid"
     },
     {
       "title": "Watashi no Koto Suki ja Nakatta no ka yo!?",
@@ -7989,9 +8008,9 @@
       "source": "komiknesia",
       "total_chapter": 68,
       "latest_chapter": 68,
-      "cover": "api/komik/Isekai NTR/Label/cover.jpg",
+      "cover": "api/komik/Isekai NTR/kode/cover.jpg",
       "total_chapters": 68,
-      "updated_at": "2026-12-19T02:41:19Z",
+      "updated_at": "2026-12-26T09:16:49Z",
       "base": "komik",
       "bucket": "komik",
       "manga_id": "isekai-ntr",
@@ -7999,7 +8018,17 @@
       "country_id": "JP",
       "rating": "8.5",
       "status": "Ongoing",
-      "kind": "Manga"
+      "kind": "Manga",
+      "source_url": "https://komiknesia.web.id/manga/isekai-ntr/",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Harem",
+        "Isekai",
+        "Romance"
+      ],
+      "cover_url": "api/komik/Isekai NTR/kode/cover.jpg",
+      "description": "Cerita ini mengisahkan seorang pria muda yang tiba-tiba terjebak di dunia lain setelah mengalami pengkhianatan dari orang terdekatnya. Di dunia baru yang penuh misteri dan bahaya, ia harus berjuang untuk bertahan hidup sekaligus mencari car"
     },
     {
       "title": "Mairimashita! Iruma-kun if – Episode of Mafia",
@@ -8514,24 +8543,46 @@
     {
       "title": "Bocchi the Rock! Gaiden: Kikuri Hiroi’s Heavy Drinking Diary",
       "folder": "Bocchi the Rock! Gaiden Kikuri Hiroi’s Heavy Drinking Diary",
-      "cover": "https://img.mangaku.top/upload5/bocchi-the-rock-gaiden-kikuri-hiroi/68/2026-12-16/1.webp",
-      "total_chapters": 67,
-      "source": "komiknesia.web.id",
-      "updated_at": "2026-12-17T17:35:29Z",
+      "cover": "api/komik/Bocchi the Rock! Gaiden Kikuri Hiroi’s Heavy Drinking Diary/kode/cover.jpg",
+      "total_chapters": 90,
+      "source": "komiknesia",
+      "updated_at": "2026-12-26T09:16:32Z",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/bocchi-the-rock-gaiden-kikuri-hirois-heavy-drinking-diary/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Music",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/komik/Bocchi the Rock! Gaiden Kikuri Hiroi’s Heavy Drinking Diary/kode/cover.jpg",
+      "description": "Komik ini mengikuti kisah Kikuri Hiroi, seorang perempuan yang menghadapi berbagai tantangan dalam kehidupan sehari-hari sambil mencari kenyamanan melalui ritual minumnya. Dalam perjalanan ini, ia terus berusaha memahami dirinya sendiri dan"
     },
     {
       "title": "Boyish Kanojo ga Kawai-sugiru",
       "folder": "Boyish Kanojo ga Kawai-sugiru",
-      "cover": "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/1.webp",
+      "cover": "api/komik/Boyish Kanojo ga Kawai-sugiru/kode/cover.jpg",
       "total_chapters": 66,
-      "source": "komiknesia.web.id",
-      "updated_at": "2026-12-17T17:35:29Z",
+      "source": "komiknesia",
+      "updated_at": "2026-12-26T09:16:13Z",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/boyish-kanojo-ga-kawai-sugiru/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Adult",
+        "Romance",
+        "School Life",
+        "Shounen",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/komik/Boyish Kanojo ga Kawai-sugiru/kode/cover.jpg",
+      "description": "Cerita ini mengikuti kehidupan seorang gadis tomboy yang kelihatan biasa saja di luar, tapi sebenarnya menyimpan sisi manis dan menggemaskan yang jarang diketahui orang lain. Saat dia bertemu dengan seseorang yang mampu melihat dan mengharg"
     },
     {
       "title": "Tokimori-san ga Muboubi desu!!",
@@ -39288,6 +39339,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T09:16:55Z",
+  "updated_at": "2026-12-26T09:18:04Z",
   "home_new_highlight": true
 }
