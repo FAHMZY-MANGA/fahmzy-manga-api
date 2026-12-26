@@ -15,6 +15,21 @@
   "total_chapters": 1,
   "source": "komiknesia",
   "source_url": "https://komiknesia.web.id/manga/okoucha-of-the-living-dead/",
-  "cover": "https://i3.wp.com/komiknesia.web.id/wp-content/uploads/2026/11/1795941876-3585-cbd93f86-d93e-4878-9ef0-83e801aaa42c-720x1024.jpg",
-  "updated_at": "2026-12-26T05:07:12Z"
+  "cover": "api/Komik1/Okoucha of the Living Dead/Kode/cover.jpg",
+  "updated_at": "2026-12-26T08:52:31Z",
+  "slug": "okoucha-of-the-living-dead",
+  "bucket": "Komik1",
+  "base": "Komik1",
+  "kode_dir": "Kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Comedy",
+    "Horror",
+    "Sci-Fi",
+    "Seinen"
+  ],
+  "description": "",
+  "synopsis": "",
+  "cover_url": "api/Komik1/Okoucha of the Living Dead/Kode/cover.jpg"
 }
