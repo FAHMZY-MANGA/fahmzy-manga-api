@@ -1,24 +1,7 @@
 {
-  "manga_id": "46ec4b71-5b9a-4199-b11e-5a570450ad65",
   "title": "Hero Killer",
   "folder": "Hero Killer",
-  "cover": "api/komik/Hero Killer/Label/cover.jpg",
-  "country_id": "KR",
-  "genres": [
-    "comedy",
-    "action",
-    "adventure",
-    "fantasy",
-    "martial arts",
-    "drama",
-    "supernatural",
-    "sci-fi",
-    "mystery",
-    "crime"
-  ],
-  "rating": "8.8",
-  "description": "Bertahuntahun yang lalu Ehwa kehilangan saudara perempuan karena seorang hero yang tidak dikenal Sampai sekarang tidak ada yang tahu siapa pembunuh saudara perempuan Ehwa Tetapi hal itu tidak masalah baginya karena dia akan menghabisi semua hero yang ada di dunia",
-  "total_chapters": 18,
+  "manga_id": "46ec4b71-5b9a-4199-b11e-5a570450ad65",
   "chapters": [
     {
       "chapter_id": "3cfaa6b7-2147-4d49-a98b-91c30d5ae128",
@@ -146,5 +129,9 @@
       "folder": "cp173",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 18,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/cover/e99b34fdb266.jpeg"
 }
