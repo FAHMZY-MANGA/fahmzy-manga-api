@@ -2,11 +2,16 @@
   "manga_id": "netorare-tsuihousareta-saikyou-kishi-danchou-no-ossan-katainaka-de-eiyuu-ni-matsuriagerareru",
   "title": "Netorare Tsuihousareta Saikyou Kishi Danchou No Ossan, Katainaka De Eiyuu Ni Matsuriagerareru",
   "folder": "Netorare Tsuihousareta Saikyou Kishi Danchou No Ossan, Katainaka De Eiyuu Ni Matsuriagerareru",
-  "cover": "api/komik/Netorare Tsuihousareta Saikyou Kishi Danchou No Ossan, Katainaka De Eiyuu Ni Matsuriagerareru/Label/cover.jpg",
+  "cover": "api/komik/Netorare Tsuihousareta Saikyou Kishi Danchou No Ossan, Katainaka De Eiyuu Ni Matsuriagerareru/kode/cover.jpg",
   "country_id": "JP",
-  "genres": [],
+  "genres": [
+    "Action",
+    "Fantasy",
+    "Isekai",
+    "Magic"
+  ],
   "rating": "8.5",
-  "description": "Baca Netorare Tsuihousareta Saikyou Kishi Danchou No Ossan, Katainaka De Eiyuu Ni Matsuriagerareru bahasa Indonesia di FAHMZY.",
+  "description": "Cerita ini mengikuti seorang pria paruh baya yang pernah menjadi pemimpin ksatria paling kuat. Setelah dikhianati dan diusir dari tempat asalnya, ia memutuskan untuk memulai kehidupan baru di sebuah desa pedesaan yang jauh dari hiruk pikuk kota besar. Meski kehilangan segalanya, tekadnya untuk hidup bermakna tidak pernah pudar.",
   "total_chapters": 33,
   "chapters": [
     {
@@ -243,5 +248,15 @@
   ],
   "sinopsis": "Baca Netorare Tsuihousareta Saikyou Kishi Danchou No Ossan, Katainaka De Eiyuu Ni Matsuriagerareru bahasa Indonesia di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manga"
+  "type": "Manga",
+  "slug": "netorare-tsuihousareta-saikyou-kishi-danchou-no-ossan-katainaka-de-eiyuu-ni-matsuriagerareru",
+  "source": "komiknesia",
+  "source_url": "https://komiknesia.web.id/manga/netorare-tsuihousareta-saikyou-kishi-danchou-no-ossan-katainaka-de-eiyuu-ni-matsuriagerareru/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "synopsis": "Cerita ini mengikuti seorang pria paruh baya yang pernah menjadi pemimpin ksatria paling kuat. Setelah dikhianati dan diusir dari tempat asalnya, ia memutuskan untuk memulai kehidupan baru di sebuah desa pedesaan yang jauh dari hiruk pikuk kota besar. Meski kehilangan segalanya, tekadnya untuk hidup bermakna tidak pernah pudar.",
+  "updated_at": "2026-12-26T09:10:20Z",
+  "cover_url": "api/komik/Netorare Tsuihousareta Saikyou Kishi Danchou No Ossan, Katainaka De Eiyuu Ni Matsuriagerareru/kode/cover.jpg"
 }
