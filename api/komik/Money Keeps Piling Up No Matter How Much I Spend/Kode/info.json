@@ -1,17 +1,7 @@
 {
-  "manga_id": "56fba5b2-6e4c-420c-b687-f1c98994e1df",
   "title": "Money Keeps Piling Up No Matter How Much I Spend",
   "folder": "Money Keeps Piling Up No Matter How Much I Spend",
-  "cover": "api/komik/Money Keeps Piling Up No Matter How Much I Spend/Label/cover.jpg",
-  "country_id": "KR",
-  "genres": [
-    "fantasy",
-    "drama",
-    "shounen"
-  ],
-  "rating": "7.5",
-  "description": "Di era di mana angka pengangguran mencapai satu juta orang, Jung Jinho hanyalah seorang pengangguran tanpa kualifikasi. “Kau, masuklah ke perusahaanku.” Berawal dari tawaran sang CEO sebuah perusahaan sekuritas—yang ternyata adalah Guild Master-nya di gim yang sama—dia pun tiba-tiba terjun ke dunia kerja! Di sanalah kemampuan istimewa Jung Jinho mulai bangkit. Hanya dengan sekali ‘klik’ pada mouse-nya, uang senilai ratusan juta won langsung bergerak. Legenda si jenius saham gila yang menyapu bersih uang di bursa efek pun dimulai!",
-  "total_chapters": 31,
+  "manga_id": "56fba5b2-6e4c-420c-b687-f1c98994e1df",
   "chapters": [
     {
       "chapter_id": "9ab0eb30-deb5-49fb-bda0-6ff28f0dbd4e",
@@ -229,6 +219,17 @@
       "label": "Chapter 31",
       "folder": "cp31",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "19314326-9f94-4887-bac2-12954ba33dbe",
+      "chapter_number": 32,
+      "label": "Chapter 32",
+      "folder": "cp32",
+      "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 32,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795607821947_t0lt3m.jpg"
 }
