@@ -20893,7 +20893,7 @@
       "folder": "The Martial Genius Who Remembers Everything",
       "source": "shinigami",
       "manga_id": "6a76b7b6-43e6-4a2c-b62a-b8871f27e3d0",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795926362681_iz2you.jpg",
+      "cover": "api/Komik1/The Martial Genius Who Remembers Everything/Kode/cover.jpg",
       "total_chapters": 40,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -20902,13 +20902,18 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "shounen"
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Shounen"
       ],
       "latest_chapter": 40,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T15:17:06Z",
+      "slug": "the-martial-genius-who-remembers-everything",
+      "source_url": "https://s1.shinigami.mx/series/6a76b7b6-43e6-4a2c-b62a-b8871f27e3d0",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Martial Genius Who Remembers Everything/Kode/cover.jpg",
+      "description": "\\[Oleh Redice Studio yang mengerjakan \\<Legend Of Heavenly Chaos Demon> dan \\<Nano Machine>, \\<Reaper of the Drifting Moon>, dan banyak lagi!]  Jin Sowoon, seorang pendekar kelas tiga yang mengingat segalanya, kembali ke masa tiga puluh tah"
     },
     {
       "title": "This Assassin is a Son-in-Law",
@@ -21906,45 +21911,55 @@
       "folder": "Third-Rate Martial Family Becomes the Best Under Heaven",
       "source": "shinigami",
       "manga_id": "64981b95-9c46-4109-929e-f18887288ae7",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1786287663539_ibyzgj.jpg",
+      "cover": "api/Komik1/Third-Rate Martial Family Becomes the Best Under Heaven/Kode/cover.jpg",
       "total_chapters": 40,
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 40,
-      "updated_at": "2026-12-25T21:08:09Z",
+      "updated_at": "2026-12-26T15:17:28Z",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "third-rate-martial-family-becomes-the-best-under-heaven",
+      "source_url": "https://s1.shinigami.mx/series/64981b95-9c46-4109-929e-f18887288ae7",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Third-Rate Martial Family Becomes the Best Under Heaven/Kode/cover.jpg",
+      "description": "“Seperti yang kuduga, Pedang Terbaik di antara Para Kesatria. Aku tak bisa membiarkanmu tetap hidup.” Baek Yang-hwi berada di ambang kematian setelah disergap secara tiba-tiba. Padahal… dia belum berhasil mengangkat keluarganya menjadi sala"
     },
     {
       "title": "Sword Of The Undying",
       "folder": "Sword Of The Undying",
       "source": "shinigami",
       "manga_id": "17ae038f-8876-4d1e-a679-0235fc4ae80b",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795925029424_xgwxlo.jpg",
+      "cover": "api/Komik1/Sword Of The Undying/Kode/cover.jpg",
       "total_chapters": 40,
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 39,
-      "updated_at": "2026-12-25T21:08:09Z",
+      "updated_at": "2026-12-26T15:16:40Z",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "drama"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "sword-of-the-undying",
+      "source_url": "https://s1.shinigami.mx/series/17ae038f-8876-4d1e-a679-0235fc4ae80b",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Sword Of The Undying/Kode/cover.jpg",
+      "description": "**Dari Artist yang mengerjakan *Noblesse!*** Archimond, Sang Necromancer Terkuat yang Pernah Menebar Teror di Seluruh Benua. Nyawanya melayang di ujung pedang sang pahlawan, Berkel Reinland. Dan 200 tahun kemudian... ia terlahir kembali seb"
     },
     {
       "title": "Master Of Gu (Reverend Insanity)",
@@ -45818,9 +45833,9 @@
     {
       "title": "Return Of The All-Time Genius Ranker",
       "folder": "Return Of The All-Time Genius Ranker",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "43521cfc-ead5-435c-9c10-772d05316cd3",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1779113801933_0nnxnq.jpg",
+      "cover": "api/Komik1/Return Of The All-Time Genius Ranker/Kode/cover.jpg",
       "total_chapters": 41,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -45830,11 +45845,17 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "return-of-the-all-time-genius-ranker",
+      "source_url": "https://s1.shinigami.mx/series/43521cfc-ead5-435c-9c10-772d05316cd3",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:15:47Z",
+      "cover_url": "api/Komik1/Return Of The All-Time Genius Ranker/Kode/cover.jpg",
+      "description": "Sebuah game virtual reality yang menelan dunia, God of Savior. Dan game yang menjadi fondasinya—Deus Ex Machina: Ragnarok, yang biasa disebut Demrock. Di puncaknya berdiri Kaiser, ranker tak tertandingi yang memegang posisi #1 mutlak. Dulu "
     },
     {
       "title": "The Chairman Who Just Wants to Slack Off",
@@ -45853,9 +45874,9 @@
     {
       "title": "The Iron-Blooded Necromancer Has Returned",
       "folder": "The Iron-Blooded Necromancer Has Returned",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "7588d922-b4c7-422c-aebc-847916491a09",
-      "cover": "https://cdn.shinigami.gg/assets/cover/b2a0e3591aa7.jpeg",
+      "cover": "api/komik/The Iron-Blooded Necromancer Has Returned/Label/cover.jpg",
       "total_chapters": 41,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -45864,18 +45885,25 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "the-iron-blooded-necromancer-has-returned",
+      "source_url": "https://s1.shinigami.mx/series/7588d922-b4c7-422c-aebc-847916491a09",
+      "status": "Ongoing",
+      "latest_chapter": 45,
+      "updated_at": "2026-12-26T15:15:59Z",
+      "cover_url": "api/komik/The Iron-Blooded Necromancer Has Returned/Label/cover.jpg",
+      "description": "Satusatunya kerabat darahnya adik lakilakinya meninggalKita akan pergi ke Bumi"
     },
     {
       "title": "The Regressor Can Make Them All",
       "folder": "The Regressor Can Make Them All",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "3a22fb56-e358-4ced-a7b1-79acde9d6910",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1779114171013_dxduf1.jpg",
+      "cover": "api/komik/The Regressor Can Make Them All/Label/cover.jpg",
       "total_chapters": 41,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -45884,11 +45912,18 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "school life"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "School Life"
+      ],
+      "slug": "the-regressor-can-make-them-all",
+      "source_url": "https://s1.shinigami.mx/series/3a22fb56-e358-4ced-a7b1-79acde9d6910",
+      "status": "Ongoing",
+      "latest_chapter": 40,
+      "updated_at": "2026-12-26T15:16:08Z",
+      "cover_url": "api/komik/The Regressor Can Make Them All/Label/cover.jpg",
+      "description": "\\[Dari studio yang mengerjakan \\<The Novel’s Extra (Remake)>!] Lee Saehoon, blacksmith dari pasukan terakhir umat manusia yang penuh keputusasaan, bertarung melawan para iblis hingga detik terakhir.&#x20; Namun, hasilnya adalah kehancuran b"
     },
     {
       "manga_id": "ef65f963-878c-4201-bc96-432f8c5d73d2",
@@ -46204,9 +46239,9 @@
     {
       "title": "Monarch Of Death",
       "folder": "Monarch Of Death",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "c5ede548-b731-4eb4-9f15-370580a270a8",
-      "cover": "https://cdn.shinigami.gg/assets/cover/3b1ec4ce7af5.jpeg",
+      "cover": "api/komik/Monarch Of Death/Kode/cover.jpg",
       "total_chapters": 40,
       "base": "komik",
       "bucket": "komik",
@@ -46216,20 +46251,26 @@
       "rating": "8.2",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "monarch-of-death",
+      "source_url": "https://s1.shinigami.mx/series/c5ede548-b731-4eb4-9f15-370580a270a8",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:16:18Z",
+      "cover_url": "api/komik/Monarch Of Death/Kode/cover.jpg",
+      "description": "Oleh Author yang mempersembahkan The Indomitable Martial King dan Survival Story of a Sword King in a Fantasy World Apa yang bisa kulakukan dengan tubuh yang hanya tulang Karnak telah menjadi raja kematian menggunakan rahasia terlarang necr"
     },
     {
       "title": "Return From The Abyss",
       "folder": "Return From The Abyss",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "f74faf62-e350-4793-9c01-619de521ec96",
-      "cover": "https://cdn.shinigami.gg/assets/image/5edb7ca5-8258-4c74-9794-168913d4dbda.jpg",
+      "cover": "api/Komik1/Return From The Abyss/Kode/cover.jpg",
       "total_chapters": 40,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -46238,12 +46279,18 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "shounen"
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Shounen"
       ],
-      "latest_chapter": 40
+      "latest_chapter": 40,
+      "slug": "return-from-the-abyss",
+      "source_url": "https://s1.shinigami.mx/series/f74faf62-e350-4793-9c01-619de521ec96",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:16:31Z",
+      "cover_url": "api/Komik1/Return From The Abyss/Kode/cover.jpg",
+      "description": "Sora Mukushima menjalani kehidupan yang sederhana namun damai bersama orang tuanya— sampai semuanya berubah. Suatu hari, sebuah tower misterius muncul, kakaknya yang seorang prajurit hilang, dan makhluk mengerikan mulai menyerang tanpa peri"
     },
     {
       "title": "Senior Brother Lee Hoe",
@@ -46268,9 +46315,9 @@
     {
       "title": "The Eldest Son of the Marquis House is a Martial Artist",
       "folder": "The Eldest Son of the Marquis House is a Martial Artist",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "fefc2957-8a2a-4a3e-a456-1540a00fd8a6",
-      "cover": "https://cdn.shinigami.gg/assets/image/37e0aeb9-a9ad-4bc2-ba51-629d7819f203.jpg",
+      "cover": "api/Komik1/The Eldest Son of the Marquis House is a Martial Artist/Kode/cover.jpg",
       "total_chapters": 40,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -46280,14 +46327,20 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "supernatural",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Isekai"
+      ],
+      "slug": "the-eldest-son-of-the-marquis-house-is-a-martial-artist",
+      "source_url": "https://s1.shinigami.mx/series/fefc2957-8a2a-4a3e-a456-1540a00fd8a6",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:16:53Z",
+      "cover_url": "api/Komik1/The Eldest Son of the Marquis House is a Martial Artist/Kode/cover.jpg",
+      "description": "Dalam dunia fantasi di sebuah novel, aku satu -satunya yang menggunakan seni bela diri."
     },
     {
       "title": "The Life of a Piano Genius",
@@ -46312,9 +46365,9 @@
     {
       "title": "The Return of the Prodigious Swordmaster",
       "folder": "The Return of the Prodigious Swordmaster",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "fd88223c-3544-4c95-8ce8-a0d35434f33d",
-      "cover": "https://cdn.shinigami.gg/assets/cover/9ba7215a42d9.jpeg",
+      "cover": "api/komik/The Return of the Prodigious Swordmaster/Label/cover.jpg",
       "total_chapters": 40,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -46323,12 +46376,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Shounen"
+      ],
+      "slug": "the-return-of-the-prodigious-swordmaster",
+      "source_url": "https://s1.shinigami.mx/series/fd88223c-3544-4c95-8ce8-a0d35434f33d",
+      "status": "Ongoing",
+      "latest_chapter": 40,
+      "updated_at": "2026-12-26T15:17:18Z",
+      "cover_url": "api/komik/The Return of the Prodigious Swordmaster/Label/cover.jpg",
+      "description": "Yuma mendedikasikan hidupnya demi kekaisaran sebagai seorang kasim tapi dia difitnah dan dieksekusi Andaikan aku mendapat kesempatan sekali lagi Ketika dia berpikir akan menemui ajalnya dia kembali ke masa lalu ketika dia berumur 16 tahun A"
     },
     {
       "title": "The Smiling Boxer",
@@ -55237,5 +55297,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:15:37Z"
+  "updated_at": "2026-12-26T15:17:39Z"
 }
