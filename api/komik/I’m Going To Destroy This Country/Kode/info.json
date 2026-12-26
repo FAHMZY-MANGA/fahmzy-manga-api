@@ -1,19 +1,7 @@
 {
-  "manga_id": "b249609d-5c21-4c7d-ab8d-1f1c70b77ffe",
   "title": "I’m Going To Destroy This Country",
   "folder": "I’m Going To Destroy This Country",
-  "cover": "api/komik/I’m Going To Destroy This Country/Label/cover.jpg",
-  "country_id": "KR",
-  "genres": [
-    "comedy",
-    "action",
-    "fantasy",
-    "drama",
-    "isekai"
-  ],
-  "rating": "8.5",
-  "description": "Pada suatu saat, aku menjadi Skeleton King yang ditakuti, Makhluk yang terbukti merepotkan bahkan bagi para dewa sekalipun. \"Jika kau mau melakukan pekerjaan kami, kami akan mengubahmu menjadi manusia.\" Akan tetapi setelahnya para dewa menipuku dengan sebuah kontrak palsu dan menyegel diriku. \"Dengan perginya Skeleton King, saatnya kita bersihkan dunia dari demon.\" \"Kita serahkan pekerjaan pembersihan demon dan penyebaran kepercayaan kepada <Saint> kita yang berharga.\" \"Sedangkan untuk Skeleton King itu... Kita segel dia di dalam tubuh serangga dan siksa dia selama-lamanya.\" Seharusnya itu menjadi akhir dari kisahku. \"Astaga, Holy One. Anda telah bangun?\" Sebaliknya, aku malah menjadi seorang Saint? Dan bukan hanya itu, tapi juga seorang putra Duke dari Holy Empire, Kekaisaran yang sangat menjunjung para dewa? Tapi jika aku buat negara ini jatuh... Bukankah para dewa juga akan jatuh? \"Ya ampun, apa yang membuat bayi Saint kita begitu senang? \"Holy One, ini adalah mainan yang dulunya milik Skeleton King. Apa anda mau menghancurkannya?\" \"Para Dewa agung telah mengambil kembali semua yang dimiliki raja sombong itu karena sudah berani menentang. Aku pasti akan menghancurkan Negara ini...\" Saatnya menyingkirkan para dewa itu sampai menghilang dari keberadaan.",
-  "total_chapters": 103,
+  "manga_id": "b249609d-5c21-4c7d-ab8d-1f1c70b77ffe",
   "chapters": [
     {
       "chapter_id": "69902442-65a3-4127-9c65-6cba9808526a",
@@ -735,6 +723,24 @@
       "label": "Chapter 103",
       "folder": "cp103",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "1980c87e-2012-47bd-a22a-9b7bcd9a0651",
+      "chapter_number": 104,
+      "label": "Chapter 104",
+      "folder": "cp104",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "18b80392-b884-411e-8b83-e37e4627d6a4",
+      "chapter_number": 105,
+      "label": "Chapter 105",
+      "folder": "cp105",
+      "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 105,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/image/61c3d5b5-aded-4024-b2f0-6352fa19745e.jpg"
 }
