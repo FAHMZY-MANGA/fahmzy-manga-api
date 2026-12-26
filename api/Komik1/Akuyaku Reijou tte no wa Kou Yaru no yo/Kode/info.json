@@ -3,7 +3,7 @@
   "manga_id": "",
   "source": "komiknesia",
   "source_url": "https://komiknesia.web.id/manga/akuyaku-reijou-tte-no-wa-kou-yaru-no-yo/",
-  "cover": "https://komiknesia.web.id/wp-content/uploads/2026/12/cover-28485-1798212645.webp",
+  "cover": "api/Komik1/Akuyaku Reijou tte no wa Kou Yaru no yo/Kode/cover.jpg",
   "chapters": [
     {
       "chapter_id": "https://komiknesia.web.id/akuyaku-reijou-tte-no-wa-kou-yaru-no-yo-chapter-1/",
@@ -51,6 +51,27 @@
       "total_pages": 12
     },
     {
+      "chapter_number": 5.1,
+      "label": "Chapter 5.1",
+      "folder": "cp5_1",
+      "chapter_url": "https://komiknesia.web.id/akuyaku-reijou-tte-no-wa-kou-yaru-no-yo-chapter-5-1/",
+      "date": "Juni 25, 2026"
+    },
+    {
+      "chapter_number": 5.2,
+      "label": "Chapter 5.2",
+      "folder": "cp5_2",
+      "chapter_url": "https://komiknesia.web.id/akuyaku-reijou-tte-no-wa-kou-yaru-no-yo-chapter-5-2/",
+      "date": "Juli 16, 2026"
+    },
+    {
+      "chapter_number": 5.3,
+      "label": "Chapter 5.3",
+      "folder": "cp5_3",
+      "chapter_url": "https://komiknesia.web.id/akuyaku-reijou-tte-no-wa-kou-yaru-no-yo-chapter-5-3/",
+      "date": "Juli 30, 2026"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/akuyaku-reijou-tte-no-wa-kou-yaru-no-yo-chapter-6-1/",
       "chapter_url": "https://komiknesia.web.id/akuyaku-reijou-tte-no-wa-kou-yaru-no-yo-chapter-6-1/",
       "chapter_number": 6,
@@ -58,6 +79,27 @@
       "folder": "cp6",
       "source": "komiknesia",
       "total_pages": 12
+    },
+    {
+      "chapter_number": 6.1,
+      "label": "Chapter 6.1",
+      "folder": "cp6_1",
+      "chapter_url": "https://komiknesia.web.id/akuyaku-reijou-tte-no-wa-kou-yaru-no-yo-chapter-6-1/",
+      "date": "September 2, 2026"
+    },
+    {
+      "chapter_number": 6.2,
+      "label": "Chapter 6.2",
+      "folder": "cp6_2",
+      "chapter_url": "https://komiknesia.web.id/akuyaku-reijou-tte-no-wa-kou-yaru-no-yo-chapter-6-2/",
+      "date": "September 2, 2026"
+    },
+    {
+      "chapter_number": 6.3,
+      "label": "Chapter 6.3",
+      "folder": "cp6_3",
+      "chapter_url": "https://komiknesia.web.id/akuyaku-reijou-tte-no-wa-kou-yaru-no-yo-chapter-6-3/",
+      "date": "September 26, 2026"
     },
     {
       "chapter_id": "https://komiknesia.web.id/akuyaku-reijou-tte-no-wa-kou-yaru-no-yo-chapter-7-1/",
@@ -69,6 +111,27 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 7.1,
+      "label": "Chapter 7.1",
+      "folder": "cp7_1",
+      "chapter_url": "https://komiknesia.web.id/akuyaku-reijou-tte-no-wa-kou-yaru-no-yo-chapter-7-1/",
+      "date": "September 26, 2026"
+    },
+    {
+      "chapter_number": 7.2,
+      "label": "Chapter 7.2",
+      "folder": "cp7_2",
+      "chapter_url": "https://komiknesia.web.id/akuyaku-reijou-tte-no-wa-kou-yaru-no-yo-chapter-7-2/",
+      "date": "Oktober 30, 2026"
+    },
+    {
+      "chapter_number": 7.3,
+      "label": "Chapter 7.3",
+      "folder": "cp7_3",
+      "chapter_url": "https://komiknesia.web.id/akuyaku-reijou-tte-no-wa-kou-yaru-no-yo-chapter-7-3/",
+      "date": "Oktober 31, 2026"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/akuyaku-reijou-tte-no-wa-kou-yaru-no-yo-chapter-8-1/",
       "chapter_url": "https://komiknesia.web.id/akuyaku-reijou-tte-no-wa-kou-yaru-no-yo-chapter-8-1/",
       "chapter_number": 8,
@@ -76,9 +139,45 @@
       "folder": "cp8",
       "source": "komiknesia",
       "total_pages": 0
+    },
+    {
+      "chapter_number": 8.1,
+      "label": "Chapter 8.1",
+      "folder": "cp8_1",
+      "chapter_url": "https://komiknesia.web.id/akuyaku-reijou-tte-no-wa-kou-yaru-no-yo-chapter-8-1/",
+      "date": "November 20, 2026"
+    },
+    {
+      "chapter_number": 8.2,
+      "label": "Chapter 8.2",
+      "folder": "cp8_2",
+      "chapter_url": "https://komiknesia.web.id/akuyaku-reijou-tte-no-wa-kou-yaru-no-yo-chapter-8-2/",
+      "date": "Desember 17, 2026"
+    },
+    {
+      "chapter_number": 8.3,
+      "label": "Chapter 8.3",
+      "folder": "cp8_3",
+      "chapter_url": "https://komiknesia.web.id/akuyaku-reijou-tte-no-wa-kou-yaru-no-yo-chapter-8-3/",
+      "date": "Desember 25, 2026"
     }
   ],
-  "total_chapters": 8,
-  "updated_at": "2026-12-25T21:08:09Z",
-  "folder": "Akuyaku Reijou tte no wa Kou Yaru no yo"
+  "total_chapters": 20,
+  "updated_at": "2026-12-26T08:59:44Z",
+  "folder": "Akuyaku Reijou tte no wa Kou Yaru no yo",
+  "slug": "akuyaku-reijou-tte-no-wa-kou-yaru-no-yo",
+  "bucket": "Komik1",
+  "base": "Komik1",
+  "kode_dir": "Kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Drama",
+    "Fantasy",
+    "Isekai",
+    "Magic"
+  ],
+  "description": "Seorang putri bangsawan tiba-tiba mengingat kehidupan lamanya dan sadar bahwa ia adalah tokoh antagonis dalam game otome favoritnya. Alih-alih panik menanti akhir tragis, ia memutuskan bermain sesuai peran dengan caranya sendiri: tajam dalam etiket, lihai berpolitik, dan lihai membangun jaringan. Dengan pikiran yang selalu satu langkah di depan, ia menyusun rencana untuk mengubah citra sang nona jahat menjadi sosok yang elegan, efektif, dan sulit dijatuhkan.\n\nDi balik senyum sopan dan langkah anggun, ia menulis ulang naskah takdir. Skandal sosial dijadikan panggung, rumor ia kelola jadi alat, dan setiap acara high society berubah menjadi arena strategi. Saat status quo mulai retak, sang heroine bersinar pun tak luput dari sorotan kritisnya. Di tengah intrik istana dan canda meta ala buku panduan, tumbuh hubungan yang jujur dengan seseorang yang melihat nilai dirinya lebih dari sekadar label antagonis.",
+  "synopsis": "Seorang putri bangsawan tiba-tiba mengingat kehidupan lamanya dan sadar bahwa ia adalah tokoh antagonis dalam game otome favoritnya. Alih-alih panik menanti akhir tragis, ia memutuskan bermain sesuai peran dengan caranya sendiri: tajam dalam etiket, lihai berpolitik, dan lihai membangun jaringan. Dengan pikiran yang selalu satu langkah di depan, ia menyusun rencana untuk mengubah citra sang nona jahat menjadi sosok yang elegan, efektif, dan sulit dijatuhkan.\n\nDi balik senyum sopan dan langkah anggun, ia menulis ulang naskah takdir. Skandal sosial dijadikan panggung, rumor ia kelola jadi alat, dan setiap acara high society berubah menjadi arena strategi. Saat status quo mulai retak, sang heroine bersinar pun tak luput dari sorotan kritisnya. Di tengah intrik istana dan canda meta ala buku panduan, tumbuh hubungan yang jujur dengan seseorang yang melihat nilai dirinya lebih dari sekadar label antagonis.",
+  "cover_url": "api/Komik1/Akuyaku Reijou tte no wa Kou Yaru no yo/Kode/cover.jpg"
 }
