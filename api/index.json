@@ -2971,11 +2971,13 @@
       "manga_id": "999769c4-a8a0-4bdb-a6f6-52de20972740",
       "title": "Serim’s Golden Rule",
       "folder": "Serim’s Golden Rule",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785251468884_pj5wok.jpg",
+      "cover": "api/Komik1/Serim’s Golden Rule/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Drama",
+        "School Life",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 28,
@@ -2985,9 +2987,13 @@
       "kode_dir": "kode",
       "kind": "Manhwa",
       "latest_chapter": 28,
-      "updated_at": "2026-12-26T10:49:49Z",
+      "updated_at": "2026-12-26T15:45:53Z",
       "titleNo": 11415,
-      "source_url": "https://www.webtoons.com/id/romance/serims-golden-rule/list?title_no=11415&sort=NEWEST"
+      "source_url": "https://s1.shinigami.mx/series/999769c4-a8a0-4bdb-a6f6-52de20972740",
+      "slug": "serims-golden-rule",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Serim’s Golden Rule/kode/cover.jpg",
+      "description": "Kang Seung-woo, putra sempurna Han Se-rim, yang ditakuti semua orang karena rumor sebagai seorang gangster, akhirnya mengikuti program mentor-mentee dengan Han Se-rim, dan seperti biasa, ia berusaha dekat dengannya agar program tersebut ber"
     },
     {
       "manga_id": "43374cc9-4a60-4daf-999d-2cb17222d8cf",
@@ -23666,17 +23672,30 @@
     {
       "title": "Stand-in Hero",
       "folder": "Stand-in Hero",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "174ce87c-96ce-4864-8444-33596eec6662",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787329926055_casaew.jpg",
+      "cover": "api/komik/Stand-in Hero/Label/cover.jpg",
       "total_chapters": 25,
-      "updated_at": "2026-12-20T21:33:07Z",
+      "updated_at": "2026-12-26T15:45:20Z",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "7",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "stand-in-hero",
+      "source_url": "https://s1.shinigami.mx/series/174ce87c-96ce-4864-8444-33596eec6662",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen",
+        "Isekai"
+      ],
+      "latest_chapter": 26,
+      "cover_url": "api/komik/Stand-in Hero/Label/cover.jpg",
+      "description": "Untuk menghindari ancaman dari Raja Iblis, penduduk dari dunia lain mulai memanggil para pejuang kuat dari berbagai dunia yang berbeda. Sementara itu, Song Yi-seok, seorang pegawai kantoran biasa, justru dipanggil hanya karena namanya kebet"
     },
     {
       "title": "Invincible Mumu",
@@ -49852,20 +49871,28 @@
       "manga_id": "d832b6db-4b8e-43d2-8560-80512811a55c",
       "title": "The Eldest Daughter of the Tang Clan of Sacheon Protects the Family",
       "folder": "The Eldest Daughter of the Tang Clan of Sacheon Protects the Family",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780740825178_mvmgiv.jpg",
+      "cover": "api/Komik1/The Eldest Daughter of the Tang Clan of Sacheon Protects the Family/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Historical",
+        "Josei"
       ],
       "rating": "8.8",
       "total_chapters": 28,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "latest_chapter": 28
+      "latest_chapter": 28,
+      "slug": "the-eldest-daughter-of-the-tang-clan-of-sacheon-protects-the-family",
+      "source_url": "https://s1.shinigami.mx/series/d832b6db-4b8e-43d2-8560-80512811a55c",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:46:24Z",
+      "cover_url": "api/Komik1/The Eldest Daughter of the Tang Clan of Sacheon Protects the Family/kode/cover.jpg",
+      "description": "Tang So-hwa, si Genius Racun Tertinggi: Sang Guru dari Sepuluh Ribu Penawar. Dikhianati oleh suaminya sendiri—sang Pemimpin Klan Namgung—ia dipaksa menyaksikan seluruh keluarganya hangus menjadi abu. Sebagai satu-satunya yang selamat, So-hw"
     },
     {
       "title": "Meteor The Savior of Blinding Speed",
@@ -49909,9 +49936,9 @@
     {
       "title": "Rise of the Mushroom King",
       "folder": "Rise of the Mushroom King",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "4a7fb898-801c-410d-87f9-44c7953f3420",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1779616891905_10x0z3.webp",
+      "cover": "api/Komik1/Rise of the Mushroom King/Kode/cover.jpg",
       "total_chapters": 28,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49921,12 +49948,18 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "shounen"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "rise-of-the-mushroom-king",
+      "source_url": "https://s1.shinigami.mx/series/4a7fb898-801c-410d-87f9-44c7953f3420",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:46:15Z",
+      "cover_url": "api/Komik1/Rise of the Mushroom King/Kode/cover.jpg",
+      "description": "Yang Jun, sang protagonis utama, tiba-tiba berpindah dunia dan bereinkarnasi menjadi pemimpin manusia jamur rendahan di sebuah dungeon bawah tanah. Sebagai makhluk lemah yang selalu ditindas oleh berbagai ras lain, kehidupannya dipenuhi pen"
     },
     {
       "title": "The Former Absolute Supreme",
@@ -50140,9 +50173,9 @@
     {
       "title": "Mysterious Revival Starting with a Trillion Ghost Coins",
       "folder": "Mysterious Revival Starting with a Trillion Ghost Coins",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "4dc6218d-a690-45d4-b1dd-21e598e2e13a",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1773125630060_n2j0i4.webp",
+      "cover": "api/komik/Mysterious Revival Starting with a Trillion Ghost Coins/Kode/cover.jpg",
       "total_chapters": 27,
       "base": "komik",
       "bucket": "komik",
@@ -50152,23 +50185,29 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "horror",
-        "supernatural",
-        "shounen",
-        "mystery"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Horror",
+        "Supernatural",
+        "Shounen",
+        "Mystery"
+      ],
+      "slug": "mysterious-revival-starting-with-a-trillion-ghost-coins",
+      "source_url": "https://s1.shinigami.mx/series/4dc6218d-a690-45d4-b1dd-21e598e2e13a",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:45:35Z",
+      "cover_url": "api/komik/Mysterious Revival Starting with a Trillion Ghost Coins/Kode/cover.jpg",
+      "description": "Di dunia pasca-kiamat yang aneh banget ini, sang protagonis, Chen Mu, terlahir kembali dengan modal satu triliun koin hantu di tangannya. Dari awal banget, dia udah jadi semacam “angel investor”: pas orang lain lagi mati-matian rebutan rece"
     },
     {
       "title": "Villain Classroom",
       "folder": "Villain Classroom",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d941e059-f525-42d7-a93b-5aaaf50ae694",
-      "cover": "https://cdn.shinigami.gg/assets/image/bfa70875-c5d6-426d-9fc5-cedcb7987f87.jpg",
+      "cover": "api/komik/Villain Classroom/Label/cover.jpg",
       "total_chapters": 27,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -50177,11 +50216,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "drama",
-        "tragedy",
-        "psychological"
-      ]
+        "Action",
+        "Drama",
+        "Tragedy",
+        "Psychological"
+      ],
+      "slug": "villain-classroom",
+      "source_url": "https://s1.shinigami.mx/series/d941e059-f525-42d7-a93b-5aaaf50ae694",
+      "status": "Ongoing",
+      "latest_chapter": 27,
+      "updated_at": "2026-12-26T15:46:03Z",
+      "cover_url": "api/komik/Villain Classroom/Label/cover.jpg",
+      "description": "Heo Jeong-woo, seorang siswa SMA yang diintimidasi oleh seorang gadis di kelasnya karena kelemahannya. Han Bora, seorang siswa pindahan, datang ke kelas Jeong-woo, tempat dia menghabiskan hari-harinya yang menyedihkan. Jeong-woo merasakan d"
     },
     {
       "title": "Green Skin",
@@ -50211,19 +50257,28 @@
       "manga_id": "35ff8bca-6322-4abf-b43c-9e293d7edca8",
       "title": "Retired Demon King",
       "folder": "Retired Demon King",
-      "cover": "https://cdn.shinigami.gg/assets/cover/2174a1423343.jpeg",
+      "cover": "api/komik/Retired Demon King/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Fantasy",
+        "Shounen"
       ],
       "rating": "8.8",
       "total_chapters": 27,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "retired-demon-king",
+      "source_url": "https://s1.shinigami.mx/series/35ff8bca-6322-4abf-b43c-9e293d7edca8",
+      "status": "Ongoing",
+      "latest_chapter": 27,
+      "updated_at": "2026-12-26T15:45:45Z",
+      "cover_url": "api/komik/Retired Demon King/Label/cover.jpg",
+      "description": "Raja Iblis ditantang seorang pahlawan untuk menemukan cinta akhirnya raja iblis pun menyusup ke sekolah petualang milik manusia di mana biasanya cinta itu tumbuh Namun ternyata sekolah tersebut berada di bawah naungan gereja suci yang tujua"
     },
     {
       "title": "Chronicles Of The Demon-Slaying Cultivator",
@@ -50384,10 +50439,10 @@
     {
       "title": "Return of the Top Player",
       "folder": "Return of the Top Player",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "8aa49d07-3bfa-4e97-bbf6-539b2274acb4",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787501133218_4k1r6x.png",
-      "total_chapters": 26,
+      "cover": "api/komik/Return of the Top Player/Label/cover.jpg",
+      "total_chapters": 28,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -50395,19 +50450,26 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "return-of-the-top-player",
+      "source_url": "https://s1.shinigami.mx/series/8aa49d07-3bfa-4e97-bbf6-539b2274acb4",
+      "status": "Ongoing",
+      "latest_chapter": 240,
+      "updated_at": "2026-12-26T15:44:59Z",
+      "cover_url": "api/komik/Return of the Top Player/Label/cover.jpg",
+      "description": "Ketika dunia bertransformasi menjadi sebuah permainan, umat manusia dipaksa masuk ke dalam sebuah kompetisi ilahi, dan jurang misterius yang dikenal sebagai Void Abyss muncul di Bintang Biru (Blue Star). Guild-guild kuat memonopoli sumber d"
     },
     {
       "title": "The Samurai of the Divine Shadow Dominates at the Academy",
       "folder": "The Samurai of the Divine Shadow Dominates at the Academy",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "0fa1557c-3647-4843-9484-d8da57f92bb7",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771578033385_7j7bew.webp",
+      "cover": "api/komik/The Samurai of the Divine Shadow Dominates at the Academy/Label/cover.jpg",
       "total_chapters": 26,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -50416,12 +50478,19 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts"
+      ],
+      "slug": "the-samurai-of-the-divine-shadow-dominates-at-the-academy",
+      "source_url": "https://s1.shinigami.mx/series/0fa1557c-3647-4843-9484-d8da57f92bb7",
+      "status": "Ongoing",
+      "latest_chapter": 26,
+      "updated_at": "2026-12-26T15:45:09Z",
+      "cover_url": "api/komik/The Samurai of the Divine Shadow Dominates at the Academy/Label/cover.jpg",
+      "description": "Di Bumi, bencana yang dikenal sebagai \\[Gates of Ruin] tiba-tiba muncul. Dari gerbang ini, makhluk-makhluk yang tak terhitung jumlahnya berhamburan keluar, sehinggga hampir membuat umat manusia ke ambang kepunahan. Mereka yang menyelamatkan"
     },
     {
       "manga_id": "dfb50275-6f88-449f-9153-2cd39a545437",
@@ -50463,9 +50532,9 @@
     {
       "title": "Return of Max Level Doctor",
       "folder": "Return of Max Level Doctor",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "5e1fb5d9-e591-4f32-84db-b6b5b7d45ddc",
-      "cover": "https://cdn.shinigami.gg/assets/cover/aebeae09031f.jpeg",
+      "cover": "api/Komik1/Return of Max Level Doctor/Kode/cover.jpg",
       "total_chapters": 3,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -50474,10 +50543,16 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "fantasy",
-        "drama"
+        "Fantasy",
+        "Drama"
       ],
-      "latest_chapter": 26
+      "latest_chapter": 26,
+      "slug": "return-of-max-level-doctor",
+      "source_url": "https://s1.shinigami.mx/series/5e1fb5d9-e591-4f32-84db-b6b5b7d45ddc",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:45:28Z",
+      "cover_url": "api/Komik1/Return of Max Level Doctor/Kode/cover.jpg",
+      "description": "Untuk bertahan hidup sebagai seseorang dari latar belakang rendahan Aku sebagai seorang dokter harus meninggalkan harga diriku Jika aku harus menggonggong aku menggonggong jika aku harus mengemis Aku memohon Apakah ini hasil dari orang yang"
     },
     {
       "title": "The Crow",
@@ -87639,5 +87714,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:44:50Z"
+  "updated_at": "2026-12-26T15:46:35Z"
 }
