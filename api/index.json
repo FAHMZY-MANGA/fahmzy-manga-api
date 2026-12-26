@@ -4359,7 +4359,7 @@
     {
       "title": "Last Boss Toubatsugo ni Hajimeru Nishuume Boukensha Life – Hajimari no Machi de Wakeari Bishoujo-tachi ga Mechakucha Natsuite kimasu",
       "folder": "Last Boss Toubatsugo ni Hajimeru Nishuume Boukensha Life – Hajimari no Machi de Wakeari Bishoujo-tachi ga Mechakucha Natsuite kimasu",
-      "cover": "https://i3.wp.com/komiknesia.web.id/wp-content/uploads/2026/11/1795942004-4452-81314ae2-0216-4636-b007-451779b1da37-720x1024.jpg",
+      "cover": "api/komik/Last Boss Toubatsugo ni Hajimeru Nishuume Boukensha Life – Hajimari no Machi de Wakeari Bishoujo-tachi ga Mechakucha Natsuite kimasu/kode/cover.jpg",
       "total_chapters": 13,
       "source": "komiknesia",
       "base": "komik",
@@ -4368,7 +4368,20 @@
       "manga_id": "",
       "source_url": "https://komiknesia.web.id/manga/last-boss-toubatsugo-ni-hajimeru-nishuume-boukensha-life-hajimari-no-machi-de-wakeari-bishoujo-tachi-ga-mechakucha-natsuite-kimasu/",
       "latest_chapter": 13,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T09:03:40Z",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Harem",
+        "Shounen",
+        "Super Power"
+      ],
+      "cover_url": "api/komik/Last Boss Toubatsugo ni Hajimeru Nishuume Boukensha Life – Hajimari no Machi de Wakeari Bishoujo-tachi ga Mechakucha Natsuite kimasu/kode/cover.jpg",
+      "description": "Setelah melewati pertarungan panjang dan berhasil mengalahkan bos terakhir, seorang petualang akhirnya memperoleh kesempatan untuk menjalani hidupnya sekali lagi. Kali ini, ia memilih memulai dari kota kecil dan menikmati perjalanan dengan "
     },
     {
       "folder": "Suterare Ouji ga Saizensen de Tekikoku no Heishi wo Chiryou Shitara Jitsu wa Dainana Oujo datta Ken",
@@ -7359,9 +7372,9 @@
       "source": "komiknesia",
       "total_chapter": 13,
       "latest_chapter": 13,
-      "cover": "api/komik/Kimi no Kami ga Ki ni Naru nda/Label/cover.jpg",
+      "cover": "api/komik/Kimi no Kami ga Ki ni Naru nda/kode/cover.jpg",
       "total_chapters": 13,
-      "updated_at": "2026-12-19T02:41:19Z",
+      "updated_at": "2026-12-26T09:03:24Z",
       "base": "komik",
       "bucket": "komik",
       "manga_id": "kimi-no-kami-ga-ki-ni-naru-nda",
@@ -7369,7 +7382,15 @@
       "country_id": "JP",
       "rating": "8.5",
       "status": "Ongoing",
-      "kind": "Manga"
+      "kind": "Manga",
+      "source_url": "https://komiknesia.web.id/manga/kimi-no-kami-ga-ki-ni-naru-nda/",
+      "genres": [
+        "Romance",
+        "Slice Of Life",
+        "Sports"
+      ],
+      "cover_url": "api/komik/Kimi no Kami ga Ki ni Naru nda/kode/cover.jpg",
+      "description": "Belum ada isi. \n Belum ada isi."
     },
     {
       "title": "Kareinaru Akujo ni Naritai wa!: Aisare Tensei Shoujo wa, Tanoshii Nidome no Jinsei o Okurimasu",
@@ -7413,9 +7434,9 @@
       "source": "komiknesia",
       "total_chapter": 13,
       "latest_chapter": 7.1,
-      "cover": "api/komik/Sore wa, Furitsumoru Yuki no You na/Label/cover.jpg",
-      "total_chapters": 13,
-      "updated_at": "2026-12-19T02:41:19Z",
+      "cover": "api/komik/Sore wa, Furitsumoru Yuki no You na/kode/cover.jpg",
+      "total_chapters": 14,
+      "updated_at": "2026-12-26T09:03:49Z",
       "base": "komik",
       "bucket": "komik",
       "manga_id": "sore-wa-furitsumoru-yuki-no-you-na",
@@ -7423,7 +7444,16 @@
       "country_id": "JP",
       "rating": "8.5",
       "status": "Ongoing",
-      "kind": "Manga"
+      "kind": "Manga",
+      "source_url": "https://komiknesia.web.id/manga/sore-wa-furitsumoru-yuki-no-you-na/",
+      "genres": [
+        "Drama",
+        "Romance",
+        "School Life",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/komik/Sore wa, Furitsumoru Yuki no You na/kode/cover.jpg",
+      "description": "Belum ada isi. \n Belum ada isi."
     },
     {
       "title": "“Oaite wa Ippan no Kata desu”",
@@ -7867,13 +7897,24 @@
     {
       "title": "Koi to Yobu ni wa Sasayaka desu ga",
       "folder": "Koi to Yobu ni wa Sasayaka desu ga",
-      "cover": "https://img.mangaku.top/upload5/koi-to-yobu-ni-wa-sasayaka-desu-ga/13/2026-12-15/1.webp",
+      "cover": "api/komik/Koi to Yobu ni wa Sasayaka desu ga/kode/cover.jpg",
       "total_chapters": 13,
-      "source": "komiknesia.web.id",
-      "updated_at": "2026-12-17T17:35:29Z",
+      "source": "komiknesia",
+      "updated_at": "2026-12-26T09:03:31Z",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/koi-to-yobu-ni-wa-sasayaka-desu-ga/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Romance",
+        "School Life",
+        "Shounen",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/komik/Koi to Yobu ni wa Sasayaka desu ga/kode/cover.jpg",
+      "description": "Cerita ini mengikuti kehidupan dua remaja yang awalnya saling menjaga jarak karena ketidaksepahaman dan salah paham di masa lalu. Seiring waktu, mereka mulai membuka diri dan menemukan kenyamanan satu sama lain, hingga perasaan cinta yang t"
     },
     {
       "title": "Gakuen no Madonna no Watanabe san ga, Naze ka Maishu Yotei wo Kitekuru",
@@ -7899,13 +7940,24 @@
     {
       "title": "Isekai Tensei Slum Machi kara no Nariagari – Saishuya Ryou wo shite Gohan Tabete Slow Life surun da",
       "folder": "Isekai Tensei Slum Machi kara no Nariagari – Saishuya Ryou wo shite Gohan Tabete Slow Life surun da",
-      "source": "komik",
-      "cover": "https://images.komiknesia.biz.id/komiku/upload5/isekai-tensei-slum-machi-kara-no-na/13/2026-12-08/1.webp",
+      "source": "komiknesia",
+      "cover": "api/komik/Isekai Tensei Slum Machi kara no Nariagari – Saishuya Ryou wo shite Gohan Tabete Slow Life surun da/kode/cover.jpg",
       "total_chapters": 13,
-      "updated_at": "2026-12-17T17:35:29Z",
+      "updated_at": "2026-12-26T09:03:15Z",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/isekai-tensei-slum-machi-kara-no-nariagari-saishuya-ryou-wo-shite-gohan-tabete-slow-life-surun-da/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/komik/Isekai Tensei Slum Machi kara no Nariagari – Saishuya Ryou wo shite Gohan Tabete Slow Life surun da/kode/cover.jpg",
+      "description": "Seorang pria yang terlahir kembali di dunia lain memulai kehidupan baru dari nol. Ia memutuskan untuk meninggalkan kehidupan penuh tekanan dan memilih untuk hidup lebih tenang dengan menjalankan usaha kecil sebagai pemilik toko. Dengan teka"
     },
     {
       "title": "Jinsei Gyakuten Uwaki Sare, Enzai o Kiserareta Ore ga, Gakuen Ichi no Bishoujo ni Natsukareru",
@@ -38160,6 +38212,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T09:03:07Z",
+  "updated_at": "2026-12-26T09:03:57Z",
   "home_new_highlight": true
 }
