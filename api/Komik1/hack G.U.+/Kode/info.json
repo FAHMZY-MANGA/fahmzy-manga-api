@@ -1,9 +1,9 @@
 {
-  "title": ".hack//G.U.+",
+  "title": "hack G.U.+",
   "manga_id": "",
   "source": "komiknesia",
   "source_url": "https://komiknesia.web.id/manga/hack-g-u/",
-  "cover": "https://i2.wp.com/komiknesia.web.id/wp-content/uploads/2026/11/1795910120-2039-6f913a53-672b-4212-8422-cd265bbe439b.jpg",
+  "cover": "api/Komik1/hack G.U.+/Kode/cover.jpg",
   "chapters": [
     {
       "chapter_id": "https://komiknesia.web.id/hack-g-u-chapter-1/",
@@ -61,6 +61,22 @@
     }
   ],
   "total_chapters": 6,
-  "updated_at": "2026-12-26T02:03:36Z",
-  "folder": "hack G.U.+"
+  "updated_at": "2026-12-26T08:58:43Z",
+  "folder": "hack G.U.+",
+  "slug": "hack-g-u",
+  "bucket": "Komik1",
+  "base": "Komik1",
+  "kode_dir": "Kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Magic",
+    "Mecha"
+  ],
+  "description": "Dalam dunia virtual bernama The World, seorang pemain bernama Haseo berusaha memulihkan temannya yang terjebak di dalam game akibat sebuah virus misterius. Perjalanan Haseo membawanya bertemu dengan berbagai karakter yang memiliki tujuan dan rahasia masing-masing, serta menghadapi ancaman berbahaya yang mencoba mengendalikan dunia maya tersebut. Konflik antara identitas nyata dan dunia virtual menjadi inti cerita yang menggugah pemikiran tentang arti pertemanan dan keberanian.",
+  "synopsis": "Dalam dunia virtual bernama The World, seorang pemain bernama Haseo berusaha memulihkan temannya yang terjebak di dalam game akibat sebuah virus misterius. Perjalanan Haseo membawanya bertemu dengan berbagai karakter yang memiliki tujuan dan rahasia masing-masing, serta menghadapi ancaman berbahaya yang mencoba mengendalikan dunia maya tersebut. Konflik antara identitas nyata dan dunia virtual menjadi inti cerita yang menggugah pemikiran tentang arti pertemanan dan keberanian.",
+  "cover_url": "api/Komik1/hack G.U.+/Kode/cover.jpg"
 }
