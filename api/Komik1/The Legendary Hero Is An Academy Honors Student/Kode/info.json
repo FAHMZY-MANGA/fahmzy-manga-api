@@ -11,7 +11,7 @@
   ],
   "rating": "8.6",
   "description": "Aku adalah Hero yang Hebat, Tapi kenapa hanya aku saja yang tidak tercatat dalam sejarah? Saat di Age of Despair, Zaman Keputusasaan, Kyle berhasil mengalahkan Erebos, sang awal mula kejahatan. Kemudian 5000 tahun berlalu, dia bereinkarnasi sebagai Leo bersama dengan ingatan masa lalunya yang masih utuh. Rekan-rekannya ada, The Brave Arron, The Divine Blacksmith Dweno, The Poet of Stars Luna, dan The Wise King Lysinas. Mereka semua disebut-sebut sebagai Hero yang hebat. Akan tetapi pada “Hero Record”, pemberian langit yang mencatat pencapaian para Hero selama berabad-abad, sama sekali tidak mencantumkan nama Kyle, dan orang-orang masa kini menganggapnya sebagai karakter fiksi. Tidak terima dengan kenyataan yang dihadapinya, Leo mendaftar di Akademi Lumene, Akademi Hero yang menyimpan “Hero Record”. “Baiklah. Sepertinya aku akan menjadi siswa terbaik untuk mencari tahu kenapa aku dihapuss dari sejarah.”",
-  "total_chapters": 119,
+  "total_chapters": 120,
   "chapters": [
     {
       "chapter_id": "e8f79d94-acf0-4652-99c5-1094bdfebbac",
@@ -845,8 +845,15 @@
       "label": "Chapter 118",
       "folder": "cp118",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "3e6e78f2-d597-4cca-b512-70136ca27aac",
+      "chapter_number": 119,
+      "label": "Chapter 119",
+      "folder": "cp119",
+      "total_pages": 0
     }
   ],
   "source": "shinigami",
-  "updated_at": "2026-12-26T06:08:48Z"
+  "updated_at": "2026-12-26T17:23:36Z"
 }
