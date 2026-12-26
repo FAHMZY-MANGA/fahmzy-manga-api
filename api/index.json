@@ -34400,19 +34400,31 @@
       "manga_id": "3857c0df-8b26-46db-98d5-e6d1ad3c57b6",
       "title": "The Wrong Way to use Healing Magic",
       "folder": "The Wrong Way to use Healing Magic",
-      "cover": "https://cdn.shinigami.gg/assets/cover/162a29dfcbe3.jpeg",
+      "cover": "api/komik/The Wrong Way to use Healing Magic/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
       ],
       "rating": "8.8",
       "total_chapters": 100,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "the-wrong-way-to-use-healing-magic",
+      "source_url": "https://s1.shinigami.mx/series/3857c0df-8b26-46db-98d5-e6d1ad3c57b6",
+      "status": "Ongoing",
+      "latest_chapter": 92,
+      "updated_at": "2026-12-26T17:10:33Z",
+      "cover_url": "api/komik/The Wrong Way to use Healing Magic/Label/cover.jpg",
+      "description": "Saat hari dimana hujan yang lebat terutama bagi pelajar SMA tanpa bakat khusus seperti Usato Ken Dia dipanggil ke dunia lain dengan dua anak berbakat di tahun ketiga Inukami Suzune dan anak lakilaki tahun kedua Ryuusen Kazuki Namun dia berp"
     },
     {
       "title": "A Genius Writer’s Random Workplace",
@@ -36125,9 +36137,9 @@
     {
       "title": "Road to Stardom",
       "folder": "Road to Stardom",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "32269e6b-cece-4b73-b354-4fd1675eced1",
-      "cover": "https://cdn.shinigami.gg/assets/cover/75bfa0a15ab9.jpeg",
+      "cover": "api/komik/Road to Stardom/Label/cover.jpg",
       "total_chapters": 87,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -36136,12 +36148,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "slice of life",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "shounen"
-      ]
+        "Slice Of Life",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Shounen"
+      ],
+      "slug": "road-to-stardom",
+      "source_url": "https://s1.shinigami.mx/series/32269e6b-cece-4b73-b354-4fd1675eced1",
+      "status": "Ongoing",
+      "latest_chapter": 87,
+      "updated_at": "2026-12-26T17:10:18Z",
+      "cover_url": "api/komik/Road to Stardom/Label/cover.jpg",
+      "description": "Keajaiban dari akting dan mendapat kesempatan lagi Aktor Jihoon Seo kehilangan segalanya dalam sebuah kecelakaan kebakaran Tetapi dalam kehidupan yang penuh dengan masalah yang sepertinya tidak ada habisnya Halo yang ditakdirkan Siapa kamu "
     },
     {
       "title": "The Youngest Son Of The Eunhae Merchant Group",
@@ -36205,9 +36224,9 @@
     {
       "title": "Zombie 100 ~Zombie ni Naru Made ni Shitai 100 no Koto~",
       "folder": "Zombie 100 ~Zombie ni Naru Made ni Shitai 100 no Koto~",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "197ea806-5db6-46b6-be2b-e338ed3a1593",
-      "cover": "https://cdn.shinigami.gg/assets/image/3492a41f-1f92-4703-a4e3-4c5c0f878ee7.jpg",
+      "cover": "api/Komik1/Zombie 100 ~Zombie ni Naru Made ni Shitai 100 no Koto~/Kode/cover.jpg",
       "total_chapters": 91,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -36217,13 +36236,19 @@
       "rating": "7.5",
       "kind": "Manga",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "drama",
-        "horror",
-        "supernatural"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Drama",
+        "Horror",
+        "Supernatural"
+      ],
+      "slug": "zombie-100-zombie-ni-naru-made-ni-shitai-100-no-koto",
+      "source_url": "https://s1.shinigami.mx/series/197ea806-5db6-46b6-be2b-e338ed3a1593",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T17:09:43Z",
+      "cover_url": "api/Komik1/Zombie 100 ~Zombie ni Naru Made ni Shitai 100 no Koto~/Kode/cover.jpg",
+      "description": "Setelah tiga tahun bekerja di perusahaan kulit hitam, Akira kelelahan baik secara mental maupun fisik. Tetapi suatu pagi, apa yang dilihatnya dalam perjalanannya yang biasa ke tempat kerja hanyalah kota yang penuh dengan zombie. Bagaimana m"
     },
     {
       "manga_id": "ff55b7a1-3c32-4c60-8172-1127980de3e1",
@@ -36267,9 +36292,9 @@
     {
       "title": "My Insanely Competent Underlings",
       "folder": "My Insanely Competent Underlings",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "f29b89a7-c15f-453b-851d-83e001d6fd96",
-      "cover": "https://cdn.shinigami.gg/assets/cover/ef26c0550486.jpeg",
+      "cover": "api/komik/My Insanely Competent Underlings/Kode/cover.jpg",
       "total_chapters": 86,
       "base": "komik",
       "bucket": "komik",
@@ -36279,12 +36304,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "my-insanely-competent-underlings",
+      "source_url": "https://s1.shinigami.mx/series/f29b89a7-c15f-453b-851d-83e001d6fd96",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T17:10:00Z",
+      "cover_url": "api/komik/My Insanely Competent Underlings/Kode/cover.jpg",
+      "description": "Manhwa My Insanely Competent Underlings Kedalaman labirin yang mengarah ke neraka di mana tidak mungkin untuk mundur Gamer yang masuk jajaran pahlawan dan bahkan mereka yang disebut sebagai kekuatan absolut dari satu generasi gagal membersi"
     },
     {
       "title": "The Prince of Joseon A One-Way Journey to America",
@@ -36317,20 +36348,28 @@
       "manga_id": "afb92800-02ef-4669-be40-fd9eedf64a3c",
       "title": "The Father and the Daughter",
       "folder": "The Father and the Daughter",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1786605111952_uv8gj4.jpg",
+      "cover": "api/Komik1/The Father and the Daughter/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Drama",
+        "Historical"
       ],
       "rating": "7",
       "total_chapters": 85,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 85,
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-father-and-the-daughter",
+      "source_url": "https://s1.shinigami.mx/series/afb92800-02ef-4669-be40-fd9eedf64a3c",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T17:09:11Z",
+      "cover_url": "api/Komik1/The Father and the Daughter/kode/cover.jpg",
+      "description": "Seorang putri, yang ditelantarkan oleh ayahnya, sang kaisar, memutuskan untuk naik takhta setelah ayahnya meninggal mendadak. Namun, ketika sang kaisar tiba-tiba kembali hidup-hidup, hubungan mereka yang sudah tegang berubah menjadi pertaru"
     },
     {
       "title": "Children Of The Rune",
@@ -36508,9 +36547,9 @@
     {
       "title": "The World’s Best Sect of Dependency",
       "folder": "The World’s Best Sect of Dependency",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "b8c38c4c-f4b1-4d28-9fee-a30095dee903",
-      "cover": "https://cdn.shinigami.gg/assets/image/7a8e519d-e2aa-495e-aa00-010ae879e88b.jpg",
+      "cover": "api/Komik1/The World’s Best Sect of Dependency/Kode/cover.jpg",
       "total_chapters": 85,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -36520,32 +36559,50 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "historical",
-        "wuxia"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Historical",
+        "Wuxia"
+      ],
+      "slug": "the-worlds-best-sect-of-dependency",
+      "source_url": "https://s1.shinigami.mx/series/b8c38c4c-f4b1-4d28-9fee-a30095dee903",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T17:09:28Z",
+      "cover_url": "api/Komik1/The World’s Best Sect of Dependency/Kode/cover.jpg",
+      "description": "“Aku akhirnya bebas!” Setelah 15 tahun mengurung diri di puncak gunung, aku kembali ke dunia untuk membayar masa muda yang telahku sia-siakan selama tahun-tahun sebelumnya. Saat turun dari gunung, aku bertekad untuk membalas semua kebaikan "
     },
     {
       "manga_id": "33564fb4-7b29-4c6c-ac9d-369bde084eab",
       "title": "The Reincarnated Inferior Magic Swordsman",
       "folder": "The Reincarnated Inferior Magic Swordsman",
-      "cover": "https://cdn.shinigami.gg/assets/cover/33b0218c03b5.jpeg",
+      "cover": "api/Komik1/The Reincarnated Inferior Magic Swordsman/kode/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Ecchi",
+        "Isekai"
       ],
       "rating": "8.8",
       "total_chapters": 85,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 84,
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "the-reincarnated-inferior-magic-swordsman",
+      "source_url": "https://s1.shinigami.mx/series/33564fb4-7b29-4c6c-ac9d-369bde084eab",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T17:08:52Z",
+      "cover_url": "api/Komik1/The Reincarnated Inferior Magic Swordsman/kode/cover.jpg",
+      "description": "Seorang pekerja kantor biasa Toru Minasuki ditelan oleh celah dimensional dan bereinkarnasi ke dunia yang berbeda Setelah reinkarnasi Toru diberikan papan skill oleh dewa Manfaatkan sebaikbaiknya untuk mendapatkan semua skill yang diperluka"
     },
     {
       "manga_id": "733283af-d98d-4e4f-a89d-fe89608e9dc1",
@@ -36970,9 +37027,9 @@
     {
       "title": "Summon The Demon, For I Am The Abyss",
       "folder": "Summon The Demon, For I Am The Abyss",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ec63d400-710c-4e99-86ca-851ce95da436",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785250705880_v5mmig.webp",
+      "cover": "api/komik/Summon The Demon, For I Am The Abyss/Label/cover.jpg",
       "total_chapters": 82,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -36981,11 +37038,18 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai"
+      ],
+      "slug": "summon-the-demon-for-i-am-the-abyss",
+      "source_url": "https://s1.shinigami.mx/series/ec63d400-710c-4e99-86ca-851ce95da436",
+      "status": "Ongoing",
+      "latest_chapter": 82,
+      "updated_at": "2026-12-26T17:08:33Z",
+      "cover_url": "api/komik/Summon The Demon, For I Am The Abyss/Label/cover.jpg",
+      "description": "Lin Tianhao, seorang penjelajah waktu, membangkitkan class sampah, Summoner, pada upacara awakening. Tepat ketika semua orang menertawakan kehidupan Lin Tianhao yang tanpa harapan, dia tiba-tiba membangunkan sistem dan mengikat dirinya pada"
     },
     {
       "title": "The Healing Priest Of The Sun",
@@ -37330,9 +37394,9 @@
     {
       "title": "Record of The Mightiest Lord",
       "folder": "Record of The Mightiest Lord",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "0127afca-84ad-42de-8a2c-9ae77be58bf2",
-      "cover": "https://cdn.shinigami.gg/assets/image/4cd3e5e9-faa5-4852-a145-9c45d4b8adf9.jpg",
+      "cover": "api/Komik1/Record of The Mightiest Lord/Kode/cover.jpg",
       "total_chapters": 80,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -37342,11 +37406,17 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "adventure",
-        "fantasy",
-        "shounen",
-        "isekai"
-      ]
+        "Adventure",
+        "Fantasy",
+        "Shounen",
+        "Isekai"
+      ],
+      "slug": "record-of-the-mightiest-lord",
+      "source_url": "https://s1.shinigami.mx/series/0127afca-84ad-42de-8a2c-9ae77be58bf2",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T17:08:01Z",
+      "cover_url": "api/Komik1/Record of The Mightiest Lord/Kode/cover.jpg",
+      "description": "Richard, merupakan seorang transmigrator yang menjadi pelopor aristokrat pertama di dunia lain. Kala itu, penduduk asli menyerbu negara dari depan, sementara ada seorang bangsawan dengan niatan buruk menjalankan rencananya ini dibalik layar"
     },
     {
       "title": "Reincarnation of The Swordmaster",
@@ -37378,9 +37448,9 @@
     {
       "title": "Second Fight Against the Heavens",
       "folder": "Second Fight Against the Heavens",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "44664f3f-05df-4d28-b0f9-a6a2e1edbe28",
-      "cover": "https://cdn.shinigami.gg/assets/cover/cca5f2580e77.jpeg",
+      "cover": "api/Komik1/Second Fight Against the Heavens/Kode/cover.jpg",
       "total_chapters": 80,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -37390,14 +37460,20 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "shounen",
-        "sci-fi",
-        "wuxia"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Shounen",
+        "Sci-Fi",
+        "Wuxia"
+      ],
+      "slug": "second-fight-against-the-heavens",
+      "source_url": "https://s1.shinigami.mx/series/44664f3f-05df-4d28-b0f9-a6a2e1edbe28",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T17:08:17Z",
+      "cover_url": "api/Komik1/Second Fight Against the Heavens/Kode/cover.jpg",
+      "description": "Wu Xinghe Grand Master seni bela diri kuno cina termuda dalam sejarah dunia dikejar oleh organisasi Blood Eating Rose dan meninggal Namun jiwanya dilahirkan kembali didalam putra bangsawan tingkat rendah di dunia lain dan ia memulai perjala"
     },
     {
       "title": "Silent Transfer Student",
@@ -88478,5 +88554,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T17:07:48Z"
+  "updated_at": "2026-12-26T17:10:45Z"
 }
