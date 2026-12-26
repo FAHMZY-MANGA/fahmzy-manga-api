@@ -2,7 +2,7 @@
   "manga_id": "3f1ed055-0663-4a2c-9a60-2badfa0ddbe0",
   "title": "Offering Kimchi Cup Noodles to the Gods’ Group Chat",
   "folder": "Offering Kimchi Cup Noodles to the Gods’ Group Chat",
-  "cover": "api/komik/Offering Kimchi Cup Noodles to the Gods’ Group Chat/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795572166847_p57rag.png",
   "country_id": "KR",
   "genres": [
     "comedy",
@@ -12,7 +12,7 @@
   ],
   "rating": "7.5",
   "description": "Saat era Menara misterius mendadak muncul, Kang Ji-heon yang hanya seorang pemilik truk makanan yang hampir bangkrut tak sengaja masuk ke grup obrolan para dewa lintas dimensi. Semuanya berubah saat ia menyajikan semangkuk sederhana Kimchi Ramyun. Terhipnotis oleh rasa pedas yang belum pernah ada sebelumnya, para dewa yang ketagihan langsung membanjirinya dengan berkah dewa dan kekuatan overpowered demi seporsi makanan lagi. Dimulailah kisah kuliner K-Food tanpa batas dari pemilik “Truk Makanan Tingkat Dewa”—yang sekaligus meraup keuntungan fantastis!",
-  "total_chapters": 16,
+  "total_chapters": 18,
   "chapters": [
     {
       "chapter_id": "de72e3e1-27c2-4c18-bba5-6f799442685b",
@@ -125,6 +125,22 @@
       "label": "Chapter 16",
       "folder": "cp16",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "9111815a-c65a-4121-860a-7ca8ad17ea08",
+      "chapter_number": 17,
+      "label": "Chapter 17",
+      "folder": "cp17",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "84d94a11-0b18-4217-bd28-1d9b0b9d7401",
+      "chapter_number": 18,
+      "label": "Chapter 18",
+      "folder": "cp18",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
