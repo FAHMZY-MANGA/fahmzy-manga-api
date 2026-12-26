@@ -1,6 +1,6 @@
 {
   "title": "Osoraku Kanojo wa Ore no Aniki wo Neratteru",
-  "cover": "api/komik/Osoraku Kanojo wa Ore no Aniki wo Neratteru/kode/cover.jpg",
+  "cover": "https://i1.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-16882-1797436756-720x1024.jpg",
   "source": "komiknesia",
   "chapters": [
     {
@@ -559,12 +559,21 @@
       "folder": "cp41_5",
       "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-41-5/",
       "date": "Desember 16, 2026"
+    },
+    {
+      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-42/",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-42/",
+      "chapter_number": 42,
+      "label": "Chapter 42",
+      "folder": "cp42",
+      "source": "komiknesia",
+      "total_pages": 0
     }
   ],
-  "total_chapters": 79,
+  "total_chapters": 80,
   "folder": "Osoraku Kanojo wa Ore no Aniki wo Neratteru",
   "source_url": "https://komiknesia.web.id/manga/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru/",
-  "updated_at": "2026-12-26T09:11:48Z",
+  "updated_at": "2026-12-26T17:23:36Z",
   "slug": "osoraku-kanojo-wa-ore-no-aniki-wo-neratteru",
   "bucket": "komik",
   "base": "komik",
