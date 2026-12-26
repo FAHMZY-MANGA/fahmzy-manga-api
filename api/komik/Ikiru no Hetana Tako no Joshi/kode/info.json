@@ -1,62 +1,89 @@
 {
   "title": "Ikiru no Hetana Tako no Joshi",
-  "cover": "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/9/2026-12-12/1.webp",
-  "source": "komiknesia.web.id",
+  "cover": "api/komik/Ikiru no Hetana Tako no Joshi/kode/cover.jpg",
+  "source": "komiknesia",
   "chapters": [
     {
-      "id": "cp8",
-      "no": 8,
-      "title": "Chapter 8",
-      "date": "2026-12-12",
-      "thumb": "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/8/2026-12-12/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/8/2026-12-12/1.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/8/2026-12-12/2.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/8/2026-12-12/3.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/8/2026-12-12/4.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/8/2026-12-12/5.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/8/2026-12-12/6.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/8/2026-12-12/7.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/8/2026-12-12/8.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/8/2026-12-12/9.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/8/2026-12-12/10.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/8/2026-12-12/11.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/8/2026-12-12/12.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/8/2026-12-12/13.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/8/2026-12-12/14.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/8/2026-12-12/15.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/8/2026-12-12/16.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/8/2026-12-12/17.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/8/2026-12-12/18.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/8/2026-12-12/19_part1.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/8/2026-12-12/19_part2.webp"
-      ]
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "chapter_url": "https://komiknesia.web.id/ikiru-no-hetana-tako-no-joshi-chapter-1/",
+      "date": "Agustus 22, 2026"
     },
     {
-      "id": "cp9",
-      "no": 9,
-      "title": "Chapter 9",
-      "date": "2026-12-12",
-      "thumb": "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/9/2026-12-12/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/9/2026-12-12/1.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/9/2026-12-12/2.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/9/2026-12-12/3.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/9/2026-12-12/4.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/9/2026-12-12/5.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/9/2026-12-12/6.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/9/2026-12-12/7.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/9/2026-12-12/8.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/9/2026-12-12/9.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/9/2026-12-12/10.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/9/2026-12-12/11.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/9/2026-12-12/12.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/9/2026-12-12/13.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/9/2026-12-12/14.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/9/2026-12-12/15_part1.webp",
-        "https://img.mangaku.top/upload5/ikiru-no-hetana-tako-no-joshi/9/2026-12-12/15_part2.webp"
-      ]
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "chapter_url": "https://komiknesia.web.id/ikiru-no-hetana-tako-no-joshi-chapter-2/",
+      "date": "Agustus 22, 2026"
+    },
+    {
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "chapter_url": "https://komiknesia.web.id/ikiru-no-hetana-tako-no-joshi-chapter-3/",
+      "date": "Agustus 22, 2026"
+    },
+    {
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "chapter_url": "https://komiknesia.web.id/ikiru-no-hetana-tako-no-joshi-chapter-4/",
+      "date": "November 8, 2026"
+    },
+    {
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "chapter_url": "https://komiknesia.web.id/ikiru-no-hetana-tako-no-joshi-chapter-5/",
+      "date": "November 8, 2026"
+    },
+    {
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "chapter_url": "https://komiknesia.web.id/ikiru-no-hetana-tako-no-joshi-chapter-6/",
+      "date": "November 8, 2026"
+    },
+    {
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "chapter_url": "https://komiknesia.web.id/ikiru-no-hetana-tako-no-joshi-chapter-7/",
+      "date": "November 8, 2026"
+    },
+    {
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "chapter_url": "https://komiknesia.web.id/ikiru-no-hetana-tako-no-joshi-chapter-8/",
+      "date": "Desember 12, 2026"
+    },
+    {
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "chapter_url": "https://komiknesia.web.id/ikiru-no-hetana-tako-no-joshi-chapter-9/",
+      "date": "Desember 12, 2026"
     }
   ],
-  "total_chapters": 2
+  "total_chapters": 9,
+  "folder": "Ikiru no Hetana Tako no Joshi",
+  "slug": "ikiru-no-hetana-tako-no-joshi",
+  "source_url": "https://komiknesia.web.id/manga/ikiru-no-hetana-tako-no-joshi/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Comedy",
+    "Romance",
+    "School Life",
+    "Slice Of Life"
+  ],
+  "description": "Di kota pesisir yang ramai dan penuh ritme cepat, seorang gadis gurita yang pemalu berusaha menjalani hari-harinya seperti manusia kebanyakan. Dengan tentakel yang bisa multitugas tapi hati yang mudah panik, ia berganti-ganti kerja paruh waktu, mencoba kuliah malam, dan menambal kekacauan kecil yang ditinggalkan oleh tinta emosinya sendiri. Setiap interaksi sederhana berubah jadi momen kocak sekaligus hangat, dari mengantar pesanan di tengah badai sampai salah paham saat interview karena aksesori hisapnya menempel di meja.\n\nSaat ia makin lelah mengejar ekspektasi orang lain, hadir lingkaran teman yang menerima keunikannya. Mereka mendorongnya ikut proyek mural bertema laut untuk festival kota, yang pelan-pelan mengajarkannya bernapas di ritme sendiri. Di persimpangan antara hustle culture dan kebutuhan untuk berhenti sejenak, sang gadis belajar bahwa canggung bukan berarti gagal. Hidup mungkin berantakan, tapi ia bisa menenun jalannya sendiri, setetes tinta demi setetes tinta.",
+  "synopsis": "Di kota pesisir yang ramai dan penuh ritme cepat, seorang gadis gurita yang pemalu berusaha menjalani hari-harinya seperti manusia kebanyakan. Dengan tentakel yang bisa multitugas tapi hati yang mudah panik, ia berganti-ganti kerja paruh waktu, mencoba kuliah malam, dan menambal kekacauan kecil yang ditinggalkan oleh tinta emosinya sendiri. Setiap interaksi sederhana berubah jadi momen kocak sekaligus hangat, dari mengantar pesanan di tengah badai sampai salah paham saat interview karena aksesori hisapnya menempel di meja.\n\nSaat ia makin lelah mengejar ekspektasi orang lain, hadir lingkaran teman yang menerima keunikannya. Mereka mendorongnya ikut proyek mural bertema laut untuk festival kota, yang pelan-pelan mengajarkannya bernapas di ritme sendiri. Di persimpangan antara hustle culture dan kebutuhan untuk berhenti sejenak, sang gadis belajar bahwa canggung bukan berarti gagal. Hidup mungkin berantakan, tapi ia bisa menenun jalannya sendiri, setetes tinta demi setetes tinta.",
+  "updated_at": "2026-12-26T08:53:59Z",
+  "cover_url": "api/komik/Ikiru no Hetana Tako no Joshi/kode/cover.jpg"
 }
