@@ -2,7 +2,7 @@
   "manga_id": "81125d34-f024-47ea-998f-4f151356dcad",
   "title": "The Old Man Vows Revenge Against His Demon Wife",
   "folder": "The Old Man Vows Revenge Against His Demon Wife",
-  "cover": "api/komik/The Old Man Vows Revenge Against His Demon Wife/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1786378041121_m2pys9.png",
   "country_id": "JP",
   "genres": [
     "fantasy",
@@ -11,7 +11,7 @@
   ],
   "rating": "7",
   "description": "Tujuh puluh tahun yang lalu, berbagai \\*dungeon\\* tiba-tiba muncul di seluruh dunia. Di dalamnya, ditemukanlah \\[Mana]—sebuah zat yang secara drastis mempercepat evolusi manusia. Suatu hari, sang protagonis, Seishirou, menyelamatkan seorang wanita di dalam \\*dungeon\\*. Wanita itu ternyata adalah seorang “Oni”—makhluk kelas khusus yang memiliki kandungan mana tingkat tinggi. Tak lama kemudian, mereka berdua menjadi jembatan yang menghubungkan “manusia” dan “Oni”. …Saat itu, ia sama sekali tidak menyangka bahwa wanita inilah yang kelak akan mengkhianatinya dan merenggut segalanya darinya.",
-  "total_chapters": 18,
+  "total_chapters": 19,
   "chapters": [
     {
       "chapter_id": "75736b63-cae0-484e-b8d9-3544575c50f5",
@@ -138,6 +138,15 @@
       "label": "Chapter 19",
       "folder": "cp19",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "9efb34f6-9898-4c7e-9035-790b8322d772",
+      "chapter_number": 20,
+      "label": "Chapter 20",
+      "folder": "cp20",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T06:08:48Z"
 }
