@@ -2,7 +2,7 @@
   "manga_id": "7f51d250-38be-43f9-bea9-a68e30cb5465",
   "title": "The Butler of the Swordmaster Family Was the Hero Emperor",
   "folder": "The Butler of the Swordmaster Family Was the Hero Emperor",
-  "cover": "api/komik/The Butler of the Swordmaster Family Was the Hero Emperor/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795780089994_pxxtqf.webp",
   "country_id": "JP",
   "genres": [
     "action",
@@ -11,7 +11,7 @@
   ],
   "rating": "7.5",
   "description": "Kaisar Pahlawan Crowley adalah pejuang terkuat umat manusia. Setelah mengalahkan para iblis dan memperoleh keabadian dari buah Pohon Dunia, ia tiba-tiba dikhianati dan dibunuh oleh sahabat terbaiknya, Penyihir Agung Raphael. Dua ratus tahun kemudian, jiwa Crowley terbangun di dalam tubuh Faris, seorang budak rendahan milik keluarga bangsawan adipati. Yang lebih mengejutkan, ia mengetahui bahwa tubuh aslinya ternyata tidak pernah mati—tubuh tersebut masih berada di Pohon Dunia dan terus bertarung tanpa henti sebagai “Kaisar Pahlawan”! Mengapa Crowley dibunuh, dan siapa yang mengendalikan tubuhnya yang tak terkalahkan? Untuk mengungkap kebenaran di balik pembunuhannya, Faris membuat kesepakatan dengan sang Adipati demi melepaskan statusnya sebagai budak. Misi barunya adalah menjadi pelayan sekaligus instruktur ilmu pedang Rimuru, putri keluarga yang dipermalukan dan dianggap “tidak kompeten”, serta membentuknya menjadi penerus yang sempurna. Perjalanan menuju puncak Pohon Dunia untuk mengungkap pengkhianatan yang telah terkubur selama 200 tahun dimulai sekarang!",
-  "total_chapters": 34,
+  "total_chapters": 35,
   "chapters": [
     {
       "chapter_id": "3c217297-73c0-4bc3-921d-988fbea9468e",
@@ -250,6 +250,15 @@
       "label": "Chapter 34",
       "folder": "cp34",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "fcdee8ba-a8af-40da-a2e4-9ef109dd9efc",
+      "chapter_number": 35,
+      "label": "Chapter 35",
+      "folder": "cp35",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
