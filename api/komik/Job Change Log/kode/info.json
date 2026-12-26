@@ -2,11 +2,11 @@
   "manga_id": "977280a5-eb42-474f-86f3-e63e07e468f6",
   "title": "Job Change Log",
   "folder": "Job Change Log",
-  "cover": "api/komik/Job Change Log/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1797775596425_euvg1x.jpg",
   "country_id": "KR",
   "rating": "8.5",
   "description": "Joy dan Max adalah rekan kerja pada suatu perusahaan Start-Up. Joy memiliki kepribadian yang atraktif, senang bersosialisasi dan hebat dalam pekerjaannya, sedangkan Max hampir tidak terlihat, memiliki kecemasan sosial, dan sangat terbiasa melakukan hal sendirian. Terlepas dari perbedaan mereka, mereka berakhir dalam satu tim yang sama, dan duduk bersebelahan. Tapi pada hari pertama mereka sebagai rekan tim, Max secara tidak sengaja melihat sesuatu pada layar monitor milik Joy yang tidak seharusnya diperlihatkan kepada orang lain! Mulai dari momen itu, Kehidupan kerja Max yang tenang mulai berubah menjadi lebih kacau...",
-  "total_chapters": 54,
+  "total_chapters": 60,
   "chapters": [
     {
       "chapter_id": "5e64950a-fc55-4810-9324-9a63159f6014",
@@ -385,6 +385,50 @@
       "label": "Chapter 54",
       "folder": "cp54",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "dfe9f970-28d4-4ac5-a1e1-31b9efb16714",
+      "chapter_number": 55,
+      "label": "Chapter 55",
+      "folder": "cp55",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "269bfb7e-d899-4c6e-bb07-dd6e041b6e46",
+      "chapter_number": 56,
+      "label": "Chapter 56",
+      "folder": "cp56",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0df59aa1-91aa-4d14-a6f7-ad05ce099c31",
+      "chapter_number": 57,
+      "label": "Chapter 57",
+      "folder": "cp57",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d4e4caec-ed7a-43bb-b71f-85b2a1e2219b",
+      "chapter_number": 58,
+      "label": "Chapter 58",
+      "folder": "cp58",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9747dd29-2c9c-4721-aebd-4f393b95ff5b",
+      "chapter_number": 59,
+      "label": "Chapter 59",
+      "folder": "cp59",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a96feb6f-b400-407b-a9ab-204c0f09114a",
+      "chapter_number": 60,
+      "label": "Chapter 60",
+      "folder": "cp60",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
