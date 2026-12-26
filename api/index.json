@@ -22258,16 +22258,31 @@
       "folder": "Reincarnation Of Suicidal Battle God",
       "source": "shinigami",
       "manga_id": "badacf54-5e5e-4548-9470-7f533e88fc77",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1797002161984_zyw7qm.jpg",
+      "cover": "api/Komik1/Reincarnation Of Suicidal Battle God/kode/cover.jpg",
       "total_chapters": 115,
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 113,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T13:50:48Z",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "9.5",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "reincarnation-of-suicidal-battle-god",
+      "source_url": "https://s1.shinigami.mx/series/badacf54-5e5e-4548-9470-7f533e88fc77",
+      "status": "Ongoing",
+      "genres": [
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Shounen"
+      ],
+      "cover_url": "api/Komik1/Reincarnation Of Suicidal Battle God/kode/cover.jpg",
+      "description": "Perjalanan waktu action fantasy dari manusia terkuat bahkan jika ini pemberian dari dewa menjijikan kesempatan tetap lah kesempatan Karena ingin sekali mau menemui kematian akan kubunuh mereka Survivor umat manusia terkuat zephyr pertarunga"
     },
     {
       "title": "Brother, Am I Cute",
@@ -31423,9 +31438,9 @@
     {
       "title": "Storm Inn",
       "folder": "Storm Inn",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "43605214-6038-44c3-b7c4-7c1abb239829",
-      "cover": "https://cdn.shinigami.gg/assets/cover/a0f8d2ccfa7f.jpeg",
+      "cover": "api/Komik1/Storm Inn/Kode/cover.jpg",
       "total_chapters": 114,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -31435,14 +31450,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "historical",
-        "wuxia"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Historical",
+        "Wuxia"
+      ],
+      "slug": "storm-inn",
+      "source_url": "https://s1.shinigami.mx/series/43605214-6038-44c3-b7c4-7c1abb239829",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:52:19Z",
+      "cover_url": "api/Komik1/Storm Inn/Kode/cover.jpg",
+      "description": "crimson demon dari Medan Perang Jang Kirin Dia menghabiskan hariharinya dalam perang berlumuran darah di Utara selama 13 tahun terakhir Hiduplah dengan normal Itu adalah katakata terakhir yang ditinggalkan sang jenderal kepadaku Cara terbai"
     },
     {
       "manga_id": "4ef0b99b-20d3-4da8-bb73-9c3768f32699",
@@ -31578,19 +31599,33 @@
       "manga_id": "11a06a4c-6a3a-4239-852b-a4a2a5aef0dd",
       "title": "The Second Eunuch Regains His Manhood",
       "folder": "The Second Eunuch Regains His Manhood",
-      "cover": "https://cdn.shinigami.gg/assets/image/a67c8a4f-91f1-49b6-8d1a-c1edab36e52c.jpg",
+      "cover": "api/komik/The Second Eunuch Regains His Manhood/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Supernatural",
+        "Shounen",
+        "Historical"
       ],
       "rating": "7.5",
       "total_chapters": 117,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-second-eunuch-regains-his-manhood",
+      "source_url": "https://s1.shinigami.mx/series/11a06a4c-6a3a-4239-852b-a4a2a5aef0dd",
+      "status": "Ongoing",
+      "latest_chapter": 117,
+      "updated_at": "2026-12-26T13:50:00Z",
+      "cover_url": "api/komik/The Second Eunuch Regains His Manhood/Label/cover.jpg",
+      "description": "Kasim Lee Cheolsu, sosok kuat yang mengendalikan urusan kekaisaran dari balik layar sesuka hati. dia memiliki kekuasaan, kekayaan dan seni beladiri yang kuat… tapi apa gunanya semua itu kalau tidak bisa melakukan ‘itu’?! Cheolsu berhasil ke"
     },
     {
       "manga_id": "eefbdd4d-a794-43da-9725-180c98114d40",
@@ -31672,9 +31707,9 @@
     {
       "title": "Steel-Eating Player",
       "folder": "Steel-Eating Player",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "0976ca61-2839-4bc1-9c47-9c3b5a1efad6",
-      "cover": "https://cdn.shinigami.gg/assets/cover/d7bc5d2af33c.jpeg",
+      "cover": "api/Komik1/Steel-Eating Player/Kode/cover.jpg",
       "total_chapters": 117,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -31683,12 +31718,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
       ],
-      "latest_chapter": 117
+      "latest_chapter": 117,
+      "slug": "steel-eating-player",
+      "source_url": "https://s1.shinigami.mx/series/0976ca61-2839-4bc1-9c47-9c3b5a1efad6",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:49:42Z",
+      "cover_url": "api/Komik1/Steel-Eating Player/Kode/cover.jpg",
+      "description": "Lee Hyunwook Sang Steel Emperor adalah satusatunya yang selamat dari umat manusiatapi dia menemui ajalnya Dalam rangka untuk mengubah masa depan dia beregresi ke Militer Kenapa dari semua tempat malah disini Awal mula dari Corporal Lee Hyun"
     },
     {
       "title": "Eternally Regressing Knight",
@@ -31782,20 +31823,30 @@
       "manga_id": "e59d893e-d051-4e78-9517-5d7de4c11b2f",
       "title": "Sono Bisque Doll wa Koi wo suru",
       "folder": "Sono Bisque Doll wa Koi wo suru",
-      "cover": "https://cdn.shinigami.gg/assets/cover/9338458a6476.jpeg",
+      "cover": "api/Komik1/Sono Bisque Doll wa Koi wo suru/kode/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Drama",
+        "School Life",
+        "Ecchi"
       ],
       "rating": "8.8",
       "total_chapters": 115,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 115,
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "sono-bisque-doll-wa-koi-wo-suru",
+      "source_url": "https://s1.shinigami.mx/series/e59d893e-d051-4e78-9517-5d7de4c11b2f",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:51:27Z",
+      "cover_url": "api/Komik1/Sono Bisque Doll wa Koi wo suru/kode/cover.jpg",
+      "description": "Wakana Gojou adalah anak SMA berusia lima belas tahun yang mengalami trauma sosial di masa lalu karena gairahnya Insiden itu meninggalkan bekas padanya yang membuatnya menjadi pertapa sosial Sampai suatu hari ia bertemu dengan Kitagawa yang"
     },
     {
       "title": "A Dragonslayer’s Peerless Regression",
@@ -31862,7 +31913,7 @@
     {
       "title": "My Ruined Academy",
       "folder": "My Ruined Academy",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "7a396c2f-3ad1-415d-9002-367150194e34",
       "cover": "api/komik/My Ruined Academy/Label/cover.jpg",
       "total_chapters": 115,
@@ -31873,16 +31924,23 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "fantasy",
-        "school life"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Fantasy",
+        "School Life"
+      ],
+      "slug": "my-ruined-academy",
+      "source_url": "https://s1.shinigami.mx/series/7a396c2f-3ad1-415d-9002-367150194e34",
+      "status": "Ongoing",
+      "latest_chapter": 115,
+      "updated_at": "2026-12-26T13:50:18Z",
+      "cover_url": "api/komik/My Ruined Academy/Label/cover.jpg",
+      "description": "The academy where Amon was assigned as a new teacher has gone bankrupt! The principal is addicted to gambling, the teachers are no-goods, and the students are lethargic! How will Amon tread forth as he stands at the crossroads of escape and"
     },
     {
       "title": "Please Have a Meal",
       "folder": "Please Have a Meal",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "d7aed205-2e31-4fd6-aa97-1783340566b1",
       "cover": "api/komik/Please Have a Meal/Label/cover.jpg",
       "total_chapters": 115,
@@ -31893,19 +31951,26 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "game"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Game"
+      ],
+      "slug": "please-have-a-meal",
+      "source_url": "https://s1.shinigami.mx/series/d7aed205-2e31-4fd6-aa97-1783340566b1",
+      "status": "Ongoing",
+      "latest_chapter": 115,
+      "updated_at": "2026-12-26T13:50:36Z",
+      "cover_url": "api/komik/Please Have a Meal/Label/cover.jpg",
+      "description": "Periode yang berkembang untuk merasakan panca indera di Real Sebuah game virtualreality sambil memasak dan berpetualang serta menantang kembali impian koki dalam reability"
     },
     {
       "title": "Serpent Ancestor",
       "folder": "Serpent Ancestor",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d1f242ae-1f7d-4397-9d43-c4f2f694a2c8",
-      "cover": "https://cdn.shinigami.gg/assets/image/2d198bff-bc2c-4417-ae79-0c2636a6c6c4.jpg",
+      "cover": "api/Komik1/Serpent Ancestor/Kode/cover.jpg",
       "total_chapters": 115,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -31914,12 +31979,18 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts"
       ],
-      "latest_chapter": 115
+      "latest_chapter": 115,
+      "slug": "serpent-ancestor",
+      "source_url": "https://s1.shinigami.mx/series/d1f242ae-1f7d-4397-9d43-c4f2f694a2c8",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:51:08Z",
+      "cover_url": "api/Komik1/Serpent Ancestor/Kode/cover.jpg",
+      "description": "Seekor ular tua di desa secara tidak sengaja memakan pil manusia, membangkitkan kecerdasan spiritualnya. Sejak saat itu, ia memulai jalur kultivasi. Dalam rentang waktu satu dekade yang singkat, ular itu, yang tidak gentar oleh berlalunya w"
     },
     {
       "title": "Tales of A Shinning Sword",
@@ -31950,9 +32021,9 @@
     {
       "title": "Supreme Academy Genius",
       "folder": "Supreme Academy Genius",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "f97c11a5-f544-4a98-bcf9-9ea10abc9565",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771267448679_fuzsmc.jpg",
+      "cover": "api/Komik1/Supreme Academy Genius/Kode/cover.jpg",
       "total_chapters": 115,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -31962,13 +32033,19 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "school life",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "School Life",
+        "Shounen"
+      ],
+      "slug": "supreme-academy-genius",
+      "source_url": "https://s1.shinigami.mx/series/f97c11a5-f544-4a98-bcf9-9ea10abc9565",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:51:44Z",
+      "cover_url": "api/Komik1/Supreme Academy Genius/Kode/cover.jpg",
+      "description": "Shuichi lahir di masyarakat modern sebagai siswa SMA biasa. Setelah kehilangan ayahnya, dia berjuang mati-matian buat melindungi ibu dan adiknya. Sayangnya, dia dibully parah di sekolah dan bahkan harus kehilangan nyawa karena kecelakaan me"
     },
     {
       "title": "Book Eater",
@@ -32018,7 +32095,7 @@
     {
       "title": "Insanely-Talented Player",
       "folder": "Insanely-Talented Player",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "d20cc7e3-5973-4e8e-aee8-73df60658ebe",
       "cover": "api/komik/Insanely-Talented Player/Label/cover.jpg",
       "total_chapters": 114,
@@ -32029,11 +32106,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "insanely-talented-player",
+      "source_url": "https://s1.shinigami.mx/series/d20cc7e3-5973-4e8e-aee8-73df60658ebe",
+      "status": "Ongoing",
+      "latest_chapter": 113,
+      "updated_at": "2026-12-26T13:52:02Z",
+      "cover_url": "api/komik/Insanely-Talented Player/Label/cover.jpg",
+      "description": "Dari studio yang membawakan karya Solo Leveling dan Omniscient Readers Viewpoint Enam tahun telah berlalu semenjak dimulainya game yang memutuskan takdir dunia Player terkuat sang Hero King Kang Yoosung yang tak pernah kehilangan posisinya "
     },
     {
       "title": "Superstar From Age 0",
@@ -52486,5 +52570,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T13:49:28Z"
+  "updated_at": "2026-12-26T13:52:31Z"
 }
