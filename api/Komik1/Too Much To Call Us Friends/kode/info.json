@@ -5,8 +5,9 @@
   "cover": "api/komik/Too Much To Call Us Friends/Label/cover.jpg",
   "country_id": "KR",
   "genres": [
-    "thriller",
-    "romance"
+    "Romance",
+    "School Life",
+    "Shoujo"
   ],
   "rating": "7",
   "description": "Baek Ji-young mendaftar di SMA yang baru didirikan untuk mengatur ulang lingkaran sosialnya. Namun, rumor dari SMP tentang dirinya sebagai putri manja dan suka bermain-main terus menghantuinya, membuatnya tidak bisa berteman sama sekali bahkan setelah sebulan. Merasa memiliki kesamaan dengan Yoo Ji-woo, yang juga dikelilingi rumor, ia berharap mereka bisa berteman, tetapi ia menyerah ketika melihat Ji-woo membangun tembok penghalang terhadap semua orang di kelas. Kemudian, Ji-woo dengan cepat memperpendek jarak di antara mereka… Saat Ji-young semakin dekat dengan Ji-woo, rumor bahwa mereka berpacaran menyebar, menjerumuskannya ke dalam pusaran hubungan. Bagi Ji-young yang bingung, Ji-woo mendekatinya lebih dari sekadar teman, meskipun telah mengatakan bahwa mereka hanya berteman. “Bisakah kita benar-benar tetap berteman?”",
@@ -17,140 +18,191 @@
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/a64e1456-dcac-4d26-983a-b32e69d1bbbf",
+      "date": "2026-08-13"
     },
     {
       "chapter_id": "df2b9d0c-64be-4705-a7dc-904c01882937",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/df2b9d0c-64be-4705-a7dc-904c01882937",
+      "date": "2026-08-13"
     },
     {
       "chapter_id": "e703e43a-07b6-4407-97c4-26497dd265b8",
       "chapter_number": 3,
       "label": "Chapter 3",
       "folder": "cp3",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/e703e43a-07b6-4407-97c4-26497dd265b8",
+      "date": "2026-08-13"
     },
     {
       "chapter_id": "dfd8a06f-2d46-46bf-a8cb-9d5eb0163bba",
       "chapter_number": 4,
       "label": "Chapter 4",
       "folder": "cp4",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/dfd8a06f-2d46-46bf-a8cb-9d5eb0163bba",
+      "date": "2026-08-13"
     },
     {
       "chapter_id": "6843bc34-5564-4c9f-bd79-95f410f22123",
       "chapter_number": 5,
       "label": "Chapter 5",
       "folder": "cp5",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/6843bc34-5564-4c9f-bd79-95f410f22123",
+      "date": "2026-08-13"
     },
     {
       "chapter_id": "6e40defa-980d-4362-b312-5d55e6fa51a9",
       "chapter_number": 6,
       "label": "Chapter 6",
       "folder": "cp6",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/6e40defa-980d-4362-b312-5d55e6fa51a9",
+      "date": "2026-08-13"
     },
     {
       "chapter_id": "5e607cbc-13cc-46aa-ae0b-687a2de1cb83",
       "chapter_number": 7,
       "label": "Chapter 7",
       "folder": "cp7",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/5e607cbc-13cc-46aa-ae0b-687a2de1cb83",
+      "date": "2026-08-13"
     },
     {
       "chapter_id": "7881f4ce-d81d-4fa4-b665-1030163fca81",
       "chapter_number": 8,
       "label": "Chapter 8",
       "folder": "cp8",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/7881f4ce-d81d-4fa4-b665-1030163fca81",
+      "date": "2026-08-13"
     },
     {
       "chapter_id": "a7e08c7c-63cc-4fa3-bf11-4088791735cc",
       "chapter_number": 9,
       "label": "Chapter 9",
       "folder": "cp9",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/a7e08c7c-63cc-4fa3-bf11-4088791735cc",
+      "date": "2026-08-13"
     },
     {
       "chapter_id": "987a23ac-0b2e-4391-b367-e8a9f761c8bf",
       "chapter_number": 10,
       "label": "Chapter 10",
       "folder": "cp10",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/987a23ac-0b2e-4391-b367-e8a9f761c8bf",
+      "date": "2026-08-13"
     },
     {
       "chapter_id": "c7f914e1-e6b9-4ed8-acc0-cc5eaf67621e",
       "chapter_number": 11,
       "label": "Chapter 11",
       "folder": "cp11",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/c7f914e1-e6b9-4ed8-acc0-cc5eaf67621e",
+      "date": "2026-08-13"
     },
     {
       "chapter_id": "4581c63a-dc38-4c47-8cda-b0b43196d327",
       "chapter_number": 12,
       "label": "Chapter 12",
       "folder": "cp12",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/4581c63a-dc38-4c47-8cda-b0b43196d327",
+      "date": "2026-08-13"
     },
     {
       "chapter_id": "725cbb35-b614-4fcf-b2da-a867484cb4cb",
       "chapter_number": 13,
       "label": "Chapter 13",
       "folder": "cp13",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/725cbb35-b614-4fcf-b2da-a867484cb4cb",
+      "date": "2026-08-13"
     },
     {
       "chapter_id": "ba4824d3-3aee-4e51-acc2-cccd6d4b82a7",
       "chapter_number": 14,
       "label": "Chapter 14",
       "folder": "cp14",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/ba4824d3-3aee-4e51-acc2-cccd6d4b82a7",
+      "date": "2026-08-13"
     },
     {
       "chapter_id": "fe417c2b-89ac-4ca8-81b2-e0daa9ae5afb",
       "chapter_number": 15,
       "label": "Chapter 15",
       "folder": "cp15",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/fe417c2b-89ac-4ca8-81b2-e0daa9ae5afb",
+      "date": "2026-08-13"
     },
     {
       "chapter_id": "aeb8626c-e93f-449c-98c6-221e34e501d8",
       "chapter_number": 16,
       "label": "Chapter 16",
       "folder": "cp16",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/aeb8626c-e93f-449c-98c6-221e34e501d8",
+      "date": "2026-08-19"
     },
     {
       "chapter_id": "19136562-a8f3-4379-87b1-9edc583bdc37",
       "chapter_number": 17,
       "label": "Chapter 17",
       "folder": "cp17",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/19136562-a8f3-4379-87b1-9edc583bdc37",
+      "date": "2026-08-27"
     },
     {
       "chapter_id": "65b37197-1cf2-4007-a35d-180fe44ef540",
       "chapter_number": 18,
       "label": "Chapter 18",
       "folder": "cp18",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/65b37197-1cf2-4007-a35d-180fe44ef540",
+      "date": "2026-09-03"
     },
     {
       "chapter_id": "f8df2e3a-cabe-4f77-a510-7b440fb42519",
       "chapter_number": 19,
       "label": "Chapter 19",
       "folder": "cp19",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/f8df2e3a-cabe-4f77-a510-7b440fb42519",
+      "date": "2026-09-03"
     },
     {
       "chapter_id": "fcbc7f43-41ad-4774-a8d6-f1d885991cfb",
       "chapter_number": 20,
       "label": "Chapter 20",
       "folder": "cp20",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/fcbc7f43-41ad-4774-a8d6-f1d885991cfb",
+      "date": "2026-09-16"
     }
-  ]
+  ],
+  "slug": "too-much-to-call-us-friends",
+  "source": "shinigami",
+  "source_url": "https://s1.shinigami.mx/series/ec550474-f569-4b80-82bd-7014fe4deedb",
+  "bucket": "Komik1",
+  "base": "Komik1",
+  "kode_dir": "kode",
+  "kind": "Manhwa",
+  "status": "Ongoing",
+  "synopsis": "Baek Ji-young mendaftar di SMA yang baru didirikan untuk mengatur ulang lingkaran sosialnya. Namun, rumor dari SMP tentang dirinya sebagai putri manja dan suka bermain-main terus menghantuinya, membuatnya tidak bisa berteman sama sekali bahkan setelah sebulan. Merasa memiliki kesamaan dengan Yoo Ji-woo, yang juga dikelilingi rumor, ia berharap mereka bisa berteman, tetapi ia menyerah ketika melihat Ji-woo membangun tembok penghalang terhadap semua orang di kelas. Kemudian, Ji-woo dengan cepat memperpendek jarak di antara mereka… Saat Ji-young semakin dekat dengan Ji-woo, rumor bahwa mereka berpacaran menyebar, menjerumuskannya ke dalam pusaran hubungan. Bagi Ji-young yang bingung, Ji-woo mendekatinya lebih dari sekadar teman, meskipun telah mengatakan bahwa mereka hanya berteman. “Bisakah kita benar-benar tetap berteman?”",
+  "updated_at": "2026-12-26T15:39:35Z",
+  "cover_url": "api/komik/Too Much To Call Us Friends/Label/cover.jpg"
 }
