@@ -20466,11 +20466,14 @@
       "manga_id": "f7bdf11c-77b4-4efd-bcce-037284fa9042",
       "title": "The Strongest Dull Prince’s Secret Battle for the Throne",
       "folder": "The Strongest Dull Prince’s Secret Battle for the Throne",
-      "cover": "https://cdn.shinigami.gg/assets/image/389f6f00-063f-463c-87a5-53339b727ca9.jpg",
+      "cover": "api/Komik1/The Strongest Dull Prince’s Secret Battle for the Throne/kode/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
       ],
       "rating": "7.5",
       "total_chapters": 93,
@@ -20480,7 +20483,12 @@
       "latest_chapter": 57.1,
       "kode_dir": "kode",
       "kind": "Manga",
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T16:59:04Z",
+      "slug": "the-strongest-dull-princes-secret-battle-for-the-throne",
+      "source_url": "https://s1.shinigami.mx/series/f7bdf11c-77b4-4efd-bcce-037284fa9042",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Strongest Dull Prince’s Secret Battle for the Throne/kode/cover.jpg",
+      "description": "Kekaisaran Adrasia di benua Vogel. Ada pertempuran memperebutkan takhta kerajaan yang memiliki kekuatan militer dan wilayah yang luas. Dengan sang penerus ragu-ragu, anak-anak kaisar berlomba-lomba untuk memperluas kekuatan mereka. Namun, a"
     },
     {
       "title": "I Became a Munchkin Skill Thief",
@@ -41521,20 +41529,30 @@
       "manga_id": "ee3f319c-41b0-49ae-b113-206394ce3915",
       "title": "Marquis of Marron",
       "folder": "Marquis of Marron",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787241073979_g3n40r.png",
+      "cover": "api/komik/Marquis of Marron/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai",
+        "Josei"
       ],
       "rating": "7",
       "total_chapters": 58,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 58,
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "marquis-of-marron",
+      "source_url": "https://s1.shinigami.mx/series/ee3f319c-41b0-49ae-b113-206394ce3915",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T16:59:19Z",
+      "cover_url": "api/komik/Marquis of Marron/kode/cover.jpg",
+      "description": "Dia terbangun dalam tubuh Hailey, Villainness paling terkenal yang ditakdirkan untuk segera mati. Sebelum sempat menyesuaikan diri, ia dilemparkan ke danau tercemar untuk mati. Namun alih-alih mengikuti naskah, ia berhasil bertahan hidup. B"
     },
     {
       "manga_id": "8a84dc8a-6ca1-4a75-8772-303055ef4511",
@@ -41661,9 +41679,9 @@
     {
       "title": "Top Medical Surgeon",
       "folder": "Top Medical Surgeon",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "1d59d09f-6ba2-40f0-8df3-a685b7979932",
-      "cover": "https://cdn.shinigami.gg/assets/image/101f7c50-5c6a-4f19-9e7f-b548dec2676f.jpg",
+      "cover": "api/komik/Top Medical Surgeon/Label/cover.jpg",
       "total_chapters": 57,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -41672,10 +41690,17 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "drama",
-        "medical",
-        "shounen"
-      ]
+        "Drama",
+        "Medical",
+        "Shounen"
+      ],
+      "slug": "top-medical-surgeon",
+      "source_url": "https://s1.shinigami.mx/series/1d59d09f-6ba2-40f0-8df3-a685b7979932",
+      "status": "Ongoing",
+      "latest_chapter": 57,
+      "updated_at": "2026-12-26T16:58:49Z",
+      "cover_url": "api/komik/Top Medical Surgeon/Label/cover.jpg",
+      "description": "Kunci Keberhasilan Pembedahan: Rumah Sakit Seongil Seoul adalah medan pertempuran utama. Dokter spesialis bedah Jinwon Yoo menerima permintaan operasi rahasia dari Wooje Seong, ketua konglomerat terbesar di Korea Selatan, Seongil Group. Akh"
     },
     {
       "manga_id": "693c1ad3-156b-4cfa-9d6e-464f2f24d47f",
@@ -41718,19 +41743,29 @@
       "manga_id": "11ecc266-ead4-4728-b21a-5ac34afb140c",
       "title": "She’s Not Our Daughter!",
       "folder": "She’s Not Our Daughter!",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785776595819_b2btke.jpg",
+      "cover": "api/komik/She’s Not Our Daughter!/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Fantasy",
+        "Drama",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 56,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "shes-not-our-daughter",
+      "source_url": "https://s1.shinigami.mx/series/11ecc266-ead4-4728-b21a-5ac34afb140c",
+      "status": "Ongoing",
+      "latest_chapter": 56,
+      "updated_at": "2026-12-26T16:58:23Z",
+      "cover_url": "api/komik/She’s Not Our Daughter!/Label/cover.jpg",
+      "description": "Kehidupan desa Sierra yang damai terganggu ketika mantan pacarnya, Duke Cassius Ideos, muncul dan salah mengira anak yang dia besarkan sebagai putrinya. Masalahnya, gadis itu adalah keponakannya, bukan anaknya! Ketika dia menolak untuk mend"
     },
     {
       "manga_id": "7ab6de94-db4a-44b0-a243-13bed74c5164",
@@ -41856,9 +41891,9 @@
     {
       "title": "The 18 Year Old Spy",
       "folder": "The 18 Year Old Spy",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ab1792f7-d523-43b0-beea-871d3dabdfd5",
-      "cover": "https://cdn.shinigami.gg/assets/cover/47a024be3f4f.jpeg",
+      "cover": "api/komik/The 18 Year Old Spy/Label/cover.jpg",
       "total_chapters": 56,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -41867,11 +41902,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "drama",
-        "seinen",
-        "psychological"
-      ]
+        "Action",
+        "Drama",
+        "Seinen",
+        "Psychological"
+      ],
+      "slug": "the-18-year-old-spy",
+      "source_url": "https://s1.shinigami.mx/series/ab1792f7-d523-43b0-beea-871d3dabdfd5",
+      "status": "Ongoing",
+      "latest_chapter": 56,
+      "updated_at": "2026-12-26T16:58:36Z",
+      "cover_url": "api/komik/The 18 Year Old Spy/Label/cover.jpg",
+      "description": "Ha Jin seorang yatim piatu yang telah dilatih di Korea Utara sejak kecil Dia tertarik pada rencana Utara untuk mengirim anak lakilaki kecil itu ke tingkat tertinggi di Selatan dan pindah ke Selatan Agar tidak dimanfaatkan kamu harus berdiri"
     },
     {
       "manga_id": "7f3b1f72-c623-4a41-b970-255c3012e272",
@@ -42066,9 +42108,9 @@
     {
       "title": "Legend of the Emperor",
       "folder": "Legend of the Emperor",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "9cfdfd8b-e95e-4d0e-a525-be04f514aa46",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1782395757492_29ef5f.jpeg",
+      "cover": "api/komik/Legend of the Emperor/Kode/cover.jpg",
       "total_chapters": 55,
       "base": "komik",
       "bucket": "komik",
@@ -42078,21 +42120,27 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "seinen",
-        "supernatural",
-        "historical"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Seinen",
+        "Supernatural",
+        "Historical"
+      ],
+      "slug": "legend-of-the-emperor",
+      "source_url": "https://s1.shinigami.mx/series/9cfdfd8b-e95e-4d0e-a525-be04f514aa46",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T16:57:55Z",
+      "cover_url": "api/komik/Legend of the Emperor/Kode/cover.jpg",
+      "description": "Sejak Raja Zhou naik takhta, ia terobsesi dengan kecantikan Ratu Daji yang mempesona, memungut pajak yang berat dan menindas rakyat. Namun suatu hari, binatang suci Dinasti Shang, Naga Kura-kura, tiba-tiba mati, dan perebutan takhta resmi d"
     },
     {
       "title": "Should I Make You a Nuclear Weapon",
       "folder": "Should I Make You a Nuclear Weapon",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "8c031b0a-328b-43a3-9325-c60590f392e5",
-      "cover": "https://cdn.shinigami.gg/assets/image/1e510fc1-d4d6-499c-9405-d3f1a813a9e0.jpg",
+      "cover": "api/Komik1/Should I Make You a Nuclear Weapon/Kode/cover.jpg",
       "total_chapters": 55,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -42101,11 +42149,17 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "fantasy",
-        "drama",
-        "shounen"
+        "Fantasy",
+        "Drama",
+        "Shounen"
       ],
-      "latest_chapter": 55
+      "latest_chapter": 55,
+      "slug": "should-i-make-you-a-nuclear-weapon",
+      "source_url": "https://s1.shinigami.mx/series/8c031b0a-328b-43a3-9325-c60590f392e5",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T16:58:09Z",
+      "cover_url": "api/Komik1/Should I Make You a Nuclear Weapon/Kode/cover.jpg",
+      "description": "Senjata pamungkas yang dipesan dari masa depan telah tiba. Kim Joon, direktur Institut Penelitian Ilmu Pertahanan. Pada tahun 2024, saat terjadi serangan teroris, dia melindungi rahasia militer Korea Selatan, chip ADD, dan menemui akhir yan"
     },
     {
       "title": "The Concept-Grasping Magical Genius",
@@ -42393,20 +42447,27 @@
       "manga_id": "e0792825-04da-4ea3-bece-e410488ead8e",
       "title": "The Villain's Pure Love",
       "folder": "The Villain's Pure Love",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1774864942090_h83kso.webp",
+      "cover": "api/Komik1/The Villain's Pure Love/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Drama",
+        "Josei"
       ],
       "rating": "7",
       "total_chapters": 53,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "latest_chapter": 53
+      "latest_chapter": 53,
+      "slug": "the-villains-pure-love",
+      "source_url": "https://s1.shinigami.mx/series/e0792825-04da-4ea3-bece-e410488ead8e",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T16:57:41Z",
+      "cover_url": "api/Komik1/The Villain's Pure Love/kode/cover.jpg",
+      "description": "Yeon-woo, seorang sekretaris, melarikan diri ke kampung halamannya di Moksan-gun untuk menghindari intimidasi dan pelecehan yang dilakukan oleh Wakil Presiden Yun-seok. Di sana, ia bertemu dengan Seong-heon, Direktur Eksekutif Seolyang Cons"
     },
     {
       "title": "21st Century Retrogression",
@@ -42519,9 +42580,9 @@
     {
       "title": "Ranker",
       "folder": "Ranker",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ac7c5891-3f46-4133-90e4-241966974182",
-      "cover": "https://cdn.shinigami.gg/assets/cover/0af513c208b4.png",
+      "cover": "api/komik/Ranker/Label/cover.jpg",
       "total_chapters": 53,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -42530,11 +42591,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama"
+      ],
+      "slug": "ranker",
+      "source_url": "https://s1.shinigami.mx/series/ac7c5891-3f46-4133-90e4-241966974182",
+      "status": "Ongoing",
+      "latest_chapter": 53,
+      "updated_at": "2026-12-26T16:57:16Z",
+      "cover_url": "api/komik/Ranker/Label/cover.jpg",
+      "description": "Ranker Game keanggotaan online yang dijalankan secara rahasia Kang Junseo secara kebetulan melompat ke Ranker Junseo entah sejak kapan mulai melihat lawannya sebagai monster dan pemainnya suara Jeongjun yang membuatnya menemukan ketenangann"
     },
     {
       "title": "The Cop Is Too Strong",
@@ -42624,9 +42692,9 @@
     {
       "title": "The Strongest Unemployed Hero",
       "folder": "The Strongest Unemployed Hero",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ad941424-633c-4d4a-a72c-062de8f5d0ba",
-      "cover": "https://cdn.shinigami.gg/assets/cover/e5e803bad470.jpeg",
+      "cover": "api/komik/The Strongest Unemployed Hero/Label/cover.jpg",
       "total_chapters": 53,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -42635,11 +42703,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "crime"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Crime"
+      ],
+      "slug": "the-strongest-unemployed-hero",
+      "source_url": "https://s1.shinigami.mx/series/ad941424-633c-4d4a-a72c-062de8f5d0ba",
+      "status": "Ongoing",
+      "latest_chapter": 53,
+      "updated_at": "2026-12-26T16:57:29Z",
+      "cover_url": "api/komik/The Strongest Unemployed Hero/Label/cover.jpg",
+      "description": "Shin mincheol telah direkrut ke dunia yang disebut anhelles Dia adalah salah satu yang telah hidup 200 tahun berjuang untuk bertahan hidup dan menghancurkan musuh pada akhirnya penguasa benua Zero memenangkan peperangan Mincheol yang akhirn"
     },
     {
       "manga_id": "f63737cb-085d-40ba-adc6-a14759113f25",
@@ -88145,5 +88220,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T16:57:04Z"
+  "updated_at": "2026-12-26T16:59:31Z"
 }
