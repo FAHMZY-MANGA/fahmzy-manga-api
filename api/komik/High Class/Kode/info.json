@@ -2,7 +2,7 @@
   "manga_id": "20d6509c-dc24-4b8d-ae70-d04fdf9e6de5",
   "title": "High Class",
   "folder": "High Class",
-  "cover": "api/komik/High Class/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/58fde98c-770f-4182-aa2e-18bf90abe722.jpg",
   "country_id": "KR",
   "genres": [
     "action",
@@ -12,7 +12,7 @@
   ],
   "rating": "7.5",
   "description": "Wang Dam adalah putra Wang Dokpil, bos Jeolhwa, yaitu organisasi terbesar di Chungcheong. Setelah kematian ayahnya, Wang Dam memiliki impian yang berbeda dari mewarisi organisasi ayahnya dan memutuskan untuk pergi ke Seoul karena sebuah keinginan sesaat. Namun, hidupnya tidak semudah yang dia bayangkan. Pamannya, yang merupakan anggota organisasi, mengajukan syarat bahwa jika Wang Dam menjadi nomor 1 di sekolah barunya, dia akan mendapatkan uang warisannya. Namun, di sekolah baru Wang Dam, SMA Ppak, terkenal atas kekerasan sekolahnya. Bisakah Wang Dam menjadi nomor 1 di SMA Ppak yang dipenuhi para pembuat onar terparah di negara itu?",
-  "total_chapters": 100,
+  "total_chapters": 102,
   "chapters": [
     {
       "chapter_id": "c7b0c1be-c821-4376-8cce-bb4c6905cc49",
@@ -713,6 +713,22 @@
       "label": "Chapter 98",
       "folder": "cp98",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "4cc394a6-54e6-499e-a7b9-8cbd88f557e2",
+      "chapter_number": 99,
+      "label": "Chapter 99",
+      "folder": "cp99",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "72c9329e-7d12-40f0-a45c-ac59e5ca64b5",
+      "chapter_number": 100,
+      "label": "Chapter 100",
+      "folder": "cp100",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T10:49:49Z"
 }
