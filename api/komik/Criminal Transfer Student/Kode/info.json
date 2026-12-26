@@ -1,32 +1,21 @@
 {
-  "manga_id": "8ad3f234-0326-483d-9a80-3d46ced37598",
   "title": "Criminal Transfer Student",
   "folder": "Criminal Transfer Student",
-  "cover": "api/komik/Criminal Transfer Student/Label/cover.jpg",
-  "country_id": "JP",
-  "genres": [
-    "action",
-    "adventure",
-    "school life",
-    "shounen"
-  ],
-  "rating": "7",
-  "description": "Estimasi Hukuman: 500 Tahun. Setelah melakukan kejahatan berat, Akihito yang masih muda tiba-tiba dikasih kesempatan nggak terduga sama pemerintah—sebuah program baru yang kontroversial bernama Convict Transfer Student System (Sistem Siswa Pindahan Narapidana). Tawarannya? Dia bakal dipindahin ke sebuah SMA yang penuh sama kekerasan, korupsi, dan kekacauan. Kalau dia berhasil nyelesain masalah di sekolah itu, masa hukumannya bakal dikurangi. Demi dapetin kebebasannya lagi, dan buat nebus rasa bersalah yang selama ini ngebebanin dia, Akihito akhirnya setuju. Sekarang, sebagai murid baru di sekolah tempat adu jotos jadi aturan utama dan rahasia kelam disembunyiin rapat-rapat, dia bakal berhadapan sama perang geng, konspirasi, pengkhianatan, dan hal-hal yang lebih parah lagi. Tapi kalau dia bisa bertahan ngelewatin itu semua, mungkin dia bisa bener-bener dapet penebusan dosa. Di dalam sistem tempat hukuman ketemu sama pendidikan ini, mampukah satu cowok benerin sekolah yang udah rusak—sekaligus nyelamatir dirinya sendiri?",
-  "total_chapters": 30,
+  "manga_id": "8ad3f234-0326-483d-9a80-3d46ced37598",
   "chapters": [
     {
       "chapter_id": "aa44ec7f-f8c5-4f99-b3f2-a49e9c7aa37e",
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "total_pages": 70
+      "total_pages": 0
     },
     {
       "chapter_id": "aeea9fa1-1d25-469f-bc9a-6ab126fc2dea",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "total_pages": 51
+      "total_pages": 0
     },
     {
       "chapter_id": "110ae25f-fe55-47e1-b3b5-a2b6c4e1b57b",
@@ -224,5 +213,9 @@
       "folder": "cp30",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 30,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1788541003702_n8o2i1.png"
 }
