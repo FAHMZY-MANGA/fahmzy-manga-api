@@ -2,11 +2,16 @@
   "manga_id": "koisuru-shikabane",
   "title": "Koisuru Shikabane",
   "folder": "Koisuru Shikabane",
-  "cover": "api/komik/Koisuru Shikabane/Label/cover.jpg",
+  "cover": "api/komik/Koisuru Shikabane/kode/cover.jpg",
   "country_id": "JP",
-  "genres": [],
+  "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "Supernatural"
+  ],
   "rating": "8.5",
-  "description": "Baca Koisuru Shikabane bahasa Indonesia di FAHMZY.",
+  "description": "Di tengah suasana mencekam yang dipenuhi mayat hidup, seorang remaja harus menghadapi kenyataan bahwa sosok yang ia cintai telah berubah menjadi bagian dari dunia para zombi. Meski naluri bertahan hidup menyuruhnya menjauh, perasaan yang belum padam membuatnya terus mencari cara untuk tetap dekat dengannya.",
   "total_chapters": 8,
   "chapters": [
     {
@@ -68,5 +73,15 @@
   ],
   "sinopsis": "Baca Koisuru Shikabane bahasa Indonesia di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manga"
+  "type": "Manga",
+  "slug": "koisuru-shikabane",
+  "source": "komiknesia",
+  "source_url": "https://komiknesia.web.id/manga/koisuru-shikabane/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "synopsis": "Di tengah suasana mencekam yang dipenuhi mayat hidup, seorang remaja harus menghadapi kenyataan bahwa sosok yang ia cintai telah berubah menjadi bagian dari dunia para zombi. Meski naluri bertahan hidup menyuruhnya menjauh, perasaan yang belum padam membuatnya terus mencari cara untuk tetap dekat dengannya.",
+  "updated_at": "2026-12-26T09:00:01Z",
+  "cover_url": "api/komik/Koisuru Shikabane/kode/cover.jpg"
 }
