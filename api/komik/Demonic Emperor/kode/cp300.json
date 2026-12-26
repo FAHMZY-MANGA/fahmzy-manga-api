@@ -6,16 +6,28 @@
   "chapter_number": 300,
   "label": "Chapter 300",
   "chapter_label_image": "",
+  "images": [
+    "https://cdn.shinigami.gg/chapter/manga_c0f1d049-ff7f-474d-8c6a-3a55e4c44147/chapter_7bfb73eb-1886-49c1-a8bc-afacbf2b3649/1-a17ad4ff1a6f.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_c0f1d049-ff7f-474d-8c6a-3a55e4c44147/chapter_7bfb73eb-1886-49c1-a8bc-afacbf2b3649/2-226a2d599560.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_c0f1d049-ff7f-474d-8c6a-3a55e4c44147/chapter_7bfb73eb-1886-49c1-a8bc-afacbf2b3649/3-b7b98fef1fbe.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_c0f1d049-ff7f-474d-8c6a-3a55e4c44147/chapter_7bfb73eb-1886-49c1-a8bc-afacbf2b3649/4-e8f3d5d50a00.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_c0f1d049-ff7f-474d-8c6a-3a55e4c44147/chapter_7bfb73eb-1886-49c1-a8bc-afacbf2b3649/5-fb9500812711.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_c0f1d049-ff7f-474d-8c6a-3a55e4c44147/chapter_7bfb73eb-1886-49c1-a8bc-afacbf2b3649/6-df885f0b21ae.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_c0f1d049-ff7f-474d-8c6a-3a55e4c44147/chapter_7bfb73eb-1886-49c1-a8bc-afacbf2b3649/7-69b058e2c591.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_c0f1d049-ff7f-474d-8c6a-3a55e4c44147/chapter_7bfb73eb-1886-49c1-a8bc-afacbf2b3649/8-003611183c02.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_c0f1d049-ff7f-474d-8c6a-3a55e4c44147/chapter_7bfb73eb-1886-49c1-a8bc-afacbf2b3649/9-d6f40c62c946.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_c0f1d049-ff7f-474d-8c6a-3a55e4c44147/chapter_7bfb73eb-1886-49c1-a8bc-afacbf2b3649/10-46aa2a267e87.jpg"
+  ],
   "pages": [
-    "api/komik/Demonic Emperor/Chapter/cp300/001.jpg",
-    "api/komik/Demonic Emperor/Chapter/cp300/002.jpg",
-    "api/komik/Demonic Emperor/Chapter/cp300/003.jpg",
-    "api/komik/Demonic Emperor/Chapter/cp300/004.jpg",
-    "api/komik/Demonic Emperor/Chapter/cp300/005.jpg",
-    "api/komik/Demonic Emperor/Chapter/cp300/006.jpg",
-    "api/komik/Demonic Emperor/Chapter/cp300/007.jpg",
-    "api/komik/Demonic Emperor/Chapter/cp300/008.jpg",
-    "api/komik/Demonic Emperor/Chapter/cp300/009.jpg",
-    "api/komik/Demonic Emperor/Chapter/cp300/010.jpg"
+    "https://cdn.shinigami.gg/chapter/manga_c0f1d049-ff7f-474d-8c6a-3a55e4c44147/chapter_7bfb73eb-1886-49c1-a8bc-afacbf2b3649/1-a17ad4ff1a6f.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_c0f1d049-ff7f-474d-8c6a-3a55e4c44147/chapter_7bfb73eb-1886-49c1-a8bc-afacbf2b3649/2-226a2d599560.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_c0f1d049-ff7f-474d-8c6a-3a55e4c44147/chapter_7bfb73eb-1886-49c1-a8bc-afacbf2b3649/3-b7b98fef1fbe.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_c0f1d049-ff7f-474d-8c6a-3a55e4c44147/chapter_7bfb73eb-1886-49c1-a8bc-afacbf2b3649/4-e8f3d5d50a00.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_c0f1d049-ff7f-474d-8c6a-3a55e4c44147/chapter_7bfb73eb-1886-49c1-a8bc-afacbf2b3649/5-fb9500812711.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_c0f1d049-ff7f-474d-8c6a-3a55e4c44147/chapter_7bfb73eb-1886-49c1-a8bc-afacbf2b3649/6-df885f0b21ae.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_c0f1d049-ff7f-474d-8c6a-3a55e4c44147/chapter_7bfb73eb-1886-49c1-a8bc-afacbf2b3649/7-69b058e2c591.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_c0f1d049-ff7f-474d-8c6a-3a55e4c44147/chapter_7bfb73eb-1886-49c1-a8bc-afacbf2b3649/8-003611183c02.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_c0f1d049-ff7f-474d-8c6a-3a55e4c44147/chapter_7bfb73eb-1886-49c1-a8bc-afacbf2b3649/9-d6f40c62c946.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_c0f1d049-ff7f-474d-8c6a-3a55e4c44147/chapter_7bfb73eb-1886-49c1-a8bc-afacbf2b3649/10-46aa2a267e87.jpg"
   ]
 }
