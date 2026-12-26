@@ -7790,8 +7790,8 @@
       "title": "I Am the 5-Year-Old Spy Who Kidnapped the Villain",
       "folder": "I Am the 5-Year-Old Spy Who Kidnapped the Villain",
       "slug": "i-am-the-5-year-old-spy-who-kidnapped-the-villain",
-      "source": "luacomic",
-      "source_url": "https://luacomic.org/series/i-am-the-5-year-old-spy-who-kidnapped-the-villain",
+      "source": "komiku",
+      "source_url": "https://komiku.org/manga/i-am-the-5-year-old-spy-who-kidnapped-the-villain/",
       "bucket": "komik2",
       "base": "komik2",
       "kode_dir": "kode",
@@ -7802,8 +7802,10 @@
       "cover": "api/komik2/I Am the 5-Year-Old Spy Who Kidnapped the Villain/kode/cover.jpg",
       "cover_url": "api/komik2/I Am the 5-Year-Old Spy Who Kidnapped the Villain/kode/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T10:06:59Z",
-      "added_at": "2026-12-26T10:06:59Z"
+      "updated_at": "2026-12-26T13:56:33Z",
+      "added_at": "2026-12-26T10:06:59Z",
+      "lang": "id",
+      "latest_chapter": 40
     },
     {
       "title": "I'm the Only Granddaughter of the Strongest Duke",
@@ -17200,18 +17202,19 @@
       ],
       "rating": "7",
       "total_chapters": 36,
-      "source": "luacomic",
+      "source": "komiku",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "kind": "Comic",
       "slug": "erica-when-a-friend-is-obsessed-with-me",
-      "source_url": "https://luacomic.org/series/erica-when-a-friend-is-obsessed-with-me",
+      "source_url": "https://komiku.org/manga/erica-when-a-friend-is-obsessed-with-me/",
       "status": "Ongoing",
       "cover_url": "api/komik/Erica, When a Friend Is Obsessed With Me/Label/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T08:24:51Z",
-      "latest_chapter": 36
+      "updated_at": "2026-12-26T13:56:54Z",
+      "latest_chapter": 36,
+      "lang": "id"
     },
     {
       "manga_id": "29251534-edae-4fa2-bd74-54029f50c7f6",
@@ -17300,18 +17303,19 @@
       ],
       "rating": "7",
       "total_chapters": 37,
-      "source": "luacomic",
+      "source": "komiku",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 37,
-      "updated_at": "2026-12-26T08:24:03Z",
+      "updated_at": "2026-12-26T13:56:43Z",
       "kode_dir": "kode",
       "kind": "Comic",
       "slug": "wasnt-i-the-female-lead-of-a-regret-novel",
-      "source_url": "https://luacomic.org/series/wasnt-i-the-female-lead-of-a-regret-novel",
+      "source_url": "https://komiku.org/manga/wasnt-i-the-female-lead-of-a-regret-novel/",
       "status": "Ongoing",
       "cover_url": "https://cdn.shinigami.gg/assets/cover/banner_1788102002908_m0u425.jpg",
-      "is_new": true
+      "is_new": true,
+      "lang": "id"
     },
     {
       "manga_id": "3a77b638-407c-44ac-a842-3722ce664126",
@@ -17497,18 +17501,19 @@
       ],
       "rating": "7",
       "total_chapters": 42,
-      "source": "luacomic",
+      "source": "komiku",
       "base": "komik",
       "bucket": "komik",
-      "latest_chapter": 40,
+      "latest_chapter": 42,
       "kode_dir": "kode",
       "kind": "Comic",
       "slug": "once-an-assassin-now-a-royal-nanny",
-      "source_url": "https://luacomic.org/series/once-an-assassin-now-a-royal-nanny",
+      "source_url": "https://komiku.org/manga/once-an-assassin-now-a-royal-nanny/",
       "status": "Ongoing",
       "cover_url": "https://assets.shngm.id/thumbnail/cover/banner_1779616328341_yqaags.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T08:22:36Z"
+      "updated_at": "2026-12-26T13:56:11Z",
+      "lang": "id"
     },
     {
       "manga_id": "dfc9765d-4047-4dd4-a677-c02aeb315b3e",
@@ -17719,17 +17724,19 @@
       ],
       "rating": "7",
       "total_chapters": 42,
-      "source": "luacomic",
+      "source": "komiku",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Comic",
       "slug": "the-maid-with-a-child",
-      "source_url": "https://luacomic.org/series/the-maid-with-a-child",
+      "source_url": "https://komiku.org/manga/the-maid-with-a-child/",
       "status": "Ongoing",
       "cover_url": "api/komik/The Maid With a Child/Label/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T08:21:00Z"
+      "updated_at": "2026-12-26T13:56:22Z",
+      "lang": "id",
+      "latest_chapter": 42
     },
     {
       "manga_id": "bdd58afa-f548-4825-a892-0490883a1d21",
@@ -52589,5 +52596,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T13:56:02Z"
+  "updated_at": "2026-12-26T13:57:03Z"
 }
