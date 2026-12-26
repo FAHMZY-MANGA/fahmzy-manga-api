@@ -37296,12 +37296,24 @@
     {
       "title": "Reincarnated with Divine Titles",
       "folder": "Reincarnated with Divine Titles",
-      "cover": "https://images.komiknesia.biz.id/komiku/upload5/reincarnated-with-divine-titles/38/2026-12-07/1_part1.webp",
-      "total_chapters": 1,
-      "source": "komiknesia.web.id",
+      "cover": "api/Komik1/Reincarnated with Divine Titles/kode/cover.jpg",
+      "total_chapters": 38,
+      "source": "komiknesia",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/reincarnated-with-divine-titles/",
+      "kind": "Manhua",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Game"
+      ],
+      "updated_at": "2026-12-26T08:51:53Z",
+      "cover_url": "api/Komik1/Reincarnated with Divine Titles/kode/cover.jpg",
+      "description": "Setelah mengalami kematian yang tidak terduga, seorang tokoh utama terlahir kembali di dunia fantasi dengan kemampuan langka. Ia tidak hanya memperoleh kesempatan kedua dalam hidup, tetapi juga menerima berbagai gelar ilahi yang memberinya "
     },
     {
       "title": "Assassin’s Creed",
@@ -37366,6 +37378,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T08:50:51Z",
+  "updated_at": "2026-12-26T08:52:13Z",
   "home_new_highlight": true
 }
