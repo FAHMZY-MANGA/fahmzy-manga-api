@@ -5,96 +5,282 @@
   "cover": "api/komik/Bones/Label/cover.jpg",
   "country_id": "KR",
   "genres": [
-    "thriller",
-    "romance"
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Horror",
+    "Supernatural",
+    "Tragedy",
+    "Psychological",
+    "Thriller",
+    "Crime"
   ],
   "rating": "8.1",
   "description": "Sang protagonis Kang Jihyoung ingin menjadi seorang Hunter untuk ibunya Akan tetapi para pembuli membuat ibunya sampai mengalami kondisi koma Dia mencoba untuk balas dendam tetapi malah membuatnya dihancurkan dan terperangkap Anak lakilaki yang kehilangan segalanya itupun mengamuk menjadi binatang buas dan memulai perburuannya",
-  "total_chapters": 12,
+  "total_chapters": 30,
   "chapters": [
     {
       "chapter_id": "8e9e7647-b62e-459f-b038-7fd181098abd",
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "total_pages": 47
+      "total_pages": 47,
+      "chapter_url": "https://s1.shinigami.mx/chapter/8e9e7647-b62e-459f-b038-7fd181098abd",
+      "date": "2024-11-27"
     },
     {
       "chapter_id": "74ed3900-ede1-4533-a3e4-95df920ff738",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "total_pages": 40
+      "total_pages": 40,
+      "chapter_url": "https://s1.shinigami.mx/chapter/74ed3900-ede1-4533-a3e4-95df920ff738",
+      "date": "2024-11-27"
     },
     {
       "chapter_id": "9aa851a8-2d12-4cbf-9ac7-ccc241062c1e",
       "chapter_number": 3,
       "label": "Chapter 3",
       "folder": "cp3",
-      "total_pages": 31
+      "total_pages": 31,
+      "chapter_url": "https://s1.shinigami.mx/chapter/9aa851a8-2d12-4cbf-9ac7-ccc241062c1e",
+      "date": "2024-11-27"
     },
     {
       "chapter_id": "47e2e841-d953-4885-ae7b-5f136a268f2d",
       "chapter_number": 4,
       "label": "Chapter 4",
       "folder": "cp4",
-      "total_pages": 28
+      "total_pages": 28,
+      "chapter_url": "https://s1.shinigami.mx/chapter/47e2e841-d953-4885-ae7b-5f136a268f2d",
+      "date": "2024-11-27"
     },
     {
       "chapter_id": "30439c23-cdec-437d-b45a-28ca6e5ae6d9",
       "chapter_number": 5,
       "label": "Chapter 5",
       "folder": "cp5",
-      "total_pages": 34
+      "total_pages": 34,
+      "chapter_url": "https://s1.shinigami.mx/chapter/30439c23-cdec-437d-b45a-28ca6e5ae6d9",
+      "date": "2024-11-27"
     },
     {
       "chapter_id": "70f48bc5-1232-4ffb-8c92-dad00eb17ff5",
       "chapter_number": 6,
       "label": "Chapter 6",
       "folder": "cp6",
-      "total_pages": 27
+      "total_pages": 27,
+      "chapter_url": "https://s1.shinigami.mx/chapter/70f48bc5-1232-4ffb-8c92-dad00eb17ff5",
+      "date": "2024-11-27"
     },
     {
       "chapter_id": "b3a215ec-2e37-443f-8981-c50d331d2a95",
       "chapter_number": 7,
       "label": "Chapter 7",
       "folder": "cp7",
-      "total_pages": 20
+      "total_pages": 20,
+      "chapter_url": "https://s1.shinigami.mx/chapter/b3a215ec-2e37-443f-8981-c50d331d2a95",
+      "date": "2024-11-27"
     },
     {
       "chapter_id": "09030c13-1039-4b38-874c-b1511bab9318",
       "chapter_number": 8,
       "label": "Chapter 8",
       "folder": "cp8",
-      "total_pages": 23
+      "total_pages": 23,
+      "chapter_url": "https://s1.shinigami.mx/chapter/09030c13-1039-4b38-874c-b1511bab9318",
+      "date": "2024-11-27"
     },
     {
       "chapter_id": "c93730e2-4612-4ed7-bdab-d41c813b6dea",
       "chapter_number": 9,
       "label": "Chapter 9",
       "folder": "cp9",
-      "total_pages": 29
+      "total_pages": 29,
+      "chapter_url": "https://s1.shinigami.mx/chapter/c93730e2-4612-4ed7-bdab-d41c813b6dea",
+      "date": "2024-11-27"
     },
     {
       "chapter_id": "704ca7db-38bd-4eb6-b319-b9d77f6cb292",
       "chapter_number": 10,
       "label": "Chapter 10",
       "folder": "cp10",
-      "total_pages": 26
+      "total_pages": 26,
+      "chapter_url": "https://s1.shinigami.mx/chapter/704ca7db-38bd-4eb6-b319-b9d77f6cb292",
+      "date": "2024-11-27"
     },
     {
       "chapter_id": "d622a456-6eef-44f9-b809-4d2edd7f3292",
       "chapter_number": 11,
       "label": "Chapter 11",
       "folder": "cp11",
-      "total_pages": 30
+      "total_pages": 30,
+      "chapter_url": "https://s1.shinigami.mx/chapter/d622a456-6eef-44f9-b809-4d2edd7f3292",
+      "date": "2024-11-27"
     },
     {
       "chapter_id": "79264aa1-60b2-4d4e-8532-c9ad163f1558",
       "chapter_number": 12,
       "label": "Chapter 12",
       "folder": "cp12",
-      "total_pages": 24
+      "total_pages": 24,
+      "chapter_url": "https://s1.shinigami.mx/chapter/79264aa1-60b2-4d4e-8532-c9ad163f1558",
+      "date": "2024-11-27"
+    },
+    {
+      "chapter_id": "69769e1a-f4f9-46fb-8b97-f4593ffabcb7",
+      "chapter_number": 13,
+      "label": "Chapter 13",
+      "folder": "cp13",
+      "chapter_url": "https://s1.shinigami.mx/chapter/69769e1a-f4f9-46fb-8b97-f4593ffabcb7",
+      "date": "2024-12-25"
+    },
+    {
+      "chapter_id": "21b55546-ef9a-4203-a715-53a2dd5a2333",
+      "chapter_number": 14,
+      "label": "Chapter 14",
+      "folder": "cp14",
+      "chapter_url": "https://s1.shinigami.mx/chapter/21b55546-ef9a-4203-a715-53a2dd5a2333",
+      "date": "2024-12-25"
+    },
+    {
+      "chapter_id": "a2098c4a-806f-40d9-babe-c1f823f4d45d",
+      "chapter_number": 15,
+      "label": "Chapter 15",
+      "folder": "cp15",
+      "chapter_url": "https://s1.shinigami.mx/chapter/a2098c4a-806f-40d9-babe-c1f823f4d45d",
+      "date": "2024-12-25"
+    },
+    {
+      "chapter_id": "91d8fc8c-437e-47e4-b7af-2575c837530c",
+      "chapter_number": 16,
+      "label": "Chapter 16",
+      "folder": "cp16",
+      "chapter_url": "https://s1.shinigami.mx/chapter/91d8fc8c-437e-47e4-b7af-2575c837530c",
+      "date": "2024-12-25"
+    },
+    {
+      "chapter_id": "4386175c-4490-455b-975d-d049522112b2",
+      "chapter_number": 17,
+      "label": "Chapter 17",
+      "folder": "cp17",
+      "chapter_url": "https://s1.shinigami.mx/chapter/4386175c-4490-455b-975d-d049522112b2",
+      "date": "2024-12-25"
+    },
+    {
+      "chapter_id": "e2afbbc2-02a9-49b3-a3ab-992ecf036910",
+      "chapter_number": 18,
+      "label": "Chapter 18",
+      "folder": "cp18",
+      "chapter_url": "https://s1.shinigami.mx/chapter/e2afbbc2-02a9-49b3-a3ab-992ecf036910",
+      "date": "2025-01-03"
+    },
+    {
+      "chapter_id": "931ca782-1cb4-4824-a926-b4fcb1f5a0ca",
+      "chapter_number": 19,
+      "label": "Chapter 19",
+      "folder": "cp19",
+      "chapter_url": "https://s1.shinigami.mx/chapter/931ca782-1cb4-4824-a926-b4fcb1f5a0ca",
+      "date": "2025-01-08"
+    },
+    {
+      "chapter_id": "46b50048-73f9-4328-bf6c-2c53f5eebebf",
+      "chapter_number": 20,
+      "label": "Chapter 20",
+      "folder": "cp20",
+      "chapter_url": "https://s1.shinigami.mx/chapter/46b50048-73f9-4328-bf6c-2c53f5eebebf",
+      "date": "2025-01-15"
+    },
+    {
+      "chapter_id": "1dee79e0-7543-4735-ba34-46689bf61ba5",
+      "chapter_number": 21,
+      "label": "Chapter 21",
+      "folder": "cp21",
+      "chapter_url": "https://s1.shinigami.mx/chapter/1dee79e0-7543-4735-ba34-46689bf61ba5",
+      "date": "2025-01-24"
+    },
+    {
+      "chapter_id": "3cfc1c99-b0ab-4ef5-acdc-5b691f9aebce",
+      "chapter_number": 22,
+      "label": "Chapter 22",
+      "folder": "cp22",
+      "chapter_url": "https://s1.shinigami.mx/chapter/3cfc1c99-b0ab-4ef5-acdc-5b691f9aebce",
+      "date": "2025-02-07"
+    },
+    {
+      "chapter_id": "03ad3b88-b89e-4b4b-bcf1-4b921edb52c9",
+      "chapter_number": 23,
+      "label": "Chapter 23",
+      "folder": "cp23",
+      "chapter_url": "https://s1.shinigami.mx/chapter/03ad3b88-b89e-4b4b-bcf1-4b921edb52c9",
+      "date": "2025-02-10"
+    },
+    {
+      "chapter_id": "ef37824d-54fa-4fee-a424-824a5ae4e797",
+      "chapter_number": 24,
+      "label": "Chapter 24",
+      "folder": "cp24",
+      "chapter_url": "https://s1.shinigami.mx/chapter/ef37824d-54fa-4fee-a424-824a5ae4e797",
+      "date": "2025-02-10"
+    },
+    {
+      "chapter_id": "e0924808-3cfe-46e0-b17b-42bd98a10cfd",
+      "chapter_number": 25,
+      "label": "Chapter 25",
+      "folder": "cp25",
+      "chapter_url": "https://s1.shinigami.mx/chapter/e0924808-3cfe-46e0-b17b-42bd98a10cfd",
+      "date": "2025-02-18"
+    },
+    {
+      "chapter_id": "f2361e0b-c66b-401d-8703-be1dbca98afa",
+      "chapter_number": 26,
+      "label": "Chapter 26",
+      "folder": "cp26",
+      "chapter_url": "https://s1.shinigami.mx/chapter/f2361e0b-c66b-401d-8703-be1dbca98afa",
+      "date": "2025-03-23"
+    },
+    {
+      "chapter_id": "021e2db4-591b-4932-8272-2da442798ce9",
+      "chapter_number": 27,
+      "label": "Chapter 27",
+      "folder": "cp27",
+      "chapter_url": "https://s1.shinigami.mx/chapter/021e2db4-591b-4932-8272-2da442798ce9",
+      "date": "2025-03-23"
+    },
+    {
+      "chapter_id": "2e1c3b7d-b6fd-43ba-ad70-a4d0bb013cb8",
+      "chapter_number": 28,
+      "label": "Chapter 28",
+      "folder": "cp28",
+      "chapter_url": "https://s1.shinigami.mx/chapter/2e1c3b7d-b6fd-43ba-ad70-a4d0bb013cb8",
+      "date": "2025-03-23"
+    },
+    {
+      "chapter_id": "852a288f-7aba-4703-bc6d-411d82657621",
+      "chapter_number": 29,
+      "label": "Chapter 29",
+      "folder": "cp29",
+      "chapter_url": "https://s1.shinigami.mx/chapter/852a288f-7aba-4703-bc6d-411d82657621",
+      "date": "2025-03-23"
+    },
+    {
+      "chapter_id": "75c9ec89-09e8-4ade-88f6-c4dee002e0f0",
+      "chapter_number": 30,
+      "label": "Chapter 30",
+      "folder": "cp30",
+      "chapter_url": "https://s1.shinigami.mx/chapter/75c9ec89-09e8-4ade-88f6-c4dee002e0f0",
+      "date": "2025-03-28"
     }
-  ]
+  ],
+  "slug": "bones",
+  "source": "shinigami",
+  "source_url": "https://s1.shinigami.mx/series/eb144391-253f-48cd-b7a8-411ab74656d4",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manhwa",
+  "status": "Completed",
+  "synopsis": "Sang protagonis Kang Jihyoung ingin menjadi seorang Hunter untuk ibunya Akan tetapi para pembuli membuat ibunya sampai mengalami kondisi koma Dia mencoba untuk balas dendam tetapi malah membuatnya dihancurkan dan terperangkap Anak lakilaki yang kehilangan segalanya itupun mengamuk menjadi binatang buas dan memulai perburuannya",
+  "updated_at": "2026-12-26T17:21:36Z",
+  "cover_url": "api/komik/Bones/Label/cover.jpg"
 }
