@@ -7435,9 +7435,9 @@
       "source": "komiknesia",
       "total_chapter": 20,
       "latest_chapter": 33,
-      "cover": "api/komik/Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to naru/Label/cover.jpg",
+      "cover": "api/komik/Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to naru/kode/cover.jpg",
       "total_chapters": 20,
-      "updated_at": "2026-12-19T02:41:19Z",
+      "updated_at": "2026-12-26T09:08:02Z",
       "base": "komik",
       "bucket": "komik",
       "manga_id": "majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru",
@@ -7445,7 +7445,18 @@
       "country_id": "JP",
       "rating": "8.5",
       "status": "Ongoing",
-      "kind": "Manga"
+      "kind": "Manga",
+      "source_url": "https://komiknesia.web.id/manga/majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru/",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai",
+        "Magic",
+        "Reincarnation"
+      ],
+      "cover_url": "api/komik/Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to naru/kode/cover.jpg",
+      "description": "Cerita ini mengikuti seorang elf yang terlahir kembali dengan umur panjang yang luar biasa dan kemampuan sihir yang hebat. Setelah mengasah keahliannya dalam sihir, ia memutuskan untuk meninggalkan tempat asalnya dan memulai perjalanan penu"
     },
     {
       "title": "Osananajimi wo Miru Me ga Kawatte Shimatta",
@@ -7453,9 +7464,9 @@
       "source": "komiknesia",
       "total_chapter": 19,
       "latest_chapter": 19,
-      "cover": "api/komik/Osananajimi wo Miru Me ga Kawatte Shimatta/Label/cover.jpg",
+      "cover": "api/komik/Osananajimi wo Miru Me ga Kawatte Shimatta/kode/cover.jpg",
       "total_chapters": 19,
-      "updated_at": "2026-12-19T02:41:19Z",
+      "updated_at": "2026-12-26T09:07:34Z",
       "base": "komik",
       "bucket": "komik",
       "manga_id": "osananajimi-wo-miru-me-ga-kawatte-shimatta",
@@ -7463,7 +7474,15 @@
       "country_id": "JP",
       "rating": "8.5",
       "status": "Ongoing",
-      "kind": "Manga"
+      "kind": "Manga",
+      "source_url": "https://komiknesia.web.id/manga/osananajimi-wo-miru-me-ga-kawatte-shimatta/",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/komik/Osananajimi wo Miru Me ga Kawatte Shimatta/kode/cover.jpg",
+      "description": "Suatu hari yang tampak biasa, seorang siswa SMA menyadari ada yang berbeda dari sahabat masa kecilnya. Bukan sekadar potongan rambut baru atau seragam yang lebih rapi, melainkan cara ia tertawa, cara menatap, dan kepercayaan diri yang pelan"
     },
     {
       "title": "Mannen Kusamushiri to Sagesumarete iru E-Rank Boukensha, Jitsuwa Sekai Saikyiu no “Shokubutsu Majutsu” de Musou suru",
@@ -8033,35 +8052,67 @@
     {
       "title": "Uketsukejo ni Kokuhaku Shitakute Girudo ni Kayoitsumetara Eiyu ni Natteta",
       "folder": "Uketsukejo ni Kokuhaku Shitakute Girudo ni Kayoitsumetara Eiyu ni Natteta",
-      "cover": "https://img.mangaku.top/upload5/uketsukejo-ni-kokuhaku-shitakute-gi/21/2026-12-12/1.webp",
+      "cover": "api/Komik1/Uketsukejo ni Kokuhaku Shitakute Girudo ni Kayoitsumetara Eiyu ni Natteta/kode/cover.jpg",
       "total_chapters": 20,
-      "source": "komiknesia.web.id",
-      "updated_at": "2026-12-17T17:35:29Z",
+      "source": "komiknesia",
+      "updated_at": "2026-12-26T09:08:11Z",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/uketsukejo-ni-kokuhaku-shitakute-girudo-ni-kayoitsumetara-eiyu-ni-natteta/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "cover_url": "api/Komik1/Uketsukejo ni Kokuhaku Shitakute Girudo ni Kayoitsumetara Eiyu ni Natteta/kode/cover.jpg",
+      "description": "Cerita ini mengisahkan tentang seorang tokoh utama yang bermaksud untuk mengungkapkan perasaannya di kantor penerimaan. Namun, ketertarikannya pada guild membuatnya sering mengunjungi tempat tersebut. Di sana, tanpa disadari, ia terlibat da"
     },
     {
       "title": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life o Ouka Suru",
       "folder": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life o Ouka Suru",
-      "cover": "https://img.mangaku.top/upload5/tsuihou-sareta-cheat-fuyo-majutsush/20/2026-12-12/1.webp",
-      "total_chapters": 19,
-      "source": "komiknesia.web.id",
-      "updated_at": "2026-12-17T17:35:29Z",
+      "cover": "api/Komik1/Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life o Ouka Suru/kode/cover.jpg",
+      "total_chapters": 20,
+      "source": "komiknesia",
+      "updated_at": "2026-12-26T09:07:53Z",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-o-ouka-suru/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Shounen"
+      ],
+      "cover_url": "api/Komik1/Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life o Ouka Suru/kode/cover.jpg",
+      "description": "Seorang penyihir pendukung dengan kemampuan luar biasa justru dianggap tidak berguna oleh kelompoknya. Setelah diusir dari kelompok petualang, ia memilih meninggalkan masa lalu dan memulai kehidupan baru tanpa terikat aturan siapa pun. Deng"
     },
     {
       "title": "The Man Who Vowed Revenge on His Demon Wife",
       "folder": "The Man Who Vowed Revenge on His Demon Wife",
-      "cover": "https://images.komiknesia.biz.id/komiku/upload5/the-man-who-vowed-revenge-on-his-de/19/2026-12-07/1_part1.webp",
+      "cover": "api/Komik1/The Man Who Vowed Revenge on His Demon Wife/kode/cover.jpg",
       "total_chapters": 19,
-      "source": "komiknesia.web.id",
-      "updated_at": "2026-12-17T17:35:29Z",
+      "source": "komiknesia",
+      "updated_at": "2026-12-26T09:07:43Z",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/the-man-who-vowed-revenge-on-his-demon-wife/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Seinen"
+      ],
+      "cover_url": "api/Komik1/The Man Who Vowed Revenge on His Demon Wife/kode/cover.jpg",
+      "description": "Kael menikahi Liraya, iblis yang menyamar sebagai manusia, demi menghentikan perang rahasia antar kultus. Malam saat perjanjian disahkan, Liraya mengkhianati Kael dan menghancurkan desanya, meninggalkan Kael hidup-hidup dengan tanda kontrak"
     },
     {
       "title": "The Little Daughter-In-Law Is Doing Everything!",
@@ -38465,6 +38516,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T09:07:28Z",
+  "updated_at": "2026-12-26T09:08:19Z",
   "home_new_highlight": true
 }
