@@ -3,21 +3,23 @@
   "folder": "Koisuru Shikabane",
   "source": "komiknesia",
   "source_url": "https://komiknesia.web.id/manga/koisuru-shikabane/",
-  "cover": "api/Komik1/Koisuru Shikabane/Label/cover.jpg",
+  "cover": "https://i3.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-18006-1797504480.jpg",
   "chapters": [
     {
       "chapter_id": "https://komiknesia.web.id/koisuru-shikabane-chapter-1/",
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "source": "komiknesia"
+      "source": "komiknesia",
+      "total_pages": 26
     },
     {
       "chapter_id": "https://komiknesia.web.id/koisuru-shikabane-chapter-2/",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "source": "komiknesia"
+      "source": "komiknesia",
+      "total_pages": 26
     },
     {
       "chapter_id": "https://komiknesia.web.id/koisuru-shikabane-chapter-3/",
