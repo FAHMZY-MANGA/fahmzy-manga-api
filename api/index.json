@@ -30816,16 +30816,33 @@
     {
       "title": "Magic Academy’s Genius Blinker",
       "folder": "Magic Academy’s Genius Blinker",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "e08e1f17-f730-4f7d-bdc2-8d912f583e07",
       "cover": "api/komik/Magic Academy’s Genius Blinker/Label/cover.jpg",
-      "total_chapters": 106,
+      "total_chapters": 107,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "8.7",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "magic-academys-genius-blinker",
+      "source_url": "https://s1.shinigami.mx/series/e08e1f17-f730-4f7d-bdc2-8d912f583e07",
+      "status": "Ongoing",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Isekai"
+      ],
+      "latest_chapter": 107,
+      "updated_at": "2026-12-26T12:10:28Z",
+      "cover_url": "api/komik/Magic Academy’s Genius Blinker/Label/cover.jpg",
+      "description": "Oleh Studio yang membawakan Murim Login Karakter dengan tingkat kesulitan tertinggi dan performa terburuk Baek Yuseol dianggap sebagai karakter ingame sampah karena dia tidak bisa menggunakan sihir dalam latar fantasi di mana orang lain bis"
     },
     {
       "title": "Worthless Regression",
@@ -30920,10 +30937,10 @@
     {
       "title": "I’m Being Misunderstood as a Soccer Genius",
       "folder": "I’m Being Misunderstood as a Soccer Genius",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "84544ef7-d906-44af-9019-f3d08c7028b8",
       "cover": "api/komik/I’m Being Misunderstood as a Soccer Genius/Label/cover.jpg",
-      "total_chapters": 105,
+      "total_chapters": 106,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -30931,11 +30948,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "sports",
-        "drama",
-        "shounen"
-      ]
+        "Comedy",
+        "Sports",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "im-being-misunderstood-as-a-soccer-genius",
+      "source_url": "https://s1.shinigami.mx/series/84544ef7-d906-44af-9019-f3d08c7028b8",
+      "status": "Ongoing",
+      "latest_chapter": 106,
+      "updated_at": "2026-12-26T12:10:45Z",
+      "cover_url": "api/komik/I’m Being Misunderstood as a Soccer Genius/Label/cover.jpg",
+      "description": "Anak laki-laki Korea, Lee Jian, yang dibebaskan dari tim muda bergengsi di Italia, menghabiskan hari-harinya bermalas-malasan sebagai pemain pengganti bahkan setelah tiba di tim muda AC Firenze, seolah-olah dia sedang melarikan diri, sepert"
     },
     {
       "title": "The Extra Is Too Strong",
@@ -31458,16 +31482,29 @@
     {
       "title": "Return Of The Apocalypse-Class Death Knight",
       "folder": "Return Of The Apocalypse-Class Death Knight",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "6c767153-d1ed-44e2-8804-0cb32030ff01",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795920627616_xykj95.jpg",
-      "total_chapters": 101,
+      "cover": "api/komik/Return Of The Apocalypse-Class Death Knight/Label/cover.jpg",
+      "total_chapters": 102,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "8.5",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "return-of-the-apocalypse-class-death-knight",
+      "source_url": "https://s1.shinigami.mx/series/6c767153-d1ed-44e2-8804-0cb32030ff01",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "latest_chapter": 102,
+      "updated_at": "2026-12-26T12:10:57Z",
+      "cover_url": "api/komik/Return Of The Apocalypse-Class Death Knight/Label/cover.jpg",
+      "description": "Dari studio yang mengerjakan Solo Leveling, Martial God Who Regressed To Level 2!! Damian Haxen adalah seorang pria yang lahir dengan bakat yang ditakdirkan untuk tercatat dalam sejarah. Namun, ia diubah menjadi Death Knight oleh seorang pe"
     },
     {
       "manga_id": "ea32dfb4-08cf-4d21-b470-d2ac6b2219a2",
@@ -33128,10 +33165,10 @@
     {
       "title": "The Prince of Joseon A One-Way Journey to America",
       "folder": "The Prince of Joseon A One-Way Journey to America",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "6382c02f-973b-4866-ba92-d2c38f911d96",
-      "cover": "https://cdn.shinigami.gg/assets/image/46d8fa13-c160-471f-85d3-6b42f667e28d.jpg",
-      "total_chapters": 86,
+      "cover": "api/komik/The Prince of Joseon A One-Way Journey to America/Label/cover.jpg",
+      "total_chapters": 87,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -33139,11 +33176,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "adventure",
-        "fantasy",
-        "drama",
-        "historical"
-      ]
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Historical"
+      ],
+      "slug": "the-prince-of-joseon-a-one-way-journey-to-america",
+      "source_url": "https://s1.shinigami.mx/series/6382c02f-973b-4866-ba92-d2c38f911d96",
+      "status": "Ongoing",
+      "latest_chapter": 87,
+      "updated_at": "2026-12-26T12:11:14Z",
+      "cover_url": "api/komik/The Prince of Joseon A One-Way Journey to America/Label/cover.jpg",
+      "description": "Karena bencana alam yang tiba-tiba terjadi, Park Byung-jun, seorang pelobi Korea-Amerika, mendapati dirinya bereinkarnasi sebagai Yi Kang, putra kedua Kaisar Gojong dari Kekaisaran Korea, pada saat kematiannya. Berbekal pengetahuannya tenta"
     },
     {
       "manga_id": "afb92800-02ef-4669-be40-fd9eedf64a3c",
@@ -34373,10 +34417,10 @@
     {
       "title": "The Dark Swordsman Returns",
       "folder": "The Dark Swordsman Returns",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d6625b1a-661a-45a5-9398-c99d8a5e4e8b",
-      "cover": "https://cdn.shinigami.gg/assets/image/501f1965-7ec4-4605-b48a-842619ea8f90.jpg",
-      "total_chapters": 78,
+      "cover": "api/komik/The Dark Swordsman Returns/Label/cover.jpg",
+      "total_chapters": 79,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -34384,11 +34428,18 @@
       "rating": "7.5",
       "kind": "Manga",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "the-dark-swordsman-returns",
+      "source_url": "https://s1.shinigami.mx/series/d6625b1a-661a-45a5-9398-c99d8a5e4e8b",
+      "status": "Ongoing",
+      "latest_chapter": 79,
+      "updated_at": "2026-12-26T12:11:29Z",
+      "cover_url": "api/komik/The Dark Swordsman Returns/Label/cover.jpg",
+      "description": "Di medan perang yang berada di ambang kehancuran, seorang prajurit tak dikenal bernama Gray Lee memiliki dadanya tertembus—dan ia menantikan kematian. Hanya ada empat pahlawan terkuat umat manusia—Sword Saint (Raja Pedang), Divine Archer (P"
     },
     {
       "manga_id": "59912029-b1c2-4ee7-b69a-bfac78a181fc",
@@ -34412,16 +34463,28 @@
       "manga_id": "f7971864-3583-409c-8112-fd1fe458213e",
       "title": "Reincarnator’s Stream",
       "folder": "Reincarnator’s Stream",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795926437091_kuckni.jpg",
+      "cover": "api/Komik1/Reincarnator’s Stream/kode/cover.jpg",
       "country_id": "KR",
       "rating": "8.5",
-      "total_chapters": 77,
-      "source": "Komik1",
+      "total_chapters": 78,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
-      "latest_chapter": 77,
+      "latest_chapter": 78,
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "reincarnators-stream",
+      "source_url": "https://s1.shinigami.mx/series/f7971864-3583-409c-8112-fd1fe458213e",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "updated_at": "2026-12-26T12:11:43Z",
+      "cover_url": "api/Komik1/Reincarnator’s Stream/kode/cover.jpg",
+      "description": "[Dari studio yang menghadirkan <Regressing As The Reincarnated Bastard Of The Sword Clan> dan <The Great Heavenly Demon Sovereign>! Dan dari penulis yang sama dengan <Leveling With The Gods>!] Narukami Subaru, pemain terkuat sekaligus Pengu"
     },
     {
       "title": "Ghost Story Club (Remake)",
@@ -34501,10 +34564,10 @@
     {
       "title": "The Great Heavenly Demon Sovereign",
       "folder": "The Great Heavenly Demon Sovereign",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d5d062e6-6ddb-445d-a3e4-2eba67cca1da",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795909258854_yjgmrf.jpg",
-      "total_chapters": 77,
+      "cover": "api/komik/The Great Heavenly Demon Sovereign/Label/cover.jpg",
+      "total_chapters": 78,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -34512,15 +34575,22 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "murim",
-        "drama",
-        "historical",
-        "mystery",
-        "wuxia"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Murim",
+        "Drama",
+        "Historical",
+        "Mystery",
+        "Wuxia"
+      ],
+      "slug": "the-great-heavenly-demon-sovereign",
+      "source_url": "https://s1.shinigami.mx/series/d5d062e6-6ddb-445d-a3e4-2eba67cca1da",
+      "status": "Ongoing",
+      "latest_chapter": 78,
+      "updated_at": "2026-12-26T12:12:00Z",
+      "cover_url": "api/komik/The Great Heavenly Demon Sovereign/Label/cover.jpg",
+      "description": "[Dari Studio yang mengerjakan <Regressing As The Reincarnated Bastard Of The Sword Clan> Tanah suci Jalan Iblis, Sepuluh Sekte Iblis. Ketika mereka menyatukan kekuatan, dunia pun menyebut mereka Istana Iblis. Dan kini, di tanah suci seluruh"
     },
     {
       "title": "Absolute Obedience",
@@ -34634,10 +34704,10 @@
     {
       "title": "The Returned C-Rank Tank Won’t Die!",
       "folder": "The Returned C-Rank Tank Won’t Die!",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "f005f838-ec2e-4257-abcf-31b120a73e6d",
-      "cover": "https://cdn.shinigami.gg/assets/image/b5cf8d6a-7cc0-41ab-82a5-77ea46869fc1.jpg",
-      "total_chapters": 76,
+      "cover": "api/komik/The Returned C-Rank Tank Won’t Die!/Label/cover.jpg",
+      "total_chapters": 77,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -34645,13 +34715,20 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "horror",
-        "psychological"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Horror",
+        "Psychological"
+      ],
+      "slug": "the-returned-c-rank-tank-wont-die",
+      "source_url": "https://s1.shinigami.mx/series/f005f838-ec2e-4257-abcf-31b120a73e6d",
+      "status": "Ongoing",
+      "latest_chapter": 77,
+      "updated_at": "2026-12-26T12:12:15Z",
+      "cover_url": "api/komik/The Returned C-Rank Tank Won’t Die!/Label/cover.jpg",
+      "description": "Seorang tank peringkat C, yang ditinggalkan oleh rekan satu timnya hingga mati, membangkitkan kemampuan regeneratif yang langka setelah mengalami kematian yang tak terhitung jumlahnya. Sekarang abadi namun penuh trauma, ia harus memutuskan "
     },
     {
       "title": "Tondemo Skill de Isekai Hourou Meshi",
@@ -36611,10 +36688,10 @@
     {
       "title": "The Supreme Demon Swordmaster",
       "folder": "The Supreme Demon Swordmaster",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "814ce2df-519f-4d64-b8a1-f106f2d9106a",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1769874159235_ftiwl4.jpg",
-      "total_chapters": 64,
+      "cover": "api/komik/The Supreme Demon Swordmaster/Label/cover.jpg",
+      "total_chapters": 65,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -36622,15 +36699,22 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "shounen",
-        "historical",
-        "wuxia"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Shounen",
+        "Historical",
+        "Wuxia"
+      ],
+      "slug": "the-supreme-demon-swordmaster",
+      "source_url": "https://s1.shinigami.mx/series/814ce2df-519f-4d64-b8a1-f106f2d9106a",
+      "status": "Ongoing",
+      "latest_chapter": 65,
+      "updated_at": "2026-12-26T12:12:29Z",
+      "cover_url": "api/komik/The Supreme Demon Swordmaster/Label/cover.jpg",
+      "description": "Sama Geon, yang berhasil menyatukan Sekte Iblis Penembus Langit untuk pertama kalinya dalam tiga ratus tahun, hanya memiliki satu keinginan: untuk hidup biasa bersama keluarganya. Setelah kembali ke kampung halamannya, ia belajar menjadi tu"
     },
     {
       "title": "There Are No Bad Heroes In This World",
@@ -36696,10 +36780,10 @@
     {
       "title": "Roguish Guard In A Medieval Fantasy",
       "folder": "Roguish Guard In A Medieval Fantasy",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "0722268f-f214-4ff7-b6f9-5c325f47188b",
-      "cover": "https://cdn.shinigami.gg/assets/cover/373f85ef3eca.jpeg",
-      "total_chapters": 63,
+      "cover": "api/komik/Roguish Guard In A Medieval Fantasy/Label/cover.jpg",
+      "total_chapters": 64,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -36707,14 +36791,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "tragedy",
-        "isekai",
-        "historical"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Tragedy",
+        "Isekai",
+        "Historical"
+      ],
+      "slug": "roguish-guard-in-a-medieval-fantasy",
+      "source_url": "https://s1.shinigami.mx/series/0722268f-f214-4ff7-b6f9-5c325f47188b",
+      "status": "Ongoing",
+      "latest_chapter": 64,
+      "updated_at": "2026-12-26T12:12:43Z",
+      "cover_url": "api/komik/Roguish Guard In A Medieval Fantasy/Label/cover.jpg",
+      "description": "2022 Grand Web Novel Contest AwardWinning Work Di dunia abad pertengahan yang brutal dan tanpa adanya hukum yang berlaku Dimana perang kemiskinan sihir dan kegilaan merajalela Sang kepala penjaga tetap bertahan memaksakan dirinya sampai har"
     },
     {
       "title": "The Art Student Who Lived Twice",
@@ -50409,5 +50500,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T12:10:17Z"
+  "updated_at": "2026-12-26T12:12:54Z"
 }
