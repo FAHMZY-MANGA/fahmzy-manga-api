@@ -5,122 +5,203 @@
   "cover": "api/komik/Goblin Inc/Label/cover.jpg",
   "country_id": "KR",
   "genres": [
-    "comedy",
-    "action",
-    "adventure",
-    "fantasy",
-    "drama",
-    "isekai",
-    "psychological"
+    "Comedy",
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Drama",
+    "Isekai",
+    "Psychological"
   ],
   "rating": "7.5",
   "description": "Seorang pekerja kantoran biasa, Manajer Oh jatuh ke Demon Realm. Ketika ia bangun, ia telah menjadi penguasa wilayah goblin yang berada di ambang kehancuran. Untuk hidup, ia harus mengambil. Untuk bertahan hidup, ia harus menaklukkan. Berbekal tekad seorang pekerja kantoran, ia bertekad untuk mengubah keseimbangan kekuasaan di Demon Realm.",
-  "total_chapters": 15,
+  "total_chapters": 20,
   "chapters": [
     {
       "chapter_id": "d7958812-fc9e-45cc-9135-461d4b18e7bf",
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "total_pages": 34
+      "total_pages": 34,
+      "chapter_url": "https://s1.shinigami.mx/chapter/d7958812-fc9e-45cc-9135-461d4b18e7bf",
+      "date": "2026-07-19"
     },
     {
       "chapter_id": "1306a829-c847-4264-a6c9-9ff43a4f77ec",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "total_pages": 26
+      "total_pages": 26,
+      "chapter_url": "https://s1.shinigami.mx/chapter/1306a829-c847-4264-a6c9-9ff43a4f77ec",
+      "date": "2026-07-20"
     },
     {
       "chapter_id": "3b102b72-46c3-4468-93ca-0946ee8619b0",
       "chapter_number": 3,
       "label": "Chapter 3",
       "folder": "cp3",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/3b102b72-46c3-4468-93ca-0946ee8619b0",
+      "date": "2026-07-20"
     },
     {
       "chapter_id": "d3dd0763-4d54-4919-85fd-9c2ce328954c",
       "chapter_number": 4,
       "label": "Chapter 4",
       "folder": "cp4",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/d3dd0763-4d54-4919-85fd-9c2ce328954c",
+      "date": "2026-07-20"
     },
     {
       "chapter_id": "96354a8a-7a97-4631-aa1c-c8f47467a0b6",
       "chapter_number": 5,
       "label": "Chapter 5",
       "folder": "cp5",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/96354a8a-7a97-4631-aa1c-c8f47467a0b6",
+      "date": "2026-07-20"
     },
     {
       "chapter_id": "eb1357da-81b7-4606-975d-36023465063d",
       "chapter_number": 6,
       "label": "Chapter 6",
       "folder": "cp6",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/eb1357da-81b7-4606-975d-36023465063d",
+      "date": "2026-07-28"
     },
     {
       "chapter_id": "afb4509d-a1d4-4595-91b2-c362d822d9dc",
       "chapter_number": 7,
       "label": "Chapter 7",
       "folder": "cp7",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/afb4509d-a1d4-4595-91b2-c362d822d9dc",
+      "date": "2026-08-03"
     },
     {
       "chapter_id": "cdbc06ed-ff22-4c79-8743-4c79a86ccfb3",
       "chapter_number": 8,
       "label": "Chapter 8",
       "folder": "cp8",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/cdbc06ed-ff22-4c79-8743-4c79a86ccfb3",
+      "date": "2026-08-10"
     },
     {
       "chapter_id": "c88e67d1-6d18-46d0-8bb9-1b0491cd099e",
       "chapter_number": 9,
       "label": "Chapter 9",
       "folder": "cp9",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/c88e67d1-6d18-46d0-8bb9-1b0491cd099e",
+      "date": "2026-08-17"
     },
     {
       "chapter_id": "6b306ebf-5c0f-4af4-9b4c-2a02b189d2a2",
       "chapter_number": 10,
       "label": "Chapter 10",
       "folder": "cp10",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/6b306ebf-5c0f-4af4-9b4c-2a02b189d2a2",
+      "date": "2026-08-23"
     },
     {
       "chapter_id": "50519b48-4ad5-4563-a755-667a15084d72",
       "chapter_number": 11,
       "label": "Chapter 11",
       "folder": "cp11",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/50519b48-4ad5-4563-a755-667a15084d72",
+      "date": "2026-08-31"
     },
     {
       "chapter_id": "e057b1f6-2024-41e9-a2e5-34fea82a9432",
       "chapter_number": 12,
       "label": "Chapter 12",
       "folder": "cp12",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/e057b1f6-2024-41e9-a2e5-34fea82a9432",
+      "date": "2026-09-06"
     },
     {
       "chapter_id": "71b59314-f346-4a3f-b89b-0c0cdae31fc8",
       "chapter_number": 13,
       "label": "Chapter 13",
       "folder": "cp13",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/71b59314-f346-4a3f-b89b-0c0cdae31fc8",
+      "date": "2026-09-14"
     },
     {
       "chapter_id": "5dd6f1fb-b092-4010-8b57-3cb7c9dc7e67",
       "chapter_number": 14,
       "label": "Chapter 14",
       "folder": "cp14",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/5dd6f1fb-b092-4010-8b57-3cb7c9dc7e67",
+      "date": "2026-09-21"
     },
     {
       "chapter_id": "d873bb43-42b9-4866-858b-a0bddbe90ec9",
       "chapter_number": 15,
       "label": "Chapter 15",
       "folder": "cp15",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/d873bb43-42b9-4866-858b-a0bddbe90ec9",
+      "date": "2026-09-28"
+    },
+    {
+      "chapter_id": "4f54322d-b4fa-4691-8c09-77acd097357e",
+      "chapter_number": 16,
+      "label": "Chapter 16",
+      "folder": "cp16",
+      "chapter_url": "https://s1.shinigami.mx/chapter/4f54322d-b4fa-4691-8c09-77acd097357e",
+      "date": "2026-12-21"
+    },
+    {
+      "chapter_id": "55480a97-a928-41fc-92e8-3764b39b2c1a",
+      "chapter_number": 17,
+      "label": "Chapter 17",
+      "folder": "cp17",
+      "chapter_url": "https://s1.shinigami.mx/chapter/55480a97-a928-41fc-92e8-3764b39b2c1a",
+      "date": "2026-12-21"
+    },
+    {
+      "chapter_id": "feb46da9-0fb9-4ae0-8c77-881eed49f645",
+      "chapter_number": 18,
+      "label": "Chapter 18",
+      "folder": "cp18",
+      "chapter_url": "https://s1.shinigami.mx/chapter/feb46da9-0fb9-4ae0-8c77-881eed49f645",
+      "date": "2026-12-22"
+    },
+    {
+      "chapter_id": "d13317fd-bfe0-4444-826c-af1abd48af3a",
+      "chapter_number": 19,
+      "label": "Chapter 19",
+      "folder": "cp19",
+      "chapter_url": "https://s1.shinigami.mx/chapter/d13317fd-bfe0-4444-826c-af1abd48af3a",
+      "date": "2026-12-24"
+    },
+    {
+      "chapter_id": "cb876e49-dbad-470f-bb03-2f464663eb8a",
+      "chapter_number": 20,
+      "label": "Chapter 20",
+      "folder": "cp20",
+      "chapter_url": "https://s1.shinigami.mx/chapter/cb876e49-dbad-470f-bb03-2f464663eb8a",
+      "date": "2026-12-26"
     }
-  ]
+  ],
+  "slug": "goblin-inc",
+  "source": "shinigami",
+  "source_url": "https://s1.shinigami.mx/series/90f99e6c-d1db-4522-ab70-21c2e7c1adcd",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "Kode",
+  "kind": "Manhwa",
+  "status": "Ongoing",
+  "synopsis": "Seorang pekerja kantoran biasa, Manajer Oh jatuh ke Demon Realm. Ketika ia bangun, ia telah menjadi penguasa wilayah goblin yang berada di ambang kehancuran. Untuk hidup, ia harus mengambil. Untuk bertahan hidup, ia harus menaklukkan. Berbekal tekad seorang pekerja kantoran, ia bertekad untuk mengubah keseimbangan kekuasaan di Demon Realm.",
+  "updated_at": "2026-12-26T17:22:38Z",
+  "cover_url": "api/komik/Goblin Inc/Label/cover.jpg"
 }
