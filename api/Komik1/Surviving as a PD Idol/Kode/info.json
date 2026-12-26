@@ -2,7 +2,7 @@
   "manga_id": "7b00bed3-190a-49b6-bbd4-d3deda14cbb0",
   "title": "Surviving as a PD Idol",
   "folder": "Surviving as a PD Idol",
-  "cover": "api/komik/Surviving as a PD Idol/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/2b41ddc1-2483-49d9-873f-a6b8aa2bb25a.jpg",
   "country_id": "KR",
   "genres": [
     "comedy",
@@ -12,7 +12,7 @@
   ],
   "rating": "7.5",
   "description": "[Seo Hoyun, selamat! Anda terpilih sebagai pemain dalam *Underrated Idol Tycoon*!] Seorang PD brengsek yang dibenci semua orang tiba-tiba menjadi idol tak dikenal di dunia paralel. Satu-satunya orang yang masih mengingatnya sepenuhnya hanyalah adiknya. Untuk kembali ke dunia asalnya, ia harus menjadi idol papan atas dan menyelesaikan permainan ini! “…Terima quest.” “Kamu gila?” “Aku juga perlu makan untuk bertahan hidup.” Keahliannya adalah mengancam, hobinya membujuk. Kisah survival idol dari seorang PD kejam yang tak kenal takut!",
-  "total_chapters": 71,
+  "total_chapters": 72,
   "chapters": [
     {
       "chapter_id": "e381454a-e53f-4488-a127-5c9ddfc3d82a",
@@ -510,6 +510,15 @@
       "label": "Chapter 71",
       "folder": "cp71",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "ad8a029c-17ca-432e-bbc3-be0a6269f43d",
+      "chapter_number": 72,
+      "label": "Chapter 72",
+      "folder": "cp72",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T06:08:48Z"
 }
