@@ -5,7 +5,7 @@
   "cover": "api/komik/Man Of The Aftermath/Label/cover.jpg",
   "country_id": "KR",
   "genres": [
-    "action"
+    "Action"
   ],
   "rating": "8.5",
   "description": "15 tahun yang lalu, Kemunculan \"Tower\" membawa umat manusia ke ambang kehancuran. \"Gitak\", salah satu \"Awakener\" yang muncul bersamaan dengan Tower, akhirnya berhasil menaklukkan Tower dan menjadi pahlawan umat manusia. Kini, di era setelah Tower lenyap, Gitak hidup sebagai anjing pemburu pemerintah yang bertugas membereskan para Awakener yang telah berubah menjadi \"villain\". Sang pahlawan telah dilupakan. Lalu, suatu hari, ketika sisa-sisa kemanusiaannya pun perlahan terkikis, sosok yang dulu pernah ia bunuh kembali muncul di hadapannya. \"Kau ingin memutar kembali masa lalu?\"",
@@ -16,77 +16,110 @@
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/bbda0d5e-ccf4-4cdc-b478-638790e52e6e",
+      "date": "2026-12-05"
     },
     {
       "chapter_id": "66d48089-7931-4340-9659-219718c117c1",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/66d48089-7931-4340-9659-219718c117c1",
+      "date": "2026-12-05"
     },
     {
       "chapter_id": "f8cc2c11-e6ab-4033-9fc5-c3ad7ef3a395",
       "chapter_number": 3,
       "label": "Chapter 3",
       "folder": "cp3",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/f8cc2c11-e6ab-4033-9fc5-c3ad7ef3a395",
+      "date": "2026-12-06"
     },
     {
       "chapter_id": "a8df67c8-8ae6-4787-9b02-358eba1b8111",
       "chapter_number": 4,
       "label": "Chapter 4",
       "folder": "cp4",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/a8df67c8-8ae6-4787-9b02-358eba1b8111",
+      "date": "2026-12-06"
     },
     {
       "chapter_id": "c16bb338-a38d-4d23-954a-c7ec104f2722",
       "chapter_number": 5,
       "label": "Chapter 5",
       "folder": "cp5",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/c16bb338-a38d-4d23-954a-c7ec104f2722",
+      "date": "2026-12-06"
     },
     {
       "chapter_id": "c9a6f2b4-219a-4d7d-b2db-6b4333b3c3a6",
       "chapter_number": 6,
       "label": "Chapter 6",
       "folder": "cp6",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/c9a6f2b4-219a-4d7d-b2db-6b4333b3c3a6",
+      "date": "2026-12-06"
     },
     {
       "chapter_id": "02cc612a-9e69-4356-acd6-bf2dda990567",
       "chapter_number": 7,
       "label": "Chapter 7",
       "folder": "cp7",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/02cc612a-9e69-4356-acd6-bf2dda990567",
+      "date": "2026-12-13"
     },
     {
       "chapter_id": "d38df6d2-91c4-4df4-be25-9e28304a8cb0",
       "chapter_number": 8,
       "label": "Chapter 8",
       "folder": "cp8",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/d38df6d2-91c4-4df4-be25-9e28304a8cb0",
+      "date": "2026-12-13"
     },
     {
       "chapter_id": "5587db4e-87d5-41a6-aefb-686add045fe1",
       "chapter_number": 9,
       "label": "Chapter 9",
       "folder": "cp9",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/5587db4e-87d5-41a6-aefb-686add045fe1",
+      "date": "2026-12-23"
     },
     {
       "chapter_id": "65fff590-d2a2-4460-9b5d-307cda84d3d2",
       "chapter_number": 10,
       "label": "Chapter 10",
       "folder": "cp10",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/65fff590-d2a2-4460-9b5d-307cda84d3d2",
+      "date": "2026-12-23"
     },
     {
       "chapter_id": "2f612b24-70c2-4f27-93af-89efd09c0125",
       "chapter_number": 11,
       "label": "Chapter 11",
       "folder": "cp11",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/2f612b24-70c2-4f27-93af-89efd09c0125",
+      "date": "2026-12-23"
     }
-  ]
+  ],
+  "slug": "man-of-the-aftermath",
+  "source": "shinigami",
+  "source_url": "https://s1.shinigami.mx/series/9d9e65e2-fa55-4ddd-a48e-1934fb0850e7",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "Kode",
+  "kind": "Manhwa",
+  "status": "Ongoing",
+  "synopsis": "15 tahun yang lalu, Kemunculan \"Tower\" membawa umat manusia ke ambang kehancuran. \"Gitak\", salah satu \"Awakener\" yang muncul bersamaan dengan Tower, akhirnya berhasil menaklukkan Tower dan menjadi pahlawan umat manusia. Kini, di era setelah Tower lenyap, Gitak hidup sebagai anjing pemburu pemerintah yang bertugas membereskan para Awakener yang telah berubah menjadi \"villain\". Sang pahlawan telah dilupakan. Lalu, suatu hari, ketika sisa-sisa kemanusiaannya pun perlahan terkikis, sosok yang dulu pernah ia bunuh kembali muncul di hadapannya. \"Kau ingin memutar kembali masa lalu?\"",
+  "updated_at": "2026-12-26T15:28:21Z",
+  "cover_url": "api/komik/Man Of The Aftermath/Label/cover.jpg"
 }
