@@ -1,18 +1,7 @@
 {
-  "manga_id": "3b1bfc39-8a35-4801-a54a-1b8fdc425659",
   "title": "Matchless Emperor",
   "folder": "Matchless Emperor",
-  "cover": "api/komik/Matchless Emperor/Label/cover.jpg",
-  "country_id": "CN",
-  "genres": [
-    "action",
-    "adventure",
-    "fantasy",
-    "martial arts"
-  ],
-  "rating": "7.5",
-  "description": "Seorang pemuda tidak berharga dengan gelar ‘dewa tidur’ telah membuka seni bela diri yang aneh dari berkah tersembunyi. Sejak saat itu, seorang jenius dengan kekuatan yang tak tertandingi, menghancurkan langit dan bumi, dan membelah bintang-bintang dengan pedangnya, semua jenius lainnya gemetar di kakinya.",
-  "total_chapters": 206,
+  "manga_id": "3b1bfc39-8a35-4801-a54a-1b8fdc425659",
   "chapters": [
     {
       "chapter_id": "0a8a3904-f283-43c8-bde4-7f33bc6d7a46",
@@ -1456,5 +1445,9 @@
       "folder": "cp207",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 206,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/image/39f0cb57-9328-4c60-a870-eff4d10c7f28.jpg"
 }
