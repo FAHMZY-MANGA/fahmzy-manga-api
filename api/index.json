@@ -23548,10 +23548,10 @@
     {
       "title": "Number One Star Instructor Master Baek",
       "folder": "Number One Star Instructor Master Baek",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "5be6f8c4-28a2-4d1d-88c9-e169d544f707",
       "cover": "api/komik/Number One Star Instructor Master Baek/Label/cover.jpg",
-      "total_chapters": 172,
+      "total_chapters": 174,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -23559,14 +23559,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "wuxia"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Wuxia"
+      ],
+      "slug": "number-one-star-instructor-master-baek",
+      "source_url": "https://s1.shinigami.mx/series/5be6f8c4-28a2-4d1d-88c9-e169d544f707",
+      "status": "Ongoing",
+      "latest_chapter": 173,
+      "updated_at": "2026-12-26T10:49:20Z",
+      "cover_url": "api/komik/Number One Star Instructor Master Baek/Label/cover.jpg",
+      "description": "Dia belajar seni bela diri terkuat hanya untuk dibunuh dan bereinkarnasi sebagai petugas desa pedesaan sebagai Tuan Baek Guru Satu Pukulan"
     },
     {
       "title": "Savior of Divine Blood ~Draw Out 0.00000001% To Become the Strongest~",
@@ -23751,16 +23758,31 @@
     {
       "title": "Leveling With God",
       "folder": "Leveling With God",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "67f305ac-d1d7-428a-bb43-67a43f657b59",
       "cover": "api/komik/Leveling With God/Label/cover.jpg",
-      "total_chapters": 170,
+      "total_chapters": 172,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "9.5",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "leveling-with-god",
+      "source_url": "https://s1.shinigami.mx/series/67f305ac-d1d7-428a-bb43-67a43f657b59",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Supernatural",
+        "Shounen"
+      ],
+      "latest_chapter": 171,
+      "updated_at": "2026-12-26T10:50:15Z",
+      "cover_url": "api/komik/Leveling With God/Label/cover.jpg",
+      "description": "> [!warning] > **<Despair that reach the skies>** > **<Gloom trapped in a swamp>** > **<One Who Couldnt be Born>** > **<Foolish Calamity>** Hanya dengan menatap mereka saja manusia biasa bisa kehilangan nyawa mereka Mereka membuat dunia jat"
     },
     {
       "title": "Academy’s Undercover Professor",
@@ -26518,17 +26540,32 @@
     {
       "title": "Shut Up, Evil Dragon! I don’t want to raise a child with you anymore",
       "folder": "Shut Up, Evil Dragon! I don’t want to raise a child with you anymore",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "dfb6bb8a-e703-4038-adbc-c5a330e4f27a",
-      "cover": "https://cdn.shinigami.gg/assets/image/05913e22-8713-4331-9ee2-56e4e33a0094.jpg",
-      "total_chapters": 130,
+      "cover": "api/Komik1/Shut Up, Evil Dragon! I don’t want to raise a child with you anymore/kode/cover.jpg",
+      "total_chapters": 132,
       "base": "Komik1",
       "bucket": "Komik1",
-      "latest_chapter": 123,
+      "latest_chapter": 125,
       "kode_dir": "kode",
       "country_id": "CN",
       "rating": "7.5",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "shut-up-evil-dragon-i-dont-want-to-raise-a-child-with-you-anymore",
+      "source_url": "https://s1.shinigami.mx/series/dfb6bb8a-e703-4038-adbc-c5a330e4f27a",
+      "status": "Ongoing",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "updated_at": "2026-12-26T10:54:40Z",
+      "cover_url": "api/Komik1/Shut Up, Evil Dragon! I don’t want to raise a child with you anymore/kode/cover.jpg",
+      "description": "After being defeated and captured, the dragon slayer Leon became a captive of the Silver Dragon Queen. With the awareness of death, he used forbidden magic to curse the queen, but unexpectedly, the queen lost control. He thought that this w"
     },
     {
       "title": "I Regressed As The Duke",
@@ -27006,15 +27043,28 @@
       "manga_id": "eefbdd4d-a794-43da-9725-180c98114d40",
       "title": "The Regressed Mercenary’s Machinations",
       "folder": "The Regressed Mercenary’s Machinations",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795925947932_4ua28b.jpg",
+      "cover": "api/Komik1/The Regressed Mercenary’s Machinations/kode/cover.jpg",
       "country_id": "KR",
       "rating": "9.7",
-      "total_chapters": 117,
-      "source": "Komik1",
+      "total_chapters": 119,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-regressed-mercenarys-machinations",
+      "source_url": "https://s1.shinigami.mx/series/eefbdd4d-a794-43da-9725-180c98114d40",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "latest_chapter": 119,
+      "updated_at": "2026-12-26T10:55:57Z",
+      "cover_url": "api/Komik1/The Regressed Mercenary’s Machinations/kode/cover.jpg",
+      "description": "Ghislain Perdium sang Mercenary King dan salah satu orang terkuat di benua memulai perang untuk membalaskan dendam keluarganya Rencana balas dendamnya berjalan dengan lancar sampai dia dihabisi oleh Idun yang tidak disangkasangka malah munc"
     },
     {
       "title": "I Became The Game’s Biggest Villain",
@@ -27097,10 +27147,10 @@
     {
       "title": "Ming Dynasty’s Failure",
       "folder": "Ming Dynasty’s Failure",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "e03d58f2-af98-4b2b-9323-eb4c131d2262",
       "cover": "api/komik/Ming Dynasty’s Failure/Label/cover.jpg",
-      "total_chapters": 116,
+      "total_chapters": 118,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -27108,12 +27158,19 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "martial arts",
-        "historical"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Historical"
+      ],
+      "slug": "ming-dynastys-failure",
+      "source_url": "https://s1.shinigami.mx/series/e03d58f2-af98-4b2b-9323-eb4c131d2262",
+      "status": "Ongoing",
+      "latest_chapter": 118,
+      "updated_at": "2026-12-26T10:56:48Z",
+      "cover_url": "api/komik/Ming Dynasty’s Failure/Label/cover.jpg",
+      "description": "Ini adalah bagian pertama dari adaptasi serial online terkenal! Lucu dan penuh lelucon, pasti akan menghibur pembaca! T: Siapa Fang Jipan? Pastor Jenderal: Dia anak saya yang hilang. terisak terisak; Kaisar: Setiap kali dia membuka mulutnya"
     },
     {
       "title": "Since the Red Moon Appeared",
@@ -47483,5 +47540,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T10:57:13Z"
+  "updated_at": "2026-12-26T10:58:00Z"
 }
