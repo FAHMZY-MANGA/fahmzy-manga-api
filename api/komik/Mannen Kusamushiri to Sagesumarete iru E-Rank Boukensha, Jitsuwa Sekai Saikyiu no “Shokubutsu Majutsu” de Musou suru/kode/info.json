@@ -2,11 +2,16 @@
   "manga_id": "mannen-kusamushiri-to-sagesumarete-iru-e-rank-boukensha-jitsuwa-sekai-saikyiu-no-shokubutsu-majutsu-de-musou-suru",
   "title": "Mannen Kusamushiri to Sagesumarete iru E-Rank Boukensha, Jitsuwa Sekai Saikyiu no “Shokubutsu Majutsu” de Musou suru",
   "folder": "Mannen Kusamushiri to Sagesumarete iru E-Rank Boukensha, Jitsuwa Sekai Saikyiu no “Shokubutsu Majutsu” de Musou suru",
-  "cover": "api/komik/Mannen Kusamushiri to Sagesumarete iru E-Rank Boukensha, Jitsuwa Sekai Saikyiu no “Shokubutsu Majutsu” de Musou suru/Label/cover.jpg",
+  "cover": "api/komik/Mannen Kusamushiri to Sagesumarete iru E-Rank Boukensha, Jitsuwa Sekai Saikyiu no “Shokubutsu Majutsu” de Musou suru/kode/cover.jpg",
   "country_id": "JP",
-  "genres": [],
+  "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Shounen"
+  ],
   "rating": "8.5",
-  "description": "Baca Mannen Kusamushiri to Sagesumarete iru E-Rank Boukensha, Jitsuwa Sekai Saikyiu no “Shokubutsu Majutsu” de Musou suru bahasa Indonesia di FAHMZY.",
+  "description": "Seorang petualang peringkat E hanya dikenal sebagai pemotong rumput karena kemampuan sihirnya dianggap tidak berguna. Ia terus diremehkan oleh orang-orang di sekitarnya, padahal dirinya menyimpan potensi luar biasa dalam sihir tumbuhan, kekuatan yang selama ini belum pernah ia tunjukkan secara serius.",
   "total_chapters": 16,
   "chapters": [
     {
@@ -124,5 +129,15 @@
   ],
   "sinopsis": "Baca Mannen Kusamushiri to Sagesumarete iru E-Rank Boukensha, Jitsuwa Sekai Saikyiu no “Shokubutsu Majutsu” de Musou suru bahasa Indonesia di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manga"
+  "type": "Manga",
+  "slug": "mannen-kusamushiri-to-sagesumarete-iru-e-rank-boukensha-jitsuwa-sekai-saikyiu-no-shokubutsu-majutsu-de-musou-suru",
+  "source": "komiknesia",
+  "source_url": "https://komiknesia.web.id/manga/mannen-kusamushiri-to-sagesumarete-iru-e-rank-boukensha-jitsuwa-sekai-saikyiu-no-shokubutsu-majutsu-de-musou-suru/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "synopsis": "Seorang petualang peringkat E hanya dikenal sebagai pemotong rumput karena kemampuan sihirnya dianggap tidak berguna. Ia terus diremehkan oleh orang-orang di sekitarnya, padahal dirinya menyimpan potensi luar biasa dalam sihir tumbuhan, kekuatan yang selama ini belum pernah ia tunjukkan secara serius.",
+  "updated_at": "2026-12-26T09:05:30Z",
+  "cover_url": "api/komik/Mannen Kusamushiri to Sagesumarete iru E-Rank Boukensha, Jitsuwa Sekai Saikyiu no “Shokubutsu Majutsu” de Musou suru/kode/cover.jpg"
 }
