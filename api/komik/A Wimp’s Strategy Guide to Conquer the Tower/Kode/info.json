@@ -2,7 +2,7 @@
   "manga_id": "d5956702-dfb4-475b-8689-ebc84d8b8fa9",
   "title": "A Wimp’s Strategy Guide to Conquer the Tower",
   "folder": "A Wimp’s Strategy Guide to Conquer the Tower",
-  "cover": "api/komik/A Wimp’s Strategy Guide to Conquer the Tower/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1769702735713_4ofr10.jpg",
   "country_id": "KR",
   "genres": [
     "comedy",
@@ -14,7 +14,7 @@
   ],
   "rating": "7",
   "description": "Suatu hari, menara-menara hitam misterius tiba-tiba muncul di seluruh dunia, dan beberapa orang terpilih mulai terbangun. Namun bagi Bong Ju-Hyuk—seorang pria lemah dan sial yang tak berarti apa-apa—hal itu seharusnya tidak ada hubungannya dengannya. Setelah hari yang melelahkan di pekerjaan paruh waktunya, dia hampir saja menggigit mie ramen ketika— \\[Tuan Bong Ju-Hyuk, Telah Awakening.] “…Eh, sial, apa ini?!” Apakah ini akhirnya kesempatan baginya untuk mengubah hidupnya?",
-  "total_chapters": 59,
+  "total_chapters": 60,
   "chapters": [
     {
       "chapter_id": "1053d3a3-01d0-43a4-a92f-5294edc823f3",
@@ -428,9 +428,18 @@
       "label": "Chapter 59",
       "folder": "cp59",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "2963e242-548e-4d27-85f4-f70fd35deed5",
+      "chapter_number": 60,
+      "label": "Chapter 60",
+      "folder": "cp60",
+      "total_pages": 0
     }
   ],
   "sinopsis": "Baca A Wimp’s Strategy Guide to Conquer the Tower dengan update chapter terbaru di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manhwa"
+  "type": "Manhwa",
+  "source": "shinigami",
+  "updated_at": "2026-12-26T21:26:46Z"
 }
