@@ -1,16 +1,28 @@
 {
   "title": "Cool na Megami-sama to Issho ni Sundara, Amayakashi Sugite Ponkotsu ni shite Shimatta Ken ni Tsuite",
-  "cover": "https://images.komiknesia.biz.id/komiku/upload5/cool-na-megami-sama-to-issho-ni-sun/39/2026-12-06/1.webp",
+  "cover": "api/komik/Cool na Megami-sama to Issho ni Sundara, Amayakashi Sugite Ponkotsu ni shite Shimatta Ken ni Tsuite/kode/cover.jpg",
   "source": "komiknesia",
   "chapters": [
     {
-      "chapter_id": "https://komiknesia.web.id/cool-na-megami-sama-to-issho-ni-sundara-amayakashi-sugite-ponkotsu-ni-shite-shimatta-ken-ni-tsuite-chapter-1-2/",
-      "chapter_url": "https://komiknesia.web.id/cool-na-megami-sama-to-issho-ni-sundara-amayakashi-sugite-ponkotsu-ni-shite-shimatta-ken-ni-tsuite-chapter-1-2/",
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "source": "komiknesia",
-      "total_pages": 59
+      "chapter_url": "https://komiknesia.web.id/cool-na-megami-sama-to-issho-ni-sundara-amayakashi-sugite-ponkotsu-ni-shite-shimatta-ken-ni-tsuite-chapter-1/",
+      "date": "Juni 13, 2025"
+    },
+    {
+      "chapter_number": 1.1,
+      "label": "Chapter 1.1",
+      "folder": "cp1_1",
+      "chapter_url": "https://komiknesia.web.id/cool-na-megami-sama-to-issho-ni-sundara-amayakashi-sugite-ponkotsu-ni-shite-shimatta-ken-ni-tsuite-chapter-1-1/",
+      "date": "Juni 13, 2025"
+    },
+    {
+      "chapter_number": 1.2,
+      "label": "Chapter 1.2",
+      "folder": "cp1_2",
+      "chapter_url": "https://komiknesia.web.id/cool-na-megami-sama-to-issho-ni-sundara-amayakashi-sugite-ponkotsu-ni-shite-shimatta-ken-ni-tsuite-chapter-1-2/",
+      "date": "Juni 13, 2025"
     },
     {
       "chapter_id": "https://komiknesia.web.id/cool-na-megami-sama-to-issho-ni-sundara-amayakashi-sugite-ponkotsu-ni-shite-shimatta-ken-ni-tsuite-chapter-2/",
@@ -355,8 +367,24 @@
       "total_pages": 32
     }
   ],
-  "total_chapters": 39,
+  "total_chapters": 41,
   "folder": "Cool na Megami-sama to Issho ni Sundara, Amayakashi Sugite Ponkotsu ni shite Shimatta Ken ni Tsuite",
   "source_url": "https://komiknesia.web.id/manga/cool-na-megami-sama-to-issho-ni-sundara-amayakashi-sugite-ponkotsu-ni-shite-shimatta-ken-ni-tsuite/",
-  "updated_at": "2026-12-17T17:35:29Z"
+  "updated_at": "2026-12-26T09:10:36Z",
+  "slug": "cool-na-megami-sama-to-issho-ni-sundara-amayakashi-sugite-ponkotsu-ni-shite-shimatta-ken-ni-tsuite",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "School Life",
+    "Slice Of Life"
+  ],
+  "description": "Komik ini mengisahkan kehidupan seorang pria yang secara tak sengaja tinggal bersama dewi yang sangat memikat dan penyayang. Kehadirannya yang manis dan lemah lembut justru mengubah hari-harinya menjadi penuh dengan kejadian lucu dan kekacauan tak terduga. Bersama sang dewi, ia belajar membuka hatinya dan menghadapi berbagai tantangan dalam hubungan mereka yang unik.\n\nDi tengah dinamika yang penuh warna itu, mereka berdua menjalani petualangan yang membangun kepercayaan dan mempererat ikatan. Sementara itu, komik ini secara halus mengangkat tema tentang kehangatan, penerimaan, dan bagaimana cinta bisa muncul dari situasi paling tidak sempurna sekalipun.",
+  "synopsis": "Komik ini mengisahkan kehidupan seorang pria yang secara tak sengaja tinggal bersama dewi yang sangat memikat dan penyayang. Kehadirannya yang manis dan lemah lembut justru mengubah hari-harinya menjadi penuh dengan kejadian lucu dan kekacauan tak terduga. Bersama sang dewi, ia belajar membuka hatinya dan menghadapi berbagai tantangan dalam hubungan mereka yang unik.\n\nDi tengah dinamika yang penuh warna itu, mereka berdua menjalani petualangan yang membangun kepercayaan dan mempererat ikatan. Sementara itu, komik ini secara halus mengangkat tema tentang kehangatan, penerimaan, dan bagaimana cinta bisa muncul dari situasi paling tidak sempurna sekalipun.",
+  "cover_url": "api/komik/Cool na Megami-sama to Issho ni Sundara, Amayakashi Sugite Ponkotsu ni shite Shimatta Ken ni Tsuite/kode/cover.jpg"
 }
