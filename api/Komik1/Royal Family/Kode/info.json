@@ -5,9 +5,9 @@
   "cover": "api/komik/Royal Family/Label/cover.jpg",
   "country_id": "KR",
   "genres": [
-    "action",
-    "drama",
-    "seinen"
+    "Action",
+    "Drama",
+    "Seinen"
   ],
   "rating": "7",
   "description": "gang ji-hyeok, cucu sulung dari chaebol terbesar di korea, taesung. seharusnya dia mewarisi seluruh taesung, tetapi karena konspirasi seseorang, dia kehilangan kedua orang tuanya dan dibuang ke panti asuhan. sekitar 20 tahun berlalu, dan dengan nama seo ji-hyeok, dia kembali ke taesung. pembalasannya pun dimulai.",
@@ -18,105 +18,146 @@
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/ef0468ee-85d8-44d9-b9dd-33c9e01063c9",
+      "date": "2026-03-08"
     },
     {
       "chapter_id": "9584b39a-c51e-4a42-a7f3-60c6244ed355",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/9584b39a-c51e-4a42-a7f3-60c6244ed355",
+      "date": "2026-03-08"
     },
     {
       "chapter_id": "e35b6473-684f-44ba-bc51-98b2a95b725b",
       "chapter_number": 3,
       "label": "Chapter 3",
       "folder": "cp3",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/e35b6473-684f-44ba-bc51-98b2a95b725b",
+      "date": "2026-03-08"
     },
     {
       "chapter_id": "427eeaff-668f-4f0f-b22c-d535090f33ce",
       "chapter_number": 4,
       "label": "Chapter 4",
       "folder": "cp4",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/427eeaff-668f-4f0f-b22c-d535090f33ce",
+      "date": "2026-03-08"
     },
     {
       "chapter_id": "7b503665-b63f-47af-a3c2-14dd8ad7627c",
       "chapter_number": 5,
       "label": "Chapter 5",
       "folder": "cp5",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/7b503665-b63f-47af-a3c2-14dd8ad7627c",
+      "date": "2026-03-08"
     },
     {
       "chapter_id": "063e28d6-b84b-4019-b4bc-bcba43838b89",
       "chapter_number": 6,
       "label": "Chapter 6",
       "folder": "cp6",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/063e28d6-b84b-4019-b4bc-bcba43838b89",
+      "date": "2026-03-08"
     },
     {
       "chapter_id": "ee18927b-7b18-46d0-b7e9-952c5529f933",
       "chapter_number": 7,
       "label": "Chapter 7",
       "folder": "cp7",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/ee18927b-7b18-46d0-b7e9-952c5529f933",
+      "date": "2026-03-25"
     },
     {
       "chapter_id": "e3f0c15f-217e-484e-8875-eae68a93a879",
       "chapter_number": 8,
       "label": "Chapter 8",
       "folder": "cp8",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/e3f0c15f-217e-484e-8875-eae68a93a879",
+      "date": "2026-04-10"
     },
     {
       "chapter_id": "a7b27375-a42e-4eec-a546-2662be24a9f1",
       "chapter_number": 9,
       "label": "Chapter 9",
       "folder": "cp9",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/a7b27375-a42e-4eec-a546-2662be24a9f1",
+      "date": "2026-04-21"
     },
     {
       "chapter_id": "3a9e214e-e9d5-4617-b828-93cd12b430d1",
       "chapter_number": 10,
       "label": "Chapter 10",
       "folder": "cp10",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/3a9e214e-e9d5-4617-b828-93cd12b430d1",
+      "date": "2026-04-22"
     },
     {
       "chapter_id": "30216f7c-84a9-4f44-92dc-7573a50cc4c2",
       "chapter_number": 11,
       "label": "Chapter 11",
       "folder": "cp11",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/30216f7c-84a9-4f44-92dc-7573a50cc4c2",
+      "date": "2026-06-04"
     },
     {
       "chapter_id": "e581a321-8f8a-47dd-88ed-0945fc3c321e",
       "chapter_number": 12,
       "label": "Chapter 12",
       "folder": "cp12",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/e581a321-8f8a-47dd-88ed-0945fc3c321e",
+      "date": "2026-06-04"
     },
     {
       "chapter_id": "ebd9ab06-7c20-4b37-a8aa-1ab060d2da1f",
       "chapter_number": 13,
       "label": "Chapter 13",
       "folder": "cp13",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/ebd9ab06-7c20-4b37-a8aa-1ab060d2da1f",
+      "date": "2026-06-04"
     },
     {
       "chapter_id": "65a08ba8-638b-48bd-a51f-b0dd5cf22743",
       "chapter_number": 14,
       "label": "Chapter 14",
       "folder": "cp14",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/65a08ba8-638b-48bd-a51f-b0dd5cf22743",
+      "date": "2026-09-14"
     },
     {
       "chapter_id": "bffab5b4-5e3b-47b7-8f83-c6db4bcc56cd",
       "chapter_number": 15,
       "label": "Chapter 15",
       "folder": "cp15",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/bffab5b4-5e3b-47b7-8f83-c6db4bcc56cd",
+      "date": "2026-09-15"
     }
-  ]
+  ],
+  "slug": "royal-family",
+  "source": "shinigami",
+  "source_url": "https://s1.shinigami.mx/series/2641c820-94bd-47b9-a858-d69739f0ee87",
+  "bucket": "Komik1",
+  "base": "Komik1",
+  "kode_dir": "Kode",
+  "kind": "Manhwa",
+  "status": "Ongoing",
+  "synopsis": "gang ji-hyeok, cucu sulung dari chaebol terbesar di korea, taesung. seharusnya dia mewarisi seluruh taesung, tetapi karena konspirasi seseorang, dia kehilangan kedua orang tuanya dan dibuang ke panti asuhan. sekitar 20 tahun berlalu, dan dengan nama seo ji-hyeok, dia kembali ke taesung. pembalasannya pun dimulai.",
+  "updated_at": "2026-12-26T15:35:33Z",
+  "cover_url": "api/komik/Royal Family/Label/cover.jpg"
 }
