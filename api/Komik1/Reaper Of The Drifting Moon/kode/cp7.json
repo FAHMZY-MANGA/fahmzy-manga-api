@@ -6,16 +6,32 @@
   "chapter_number": 7,
   "label": "Chapter 7",
   "chapter_label_image": "",
+  "images": [
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/1-ae1bfb01d354.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/2-42703a2035e5.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/3-a2828262f0a9.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/4-9ff40da4b4aa.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/5-cb69b2ff37f1.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/6-33b208a129be.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/7-331add7d472d.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/8-4d10de6379c5.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/9-a84611e93af9.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/10-8e97f6c0d0c4.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/11-9a6aa95cbf21.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/12-e7d8e3bec998.jpg"
+  ],
   "pages": [
-    "api/komik/Reaper Of The Drifting Moon/Chapter/cp7/001.jpg",
-    "api/komik/Reaper Of The Drifting Moon/Chapter/cp7/002.jpg",
-    "api/komik/Reaper Of The Drifting Moon/Chapter/cp7/003.jpg",
-    "api/komik/Reaper Of The Drifting Moon/Chapter/cp7/004.jpg",
-    "api/komik/Reaper Of The Drifting Moon/Chapter/cp7/005.jpg",
-    "api/komik/Reaper Of The Drifting Moon/Chapter/cp7/006.jpg",
-    "api/komik/Reaper Of The Drifting Moon/Chapter/cp7/007.jpg",
-    "api/komik/Reaper Of The Drifting Moon/Chapter/cp7/008.jpg",
-    "api/komik/Reaper Of The Drifting Moon/Chapter/cp7/009.jpg",
-    "api/komik/Reaper Of The Drifting Moon/Chapter/cp7/010.jpg"
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/1-ae1bfb01d354.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/2-42703a2035e5.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/3-a2828262f0a9.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/4-9ff40da4b4aa.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/5-cb69b2ff37f1.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/6-33b208a129be.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/7-331add7d472d.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/8-4d10de6379c5.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/9-a84611e93af9.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/10-8e97f6c0d0c4.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/11-9a6aa95cbf21.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_68c84e47-3920-4c33-b004-fddf0e34c59f/chapter_9667dd4e-99a4-42aa-9462-a20b8d41c00e/12-e7d8e3bec998.jpg"
   ]
 }
