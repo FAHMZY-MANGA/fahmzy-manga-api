@@ -1,21 +1,7 @@
 {
-  "manga_id": "a2da2752-6ff0-4ce6-ba05-c966d5072e54",
   "title": "I Have Countless Legendary Swords",
   "folder": "I Have Countless Legendary Swords",
-  "cover": "api/komik/I Have Countless Legendary Swords/Label/cover.jpg",
-  "country_id": "CN",
-  "genres": [
-    "action",
-    "fantasy",
-    "martial arts",
-    "drama",
-    "isekai",
-    "historical",
-    "wuxia"
-  ],
-  "rating": "7",
-  "description": "Setelah bereinkarnasi sebagai Zhou Xuanji pangeran sebuah kerajaan dia berpikir bahwa dia akan dapat menjalani kehidupan mewah yang bebas dari rasa khawatir Dia tidak menyangka akan terlibat dalam perseteruan yang memaksanya kabur dari istana lalu dia membangunkan sistem pedang legendaris tertinggi Sistem ini sebenarnya adalah program curang yang dikembangkan olehnya di kehidupan sebelumnya dengan kekuatan sistem ini ia mulai berkultivasi menjadi lebih kuat untuk membalas kematian ibunya",
-  "total_chapters": 132,
+  "manga_id": "a2da2752-6ff0-4ce6-ba05-c966d5072e54",
   "chapters": [
     {
       "chapter_id": "a389ac90-2fd2-4fc5-bb3d-a97f39b07e70",
@@ -941,5 +927,9 @@
       "folder": "cp132",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 132,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/cover/212cfeb90250.jpeg"
 }
