@@ -13501,12 +13501,18 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 114,
-      "source": "komik",
+      "total_chapters": 116,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "darling-why-cant-we-divorce",
+      "source_url": "https://luacomic.org/series/darling-why-cant-we-divorce",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Darling, Why Can’t We Divorce/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:20:37Z"
     },
     {
       "manga_id": "5cf1dc6c-cf7f-43a0-a4e2-b3d7a3bb5d1f",
@@ -20421,12 +20427,18 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 63,
-      "source": "komik",
+      "total_chapters": 66,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "how-to-dial-down-a-gangster-male-lead",
+      "source_url": "https://luacomic.org/series/how-to-dial-down-a-gangster-male-lead",
+      "status": "Completed",
+      "cover_url": "api/komik/How to Dial Down a Gangster Male Lead/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:21:18Z"
     },
     {
       "title": "Become The Lord Of Cthulhu",
@@ -25324,12 +25336,18 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 43,
-      "source": "komik",
+      "total_chapters": 45,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Comic",
+      "slug": "i-became-the-most-terrifying-stepmother-in-history",
+      "source_url": "https://luacomic.org/series/i-became-the-most-terrifying-stepmother-in-history",
+      "status": "Ongoing",
+      "cover_url": "api/komik/I Became the Most Terrifying Stepmother in History!/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:20:52Z"
     },
     {
       "manga_id": "6391c73f-ef92-4a6a-8997-7d609ed05939",
@@ -25811,19 +25829,25 @@
       "manga_id": "35c3d371-dadf-40b3-83d7-745ad3436477",
       "title": "The Maid With a Child",
       "folder": "The Maid With a Child",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789745934523_ggmz6j.jpg",
+      "cover": "api/komik/The Maid With a Child/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
         "thriller",
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 40,
-      "source": "Komik1",
+      "total_chapters": 42,
+      "source": "luacomic",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "the-maid-with-a-child",
+      "source_url": "https://luacomic.org/series/the-maid-with-a-child",
+      "status": "Ongoing",
+      "cover_url": "api/komik/The Maid With a Child/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:21:00Z"
     },
     {
       "manga_id": "a0a7e271-1743-4d2c-a001-a97b78252b5f",
@@ -27562,12 +27586,18 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 35,
-      "source": "komik",
+      "total_chapters": 37,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "looking-for-the-villainesss-contract-husband",
+      "source_url": "https://luacomic.org/series/looking-for-the-villainesss-contract-husband",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Looking for the Villainess’s Contract Husband/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:21:09Z"
     },
     {
       "title": "Gods’ Gambit",
@@ -35441,6 +35471,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T08:20:30Z",
+  "updated_at": "2026-12-26T08:21:27Z",
   "home_new_highlight": true
 }
