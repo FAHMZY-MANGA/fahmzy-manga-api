@@ -19703,11 +19703,14 @@
       "manga_id": "a381c3fa-1155-40f8-84af-f90fe51264f3",
       "title": "I am Self-disciplined And Invincible",
       "folder": "I am Self-disciplined And Invincible",
-      "cover": "https://cdn.shinigami.gg/assets/image/1b2e82b0-31c6-4000-943d-b946f0870987.jpg",
+      "cover": "api/komik/I am Self-disciplined And Invincible/Label/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Shounen",
+        "Thriller"
       ],
       "rating": "7.5",
       "total_chapters": 132,
@@ -19717,7 +19720,12 @@
       "kode_dir": "kode",
       "kind": "Manhua",
       "latest_chapter": 132,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T13:39:41Z",
+      "slug": "i-am-self-disciplined-and-invincible",
+      "source_url": "https://s1.shinigami.mx/series/a381c3fa-1155-40f8-84af-f90fe51264f3",
+      "status": "Ongoing",
+      "cover_url": "api/komik/I am Self-disciplined And Invincible/Label/cover.jpg",
+      "description": "Ini adalah dunia tempat monster bersembunyi dan ada banyak ras, jika tidak diperhatikan, yang lemah akan memakan yang kuat. Tapi semua ini tidak ada hubungannya dengan Li Dan, karena selama dia disiplin, dia bisa mendapatkan hadiah yang ses"
     },
     {
       "title": "Strength Through Adversity, My Cultivation Knows No Limits",
@@ -21228,11 +21236,11 @@
       "manga_id": "13050c20-70b3-4daa-b430-50919611f87b",
       "title": "Riches Can’t Buy Loyalty",
       "folder": "Riches Can’t Buy Loyalty",
-      "cover": "https://cdn.shinigami.gg/assets/image/1f7510e7-a1a3-40b1-a5c7-49e8a0cfea11.jpg",
+      "cover": "api/Komik1/Riches Can’t Buy Loyalty/kode/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Drama"
       ],
       "rating": "7.5",
       "total_chapters": 138,
@@ -21240,9 +21248,14 @@
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 136,
-      "updated_at": "2026-12-25T21:08:09Z",
+      "updated_at": "2026-12-26T13:37:21Z",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "riches-cant-buy-loyalty",
+      "source_url": "https://s1.shinigami.mx/series/13050c20-70b3-4daa-b430-50919611f87b",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Riches Can’t Buy Loyalty/kode/cover.jpg",
+      "description": "Shen Yuan pemuda tampan dan kaya mengalami kebangkrutan keluarga Dia menjadi anak orang kaya gagal dan dibuang pacarnya yang berpikiran materialistis Namun nasib baik datang ketika dia mendapatkan Sistem Kehidupan Impian"
     },
     {
       "title": "After the High School Goddess Dumped Me, I Became a Martial Arts God",
@@ -29561,9 +29574,9 @@
     {
       "title": "Reincarnation Of The Veteran Soldier",
       "folder": "Reincarnation Of The Veteran Soldier",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ebd2e9af-7431-4bc7-b70e-acd52e2bc51c",
-      "cover": "https://cdn.shinigami.gg/assets/image/03cf0bdc-e718-4d3a-b59c-27f3998798aa.jpg",
+      "cover": "api/Komik1/Reincarnation Of The Veteran Soldier/Kode/cover.jpg",
       "total_chapters": 139,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -29572,23 +29585,29 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "tragedy",
-        "shounen"
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Tragedy",
+        "Shounen"
       ],
-      "latest_chapter": 139
+      "latest_chapter": 139,
+      "slug": "reincarnation-of-the-veteran-soldier",
+      "source_url": "https://s1.shinigami.mx/series/ebd2e9af-7431-4bc7-b70e-acd52e2bc51c",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:36:39Z",
+      "cover_url": "api/Komik1/Reincarnation Of The Veteran Soldier/Kode/cover.jpg",
+      "description": "3 hari sebelum pembebasan Sersan Kim, dia meninggal. Tiba-tiba mendapatkan peringatan untuk pergi ke dunia lain. dia yang tidak percaya mulai membuat semuanya berantakan, ia lalu dihukum dan di buang ke dunia bawah tanpa sebuah skill apapun"
     },
     {
       "title": "The World’s Best Kunlun Tavern",
       "folder": "The World’s Best Kunlun Tavern",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "2b5ce520-b7e2-4b17-9b9e-6ed2d4fa4320",
-      "cover": "https://cdn.shinigami.gg/assets/image/edef4ed9-a248-4f71-bcb2-2bd59de40e78.jpg",
+      "cover": "api/Komik1/The World’s Best Kunlun Tavern/Kode/cover.jpg",
       "total_chapters": 139,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -29598,31 +29617,50 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "historical"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Historical"
+      ],
+      "slug": "the-worlds-best-kunlun-tavern",
+      "source_url": "https://s1.shinigami.mx/series/2b5ce520-b7e2-4b17-9b9e-6ed2d4fa4320",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:37:00Z",
+      "cover_url": "api/Komik1/The World’s Best Kunlun Tavern/Kode/cover.jpg",
+      "description": "“Siapa kau…?” “Aku Unryong.” Setelah 100 tahun latihan tertutup, akhirnya Unryong kembali menginjakkan kaki ke dunia. Namun, Sekte Kunlun yang dia ketahui selama ini sudah berubah karena termakan waktu. “Seharusnya kita saling membantu dala"
     },
     {
       "manga_id": "482d5874-93ba-45d4-a14c-302a5d151e38",
       "title": "World’s Greatest Senior Disciple",
       "folder": "World’s Greatest Senior Disciple",
-      "cover": "https://cdn.shinigami.gg/assets/cover/db376fa6ba99.webp",
+      "cover": "api/Komik1/World’s Greatest Senior Disciple/kode/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Historical"
       ],
       "rating": "7.5",
       "total_chapters": 140,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 138,
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "worlds-greatest-senior-disciple",
+      "source_url": "https://s1.shinigami.mx/series/482d5874-93ba-45d4-a14c-302a5d151e38",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:36:18Z",
+      "cover_url": "api/Komik1/World’s Greatest Senior Disciple/kode/cover.jpg",
+      "description": "Seorang murid senior dari akademi bela diri pedesaan kembali sebagai yang terbaik di dunia Terseret ke dalam perang politik yang brutal murid senior Hyeok Musang tidak kembali setelah perang berdarah berakhir Tidak ada yang tahu apakah dia "
     },
     {
       "title": "Hero Has Returned",
@@ -29649,9 +29687,9 @@
     {
       "title": "The Evil God Descends, I Own Great Hell",
       "folder": "The Evil God Descends, I Own Great Hell",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "c3a291e6-d0d8-4db2-9bcd-19c1c317514c",
-      "cover": "https://cdn.shinigami.gg/assets/image/c75a1435-b6ec-4655-9b1b-cf9148025bdc.jpg",
+      "cover": "api/komik/The Evil God Descends, I Own Great Hell/Label/cover.jpg",
       "total_chapters": 137,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -29660,20 +29698,27 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "supernatural",
-        "shounen",
-        "historical"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Shounen",
+        "Historical"
+      ],
+      "slug": "the-evil-god-descends-i-own-great-hell",
+      "source_url": "https://s1.shinigami.mx/series/c3a291e6-d0d8-4db2-9bcd-19c1c317514c",
+      "status": "Ongoing",
+      "latest_chapter": 135,
+      "updated_at": "2026-12-26T13:37:41Z",
+      "cover_url": "api/komik/The Evil God Descends, I Own Great Hell/Label/cover.jpg",
+      "description": "Di tengah kiamat, dewa jahat turun, memakan manusia dan mengancam tanah airku, Cina! Sedikit yang mereka tahu, aku memegang kendali Neraka Penekan Iblis, di mana banyak dewa dan monster kuno dari Cina telah diam-diam dipenjara selama ribuan"
     },
     {
       "title": "Magic Level 99990000 All-Attribute Great Sage",
       "folder": "Magic Level 99990000 All-Attribute Great Sage",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "c76ba3f9-563f-490e-b502-990e4e504e68",
       "cover": "api/komik/Magic Level 99990000 All-Attribute Great Sage/Label/cover.jpg",
       "total_chapters": 136,
@@ -29684,20 +29729,27 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen",
+        "Isekai"
+      ],
+      "slug": "magic-level-99990000-all-attribute-great-sage",
+      "source_url": "https://s1.shinigami.mx/series/c76ba3f9-563f-490e-b502-990e4e504e68",
+      "status": "Ongoing",
+      "latest_chapter": 135,
+      "updated_at": "2026-12-26T13:37:59Z",
+      "cover_url": "api/komik/Magic Level 99990000 All-Attribute Great Sage/Label/cover.jpg",
+      "description": "Di seluruh dunia, Monster tiba-tiba mulai muncul. Satu-satunya orang yang bisa menyelamatkan umat manusia dari “The Calamity” adalah “The Great Sage”, Ichikami Atsumu. Namun, meski puas dengan kematiannya, ia bereinkarnasi ke dalam tubuh an"
     },
     {
       "title": "Weak Teacher",
       "folder": "Weak Teacher",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "48a327a7-5b15-4def-b735-62d1f37e81fa",
-      "cover": "https://cdn.shinigami.gg/assets/cover/c0e900dab4e7.webp",
+      "cover": "api/Komik1/Weak Teacher/Kode/cover.jpg",
       "total_chapters": 136,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -29706,15 +29758,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "shounen",
-        "historical"
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Shounen",
+        "Historical"
       ],
-      "latest_chapter": 135
+      "latest_chapter": 135,
+      "slug": "weak-teacher",
+      "source_url": "https://s1.shinigami.mx/series/48a327a7-5b15-4def-b735-62d1f37e81fa",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:38:17Z",
+      "cover_url": "api/Komik1/Weak Teacher/Kode/cover.jpg",
+      "description": "Pemuridan khusus pembunuh terbaik Moorim GwiMyeonDok akan dimulai"
     },
     {
       "manga_id": "8fab0583-a048-4b07-9188-cb39e3d2eeaa",
@@ -29808,16 +29866,32 @@
       "cover": "api/komik/Legend of Asura – The Venom Dragon/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Tragedy",
+        "Psychological",
+        "Historical",
+        "Wuxia"
       ],
       "rating": "8.8",
       "total_chapters": 133,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "legend-of-asura-the-venom-dragon",
+      "source_url": "https://s1.shinigami.mx/series/55eba43c-dd6f-40bc-88eb-56d954bd5ec7",
+      "status": "Ongoing",
+      "latest_chapter": 133,
+      "updated_at": "2026-12-26T13:38:42Z",
+      "cover_url": "api/komik/Legend of Asura – The Venom Dragon/Label/cover.jpg",
+      "description": "Sejarah panjang Sekte Medis diikuti dengan kehancuran total Di lubang neraka keputusasaan di mana mayat menumpuk seperti gunung dan darah mengalir seperti laut Asura akhirnya terbangun Aku akan membunuh mereka semua Ini tidak akan berakhir "
     },
     {
       "title": "Estio",
@@ -29858,7 +29932,7 @@
     {
       "title": "Magic Academy Survival Guide",
       "folder": "Magic Academy Survival Guide",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "4bf0dc98-9428-48bc-a250-4325cb422543",
       "cover": "api/komik/Magic Academy Survival Guide/Label/cover.jpg",
       "total_chapters": 133,
@@ -29869,11 +29943,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai"
+      ],
+      "slug": "magic-academy-survival-guide",
+      "source_url": "https://s1.shinigami.mx/series/4bf0dc98-9428-48bc-a250-4325cb422543",
+      "status": "Ongoing",
+      "latest_chapter": 133,
+      "updated_at": "2026-12-26T13:39:15Z",
+      "cover_url": "api/komik/Magic Academy Survival Guide/Label/cover.jpg",
+      "description": "Lee Han adalah seorang mahasiswa pascasarjana Dia terlahir kembali ke dunia lain sebagai putra bungsu dari keluarga magician Aku tidak akan pernah kembali ke sekolah Apa sebenarnya tujuan hidupmu Kehidupan tanpa beban di mana aku Ya aku yak"
     },
     {
       "manga_id": "9df66dce-6157-4b1c-b688-b605e205975e",
@@ -52153,5 +52234,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T13:38:49Z"
+  "updated_at": "2026-12-26T13:39:52Z"
 }
