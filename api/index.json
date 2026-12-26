@@ -20251,7 +20251,7 @@
       "folder": "The Magic Tower's Problem Child",
       "source": "shinigami",
       "manga_id": "a08f8407-1156-4248-8995-93462a1aa01a",
-      "cover": "https://cdn.shinigami.gg/assets/image/85aa4f27-2790-4a10-a43d-8d137dc09684.jpg",
+      "cover": "api/Komik1/The Magic Tower's Problem Child/Kode/cover.jpg",
       "total_chapters": 74,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -20261,12 +20261,17 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "supernatural"
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
       ],
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T14:42:02Z",
+      "slug": "the-magic-towers-problem-child",
+      "source_url": "https://s1.shinigami.mx/series/a08f8407-1156-4248-8995-93462a1aa01a",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Magic Tower's Problem Child/Kode/cover.jpg",
+      "description": "[Oleh Author yang membawakan <Return Of Frozen Player>! dan oleh Studio yang membawakan <Academy’s Undercover Professor, Lazy Prince Becomes A Genius, dan masih banyak lagi>!]  Master dari White Magic Tower, Oscar Sage, dan para mage harus "
     },
     {
       "title": "King Of Snow",
@@ -23026,11 +23031,11 @@
     {
       "title": "The Wandering Knight’s Survival Manual",
       "folder": "The Wandering Knight’s Survival Manual",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "cf54ac12-830b-49a7-9d83-bf74c4b27197",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795921909709_csvpv0.jpg",
+      "cover": "api/Komik1/The Wandering Knight’s Survival Manual/Kode/cover.jpg",
       "total_chapters": 73,
-      "updated_at": "2026-12-23T07:53:20Z",
+      "updated_at": "2026-12-26T14:43:19Z",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 73,
@@ -23039,14 +23044,19 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "tragedy",
-        "shounen",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Tragedy",
+        "Shounen",
+        "Isekai"
+      ],
+      "slug": "the-wandering-knights-survival-manual",
+      "source_url": "https://s1.shinigami.mx/series/cf54ac12-830b-49a7-9d83-bf74c4b27197",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Wandering Knight’s Survival Manual/Kode/cover.jpg",
+      "description": "Dari Redice Studio, yang mengerjakan Solo Leveling, Revenge of the Iron-Blooded Sword Hound, dan banyak lagi! Setelah meninggal karena kecelakaan yang tak terduga, Kim Yohan bereinkarnasi menjadi Johann Aitz dari keluarga bangsawan terhorma"
     },
     {
       "manga_id": "370e56ca-2bc3-49f5-a435-6363866c27fd",
@@ -37682,19 +37692,31 @@
       "manga_id": "16ab4e4f-3026-4df1-8593-5c78b3c13f52",
       "title": "Valhalla Saga",
       "folder": "Valhalla Saga",
-      "cover": "https://cdn.shinigami.gg/assets/image/e521827c-dbaf-4bd1-a9c5-f93706eddb29.jpg",
+      "cover": "api/komik/Valhalla Saga/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
       ],
       "rating": "7.5",
       "total_chapters": 75,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "valhalla-saga",
+      "source_url": "https://s1.shinigami.mx/series/16ab4e4f-3026-4df1-8593-5c78b3c13f52",
+      "status": "Ongoing",
+      "latest_chapter": 75,
+      "updated_at": "2026-12-26T14:41:32Z",
+      "cover_url": "api/komik/Valhalla Saga/Label/cover.jpg",
+      "description": "Para Pejuang Valhalla memiliki kekuatan yang disebut Saga—sebuah sihir agung yang lahir dari pencapaian dan prestasi gemilang semasa hidup mereka. Semakin luas kisah dan legenda mereka tersebar, semakin dalam tertanam di hati banyak orang, "
     },
     {
       "manga_id": "84d1ef45-21d3-4f1d-9eb6-feee89a72e0f",
@@ -37965,9 +37987,9 @@
     {
       "title": "Stuck in a Glitch Novel as an Extra",
       "folder": "Stuck in a Glitch Novel as an Extra",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "f401478b-3807-4d08-b233-89ed48a1ac86",
-      "cover": "https://cdn.shinigami.gg/assets/image/575f2b7c-cac0-4fd2-ba77-5012b6530fee.jpg",
+      "cover": "api/Komik1/Stuck in a Glitch Novel as an Extra/Kode/cover.jpg",
       "total_chapters": 74,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -37977,20 +37999,26 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "isekai"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "stuck-in-a-glitch-novel-as-an-extra",
+      "source_url": "https://s1.shinigami.mx/series/f401478b-3807-4d08-b233-89ed48a1ac86",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:41:46Z",
+      "cover_url": "api/Komik1/Stuck in a Glitch Novel as an Extra/Kode/cover.jpg",
+      "description": "“Aku terlempar ke dunia terkutuk ini?!” Novel web terkenal Chronicles of the Seven-Colored World memiliki lebih dari 800 bab, menjadi terkenal karena sangat berantakan – dengan alur cerita yang tidak masuk akal, monster yang sangat kuat, da"
     },
     {
       "title": "The Masters Are Watching Over Me",
       "folder": "The Masters Are Watching Over Me",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "63451fc2-b46e-4056-aac6-19854f56be14",
-      "cover": "https://cdn.shinigami.gg/assets/image/ccc85348-67a2-42b9-8278-a75ca0414f5f.jpg",
+      "cover": "api/Komik1/The Masters Are Watching Over Me/Kode/cover.jpg",
       "total_chapters": 74,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -38000,19 +38028,25 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "the-masters-are-watching-over-me",
+      "source_url": "https://s1.shinigami.mx/series/63451fc2-b46e-4056-aac6-19854f56be14",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:42:18Z",
+      "cover_url": "api/Komik1/The Masters Are Watching Over Me/Kode/cover.jpg",
+      "description": "Yeon Chungwoon, murid luar dari Sekte Wudang, yang telah lama ingin masuk sekte utama, mendapati dirinya mengalami hari-hari yang sulit setelah diasingkan oleh rekannya, Yoon Sihu, putra tertua Klan Deokpung Yoon. Tiba-tiba, suatu hari dia "
     },
     {
       "title": "Youngest Chef From the 3rd Rate Hotel",
       "folder": "Youngest Chef From the 3rd Rate Hotel",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "8e511c89-f2c4-494e-8764-489df0aa7eef",
-      "cover": "https://cdn.shinigami.gg/assets/cover/42340f0609ad.jpeg",
+      "cover": "api/komik/Youngest Chef From the 3rd Rate Hotel/Label/cover.jpg",
       "total_chapters": 74,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -38021,10 +38055,17 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "drama",
-        "shounen"
-      ]
+        "Comedy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "youngest-chef-from-the-3rd-rate-hotel",
+      "source_url": "https://s1.shinigami.mx/series/8e511c89-f2c4-494e-8764-489df0aa7eef",
+      "status": "Ongoing",
+      "latest_chapter": 75,
+      "updated_at": "2026-12-26T14:42:36Z",
+      "cover_url": "api/komik/Youngest Chef From the 3rd Rate Hotel/Label/cover.jpg",
+      "description": "Kang Sunghoon anggota termuda dari dapur hotel bintang 4 di Korea memiliki kemampuan untuk menghafal berbagai jenis bahan Namun sebagai yang termuda ia masih tidak bisa lepas dari tugas mencuci piring"
     },
     {
       "manga_id": "dff02430-2685-4657-b1fc-2f9916fe85e6",
@@ -38156,7 +38197,7 @@
     {
       "title": "My Path to Killing God in Otherworld",
       "folder": "My Path to Killing God in Otherworld",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "9bc24a36-3a18-4071-b9d6-57e4ed7a7885",
       "cover": "api/komik/My Path to Killing God in Otherworld/Label/cover.jpg",
       "total_chapters": 73,
@@ -38167,14 +38208,21 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "game",
-        "supernatural",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Game",
+        "Supernatural",
+        "Isekai"
+      ],
+      "slug": "my-path-to-killing-god-in-otherworld",
+      "source_url": "https://s1.shinigami.mx/series/9bc24a36-3a18-4071-b9d6-57e4ed7a7885",
+      "status": "Ongoing",
+      "latest_chapter": 72,
+      "updated_at": "2026-12-26T14:43:06Z",
+      "cover_url": "api/komik/My Path to Killing God in Otherworld/Label/cover.jpg",
+      "description": "Chen Zhiliao seorang siswa jenius yang juga ahli kendo tersambar petir saat mengejar gadis pujaannya ke dalam game Hingga ia tidak bisa log out Hanya demi bertahan di dalam game ia bahkan tak menyangka bakal langsung berhadapan dengan boss "
     },
     {
       "title": "How To Live As The Vampire Lord",
@@ -38218,9 +38266,9 @@
     {
       "title": "My Daughter Is A Dragon!",
       "folder": "My Daughter Is A Dragon!",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "62043c4e-fa30-46fc-b22d-a3a5849f2a59",
-      "cover": "https://cdn.shinigami.gg/assets/cover/e307465fb429.jpeg",
+      "cover": "api/komik/My Daughter Is A Dragon!/Kode/cover.jpg",
       "total_chapters": 73,
       "base": "komik",
       "bucket": "komik",
@@ -38229,14 +38277,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "slice of life",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen"
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen"
       ],
-      "latest_chapter": 72
+      "latest_chapter": 72,
+      "slug": "my-daughter-is-a-dragon",
+      "source_url": "https://s1.shinigami.mx/series/62043c4e-fa30-46fc-b22d-a3a5849f2a59",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:42:51Z",
+      "cover_url": "api/komik/My Daughter Is A Dragon!/Kode/cover.jpg",
+      "description": "Anakku seorang Naga jatuh Dari Langit"
     },
     {
       "manga_id": "4771811e-a278-44f7-b858-b4fb00741c04",
@@ -38259,7 +38313,7 @@
     {
       "title": "Kidnapped Dragons",
       "folder": "Kidnapped Dragons",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "8fdb6581-d444-4751-8098-8fc22f604681",
       "cover": "api/komik/Kidnapped Dragons/Label/cover.jpg",
       "total_chapters": 72,
@@ -38270,15 +38324,22 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen",
-        "psychological"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen",
+        "Psychological"
+      ],
+      "slug": "kidnapped-dragons",
+      "source_url": "https://s1.shinigami.mx/series/8fdb6581-d444-4751-8098-8fc22f604681",
+      "status": "Ongoing",
+      "latest_chapter": 72,
+      "updated_at": "2026-12-26T14:43:34Z",
+      "cover_url": "api/komik/Kidnapped Dragons/Label/cover.jpg",
+      "description": "Planet \\[Bumi] telah memasuki kondisi abnormal \\[Kiamat]. – Kau telah gagal menyelamatkan Bumi. Sang Otoritas, \\[Jam Vintage (EX)], memutar ulang waktu dunia. Bagi Yu Jitae, itu adalah pesan yang telah ia lihat berkali-kali. Sungguh melelah"
     },
     {
       "title": "Revenge of the Bloom Flower",
@@ -38308,16 +38369,28 @@
       "cover": "api/komik/Oh! Dangun/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Supernatural"
       ],
       "rating": "7.5",
       "total_chapters": 72,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "oh-dangun",
+      "source_url": "https://s1.shinigami.mx/series/96edbdba-1aa9-4c8d-b0bb-3e4100090abf",
+      "status": "Ongoing",
+      "latest_chapter": 72,
+      "updated_at": "2026-12-26T14:43:48Z",
+      "cover_url": "api/komik/Oh! Dangun/Label/cover.jpg",
+      "description": "Ada hewan-hewan yang ditelantarkan oleh Dangun dan hidup secara rahasia di dunia manusia. Narae, seorang siswa SMA biasa, menemukan keberadaan mereka… Versi modern dari Beauty and the Beast dengan komedi dan aksi pengusiran setan. ‘Akankah "
     },
     {
       "title": "Regressor’s Life After Retirement",
@@ -53573,5 +53646,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T14:41:19Z"
+  "updated_at": "2026-12-26T14:43:57Z"
 }
