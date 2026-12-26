@@ -37230,22 +37230,45 @@
     {
       "title": "Sasaki to Pii-chan",
       "folder": "Sasaki to Pii-chan",
-      "cover": "https://img.mangaku.top/upload5/sasaki-to-pii-chan/6/2026-12-16/1.webp",
-      "total_chapters": 2,
-      "source": "komiknesia.web.id",
+      "cover": "api/Komik1/Sasaki to Pii-chan/kode/cover.jpg",
+      "total_chapters": 7,
+      "source": "komiknesia",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/sasaki-to-pii-chan/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "updated_at": "2026-12-26T08:55:32Z",
+      "cover_url": "api/Komik1/Sasaki to Pii-chan/kode/cover.jpg",
+      "description": "Sasaki adalah seorang karyawan kantoran yang hidupnya terasa monoton. Suatu hari, ia membeli seekor burung pipit abu-abu yang diberi nama Pii-chan. Di luar dugaan, Pii-chan ternyata merupakan seorang bijak dari dunia lain yang bereinkarnasi"
     },
     {
       "title": "Suima-chan wa Nekashitsuketai",
       "folder": "Suima-chan wa Nekashitsuketai",
-      "cover": "https://img.mangaku.top/upload5/suima-chan-wa-nekashitsuketai/5/2026-12-13/1.webp",
-      "total_chapters": 2,
-      "source": "komiknesia.web.id",
+      "cover": "api/Komik1/Suima-chan wa Nekashitsuketai/kode/cover.jpg",
+      "total_chapters": 5,
+      "source": "komiknesia",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/suima-chan-wa-nekashitsuketai/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance",
+        "School Life"
+      ],
+      "updated_at": "2026-12-26T08:55:49Z",
+      "cover_url": "api/Komik1/Suima-chan wa Nekashitsuketai/kode/cover.jpg",
+      "description": "Di tengah rutinitas modern yang bikin jam tidur kacau, seorang mahasiswa yang selalu begadang bertemu Suima-chan, personifikasi rasa kantuk yang imut namun tegas. Datang dengan satu misi sederhana tetapi mulia, Suima-chan bertekad menidurka"
     },
     {
       "title": "Watashi Datte Seishun Shitai Desu yo, Hontou wa.",
@@ -37260,22 +37283,50 @@
     {
       "title": "Teinen-go wa Isekai de Taneuma Seikatsu",
       "folder": "Teinen-go wa Isekai de Taneuma Seikatsu",
-      "cover": "https://img.mangaku.top/upload5/teinen-go-wa-isekai-de-taneuma-seik/4/2026-12-12/1.webp",
-      "total_chapters": 2,
-      "source": "komiknesia.web.id",
+      "cover": "api/Komik1/Teinen-go wa Isekai de Taneuma Seikatsu/kode/cover.jpg",
+      "total_chapters": 4,
+      "source": "komiknesia",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/teinen-go-wa-isekai-de-taneuma-seikatsu/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Ecchi",
+        "Fantasy",
+        "Harem",
+        "Isekai",
+        "Magic",
+        "Reincarnation",
+        "Romance",
+        "Slice Of Life"
+      ],
+      "updated_at": "2026-12-26T08:55:58Z",
+      "cover_url": "api/Komik1/Teinen-go wa Isekai de Taneuma Seikatsu/kode/cover.jpg",
+      "description": "Setelah menjalani kehidupan panjang hingga masa pensiun, seorang pria tiba-tiba bereinkarnasi ke dunia lain. Namun, ia tidak terlahir sebagai pahlawan, bangsawan, atau penyihir hebat. Ia justru menjadi seekor kuda jantan yang memiliki kemam"
     },
     {
       "title": "Seishun Matching Appli",
       "folder": "Seishun Matching Appli",
-      "cover": "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/1.webp",
-      "total_chapters": 2,
-      "source": "komiknesia.web.id",
+      "cover": "api/Komik1/Seishun Matching Appli/kode/cover.jpg",
+      "total_chapters": 10,
+      "source": "komiknesia",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/seishun-matching-appli/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "School Life",
+        "Slice Of Life"
+      ],
+      "updated_at": "2026-12-26T08:55:40Z",
+      "cover_url": "api/Komik1/Seishun Matching Appli/kode/cover.jpg",
+      "description": "Di sebuah SMA yang lagi hype dengan aplikasi matching anonim berbasis hobi, seorang siswa pemalu iseng membuat akun dengan persona yang jauh lebih percaya diri. Ia cocok dengan pengguna lain yang hangat dan suportif, tanpa sadar sebenarnya "
     },
     {
       "title": "Biànchéng Kèxì Chùshǒu Guài Hòu, Tāmen Gèng Fēngkuáng le!",
@@ -37312,12 +37363,22 @@
     {
       "title": "Otokonoko mo Meidofuku de Kawaiku Natte Idesu ka?",
       "folder": "Otokonoko mo Meidofuku de Kawaiku Natte Idesu ka",
-      "cover": "https://img.mangaku.top/upload5/otokonoko-mo-meidofuku-de-kawaiku-n/7/2026-12-15/1.webp",
-      "total_chapters": 2,
-      "source": "komiknesia.web.id",
+      "cover": "api/komik/Otokonoko mo Meidofuku de Kawaiku Natte Idesu ka/kode/cover.jpg",
+      "total_chapters": 7,
+      "source": "komiknesia",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/otokonoko-mo-meidofuku-de-kawaiku-natte-idesu-ka/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Shounen",
+        "Slice Of Life"
+      ],
+      "updated_at": "2026-12-26T08:55:24Z",
+      "cover_url": "api/komik/Otokonoko mo Meidofuku de Kawaiku Natte Idesu ka/kode/cover.jpg",
+      "description": "Seorang cowok feminin yang memiliki penampilan manis mencoba mengenakan seragam maid. Awalnya, ia hanya ingin memenuhi permintaan atau mencari pengalaman baru, tetapi penampilannya yang menggemaskan segera menarik perhatian orang-orang di s"
     },
     {
       "title": "OBAKE OVER CARE",
@@ -37625,6 +37686,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T08:55:16Z",
+  "updated_at": "2026-12-26T08:56:07Z",
   "home_new_highlight": true
 }
