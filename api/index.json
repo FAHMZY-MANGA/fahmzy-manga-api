@@ -20290,11 +20290,18 @@
       "manga_id": "f2d34a9b-09a1-4be7-b61d-66002a464bc2",
       "title": "Tsue to Tsurugi no Wistoria",
       "folder": "Tsue to Tsurugi no Wistoria",
-      "cover": "https://cdn.shinigami.gg/assets/cover/92a598db4827.png",
+      "cover": "api/Komik1/Tsue to Tsurugi no Wistoria/kode/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "School Life",
+        "Supernatural",
+        "Shounen"
       ],
       "rating": "8.8",
       "total_chapters": 79,
@@ -20304,7 +20311,12 @@
       "latest_chapter": 71,
       "kode_dir": "kode",
       "kind": "Manga",
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T14:38:03Z",
+      "slug": "tsue-to-tsurugi-no-wistoria",
+      "source_url": "https://s1.shinigami.mx/series/f2d34a9b-09a1-4be7-b61d-66002a464bc2",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Tsue to Tsurugi no Wistoria/kode/cover.jpg",
+      "description": "Untuk memenuhi janji masa kecilnya bocah lelaki itu membidik puncak dunia sihir dengan pedang di tangan Hanya ada satu cara baginya yang tidak memiliki kekuatan magis untuk mencapai puncak tertinggi"
     },
     {
       "title": "Expelled Hero Is Too Strong",
@@ -21602,27 +21614,32 @@
       "folder": "Chronicles Of The Lazy Sovereign",
       "source": "shinigami",
       "manga_id": "e53a5528-943c-462f-b3ff-004d4aa8c08f",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795922312749_tswpr4.jpg",
+      "cover": "api/komik/Chronicles Of The Lazy Sovereign/Kode/cover.jpg",
       "total_chapters": 78,
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 77,
-      "updated_at": "2026-12-25T21:08:09Z",
+      "updated_at": "2026-12-26T14:38:20Z",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "murim",
-        "drama",
-        "historical",
-        "wuxia"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Murim",
+        "Drama",
+        "Historical",
+        "Wuxia"
+      ],
+      "slug": "chronicles-of-the-lazy-sovereign",
+      "source_url": "https://s1.shinigami.mx/series/e53a5528-943c-462f-b3ff-004d4aa8c08f",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Chronicles Of The Lazy Sovereign/Kode/cover.jpg",
+      "description": "Dari penulis yang sama, Return of the Mount Hua Sect! Sang pendekar agung yang mengakhiri kekacauan yang melanda dunia, dialah Wi Yeonho, Sang Kaisar Bela Diri yang Cemerlang. Ia dikenal sebagai seorang pria terhormat, sosok agung, dan pend"
     },
     {
       "title": "S-Class Hunter Heals with Monsters",
@@ -22640,26 +22657,30 @@
       "folder": "Barbarian’s Adventure In A Fantasy World",
       "source": "shinigami",
       "manga_id": "ba8918da-e213-48eb-8174-9ba64c8ab685",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795925088250_xxgbxs.jpg",
+      "cover": "api/komik/Barbarian’s Adventure In A Fantasy World/Kode/cover.jpg",
       "total_chapters": 79,
       "status": "Ongoing",
       "type": "Manhwa",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 79,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T14:37:03Z",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "isekai"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "barbarians-adventure-in-a-fantasy-world",
+      "source_url": "https://s1.shinigami.mx/series/ba8918da-e213-48eb-8174-9ba64c8ab685",
+      "cover_url": "api/komik/Barbarian’s Adventure In A Fantasy World/Kode/cover.jpg",
+      "description": "Setiap malam, ia berdoa kepada setiap dewa yang ada: \"Tolong, saat aku bangun besok, biarkan aku berada di tengah dunia fantasi.\" Suatu hari, doa yang telah lama ia panjatkan itu akhirnya terkabul. hanya saja, bukan dengan cara yang ia hara"
     },
     {
       "title": "Off Work Today Too",
@@ -36889,9 +36910,9 @@
     {
       "title": "Silent Transfer Student",
       "folder": "Silent Transfer Student",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "7e3b9f2b-e037-4c54-9776-4bc4fc146a54",
-      "cover": "https://cdn.shinigami.gg/assets/image/8149175f-5423-4b32-9e6f-55239d64e00f.jpg",
+      "cover": "api/komik/Silent Transfer Student/Label/cover.jpg",
       "total_chapters": 80,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -36900,17 +36921,24 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "drama",
-        "school life"
-      ]
+        "Action",
+        "Drama",
+        "School Life"
+      ],
+      "slug": "silent-transfer-student",
+      "source_url": "https://s1.shinigami.mx/series/7e3b9f2b-e037-4c54-9776-4bc4fc146a54",
+      "status": "Ongoing",
+      "latest_chapter": 80,
+      "updated_at": "2026-12-26T14:36:20Z",
+      "cover_url": "api/komik/Silent Transfer Student/Label/cover.jpg",
+      "description": "Si murid pindahan yang tak pernah bicara suatu hari menundukkan tukang bully kelas dengan perbedaan kemampuan yang sangat besar. Karena perkelahian ini, dia menarik perhatian para tukang buli dari semua sekolah. Sementara itu, seorang siswi"
     },
     {
       "title": "The Heavenly Demon Will Give You a Massage",
       "folder": "The Heavenly Demon Will Give You a Massage",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "5b5d65c4-aed1-49e7-a460-3fea44b0f10c",
-      "cover": "https://cdn.shinigami.gg/assets/cover/9294856475d1.jpeg",
+      "cover": "api/Komik1/The Heavenly Demon Will Give You a Massage/Kode/cover.jpg",
       "total_chapters": 80,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -36920,23 +36948,29 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "shounen",
-        "isekai",
-        "historical",
-        "wuxia"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Shounen",
+        "Isekai",
+        "Historical",
+        "Wuxia"
+      ],
+      "slug": "the-heavenly-demon-will-give-you-a-massage",
+      "source_url": "https://s1.shinigami.mx/series/5b5d65c4-aed1-49e7-a460-3fea44b0f10c",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:36:34Z",
+      "cover_url": "api/Komik1/The Heavenly Demon Will Give You a Massage/Kode/cover.jpg",
+      "description": "Heavenly demon yang menuju Surga yang dulunya dikenal sebagai Kang Taehan kembali ke kehidupan aslinya setelah 60 tahun Ah di era yang begitu diberkati berada dalam kondisi seperti ini Tubuhmu berteriak untuk diselamatkan apa kau tidak mend"
     },
     {
       "title": "Villain Unrivaled",
       "folder": "Villain Unrivaled",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "e28be851-48b6-45da-b9bb-48caab25cada",
-      "cover": "https://cdn.shinigami.gg/assets/cover/d78dac35f178.jpeg",
+      "cover": "api/Komik1/Villain Unrivaled/Kode/cover.jpg",
       "total_chapters": 80,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -36946,15 +36980,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "isekai",
-        "historical",
-        "wuxia"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Isekai",
+        "Historical",
+        "Wuxia"
+      ],
+      "slug": "villain-unrivaled",
+      "source_url": "https://s1.shinigami.mx/series/e28be851-48b6-45da-b9bb-48caab25cada",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:36:49Z",
+      "cover_url": "api/Komik1/Villain Unrivaled/Kode/cover.jpg",
+      "description": "Ketika aku bangun aku menyadari bahwa aku telah menjadi penjahat dalam novel matrial art yang aku tulis Tapi dari semua orang kenapa harus tubuh milik penjahat sialan ini yang kumiliki Hyuk Ryun Woon Putra keempat dari seorang wanita Pemimp"
     },
     {
       "manga_id": "133b2d12-0988-4163-9076-10a8ca158cf8",
@@ -36979,19 +37019,30 @@
       "manga_id": "511c2409-b313-4258-bf7b-22e35b51b27a",
       "title": "The Ultimate Wantless Godly Rich System",
       "folder": "The Ultimate Wantless Godly Rich System",
-      "cover": "https://cdn.shinigami.gg/assets/image/8b5f22c3-c991-4408-b896-95591754c621.jpg",
+      "cover": "api/komik/The Ultimate Wantless Godly Rich System/Label/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Fantasy",
+        "Drama",
+        "Shounen"
       ],
       "rating": "7.5",
       "total_chapters": 79,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "the-ultimate-wantless-godly-rich-system",
+      "source_url": "https://s1.shinigami.mx/series/511c2409-b313-4258-bf7b-22e35b51b27a",
+      "status": "Ongoing",
+      "latest_chapter": 80,
+      "updated_at": "2026-12-26T14:37:50Z",
+      "cover_url": "api/komik/The Ultimate Wantless Godly Rich System/Label/cover.jpg",
+      "description": "Hang Xingwang, yang diam-diam menjalani kehidupan sebagai budak perusahaan, tiba-tiba membangkitkan Sistem Kebebasan Tertinggi. Semakin dia memanjakan diri, semakin kaya dia! Sejak saat itu, staf operasi rendahan berubah menjadi bos teratas"
     },
     {
       "manga_id": "8ab45a0e-ff69-4e07-b255-aad930578445",
@@ -37033,9 +37084,9 @@
     {
       "title": "The Demonic Cult Leader Is Too Reluctant",
       "folder": "The Demonic Cult Leader Is Too Reluctant",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "f099c228-a69f-45e3-b908-d03f1d628b3b",
-      "cover": "https://cdn.shinigami.gg/assets/cover/f2995d205b04.png",
+      "cover": "api/Komik1/The Demonic Cult Leader Is Too Reluctant/Kode/cover.jpg",
       "total_chapters": 79,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -37045,21 +37096,27 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "supernatural"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "the-demonic-cult-leader-is-too-reluctant",
+      "source_url": "https://s1.shinigami.mx/series/f099c228-a69f-45e3-b908-d03f1d628b3b",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:37:20Z",
+      "cover_url": "api/Komik1/The Demonic Cult Leader Is Too Reluctant/Kode/cover.jpg",
+      "description": "Bajingan gila tinggalkan aku Cerita tentang do yugang anak dari heavenly demon yang takut menjadi pemimpin sekte demonic"
     },
     {
       "title": "The Priest Of Corruption",
       "folder": "The Priest Of Corruption",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "3bbe5cc8-d4b8-46be-8db4-7c97396c3199",
-      "cover": "https://cdn.shinigami.gg/assets/cover/29c7e8095942.jpeg",
+      "cover": "api/Komik1/The Priest Of Corruption/Kode/cover.jpg",
       "total_chapters": 79,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -37069,14 +37126,20 @@
       "rating": "8.3",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "isekai"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Isekai"
+      ],
+      "slug": "the-priest-of-corruption",
+      "source_url": "https://s1.shinigami.mx/series/3bbe5cc8-d4b8-46be-8db4-7c97396c3199",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:37:35Z",
+      "cover_url": "api/Komik1/The Priest Of Corruption/Kode/cover.jpg",
+      "description": "Aku sering menggunakan cheat untuk membuat karakter dalam game Ketika aku tersadar setelah menekan tombol play aku memasuki karakter Priest of Corruption yang aku buat Itu adalah karakter yang memiliki stat buruk dan dibenci oleh semua oran"
     },
     {
       "title": "Unemployed Gye Baek Soon",
@@ -37149,9 +37212,9 @@
     {
       "title": "Red Shirt",
       "folder": "Red Shirt",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "0230fc25-5bff-4827-a210-931d870721ac",
-      "cover": "https://cdn.shinigami.gg/assets/image/f5eccb98-c8d2-43a2-80eb-d1ad6c3ffa05.jpg",
+      "cover": "api/komik/Red Shirt/Label/cover.jpg",
       "total_chapters": 78,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -37160,10 +37223,17 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "drama",
-        "seinen"
-      ]
+        "Action",
+        "Drama",
+        "Seinen"
+      ],
+      "slug": "red-shirt",
+      "source_url": "https://s1.shinigami.mx/series/0230fc25-5bff-4827-a210-931d870721ac",
+      "status": "Ongoing",
+      "latest_chapter": 78,
+      "updated_at": "2026-12-26T14:38:36Z",
+      "cover_url": "api/komik/Red Shirt/Label/cover.jpg",
+      "description": "Legendaris dari organisasi pembunuh, Cha Sihyuk. setelah bertemu dengan wanita yang dicintai, dia memutuskan untuk meninggalkan organisasi — tapi mereka tidak melepaskannya begitu saja. pada akhirnya, mereka mengambil semua yang dia miliki,"
     },
     {
       "title": "Somebody Stop the Pope",
@@ -53415,5 +53485,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T14:36:08Z"
+  "updated_at": "2026-12-26T14:38:45Z"
 }
