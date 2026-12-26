@@ -21987,23 +21987,28 @@
       "folder": "Master Of Gu (Reverend Insanity)",
       "source": "shinigami",
       "manga_id": "4ffd2295-9e56-4dec-adb7-2c3a088f1042",
-      "cover": "https://cdn.shinigami.gg/assets/image/6caa8ce2-1bb3-43f3-a1a8-2a888b2e5f4e.jpg",
+      "cover": "api/komik/Master Of Gu (Reverend Insanity)/Kode/cover.jpg",
       "total_chapters": 36,
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 36,
-      "updated_at": "2026-12-25T21:08:09Z",
+      "updated_at": "2026-12-26T15:20:17Z",
       "kode_dir": "Kode",
       "country_id": "CN",
       "rating": "8.7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "wuxia"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Wuxia"
+      ],
+      "slug": "master-of-gu-reverend-insanity",
+      "source_url": "https://s1.shinigami.mx/series/4ffd2295-9e56-4dec-adb7-2c3a088f1042",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Master Of Gu (Reverend Insanity)/Kode/cover.jpg",
+      "description": "Cerita seorang villain Fang Yuan yang datang ke dunia lain dan 500 tahun sesudah dia tinggal di dunia barunya. Dia menggunakan ChunQiu Cicada untuk kembali ke 500 tahun lalu Dengan kebijaksanaan pengalaman bertarung dan pengalaman hidup 500"
     },
     {
       "manga_id": "4a9d72fe-a059-4097-bf52-55f8fa88b543",
@@ -22029,21 +22034,27 @@
       "manga_id": "fc8337f8-e668-4ea2-aed1-49e18a3ae837",
       "title": "You Get Dumb When You’re in Love",
       "folder": "You Get Dumb When You’re in Love",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789726850485_b3khku.jpg",
+      "cover": "api/Komik1/You Get Dumb When You’re in Love/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life"
       ],
       "rating": "7",
-      "total_chapters": 36,
+      "total_chapters": 37,
       "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
-      "latest_chapter": 36,
-      "updated_at": "2026-12-25T21:08:09Z",
+      "latest_chapter": 37,
+      "updated_at": "2026-12-26T15:20:38Z",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "you-get-dumb-when-youre-in-love",
+      "source_url": "https://s1.shinigami.mx/series/fc8337f8-e668-4ea2-aed1-49e18a3ae837",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/You Get Dumb When You’re in Love/kode/cover.jpg",
+      "description": "Serin adalah gadis yang dingin, modis, dan memiliki “tembok pertahanan” yang membuatnya sama sekali tak bisa didekati, sedangkan Jinhyung hanyalah mahasiswa biasa. Di hadapan orang lain, mereka berdua bersikap sangat wajar—namun saat sedang"
     },
     {
       "title": "The Genius Professor Wants To Take It Easy",
@@ -23272,17 +23283,29 @@
     {
       "title": "The Sword Saint Reincarnated Into A Noble Mage Family",
       "folder": "The Sword Saint Reincarnated Into A Noble Mage Family",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ebd4fce3-09c3-4fa0-9673-fe9d121f084e",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795919682014_2x40le.jpg",
+      "cover": "api/komik/The Sword Saint Reincarnated Into A Noble Mage Family/Label/cover.jpg",
       "total_chapters": 37,
-      "updated_at": "2026-12-23T07:53:20Z",
+      "updated_at": "2026-12-26T15:20:07Z",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "country_id": "JP",
       "rating": "8.5",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "the-sword-saint-reincarnated-into-a-noble-mage-family",
+      "source_url": "https://s1.shinigami.mx/series/ebd4fce3-09c3-4fa0-9673-fe9d121f084e",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts"
+      ],
+      "latest_chapter": 37,
+      "cover_url": "api/komik/The Sword Saint Reincarnated Into A Noble Mage Family/Label/cover.jpg",
+      "description": "Dalam kehidupan sebelumnya, sang protagonis dipuja sebagai \"Sword Saint\". Puncak absolut ilmu pedang yang mencapai ketinggian tertinggi dalam kemampuan bela diri. Setelah kematiannya, ia bereinkarnasi ke dunia baru sebagai bayi yang baru la"
     },
     {
       "title": "The Blind Avenger With A Divine Eye",
@@ -47243,9 +47266,9 @@
     {
       "title": "The Ruined World Was Mistaken for a Game",
       "folder": "The Ruined World Was Mistaken for a Game",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "cd19c3bd-003d-4b2d-a6c8-53261592ba91",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1788540883128_a1umec.jpg",
+      "cover": "api/komik/The Ruined World Was Mistaken for a Game/Label/cover.jpg",
       "total_chapters": 37,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -47254,12 +47277,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "shounen",
-        "isekai"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Shounen",
+        "Isekai"
+      ],
+      "slug": "the-ruined-world-was-mistaken-for-a-game",
+      "source_url": "https://s1.shinigami.mx/series/cd19c3bd-003d-4b2d-a6c8-53261592ba91",
+      "status": "Ongoing",
+      "latest_chapter": 37,
+      "updated_at": "2026-12-26T15:19:55Z",
+      "cover_url": "api/komik/The Ruined World Was Mistaken for a Game/Label/cover.jpg",
+      "description": "“Mari kita buat dunia yang hancur ini berpikir bahwa ini adalah sebuah permainan.” Kim Jin-woo, seorang sutradara game, suatu hari dipanggil sebagai makhluk dari dunia lain bernama “Arsilan.” Setelah menjalani kehidupan yang penuh perjuanga"
     },
     {
       "title": "To Hell With the Status Window",
@@ -47512,9 +47542,9 @@
     {
       "title": "Who’s threatening you with a knife to make you a Heavenly Demon (Did Someone Force You to Become the Heavenly Demon)",
       "folder": "Who’s threatening you with a knife to make you a Heavenly Demon (Did Someone Force You to Become the Heavenly Demon)",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "cad8f621-9f74-42eb-8446-7b7ee7fe7bea",
-      "cover": "https://cdn.shinigami.gg/assets/image/653af6c2-f39b-4e7d-a621-3893c63e4116.jpg",
+      "cover": "api/komik/Who’s threatening you with a knife to make you a Heavenly Demon (Did Someone Force You to Become the Heavenly Demon)/Label/cover.jpg",
       "total_chapters": 36,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -47523,34 +47553,50 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "supernatural",
-        "shounen",
-        "isekai",
-        "psychological"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Supernatural",
+        "Shounen",
+        "Isekai",
+        "Psychological"
+      ],
+      "slug": "whos-threatening-you-with-a-knife-to-make-you-a-heavenly-demon-did-someone-force-you-to-become-the-heavenly-demon",
+      "source_url": "https://s1.shinigami.mx/series/cad8f621-9f74-42eb-8446-7b7ee7fe7bea",
+      "status": "Ongoing",
+      "latest_chapter": 36,
+      "updated_at": "2026-12-26T15:20:29Z",
+      "cover_url": "api/komik/Who’s threatening you with a knife to make you a Heavenly Demon (Did Someone Force You to Become the Heavenly Demon)/Label/cover.jpg",
+      "description": "Seo Jihun, seorang pegawai negeri sipil kelas 9 yang hanya menginginkan hidup langsing, panjang umur, dan damai. Namun, setelah ditikam oleh seorang pengadu jahat dan menemui ajalnya, tempat yang ia lihat tak lain adalah dunia seni bela dir"
     },
     {
       "manga_id": "8768eca6-630a-4b53-9aa5-3d66b2c452f4",
       "title": "The Princess Goes to School",
       "folder": "The Princess Goes to School",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1772865198869_ojhmz5.webp",
+      "cover": "api/komik/The Princess Goes to School/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Drama",
+        "School Life"
       ],
       "rating": "7",
       "total_chapters": 35,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-princess-goes-to-school",
+      "source_url": "https://s1.shinigami.mx/series/8768eca6-630a-4b53-9aa5-3d66b2c452f4",
+      "status": "Ongoing",
+      "latest_chapter": 35,
+      "updated_at": "2026-12-26T15:21:12Z",
+      "cover_url": "api/komik/The Princess Goes to School/Label/cover.jpg",
+      "description": "Kim Seol, sang Tuan Putri sekaligus kandidat pemimpin Korea Utara selanjutnya. Namun, ia menjalani hidup sebagai siswi SMA biasa di Korea Selatan tanpa mengetahui bahwa dirinya adalah putri Kim Jong-un. Demi melindungi kesehariannya, ‘Jeong"
     },
     {
       "title": "A Painter Who Draws Dungeons",
@@ -47603,7 +47649,7 @@
     {
       "title": "Light Of Arad Forerunner",
       "folder": "Light Of Arad Forerunner",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "584f43ab-84d2-4da8-8420-76b0cea8391f",
       "cover": "api/komik/Light Of Arad Forerunner/Label/cover.jpg",
       "total_chapters": 35,
@@ -47614,13 +47660,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "seinen",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Seinen",
+        "Isekai"
+      ],
+      "slug": "light-of-arad-forerunner",
+      "source_url": "https://s1.shinigami.mx/series/584f43ab-84d2-4da8-8420-76b0cea8391f",
+      "status": "Ongoing",
+      "latest_chapter": 35,
+      "updated_at": "2026-12-26T15:20:50Z",
+      "cover_url": "api/komik/Light Of Arad Forerunner/Label/cover.jpg",
+      "description": "Oleh studio Redice yang mempersembahkan Solo Leveling dan Omniscient Readers Viewpoint The World After The End dan masih banyak lagi Aku tersummon untuk membasmi Corruption di Arad Jinsung adalah user yang telah mendedikasikan hidupnya untu"
     },
     {
       "title": "Prison Guard Zero",
@@ -47732,9 +47785,9 @@
     {
       "title": "The Margrave’s Worthless Mage",
       "folder": "The Margrave’s Worthless Mage",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "baa363d0-5653-40dd-8de1-95770c468f38",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1777547982174_x4i8bw.jpg",
+      "cover": "api/Komik1/The Margrave’s Worthless Mage/Kode/cover.jpg",
       "total_chapters": 35,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -47743,19 +47796,25 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
       ],
-      "latest_chapter": 35
+      "latest_chapter": 35,
+      "slug": "the-margraves-worthless-mage",
+      "source_url": "https://s1.shinigami.mx/series/baa363d0-5653-40dd-8de1-95770c468f38",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:21:00Z",
+      "cover_url": "api/Komik1/The Margrave’s Worthless Mage/Kode/cover.jpg",
+      "description": "Seorang penyihir tua dan lusuh berusia tujuh puluhan kembali ke masa lalu, untuk sebuah hari yang sangat dinantikan dan dirindukan sejak lama…"
     },
     {
       "title": "The Sword Master Who Travels Through Time",
       "folder": "The Sword Master Who Travels Through Time",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "303c8f50-08ba-4512-9bd8-72245737baff",
-      "cover": "https://cdn.shinigami.gg/assets/image/e1afe79e-eeb4-4df6-89ab-f7667a377e2c.jpg",
+      "cover": "api/Komik1/The Sword Master Who Travels Through Time/Kode/cover.jpg",
       "total_chapters": 35,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -47764,12 +47823,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
       ],
-      "latest_chapter": 35
+      "latest_chapter": 35,
+      "slug": "the-sword-master-who-travels-through-time",
+      "source_url": "https://s1.shinigami.mx/series/303c8f50-08ba-4512-9bd8-72245737baff",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:21:22Z",
+      "cover_url": "api/Komik1/The Sword Master Who Travels Through Time/Kode/cover.jpg",
+      "description": "Dia menyelamatkan masa depan dengan kembali ke masa lalu! Ransen, pangeran terakhir Kerajaan vanroa yang hancur akibat invasi Kekaisaran, berangkat ke tanah asing yang jauh bersama anak-anak para pengikutnya. Berjuang untuk bertahan hidup, "
     },
     {
       "title": "Zensei wa Ken Mikado. Konjou Kuzu Ouji",
@@ -47928,9 +47993,9 @@
     {
       "title": "My Inventory is Abnormal",
       "folder": "My Inventory is Abnormal",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "88d74d0f-b79d-40ac-b7c8-bc590ba5df6e",
-      "cover": "https://cdn.shinigami.gg/assets/cover/68c2cbd8ea9c.jpeg",
+      "cover": "api/komik/My Inventory is Abnormal/Kode/cover.jpg",
       "total_chapters": 34,
       "base": "komik",
       "bucket": "komik",
@@ -47939,12 +48004,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "shounen"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen"
       ],
-      "latest_chapter": 34
+      "latest_chapter": 34,
+      "slug": "my-inventory-is-abnormal",
+      "source_url": "https://s1.shinigami.mx/series/88d74d0f-b79d-40ac-b7c8-bc590ba5df6e",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:21:33Z",
+      "cover_url": "api/komik/My Inventory is Abnormal/Kode/cover.jpg",
+      "description": "game telah berubah menjadi kenyataan dan Migrasi Besar telah terjadi di seluruh Bumi Sebagai player peringkat teratas berkat pembelian besarbesaran dalam game bersama dengan hak istimewa khusus dari administrator game Nel aku mendapat kesem"
     },
     {
       "title": "Ordeal",
@@ -55374,5 +55445,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:19:46Z"
+  "updated_at": "2026-12-26T15:21:44Z"
 }
