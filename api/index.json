@@ -21813,11 +21813,14 @@
       "manga_id": "e4c56a73-cba6-4686-bc3c-00e472e7846e",
       "title": "Star Ginseng Store",
       "folder": "Star Ginseng Store",
-      "cover": "https://cdn.shinigami.gg/assets/image/df16e254-8b3a-461c-82ca-9927dd68baeb.jpg",
+      "cover": "api/Komik1/Star Ginseng Store/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Drama",
+        "School Life"
       ],
       "rating": "7.5",
       "total_chapters": 227,
@@ -21825,9 +21828,14 @@
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 227,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T12:54:41Z",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "star-ginseng-store",
+      "source_url": "https://s1.shinigami.mx/series/e4c56a73-cba6-4686-bc3c-00e472e7846e",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Star Ginseng Store/kode/cover.jpg",
+      "description": "Ceritanya tentang Ji Suwon, seorang siswa baru SMA biasa yang memiliki bakat menggambar. Ia jatuh cinta pada seorang gadis yang sudah punya pacar, tetapi kemudian bertemu Seol Hyorim, gadis tercantik di sekolah, dan langsung jatuh cinta pad"
     },
     {
       "manga_id": "4751525f-359c-423a-9fdb-44d40ac8105d",
@@ -24990,9 +24998,9 @@
     {
       "title": "The Game That I Came From",
       "folder": "The Game That I Came From",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "c0b284f3-2754-46e6-9786-7ee2c5bf76ad",
-      "cover": "https://cdn.shinigami.gg/assets/cover/a20e20c844e3.jpeg",
+      "cover": "api/Komik1/The Game That I Came From/Kode/cover.jpg",
       "total_chapters": 226,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -25001,13 +25009,19 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "game",
-        "supernatural"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Game",
+        "Supernatural"
       ],
-      "latest_chapter": 231
+      "latest_chapter": 231,
+      "slug": "the-game-that-i-came-from",
+      "source_url": "https://s1.shinigami.mx/series/c0b284f3-2754-46e6-9786-7ee2c5bf76ad",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T12:55:07Z",
+      "cover_url": "api/Komik1/The Game That I Came From/Kode/cover.jpg",
+      "description": "Jika kau memaksimalkan levelmu dalam game kau bisa mendapatkan kekuatan yang menantang surga dalam kehidupan nyata Player Ling Ce akhirnya mendapatkan hadiah ini melalui kerja kerasnya tetapi akhirnya menerima keterampilan yang paling tidak"
     },
     {
       "manga_id": "088e0611-f9d9-4732-a030-ede3c6f92a03",
@@ -25131,31 +25145,57 @@
       "manga_id": "f70af567-5f45-4859-8222-e41eb10ac169",
       "title": "Swordmaster’s Youngest Son",
       "folder": "Swordmaster’s Youngest Son",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795909686609_cvr1ih.jpg",
+      "cover": "api/Komik1/Swordmaster’s Youngest Son/kode/cover.jpg",
       "country_id": "KR",
       "rating": "9.7",
       "total_chapters": 225,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 225,
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "swordmasters-youngest-son",
+      "source_url": "https://s1.shinigami.mx/series/f70af567-5f45-4859-8222-e41eb10ac169",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural"
+      ],
+      "updated_at": "2026-12-26T12:56:05Z",
+      "cover_url": "api/Komik1/Swordmaster’s Youngest Son/kode/cover.jpg",
+      "description": "Jin Runcandel adalah putra bungsu dari Swordmaster terhebat Setelah dia ditendang keluar dari klan dia mengalami nasib yang tragis Tapi sebelum dia mati seorang Dewa memberinya kesempatan kedua Sekarang dia harus menggunakan kekuatan baruny"
     },
     {
       "manga_id": "c5dcf101-4bbb-4381-b711-0ac99cc058c7",
       "title": "Return of the Legendary Spear Knight",
       "folder": "Return of the Legendary Spear Knight",
-      "cover": "https://cdn.shinigami.gg/assets/cover/91f1ce1964aa.jpeg",
+      "cover": "api/Komik1/Return of the Legendary Spear Knight/kode/cover.jpg",
       "country_id": "KR",
       "rating": "8.2",
       "total_chapters": 225,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 223,
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "return-of-the-legendary-spear-knight",
+      "source_url": "https://s1.shinigami.mx/series/c5dcf101-4bbb-4381-b711-0ac99cc058c7",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "updated_at": "2026-12-26T12:55:35Z",
+      "cover_url": "api/Komik1/Return of the Legendary Spear Knight/kode/cover.jpg",
+      "description": "Ksatria tombak yang tak terkalahkan Bintang yang bersinar dari rumah sang Duke yang menghancurkan stigma bahwa seorang kesatria harus menggunakan pedang Pahlawan hebat yang mengakhiri perang saudara panjang kekaisaran Namanya adalah Joshua "
     },
     {
       "manga_id": "6193d77a-1470-4365-9663-33027409325f",
@@ -25189,9 +25229,9 @@
     {
       "title": "Records Of The Swordsman Scholar",
       "folder": "Records Of The Swordsman Scholar",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "66807052-6729-47e1-8020-a3e15f0e3164",
-      "cover": "https://cdn.shinigami.gg/assets/cover/eb5b20327b13.jpeg",
+      "cover": "api/komik/Records Of The Swordsman Scholar/Label/cover.jpg",
       "total_chapters": 222,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -25200,22 +25240,29 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "murim",
-        "drama",
-        "historical",
-        "wuxia"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Murim",
+        "Drama",
+        "Historical",
+        "Wuxia"
+      ],
+      "slug": "records-of-the-swordsman-scholar",
+      "source_url": "https://s1.shinigami.mx/series/66807052-6729-47e1-8020-a3e15f0e3164",
+      "status": "Ongoing",
+      "latest_chapter": 221,
+      "updated_at": "2026-12-26T12:56:30Z",
+      "cover_url": "api/komik/Records Of The Swordsman Scholar/Label/cover.jpg",
+      "description": "Manhwa Records of the Swordsman Scholar Dari studio Omniscient Reader Viewpoint dan The World After The Fall Cendekiawan Woon Hyun memasuki istana setelah lulus ujian kekaisaran Meskipun dia segera datang untuk meratapi kehidupannya yang mi"
     },
     {
       "title": "The Tutorial Tower Of The Advanced Player",
       "folder": "The Tutorial Tower Of The Advanced Player",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "a9c3cdd6-0ce4-4139-b890-d75bc9703e1f",
-      "cover": "https://cdn.shinigami.gg/assets/cover/f2c43c956605.jpeg",
+      "cover": "api/Komik1/The Tutorial Tower Of The Advanced Player/Kode/cover.jpg",
       "total_chapters": 222,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -25225,20 +25272,26 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "supernatural"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Supernatural"
+      ],
+      "slug": "the-tutorial-tower-of-the-advanced-player",
+      "source_url": "https://s1.shinigami.mx/series/a9c3cdd6-0ce4-4139-b890-d75bc9703e1f",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T12:56:56Z",
+      "cover_url": "api/Komik1/The Tutorial Tower Of The Advanced Player/Kode/cover.jpg",
+      "description": "Suatu hari muncul seekor monster raksasa dan tower megah secara bersamaan Tower tersebut kemudian menghisap sebagian umat manusia secara berkala ke dalam tower tersebut Orangorang yang terhisap ke dalam tower itu disebut sebagai hunter kare"
     },
     {
       "title": "Tale Of A Scribe Who Retires To The Countryside",
       "folder": "Tale Of A Scribe Who Retires To The Countryside",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "a7995d34-514f-4c19-b4b7-b70fcac8a16e",
-      "cover": "https://cdn.shinigami.gg/assets/cover/7aec1c2bdb0d.jpeg",
+      "cover": "api/Komik1/Tale Of A Scribe Who Retires To The Countryside/Kode/cover.jpg",
       "total_chapters": 221,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -25247,21 +25300,27 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "wuxia"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Wuxia"
       ],
-      "latest_chapter": 221
+      "latest_chapter": 221,
+      "slug": "tale-of-a-scribe-who-retires-to-the-countryside",
+      "source_url": "https://s1.shinigami.mx/series/a7995d34-514f-4c19-b4b7-b70fcac8a16e",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T12:57:22Z",
+      "cover_url": "api/Komik1/Tale Of A Scribe Who Retires To The Countryside/Kode/cover.jpg",
+      "description": "Seorang penulis yang gagal dalam ujian nasional direkrut oleh seorang ahli seni bela diri dan suruh untuk mencatat perjalanan hidupnya dalam sebuah buku Melalui perjalanan mereka Son Bin bertemu banyak orang hebat dan dia menemukan jati dir"
     },
     {
       "title": "To Not Die",
       "folder": "To Not Die",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "51c69d86-d2c1-4923-b1e6-8edbfa0c8412",
-      "cover": "https://cdn.shinigami.gg/assets/cover/b6af53e49d38.jpeg",
+      "cover": "api/komik/To Not Die/Label/cover.jpg",
       "total_chapters": 221,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -25270,14 +25329,21 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "martial arts",
-        "drama",
-        "tragedy",
-        "psychological",
-        "crime"
-      ]
+        "Action",
+        "Adventure",
+        "Martial Arts",
+        "Drama",
+        "Tragedy",
+        "Psychological",
+        "Crime"
+      ],
+      "slug": "to-not-die",
+      "source_url": "https://s1.shinigami.mx/series/51c69d86-d2c1-4923-b1e6-8edbfa0c8412",
+      "status": "Ongoing",
+      "latest_chapter": 218,
+      "updated_at": "2026-12-26T12:57:50Z",
+      "cover_url": "api/komik/To Not Die/Label/cover.jpg",
+      "description": "Aku Dajun adalah siswa SMA yang setiap hari dibully di sekolah Dia menemukan sebuah wawancara di TV tepat ketika dia hampir menyerah pada kehidupan Itu dengan seorang pembunuh yang membunuh temanteman sekelas yang menggertaknya Dajun menjad"
     },
     {
       "manga_id": "cfb011d8-43de-401c-8a5e-aab9e255251a",
@@ -25286,16 +25352,29 @@
       "cover": "api/komik/Lightning Degree/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Supernatural",
+        "Wuxia"
       ],
       "rating": "8.8",
       "total_chapters": 220,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "lightning-degree",
+      "source_url": "https://s1.shinigami.mx/series/cfb011d8-43de-401c-8a5e-aab9e255251a",
+      "status": "Ongoing",
+      "latest_chapter": 220,
+      "updated_at": "2026-12-26T12:58:15Z",
+      "cover_url": "api/komik/Lightning Degree/Label/cover.jpg",
+      "description": "RyuYeon kehilangan ayahnya karena penyakit ketika dia baru berusia 10 tahun Dengan keterampilan yang ia pelajari dari ayahnya ia dapat mengukir kayu menjadi patung yang sangat rumit Suatu hari setelah menyelesaikan pahatan orang tuanya RyuY"
     },
     {
       "title": "Arcane Sniper",
@@ -25325,15 +25404,30 @@
       "manga_id": "3c996ae0-dbe9-45ab-9796-7b70cd73116f",
       "title": "Transcension Academy",
       "folder": "Transcension Academy",
-      "cover": "https://cdn.shinigami.gg/assets/image/abce8674-1d17-40c5-b534-8f4bd3a070e7.jpg",
+      "cover": "api/komik/Transcension Academy/Label/cover.jpg",
       "country_id": "KR",
       "rating": "8.6",
       "total_chapters": 220,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "transcension-academy",
+      "source_url": "https://s1.shinigami.mx/series/3c996ae0-dbe9-45ab-9796-7b70cd73116f",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
+      ],
+      "latest_chapter": 218,
+      "updated_at": "2026-12-26T12:58:38Z",
+      "cover_url": "api/komik/Transcension Academy/Label/cover.jpg",
+      "description": "SeoJoon yang telah bekerja menabung untuk melunasi hutang orang tuanya yang telah meninggal dan untuk mengikuti Hunter Academy akhirnya harus menghabiskan semua tabungannya untuk operasi karena kecelakaan Di saat dia sedang berputus asa seb"
     },
     {
       "manga_id": "19985f03-3559-4dc1-a907-6f05f6c2bce9",
@@ -51182,5 +51276,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T12:54:18Z"
+  "updated_at": "2026-12-26T12:58:49Z"
 }
