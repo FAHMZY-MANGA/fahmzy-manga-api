@@ -6,17 +6,30 @@
   "chapter_number": 8,
   "label": "Chapter 8",
   "chapter_label_image": "",
+  "images": [
+    "https://cdn.shinigami.gg/chapter/manga_5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb/chapter_b4104dea-b170-4851-8689-f0cd01571c02/1-bc779e.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb/chapter_b4104dea-b170-4851-8689-f0cd01571c02/2-b70828.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb/chapter_b4104dea-b170-4851-8689-f0cd01571c02/3-4e0a1b.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb/chapter_b4104dea-b170-4851-8689-f0cd01571c02/4-178125.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb/chapter_b4104dea-b170-4851-8689-f0cd01571c02/5-4ff755.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb/chapter_b4104dea-b170-4851-8689-f0cd01571c02/6-6f89e5.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb/chapter_b4104dea-b170-4851-8689-f0cd01571c02/7-641f3a.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb/chapter_b4104dea-b170-4851-8689-f0cd01571c02/8-ece936.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb/chapter_b4104dea-b170-4851-8689-f0cd01571c02/9-6056ce.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb/chapter_b4104dea-b170-4851-8689-f0cd01571c02/10-47ec0d.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb/chapter_b4104dea-b170-4851-8689-f0cd01571c02/11-2d581a.jpg"
+  ],
   "pages": [
-    "api/komik/The Apex of Dragon Mastery/Chapter/cp8/001.jpg",
-    "api/komik/The Apex of Dragon Mastery/Chapter/cp8/002.jpg",
-    "api/komik/The Apex of Dragon Mastery/Chapter/cp8/003.jpg",
-    "api/komik/The Apex of Dragon Mastery/Chapter/cp8/004.jpg",
-    "api/komik/The Apex of Dragon Mastery/Chapter/cp8/005.jpg",
-    "api/komik/The Apex of Dragon Mastery/Chapter/cp8/006.jpg",
-    "api/komik/The Apex of Dragon Mastery/Chapter/cp8/007.jpg",
-    "api/komik/The Apex of Dragon Mastery/Chapter/cp8/008.jpg",
-    "api/komik/The Apex of Dragon Mastery/Chapter/cp8/009.jpg",
-    "api/komik/The Apex of Dragon Mastery/Chapter/cp8/010.jpg",
-    "api/komik/The Apex of Dragon Mastery/Chapter/cp8/011.jpg"
+    "https://cdn.shinigami.gg/chapter/manga_5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb/chapter_b4104dea-b170-4851-8689-f0cd01571c02/1-bc779e.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb/chapter_b4104dea-b170-4851-8689-f0cd01571c02/2-b70828.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb/chapter_b4104dea-b170-4851-8689-f0cd01571c02/3-4e0a1b.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb/chapter_b4104dea-b170-4851-8689-f0cd01571c02/4-178125.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb/chapter_b4104dea-b170-4851-8689-f0cd01571c02/5-4ff755.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb/chapter_b4104dea-b170-4851-8689-f0cd01571c02/6-6f89e5.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb/chapter_b4104dea-b170-4851-8689-f0cd01571c02/7-641f3a.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb/chapter_b4104dea-b170-4851-8689-f0cd01571c02/8-ece936.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb/chapter_b4104dea-b170-4851-8689-f0cd01571c02/9-6056ce.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb/chapter_b4104dea-b170-4851-8689-f0cd01571c02/10-47ec0d.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb/chapter_b4104dea-b170-4851-8689-f0cd01571c02/11-2d581a.jpg"
   ]
 }
