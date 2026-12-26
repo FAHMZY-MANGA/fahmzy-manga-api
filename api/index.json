@@ -19280,7 +19280,7 @@
       "folder": "Never Mind the Heir, I’ll Focus On Healing",
       "source": "shinigami",
       "manga_id": "06f81bef-3156-4781-b0d0-0008d916408d",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795694652240_uy3epj.jpg",
+      "cover": "api/komik/Never Mind the Heir, I’ll Focus On Healing/Kode/cover.jpg",
       "total_chapters": 48,
       "base": "komik",
       "bucket": "komik",
@@ -19289,25 +19289,36 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "adventure",
-        "fantasy",
-        "supernatural",
-        "shounen"
+        "Comedy",
+        "Slice Of Life",
+        "Adventure",
+        "Fantasy",
+        "Supernatural",
+        "Shounen"
       ],
       "latest_chapter": 48,
-      "updated_at": "2026-12-26T06:08:48Z"
+      "updated_at": "2026-12-26T15:10:38Z",
+      "slug": "never-mind-the-heir-ill-focus-on-healing",
+      "source_url": "https://s1.shinigami.mx/series/06f81bef-3156-4781-b0d0-0008d916408d",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Never Mind the Heir, I’ll Focus On Healing/Kode/cover.jpg",
+      "description": "Aku sengaja main game buat healing setelah keluar dari perusahaan yang toksik. Tapi, aku malah masuk dan terjebak di dalam dunia game itu! Kocaknya lagi, aku bukan masuk ke tubuh mage terkuat di game itu—yang bahkan Kaisar pun gak berani ma"
     },
     {
       "manga_id": "d650d69f-152a-4444-83e7-93e83bfa5f4f",
       "title": "Sea of Blood, Mountain of Bones",
       "folder": "Sea of Blood, Mountain of Bones",
-      "cover": "https://cdn.shinigami.gg/assets/image/9524d1c5-d442-47f4-8717-431a49d6819b.jpg",
+      "cover": "api/Komik1/Sea of Blood, Mountain of Bones/kode/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Shounen",
+        "Thriller"
       ],
       "rating": "7.5",
       "total_chapters": 48,
@@ -19317,7 +19328,12 @@
       "kode_dir": "kode",
       "kind": "Manhua",
       "latest_chapter": 47,
-      "updated_at": "2026-12-26T06:08:48Z"
+      "updated_at": "2026-12-26T15:10:50Z",
+      "slug": "sea-of-blood-mountain-of-bones",
+      "source_url": "https://s1.shinigami.mx/series/d650d69f-152a-4444-83e7-93e83bfa5f4f",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Sea of Blood, Mountain of Bones/kode/cover.jpg",
+      "description": "“Gron” adalah satu-satunya mimpi buruk sejati para iblis, seorang pahlawan yang kebrutalannya melampaui kebrutalan mereka sendiri. Ketika ia akhirnya gugur, kekuatan jahat bersukacita, menari-nari di atas makamnya, yakin bahwa terornya tela"
     },
     {
       "title": "Who Let Him Cultivate Immortality!",
@@ -43540,9 +43556,9 @@
     {
       "title": "The Vehement Emperor of Steel",
       "folder": "The Vehement Emperor of Steel",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "3280887e-0592-480c-8270-dce59239babd",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1773125839807_mk3yvw.jpg",
+      "cover": "api/Komik1/The Vehement Emperor of Steel/Kode/cover.jpg",
       "total_chapters": 50,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -43552,21 +43568,27 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "seinen",
-        "isekai",
-        "smut"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Seinen",
+        "Isekai",
+        "Smut"
+      ],
+      "slug": "the-vehement-emperor-of-steel",
+      "source_url": "https://s1.shinigami.mx/series/3280887e-0592-480c-8270-dce59239babd",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:09:27Z",
+      "cover_url": "api/Komik1/The Vehement Emperor of Steel/Kode/cover.jpg",
+      "description": "Nama paling agung di tanah ini: Gauri. Sosok yang melindungi nama itu. Orang-orang menjulukinya Kaisar Besi! Dialah Ko Jin-cheon, jenderal besar terakhir dari Gauri (Goguryeo) yang telah runtuh. Pada saat kekalahan terakhir, ia terjatuh ke "
     },
     {
       "title": "The World-Class Extra’s Walkthrough [Remake]",
       "folder": "The World-Class Extra’s Walkthrough [Remake]",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "a6108224-72a4-4fa4-aa6f-f9de91af91a9",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1774443391408_3t4rlx.jpg",
+      "cover": "api/komik/The World-Class Extra’s Walkthrough [Remake]/Label/cover.jpg",
       "total_chapters": 50,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -43575,14 +43597,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "shounen",
-        "isekai",
-        "psychological"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen",
+        "Isekai",
+        "Psychological"
+      ],
+      "slug": "the-world-class-extras-walkthrough-remake",
+      "source_url": "https://s1.shinigami.mx/series/a6108224-72a4-4fa4-aa6f-f9de91af91a9",
+      "status": "Ongoing",
+      "latest_chapter": 50,
+      "updated_at": "2026-12-26T15:09:40Z",
+      "cover_url": "api/komik/The World-Class Extra’s Walkthrough [Remake]/Label/cover.jpg",
+      "description": "Seorang pria pengangguran melarikan diri dari kehidupannya yang membosankan melalui game God Forsaken World—sampai suatu hari, dia terbangun di dalam game tersebut sebagai pangeran ketiga yang dipermalukan dan kelebihan berat badan, Gillosy"
     },
     {
       "manga_id": "83bcbeb8-0388-4514-a683-c3e28f879be6",
@@ -43738,9 +43767,9 @@
     {
       "title": "The Challenger",
       "folder": "The Challenger",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "1722dc81-1c95-4faa-8308-f1c27e3a5a44",
-      "cover": "https://cdn.shinigami.gg/assets/cover/eb36f464ebbd.jpeg",
+      "cover": "api/komik/The Challenger/Label/cover.jpg",
       "total_chapters": 49,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -43749,13 +43778,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "game",
-        "school life"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Game",
+        "School Life"
+      ],
+      "slug": "the-challenger",
+      "source_url": "https://s1.shinigami.mx/series/1722dc81-1c95-4faa-8308-f1c27e3a5a44",
+      "status": "Ongoing",
+      "latest_chapter": 52,
+      "updated_at": "2026-12-26T15:10:03Z",
+      "cover_url": "api/komik/The Challenger/Label/cover.jpg",
+      "description": "Pecundang Orang lemah Rendahan Panggilan yang diberikan orangorang padaku di kehidupan nyata Namun itu cuman berlaku di dunia nyata Tidak ada alasan untukku juga menjadi Pecundang di dunia game virtual Aku akan menjadi yang terhebat dalam v"
     },
     {
       "title": "The Eunuchs Second Life",
@@ -43783,9 +43819,9 @@
     {
       "title": "The Frostbound Warrior",
       "folder": "The Frostbound Warrior",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d5606993-0d4d-41cc-841d-ce412e4e827c",
-      "cover": "https://cdn.shinigami.gg/assets/image/6f4297ae-ad09-440c-8589-3237cb542495.jpg",
+      "cover": "api/komik/The Frostbound Warrior/Label/cover.jpg",
       "total_chapters": 49,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -43794,11 +43830,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama"
+      ],
+      "slug": "the-frostbound-warrior",
+      "source_url": "https://s1.shinigami.mx/series/d5606993-0d4d-41cc-841d-ce412e4e827c",
+      "status": "Ongoing",
+      "latest_chapter": 49,
+      "updated_at": "2026-12-26T15:10:15Z",
+      "cover_url": "api/komik/The Frostbound Warrior/Label/cover.jpg",
+      "description": "Cheok Ryugeom, pendekar pedang terhebat Goryeo, terjun dari tebing bersama musuhnya, mengorbankan dirinya untuk gurunya. Membeku dalam es selama 900 tahun, ia terbangun di era modern—pembalasan dendamnya baru saja dimulai."
     },
     {
       "manga_id": "ff19dc2e-fc57-489d-853c-bec2465fa87d",
@@ -43807,16 +43850,27 @@
       "cover": "api/komik/Life, Once Again!/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Slice Of Life",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Tragedy"
       ],
       "rating": "8.8",
       "total_chapters": 49,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "life-once-again",
+      "source_url": "https://s1.shinigami.mx/series/ff19dc2e-fc57-489d-853c-bec2465fa87d",
+      "status": "Ongoing",
+      "latest_chapter": 49,
+      "updated_at": "2026-12-26T15:09:51Z",
+      "cover_url": "api/komik/Life, Once Again!/Label/cover.jpg",
+      "description": "Hanmaru 45 tahun yang mati karena kecelakaan saat bekerja tibatiba terbangun di pangkuan seorang gadis montok cantik mulus aduhai njirr manteb bet pokoknya si dewiyaa baca aja dulu baru komen ini yang garap mangataleco jadi baca aja dulu ag"
     },
     {
       "manga_id": "e0cdd115-4fba-4cdc-afbb-e2702c2b933a",
@@ -43941,9 +43995,9 @@
     {
       "title": "The Return Of Apocalypses Tyrant",
       "folder": "The Return Of Apocalypses Tyrant",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "53673888-2605-4c0b-b9fa-6ca78e2e3399",
-      "cover": "https://cdn.shinigami.gg/assets/cover/03decc90b74f.png",
+      "cover": "api/komik/The Return Of Apocalypses Tyrant/Label/cover.jpg",
       "total_chapters": 48,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -43952,12 +44006,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama"
+      ],
+      "slug": "the-return-of-apocalypses-tyrant",
+      "source_url": "https://s1.shinigami.mx/series/53673888-2605-4c0b-b9fa-6ca78e2e3399",
+      "status": "Ongoing",
+      "latest_chapter": 48,
+      "updated_at": "2026-12-26T15:11:16Z",
+      "cover_url": "api/komik/The Return Of Apocalypses Tyrant/Label/cover.jpg",
+      "description": "25 tahun setelah terbukanya Gerbang Neraka umat manusia telah musnah kecuali satu orang Namgung yang kembali tiga hari sebelum Gerbang Neraka dibuka setelah menyelesaikan misi bersumpah untuk melindungi putrinya yang bersatu kembali Dia mul"
     },
     {
       "title": "The Saint Levels up Through Necromancy",
@@ -44038,20 +44099,32 @@
       "manga_id": "23fc27b2-aa1e-4975-a278-447a29c9a06c",
       "title": "Movies Are Real",
       "folder": "Movies Are Real",
-      "cover": "https://cdn.shinigami.gg/assets/cover/4e1d6bf6d8a3.jpeg",
+      "cover": "api/komik/Movies Are Real/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Psychological",
+        "Mystery"
       ],
       "rating": "8.8",
       "total_chapters": 48,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "latest_chapter": 48
+      "latest_chapter": 48,
+      "slug": "movies-are-real",
+      "source_url": "https://s1.shinigami.mx/series/23fc27b2-aa1e-4975-a278-447a29c9a06c",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:10:27Z",
+      "cover_url": "api/komik/Movies Are Real/kode/cover.jpg",
+      "description": "hal ini hanya terjadi pada dirinya Namun saat itulah melalui keadaan misterius lokasi syuting menjadi kenyataan selama pembuatan film Selagi sutradara belum mengatakan CUT selama pengambilan film singkat itu dia bukan seorang aktor tetapi b"
     },
     {
       "title": "Demon’s Crest",
@@ -44082,9 +44155,9 @@
     {
       "title": "Superhuman Game Broadcast (Echoes of the Reverse Planet)",
       "folder": "Superhuman Game Broadcast (Echoes of the Reverse Planet)",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "676714eb-edb5-4932-823e-063dcc854fea",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771063770178_g5jdev.jpg",
+      "cover": "api/Komik1/Superhuman Game Broadcast (Echoes of the Reverse Planet)/Kode/cover.jpg",
       "total_chapters": 48,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -44093,15 +44166,21 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "tragedy",
-        "shounen",
-        "psychological"
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Tragedy",
+        "Shounen",
+        "Psychological"
       ],
-      "latest_chapter": 47
+      "latest_chapter": 47,
+      "slug": "superhuman-game-broadcast-echoes-of-the-reverse-planet",
+      "source_url": "https://s1.shinigami.mx/series/676714eb-edb5-4932-823e-063dcc854fea",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:11:03Z",
+      "cover_url": "api/Komik1/Superhuman Game Broadcast (Echoes of the Reverse Planet)/Kode/cover.jpg",
+      "description": "Suatu hari, Baek Woohyun, seorang mahasiswa biasa, dipindahkan ke dimensi game realitas virtual online paling populer di dunia, Reverse Planet, lalu kembali lagi. Kepulangan yang selama ini ia impikan… Namun, game sialan ini masih beroperas"
     },
     {
       "manga_id": "3ac41255-dfea-4cb2-87ac-ffc82f0327e1",
@@ -55009,5 +55088,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:09:17Z"
+  "updated_at": "2026-12-26T15:11:26Z"
 }
