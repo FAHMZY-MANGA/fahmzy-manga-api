@@ -4377,12 +4377,23 @@
       "bucket": "komik2",
       "manga_id": "",
       "source": "komiknesia",
-      "cover": "https://i0.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-19234-1797800156-720x1024.jpg",
-      "total_chapters": 12,
+      "cover": "api/komik2/Suterare Ouji ga Saizensen de Tekikoku no Heishi wo Chiryou Shitara Jitsu wa Dainana Oujo datta Ken/Kode/cover.jpg",
+      "total_chapters": 32,
       "latest_chapter": 12,
-      "updated_at": "2026-12-26T05:07:12Z",
+      "updated_at": "2026-12-26T09:02:50Z",
       "kode_dir": "Kode",
-      "source_url": "https://komiknesia.web.id/manga/suterare-ouji-ga-saizensen-de-tekikoku-no-heishi-wo-chiryou-shitara-jitsu-wa-dainana-oujo-datta-ken/"
+      "source_url": "https://komiknesia.web.id/manga/suterare-ouji-ga-saizensen-de-tekikoku-no-heishi-wo-chiryou-shitara-jitsu-wa-dainana-oujo-datta-ken/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adult",
+        "Ecchi",
+        "Fantasy",
+        "Harem"
+      ],
+      "cover_url": "api/komik2/Suterare Ouji ga Saizensen de Tekikoku no Heishi wo Chiryou Shitara Jitsu wa Dainana Oujo datta Ken/Kode/cover.jpg",
+      "description": "Dibuang dari istana karena dianggap tidak berguna, sang pangeran dikirim ke garis depan sebagai petugas medis. Alih-alih tunduk pada kebencian, ia memilih menyelamatkan semua yang bisa diselamatkan, termasuk prajurit musuh. Aksinya bikin ge"
     },
     {
       "folder": "Hito no Kokoro ga Yomeru Kanojo no Hanashi",
@@ -7867,13 +7878,23 @@
     {
       "title": "Gakuen no Madonna no Watanabe san ga, Naze ka Maishu Yotei wo Kitekuru",
       "folder": "Gakuen no Madonna no Watanabe san ga, Naze ka Maishu Yotei wo Kitekuru",
-      "cover": "https://img.mangaku.top/upload5/gakuen-no-madonna-no-watanabe-san-g/13/2026-12-13/1.webp",
-      "total_chapters": 13,
-      "source": "komiknesia.web.id",
-      "updated_at": "2026-12-17T17:35:29Z",
+      "cover": "api/komik/Gakuen no Madonna no Watanabe san ga, Naze ka Maishu Yotei wo Kitekuru/kode/cover.jpg",
+      "total_chapters": 25,
+      "source": "komiknesia",
+      "updated_at": "2026-12-26T09:02:59Z",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/gakuen-no-madonna-no-watanabe-san-ga-naze-ka-maishu-yotei-wo-kitekuru/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Romance",
+        "School Life",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/komik/Gakuen no Madonna no Watanabe san ga, Naze ka Maishu Yotei wo Kitekuru/kode/cover.jpg",
+      "description": "Di sebuah SMA yang reputasinya cukup bergengsi, Watanabe dikenal sebagai madonna sekolah yang anggun, pintar, dan selalu jadi pusat perhatian. Anehnya, setiap awal minggu ia rutin menghampiri seorang siswa biasa dan menanyakan jadwalnya den"
     },
     {
       "title": "Isekai Tensei Slum Machi kara no Nariagari – Saishuya Ryou wo shite Gohan Tabete Slow Life surun da",
@@ -7922,13 +7943,23 @@
     {
       "title": "Ore Wa Benkyo Ga Shitai Dake Nanoni!",
       "folder": "Ore Wa Benkyo Ga Shitai Dake Nanoni!",
-      "source": "komik",
-      "cover": "https://images.komiknesia.biz.id/komiku/upload5/ore-wa-benkyo-ga-shitai-dake-nanoni/12/2026-12-07/1.webp",
-      "total_chapters": 12,
-      "updated_at": "2026-12-17T17:35:29Z",
+      "source": "komiknesia",
+      "cover": "api/komik/Ore Wa Benkyo Ga Shitai Dake Nanoni!/kode/cover.jpg",
+      "total_chapters": 15,
+      "updated_at": "2026-12-26T09:02:41Z",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/ore-wa-benkyo-ga-shitai-dake-nanoni/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "School Life"
+      ],
+      "cover_url": "api/komik/Ore Wa Benkyo Ga Shitai Dake Nanoni!/kode/cover.jpg",
+      "description": "Seorang siswa bernama Haruto hanya memiliki satu tujuan sederhana, yaitu belajar dengan tenang dan meraih hasil terbaik di sekolah. Ia berusaha menjaga rutinitasnya tetap teratur, menjauhi drama, serta tidak membiarkan urusan perasaan mengg"
     },
     {
       "title": "Yami Sute Ana",
@@ -35983,12 +36014,25 @@
     {
       "title": "Isekai Saikouhou no Guild Leader",
       "folder": "Isekai Saikouhou no Guild Leader",
-      "cover": "https://img.mangaku.top/upload5/isekai-saikouhou-no-guild-leader/41.2/2026-12-13/1.webp",
-      "total_chapters": 12,
-      "source": "komiknesia.web.id",
+      "cover": "api/komik/Isekai Saikouhou no Guild Leader/kode/cover.jpg",
+      "total_chapters": 70,
+      "source": "komiknesia",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/isekai-saikouhou-no-guild-leader/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Fantasy",
+        "Harem",
+        "Isekai",
+        "Mature",
+        "Reincarnation"
+      ],
+      "updated_at": "2026-12-26T09:02:30Z",
+      "cover_url": "api/komik/Isekai Saikouhou no Guild Leader/kode/cover.jpg",
+      "description": "Cerita ini mengisahkan seorang pemuda yang secara tiba-tiba terbangun di dunia paralel yang dipenuhi dengan sihir dan monster. Ia memulai perjalanannya dengan mendirikan sebuah guild yang bertujuan untuk melindungi para petualang dan memaju"
     },
     {
       "title": "I Became the Ultimate Necromancer Through the Cursed Skill Undeadification",
@@ -36237,12 +36281,28 @@
     {
       "title": "Yuusha-sama, Sakuya mo Otanoshimi deshita ne",
       "folder": "Yuusha-sama, Sakuya mo Otanoshimi deshita ne",
-      "cover": "https://img.mangaku.top/upload5/yuusha-sama-sakuya-mo-otanoshimi-de/60.5/2026-12-13/1.webp",
-      "total_chapters": 11,
-      "source": "komiknesia.web.id",
+      "cover": "api/Komik1/Yuusha-sama, Sakuya mo Otanoshimi deshita ne/kode/cover.jpg",
+      "total_chapters": 65,
+      "source": "komiknesia",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/yuusha-sama-sakuya-mo-otanoshimi-deshita-ne/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adult",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Harem",
+        "Romance",
+        "Seinen"
+      ],
+      "updated_at": "2026-12-26T09:02:16Z",
+      "cover_url": "api/Komik1/Yuusha-sama, Sakuya mo Otanoshimi deshita ne/kode/cover.jpg",
+      "description": "Cerita ini mengikuti petualangan Sakuya, seorang pahlawan muda yang baru saja menyelesaikan misi penyelamatan dunia. Setelah perjuangan panjang, Sakuya menemukan bahwa kebahagiaan sejati tidak hanya dari kemenangan, tapi juga dari kebersama"
     },
     {
       "title": "Apocalypse Smuggler Trading Spicy Strips for Gold Bars",
@@ -38100,6 +38160,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T09:02:06Z",
+  "updated_at": "2026-12-26T09:03:07Z",
   "home_new_highlight": true
 }
