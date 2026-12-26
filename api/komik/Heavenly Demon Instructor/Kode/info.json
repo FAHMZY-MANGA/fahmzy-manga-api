@@ -1,22 +1,7 @@
 {
-  "manga_id": "bfd64eb0-c36c-4c78-b350-843d9451c9c6",
   "title": "Heavenly Demon Instructor",
   "folder": "Heavenly Demon Instructor",
-  "cover": "api/komik/Heavenly Demon Instructor/Label/cover.jpg",
-  "country_id": "KR",
-  "genres": [
-    "comedy",
-    "action",
-    "adventure",
-    "fantasy",
-    "martial arts",
-    "drama",
-    "supernatural",
-    "isekai"
-  ],
-  "rating": "7",
-  "description": "Seperti manhwamanhwa yang sedang trend dengan latar belakang Dungeon dan Hunter 2 Tahun yang lalu Portal yang menghubungkan bumi dan dunia lain muncul di seluruh dunia MC seorang support ampas tanpa kekuatan bertarung yang selalu di Roasting temannya tapi kemudian Mc tidak sengaja menjumpai jiwa seorang pemimpin Kultus Divine Heavenly DemonHeavenly Demon Takdir apakah yang menunggu sang MC apakah MC akan di ajari cara bertarung oleh sang Heavenly demon atau Digendong Ikuti ceritanya hanya di KOMIKCASTCOM bukan yang lain",
-  "total_chapters": 105,
+  "manga_id": "bfd64eb0-c36c-4c78-b350-843d9451c9c6",
   "chapters": [
     {
       "chapter_id": "6702a3c3-82ec-47ff-abeb-eb177ffff512",
@@ -753,5 +738,9 @@
       "folder": "cp105",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 105,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/cover/f42f61a048c1.jpeg"
 }
