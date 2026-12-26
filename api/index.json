@@ -20997,7 +20997,7 @@
       "folder": "Infinity Mailman",
       "source": "shinigami",
       "manga_id": "d63ec2a2-5f5e-4838-ba6c-d830c0a1fba7",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785597568702_7kid7q.jpg",
+      "cover": "api/komik/Infinity Mailman/Kode/cover.jpg",
       "total_chapters": 29,
       "base": "komik",
       "bucket": "komik",
@@ -21006,15 +21006,20 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "horror",
-        "supernatural",
-        "mystery"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Horror",
+        "Supernatural",
+        "Mystery"
       ],
       "latest_chapter": 29,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T15:47:27Z",
+      "slug": "infinity-mailman",
+      "source_url": "https://s1.shinigami.mx/series/d63ec2a2-5f5e-4838-ba6c-d830c0a1fba7",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Infinity Mailman/Kode/cover.jpg",
+      "description": "Zhao Ke adalah seorang koki kelas atas yang mendapatkan kiriman paket yang memiliki perangko aneh, perangko aneh itu bersinar dan mengirimkan Zhao ke ke suatu tempat. Disana Zhao Ke dan beberapa orang lainnya diberitahukan bahwa mereka terp"
     },
     {
       "title": "Surviving as a Fourth-Class Extra in a Ruined World",
@@ -22012,22 +22017,27 @@
       "folder": "Rebel of the Doomsday Academy",
       "source": "shinigami",
       "manga_id": "1aa1bdf7-3b58-4e01-bbac-81dbbd513085",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795779998205_lbk3vo.jpg",
+      "cover": "api/Komik1/Rebel of the Doomsday Academy/Kode/cover.jpg",
       "total_chapters": 29,
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 29,
-      "updated_at": "2026-12-25T21:08:09Z",
+      "updated_at": "2026-12-26T15:47:36Z",
       "kode_dir": "Kode",
       "country_id": "CN",
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "school life",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "School Life",
+        "Shounen"
+      ],
+      "slug": "rebel-of-the-doomsday-academy",
+      "source_url": "https://s1.shinigami.mx/series/1aa1bdf7-3b58-4e01-bbac-81dbbd513085",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Rebel of the Doomsday Academy/Kode/cover.jpg",
+      "description": "Kanata Kambayashi dan adik perempuannya dibawa ke sebuah fasilitas untuk anak yatim piatu berbakat setelah kehilangan orang tua mereka. Berusaha keras memenuhi harapan sang direktur—yang ia anggap layaknya seorang ayah—Kanata mendedikasikan"
     },
     {
       "title": "Damn Reincarnation 2",
@@ -49427,9 +49437,9 @@
     {
       "title": "Kijin Gentoushou",
       "folder": "Kijin Gentoushou",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "2e757fc2-38ca-4527-b3e0-d9de8eaef57e",
-      "cover": "https://cdn.shinigami.gg/assets/image/69fb2c3b-a246-4983-958d-8b1fc77b5246.jpg",
+      "cover": "api/komik/Kijin Gentoushou/Kode/cover.jpg",
       "total_chapters": 36,
       "base": "komik",
       "bucket": "komik",
@@ -49439,14 +49449,20 @@
       "rating": "7.5",
       "kind": "Manga",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "tragedy",
-        "historical"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Tragedy",
+        "Historical"
+      ],
+      "slug": "kijin-gentoushou",
+      "source_url": "https://s1.shinigami.mx/series/2e757fc2-38ca-4527-b3e0-d9de8eaef57e",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:47:14Z",
+      "cover_url": "api/komik/Kijin Gentoushou/Kode/cover.jpg",
+      "description": "Pada zaman Edo, hiduplah seorang gadis kuil bernama \"Itsukihime\" di desa pegunungan Kadono. Jinta, seorang pemuda yang bertindak sebagai penjaga gadis kuil tersebut meskipun ia orang asing, bertemu dengan iblis misterius yang berbicara tent"
     },
     {
       "manga_id": "887d8064-1be0-4810-ac92-ce205231d62f",
@@ -49523,9 +49539,9 @@
     {
       "title": "Surviving the Inverted World with Omnipotent Skills",
       "folder": "Surviving the Inverted World with Omnipotent Skills",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "1055677c-1a87-4593-a18e-f8d774f4108a",
-      "cover": "https://cdn.shinigami.gg/assets/image/a5e24537-1fbd-4c46-bca3-86b862107b6d.jpg",
+      "cover": "api/komik/Surviving the Inverted World with Omnipotent Skills/Label/cover.jpg",
       "total_chapters": 29,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49534,17 +49550,24 @@
       "rating": "7.5",
       "kind": "Manga",
       "genres": [
-        "action",
-        "fantasy",
-        "drama"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "surviving-the-inverted-world-with-omnipotent-skills",
+      "source_url": "https://s1.shinigami.mx/series/1055677c-1a87-4593-a18e-f8d774f4108a",
+      "status": "Ongoing",
+      "latest_chapter": 29,
+      "updated_at": "2026-12-26T15:47:53Z",
+      "cover_url": "api/komik/Surviving the Inverted World with Omnipotent Skills/Label/cover.jpg",
+      "description": "Suatu hari di puncak popularitasnya Azure Land game online terbaik di dunia tibatiba mengumumkan penutupannya Sementara para player masih terkejut dengan berita mendadak tersebut Kakitsubata Shizuya Commander legendaris dalam game tersebut "
     },
     {
       "title": "The Amber Sword",
       "folder": "The Amber Sword",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "16e4afec-49db-4ea0-bb7d-938ac6a8a66d",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1781073931922_gvk0pm.jpg",
+      "cover": "api/komik/The Amber Sword/Label/cover.jpg",
       "total_chapters": 29,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49553,19 +49576,26 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "shounen",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen",
+        "Isekai"
+      ],
+      "slug": "the-amber-sword",
+      "source_url": "https://s1.shinigami.mx/series/16e4afec-49db-4ea0-bb7d-938ac6a8a66d",
+      "status": "Ongoing",
+      "latest_chapter": 29,
+      "updated_at": "2026-12-26T15:48:02Z",
+      "cover_url": "api/komik/The Amber Sword/Label/cover.jpg",
+      "description": "Su Fei bereinkarnasi menjadi bangsawan melarat bernama Brando, membawa ingatan lamanya sebagai prajurit veteran dan kembali ke dunia game “Amber Sword”, tempat dia dulu berjuang hingga mati. Di tengah kerajaan yang hampir musnah dan banyakn"
     },
     {
       "title": "The Berserker’s Second Playthrough",
       "folder": "The Berserker’s Second Playthrough",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "92aad084-4111-4fb5-b17d-70132bc916cb",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1772056287407_y5lf4u.webp",
+      "cover": "api/komik/The Berserker’s Second Playthrough/Label/cover.jpg",
       "total_chapters": 29,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49574,25 +49604,32 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "seinen",
-        "supernatural",
-        "mature",
-        "tragedy",
-        "isekai",
-        "psychological"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Seinen",
+        "Supernatural",
+        "Mature",
+        "Tragedy",
+        "Isekai",
+        "Psychological"
+      ],
+      "slug": "the-berserkers-second-playthrough",
+      "source_url": "https://s1.shinigami.mx/series/92aad084-4111-4fb5-b17d-70132bc916cb",
+      "status": "Ongoing",
+      "latest_chapter": 29,
+      "updated_at": "2026-12-26T15:48:11Z",
+      "cover_url": "api/komik/The Berserker’s Second Playthrough/Label/cover.jpg",
+      "description": "Sang protagonis, yang telah merasuki tubuh seorang berserker dalam game, akhirnya berhasil mengalahkan Raja Iblis Agung dan menyelesaikan cerita setelah melewati berbagai peristiwa. Ia mengira semuanya telah usai. Namun, yang terpampang di "
     },
     {
       "title": "The Hero Starts Over at the Academy",
       "folder": "The Hero Starts Over at the Academy",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "87dc9960-e307-4c4d-b793-f464ac8ce884",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1786638719252_uu151s.png",
+      "cover": "api/komik/The Hero Starts Over at the Academy/Label/cover.jpg",
       "total_chapters": 29,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49601,13 +49638,20 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "school life",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Shounen"
+      ],
+      "slug": "the-hero-starts-over-at-the-academy",
+      "source_url": "https://s1.shinigami.mx/series/87dc9960-e307-4c4d-b793-f464ac8ce884",
+      "status": "Ongoing",
+      "latest_chapter": 29,
+      "updated_at": "2026-12-26T15:48:21Z",
+      "cover_url": "api/komik/The Hero Starts Over at the Academy/Label/cover.jpg",
+      "description": "Misato Kyoichiro, pemimpin kelompok petualang terkuat, “Golden Seekers,” dikhianati oleh rekan-rekannya dan dibiarkan mati. “Aku tidak akan mati begitu saja!!” Di saat-saat terakhirnya, ia mengaktifkan mantra reinkarnasi. Kyoichiro berhasil"
     },
     {
       "title": "The Regressor Protects Only Me",
@@ -49842,9 +49886,9 @@
     {
       "title": "The Retired Killer Wants a Quiet Life",
       "folder": "The Retired Killer Wants a Quiet Life",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "26cd5c76-5c6f-4630-af08-706ded3f2daa",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1788598686347_13ovr7.png",
+      "cover": "api/komik/The Retired Killer Wants a Quiet Life/Label/cover.jpg",
       "total_chapters": 28,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49853,16 +49897,23 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "shounen"
-      ]
+        "Action",
+        "Shounen"
+      ],
+      "slug": "the-retired-killer-wants-a-quiet-life",
+      "source_url": "https://s1.shinigami.mx/series/26cd5c76-5c6f-4630-af08-706ded3f2daa",
+      "status": "Ongoing",
+      "latest_chapter": 28,
+      "updated_at": "2026-12-26T15:46:44Z",
+      "cover_url": "api/komik/The Retired Killer Wants a Quiet Life/Label/cover.jpg",
+      "description": "Dikenal dengan kode nama Sev, Yu Ji-an adalah agen peringkat S dari Rest, sebuah organisasi pembunuh bayaran pemerintah yang sangat rahasia. Setelah menyelesaikan misi ke-300—sebuah pencapaian pertama dalam sejarah organisasi tersebut—ia ak"
     },
     {
       "title": "The Villain’s Profiler",
       "folder": "The Villain’s Profiler",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "4e9c7109-bc3c-4cd2-849e-f71c56426fc7",
-      "cover": "https://cdn.shinigami.gg/assets/image/cf34a1a6-f72b-4d09-88ff-65768db2b216.jpg",
+      "cover": "api/komik/The Villain’s Profiler/Label/cover.jpg",
       "total_chapters": 28,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49871,17 +49922,24 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "drama",
-        "supernatural"
-      ]
+        "Action",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "the-villains-profiler",
+      "source_url": "https://s1.shinigami.mx/series/4e9c7109-bc3c-4cd2-849e-f71c56426fc7",
+      "status": "Ongoing",
+      "latest_chapter": 28,
+      "updated_at": "2026-12-26T15:46:53Z",
+      "cover_url": "api/komik/The Villain’s Profiler/Label/cover.jpg",
+      "description": "Shin Hyuk kehilangan ibunya karena dibunuh oleh seorang pembunuh dan tak lama kemudian mengalami kecelakaan yang menghancurkan hidupnya. Namun, tepat saat tubuhnya jatuh ke dalam koma, pikirannya dipindahkan ke sebuah alam misterius, tempat"
     },
     {
       "title": "The Yaksha of Joseon",
       "folder": "The Yaksha of Joseon",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "689ee494-17d1-42ef-bc39-133b95904156",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1779261097938_6lcy1x.png",
+      "cover": "api/komik/The Yaksha of Joseon/Label/cover.jpg",
       "total_chapters": 28,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49890,12 +49948,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "supernatural",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural",
+        "Shounen"
+      ],
+      "slug": "the-yaksha-of-joseon",
+      "source_url": "https://s1.shinigami.mx/series/689ee494-17d1-42ef-bc39-133b95904156",
+      "status": "Ongoing",
+      "latest_chapter": 28,
+      "updated_at": "2026-12-26T15:47:02Z",
+      "cover_url": "api/komik/The Yaksha of Joseon/Label/cover.jpg",
+      "description": "“Jadilah anjing pemburu Joseon. Ini adalah perintah kerajaan.” Dalam sekejap, perdamaian hancur. Atas panggilan raja, dua orang dipaksa untuk menjadi Yaksha—penegak hukum kejam yang terikat pada tahta. Namun seiring kekacauan bangkit dan ke"
     },
     {
       "manga_id": "52d488d1-81be-4e16-8ebc-286843e9e1b4",
@@ -87536,12 +87601,12 @@
       "is_new": true
     }
   ],
-  "total": 3934,
+  "total": 3925,
   "total_komik": 2293,
   "buckets": [
     "komik",
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:46:35Z"
+  "updated_at": "2026-12-26T15:48:31Z"
 }
