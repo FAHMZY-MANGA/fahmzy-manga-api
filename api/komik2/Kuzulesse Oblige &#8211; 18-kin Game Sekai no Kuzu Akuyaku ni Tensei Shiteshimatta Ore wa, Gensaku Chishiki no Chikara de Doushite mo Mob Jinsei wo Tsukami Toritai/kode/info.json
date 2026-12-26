@@ -3,26 +3,52 @@
   "title": "Kuzulesse Oblige &#8211; 18-kin Game Sekai no Kuzu Akuyaku ni Tensei Shiteshimatta Ore wa, Gensaku Chishiki no Chikara de Doushite mo Mob Jinsei wo Tsukami Toritai",
   "folder": "Kuzulesse Oblige &#8211; 18-kin Game Sekai no Kuzu Akuyaku ni Tensei Shiteshimatta Ore wa, Gensaku Chishiki no Chikara de Doushite mo Mob Jinsei wo Tsukami Toritai",
   "bucket": "komik2",
-  "cover": "api/komik2/Kuzulesse Oblige &#8211; 18-kin Game Sekai no Kuzu Akuyaku ni Tensei Shiteshimatta Ore wa, Gensaku Chishiki no Chikara de Doushite mo Mob Jinsei wo Tsukami Toritai/Label/cover.jpg",
+  "cover": "api/komik2/Kuzulesse Oblige &#8211; 18-kin Game Sekai no Kuzu Akuyaku ni Tensei Shiteshimatta Ore wa, Gensaku Chishiki no Chikara de Doushite mo Mob Jinsei wo Tsukami Toritai/kode/cover.jpg",
   "country_id": "JP",
-  "genres": [],
+  "genres": [
+    "Action",
+    "Comedy",
+    "Ecchi",
+    "Fantasy",
+    "Harem",
+    "Isekai",
+    "Magic",
+    "Reincarnation",
+    "Romance",
+    "School Life",
+    "Seinen"
+  ],
   "rating": "8.5",
-  "description": "Baca Kuzulesse Oblige &#8211; 18-kin Game Sekai no Kuzu Akuyaku ni Tensei Shiteshimatta Ore wa, Gensaku Chishiki no Chikara de Doushite mo Mob Jinsei wo Tsukami Toritai bahasa Indonesia di FAHMZY.",
-  "total_chapters": 48,
+  "description": "Seorang gamer tiba-tiba terbangun sebagai penjahat paling busuk di dunia gim 18+ yang dulu ia tamatkan berkali-kali. Alih-alih mengejar kejayaan, ia menargetkan hidup damai sebagai figur latar, menghindari semua heroine dan karakter penakluk yang berbahaya. Dengan hafalan rute, flag, dan jebakan tersembunyi, ia merombak kebiasaan si penjahat, menutup peluang skandal, serta memutar strategi supaya setiap bendera menuju akhir buruk tidak pernah terangkat.\n\nNamun semakin ia low profile, semakin semesta gim memunculkan rute rahasia dan variabel liar. Reputasi barunya sebagai bangsawan busuk yang tiba-tiba “waras” justru menarik perhatian. Dari menolong NPC kelas bawah sampai menantang aristokrat predator, ia menciptakan versi baru dari noblesse oblige ala “kuzu”. Di persimpangan antara tetap jadi mob tak terlihat atau menulis ulang naskah gim, ia harus memilih nasib yang tidak pernah ditawarkan oleh karya aslinya.",
+  "total_chapters": 52,
   "chapters": [
     {
-      "chapter_id": "https://komiknesia.web.id/oaite-wa-ippan-no-kata-desu-chapter-1/",
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "total_pages": 63
+      "chapter_url": "https://komiknesia.web.id/kuzulesse-oblige-18-kin-game-sekai-no-kuzu-akuyaku-ni-tensei-shiteshimatta-ore-wa-gensaku-chishiki-no-chikara-de-doushite-mo-mob-jinsei-wo-tsukami-toritai-chapter-1/",
+      "date": "Juni 5, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/oaite-wa-ippan-no-kata-desu-chapter-2/",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "total_pages": 25
+      "chapter_url": "https://komiknesia.web.id/kuzulesse-oblige-18-kin-game-sekai-no-kuzu-akuyaku-ni-tensei-shiteshimatta-ore-wa-gensaku-chishiki-no-chikara-de-doushite-mo-mob-jinsei-wo-tsukami-toritai-chapter-2/",
+      "date": "Juni 18, 2026"
+    },
+    {
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "chapter_url": "https://komiknesia.web.id/kuzulesse-oblige-18-kin-game-sekai-no-kuzu-akuyaku-ni-tensei-shiteshimatta-ore-wa-gensaku-chishiki-no-chikara-de-doushite-mo-mob-jinsei-wo-tsukami-toritai-chapter-3/",
+      "date": "Juni 18, 2026"
+    },
+    {
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "chapter_url": "https://komiknesia.web.id/kuzulesse-oblige-18-kin-game-sekai-no-kuzu-akuyaku-ni-tensei-shiteshimatta-ore-wa-gensaku-chishiki-no-chikara-de-doushite-mo-mob-jinsei-wo-tsukami-toritai-chapter-4/",
+      "date": "Juni 25, 2026"
     },
     {
       "chapter_id": "https://komiknesia.web.id/nakama-ni-uragirare-shokei-sareta-shireijutsushi-undead-ka-shiteita-eiyuu-10000-nin-o-sosei-shi-saikyou-no-oukoku-o-tsukuri-fukushuu-o-kaishi-suru-anei-no-gyokuza-ni-eirei-wa-tsudou-chapter-4-1/",
@@ -46,18 +72,18 @@
       "total_pages": 14
     },
     {
-      "chapter_id": "https://komiknesia.web.id/majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru-chapter-5/",
       "chapter_number": 5,
       "label": "Chapter 5",
       "folder": "cp5",
-      "total_pages": 72
+      "chapter_url": "https://komiknesia.web.id/kuzulesse-oblige-18-kin-game-sekai-no-kuzu-akuyaku-ni-tensei-shiteshimatta-ore-wa-gensaku-chishiki-no-chikara-de-doushite-mo-mob-jinsei-wo-tsukami-toritai-chapter-5/",
+      "date": "Juli 1, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru-chapter-6/",
       "chapter_number": 6,
       "label": "Chapter 6",
       "folder": "cp6",
-      "total_pages": 58
+      "chapter_url": "https://komiknesia.web.id/kuzulesse-oblige-18-kin-game-sekai-no-kuzu-akuyaku-ni-tensei-shiteshimatta-ore-wa-gensaku-chishiki-no-chikara-de-doushite-mo-mob-jinsei-wo-tsukami-toritai-chapter-6/",
+      "date": "Juli 10, 2026"
     },
     {
       "chapter_id": "https://komiknesia.web.id/sore-wa-furitsumoru-yuki-no-you-na-chapter-6-2/",
@@ -74,11 +100,11 @@
       "total_pages": 12
     },
     {
-      "chapter_id": "https://komiknesia.web.id/majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru-chapter-7/",
       "chapter_number": 7,
       "label": "Chapter 7",
       "folder": "cp7",
-      "total_pages": 62
+      "chapter_url": "https://komiknesia.web.id/kuzulesse-oblige-18-kin-game-sekai-no-kuzu-akuyaku-ni-tensei-shiteshimatta-ore-wa-gensaku-chishiki-no-chikara-de-doushite-mo-mob-jinsei-wo-tsukami-toritai-chapter-7/",
+      "date": "Juli 17, 2026"
     },
     {
       "chapter_id": "https://komiknesia.web.id/sore-wa-furitsumoru-yuki-no-you-na-chapter-7-1/",
@@ -95,11 +121,11 @@
       "total_pages": 21
     },
     {
-      "chapter_id": "https://komiknesia.web.id/koisuru-shikabane-chapter-8/",
       "chapter_number": 8,
       "label": "Chapter 8",
       "folder": "cp8",
-      "total_pages": 27
+      "chapter_url": "https://komiknesia.web.id/kuzulesse-oblige-18-kin-game-sekai-no-kuzu-akuyaku-ni-tensei-shiteshimatta-ore-wa-gensaku-chishiki-no-chikara-de-doushite-mo-mob-jinsei-wo-tsukami-toritai-chapter-8/",
+      "date": "Juli 25, 2026"
     },
     {
       "chapter_id": "https://komiknesia.web.id/musume-ni-danzai-sareru-akuyaku-koushaku-ni-tensei-shitemashita-akuyaku-muubu-o-yameta-no-ni-nazeka-musume-ga-koori-no-reijou-ka-suru-ken-chapter-8-1/",
@@ -137,32 +163,46 @@
       "total_pages": 13
     },
     {
-      "chapter_id": "https://komiknesia.web.id/kimi-no-kami-ga-ki-ni-naru-nda-chapter-11/",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "chapter_url": "https://komiknesia.web.id/kuzulesse-oblige-18-kin-game-sekai-no-kuzu-akuyaku-ni-tensei-shiteshimatta-ore-wa-gensaku-chishiki-no-chikara-de-doushite-mo-mob-jinsei-wo-tsukami-toritai-chapter-9/",
+      "date": "Agustus 1, 2026"
+    },
+    {
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "chapter_url": "https://komiknesia.web.id/kuzulesse-oblige-18-kin-game-sekai-no-kuzu-akuyaku-ni-tensei-shiteshimatta-ore-wa-gensaku-chishiki-no-chikara-de-doushite-mo-mob-jinsei-wo-tsukami-toritai-chapter-10/",
+      "date": "Agustus 22, 2026"
+    },
+    {
       "chapter_number": 11,
       "label": "Chapter 11",
       "folder": "cp11",
-      "total_pages": 20
+      "chapter_url": "https://komiknesia.web.id/kuzulesse-oblige-18-kin-game-sekai-no-kuzu-akuyaku-ni-tensei-shiteshimatta-ore-wa-gensaku-chishiki-no-chikara-de-doushite-mo-mob-jinsei-wo-tsukami-toritai-chapter-11/",
+      "date": "Agustus 22, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/kimi-no-kami-ga-ki-ni-naru-nda-chapter-12/",
       "chapter_number": 12,
       "label": "Chapter 12",
       "folder": "cp12",
-      "total_pages": 20
+      "chapter_url": "https://komiknesia.web.id/kuzulesse-oblige-18-kin-game-sekai-no-kuzu-akuyaku-ni-tensei-shiteshimatta-ore-wa-gensaku-chishiki-no-chikara-de-doushite-mo-mob-jinsei-wo-tsukami-toritai-chapter-12/",
+      "date": "Agustus 29, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/kimi-no-kami-ga-ki-ni-naru-nda-chapter-13/",
       "chapter_number": 13,
       "label": "Chapter 13",
       "folder": "cp13",
-      "total_pages": 17
+      "chapter_url": "https://komiknesia.web.id/kuzulesse-oblige-18-kin-game-sekai-no-kuzu-akuyaku-ni-tensei-shiteshimatta-ore-wa-gensaku-chishiki-no-chikara-de-doushite-mo-mob-jinsei-wo-tsukami-toritai-chapter-13/",
+      "date": "September 5, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/mitsuba-monogatari-noroi-no-shoujo-to-shi-no-rondo-chapter-14/",
       "chapter_number": 14,
       "label": "Chapter 14",
       "folder": "cp14",
-      "total_pages": 23
+      "chapter_url": "https://komiknesia.web.id/kuzulesse-oblige-18-kin-game-sekai-no-kuzu-akuyaku-ni-tensei-shiteshimatta-ore-wa-gensaku-chishiki-no-chikara-de-doushite-mo-mob-jinsei-wo-tsukami-toritai-chapter-14/",
+      "date": "September 13, 2026"
     },
     {
       "chapter_id": "https://komiknesia.web.id/netorare-tsuihousareta-saikyou-kishi-danchou-no-ossan-katainaka-de-eiyuu-ni-matsuriagerareru-chapter-14-3/",
@@ -172,11 +212,11 @@
       "total_pages": 11
     },
     {
-      "chapter_id": "https://komiknesia.web.id/mitsuba-monogatari-noroi-no-shoujo-to-shi-no-rondo-chapter-15/",
       "chapter_number": 15,
       "label": "Chapter 15",
       "folder": "cp15",
-      "total_pages": 20
+      "chapter_url": "https://komiknesia.web.id/kuzulesse-oblige-18-kin-game-sekai-no-kuzu-akuyaku-ni-tensei-shiteshimatta-ore-wa-gensaku-chishiki-no-chikara-de-doushite-mo-mob-jinsei-wo-tsukami-toritai-chapter-15/",
+      "date": "September 20, 2026"
     },
     {
       "chapter_id": "https://komiknesia.web.id/netorare-tsuihousareta-saikyou-kishi-danchou-no-ossan-katainaka-de-eiyuu-ni-matsuriagerareru-chapter-15-1/",
@@ -193,25 +233,25 @@
       "total_pages": 23
     },
     {
-      "chapter_id": "https://komiknesia.web.id/mitsuba-monogatari-noroi-no-shoujo-to-shi-no-rondo-chapter-16/",
       "chapter_number": 16,
       "label": "Chapter 16",
       "folder": "cp16",
-      "total_pages": 24
+      "chapter_url": "https://komiknesia.web.id/kuzulesse-oblige-18-kin-game-sekai-no-kuzu-akuyaku-ni-tensei-shiteshimatta-ore-wa-gensaku-chishiki-no-chikara-de-doushite-mo-mob-jinsei-wo-tsukami-toritai-chapter-16/",
+      "date": "Oktober 11, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osananajimi-wo-miru-me-ga-kawatte-shimatta-chapter-17/",
       "chapter_number": 17,
       "label": "Chapter 17",
       "folder": "cp17",
-      "total_pages": 21
+      "chapter_url": "https://komiknesia.web.id/kuzulesse-oblige-18-kin-game-sekai-no-kuzu-akuyaku-ni-tensei-shiteshimatta-ore-wa-gensaku-chishiki-no-chikara-de-doushite-mo-mob-jinsei-wo-tsukami-toritai-chapter-17/",
+      "date": "November 14, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osananajimi-wo-miru-me-ga-kawatte-shimatta-chapter-18/",
       "chapter_number": 18,
       "label": "Chapter 18",
       "folder": "cp18",
-      "total_pages": 17
+      "chapter_url": "https://komiknesia.web.id/kuzulesse-oblige-18-kin-game-sekai-no-kuzu-akuyaku-ni-tensei-shiteshimatta-ore-wa-gensaku-chishiki-no-chikara-de-doushite-mo-mob-jinsei-wo-tsukami-toritai-chapter-18/",
+      "date": "Desember 14, 2026"
     },
     {
       "chapter_id": "https://komiknesia.web.id/osananajimi-wo-miru-me-ga-kawatte-shimatta-chapter-19/",
@@ -349,5 +389,14 @@
   ],
   "sinopsis": "Baca Kuzulesse Oblige &#8211; 18-kin Game Sekai no Kuzu Akuyaku ni Tensei Shiteshimatta Ore wa, Gensaku Chishiki no Chikara de Doushite mo Mob Jinsei wo Tsukami Toritai bahasa Indonesia di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manga"
+  "type": "Manga",
+  "slug": "kuzulesse-oblige-18-kin-game-sekai-no-kuzu-akuyaku-ni-tensei-shiteshimatta-ore-wa-gensaku-chishiki-no-chikara-de-doushite-mo-mob-jinsei-wo-tsukami-toritai",
+  "source": "komiknesia",
+  "source_url": "https://komiknesia.web.id/manga/kuzulesse-oblige-18-kin-game-sekai-no-kuzu-akuyaku-ni-tensei-shiteshimatta-ore-wa-gensaku-chishiki-no-chikara-de-doushite-mo-mob-jinsei-wo-tsukami-toritai/",
+  "base": "komik2",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "synopsis": "Seorang gamer tiba-tiba terbangun sebagai penjahat paling busuk di dunia gim 18+ yang dulu ia tamatkan berkali-kali. Alih-alih mengejar kejayaan, ia menargetkan hidup damai sebagai figur latar, menghindari semua heroine dan karakter penakluk yang berbahaya. Dengan hafalan rute, flag, dan jebakan tersembunyi, ia merombak kebiasaan si penjahat, menutup peluang skandal, serta memutar strategi supaya setiap bendera menuju akhir buruk tidak pernah terangkat.\n\nNamun semakin ia low profile, semakin semesta gim memunculkan rute rahasia dan variabel liar. Reputasi barunya sebagai bangsawan busuk yang tiba-tiba “waras” justru menarik perhatian. Dari menolong NPC kelas bawah sampai menantang aristokrat predator, ia menciptakan versi baru dari noblesse oblige ala “kuzu”. Di persimpangan antara tetap jadi mob tak terlihat atau menulis ulang naskah gim, ia harus memilih nasib yang tidak pernah ditawarkan oleh karya aslinya.",
+  "updated_at": "2026-12-26T09:13:19Z",
+  "cover_url": "api/komik2/Kuzulesse Oblige &#8211; 18-kin Game Sekai no Kuzu Akuyaku ni Tensei Shiteshimatta Ore wa, Gensaku Chishiki no Chikara de Doushite mo Mob Jinsei wo Tsukami Toritai/kode/cover.jpg"
 }
