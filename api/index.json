@@ -5723,12 +5723,19 @@
       "title": "The Little Daughter-In-Law Is Doing Everything!",
       "folder": "The Little Daughter-In-Law Is Doing Everything!",
       "cover": "https://images.komiknesia.biz.id/komiku/upload5/the-little-daughter-in-law-is-doing/17/2026-12-06/1_part1.webp",
-      "total_chapters": 17,
-      "source": "komiknesia.web.id",
-      "updated_at": "2026-12-17T17:35:29Z",
+      "total_chapters": 22,
+      "source": "luacomic",
+      "updated_at": "2026-12-26T08:18:56Z",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "slug": "the-little-daughter-in-law-is-doing-everything-comic",
+      "source_url": "https://luacomic.org/series/the-little-daughter-in-law-is-doing-everything-comic",
+      "kind": "Comic",
+      "status": "Ongoing",
+      "genres": [],
+      "cover_url": "https://images.komiknesia.biz.id/komiku/upload5/the-little-daughter-in-law-is-doing/17/2026-12-06/1_part1.webp",
+      "is_new": true
     },
     {
       "title": "Mitsuba Monogatari Noroi no Shoujo to Shi no Rondo",
@@ -10279,13 +10286,19 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 152,
-      "source": "Komik1",
+      "total_chapters": 155,
+      "source": "luacomic",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 152,
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "the-villainesss-blind-date-is-too-perfect",
+      "source_url": "https://luacomic.org/series/the-villainesss-blind-date-is-too-perfect",
+      "status": "Ongoing",
+      "cover_url": "https://cdn.shinigami.gg/assets/cover/banner_1784711567308_abkhs6.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:19:30Z"
     },
     {
       "title": "Demon Evolution",
@@ -16133,22 +16146,28 @@
     {
       "title": "The Veteran Healer Is Overpowered",
       "folder": "The Veteran Healer Is Overpowered",
-      "source": "Komik1",
+      "source": "luacomic",
       "manga_id": "ffef40e5-5866-454b-b7bf-8af641c50b3e",
-      "cover": "https://cdn.shinigami.gg/assets/image/32bf4313-1b36-424f-9cd0-22da283e84c4.jpg",
-      "total_chapters": 89,
+      "cover": "api/komik/The Veteran Healer Is Overpowered/Label/cover.jpg",
+      "total_chapters": 95,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "7.5",
-      "kind": "Manhwa",
+      "kind": "Comic",
       "genres": [
         "action",
         "fantasy",
         "drama",
         "shounen"
-      ]
+      ],
+      "slug": "the-veteran-healer-is-overpowered",
+      "source_url": "https://luacomic.org/series/the-veteran-healer-is-overpowered",
+      "status": "Ongoing",
+      "cover_url": "api/komik/The Veteran Healer Is Overpowered/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:19:02Z"
     },
     {
       "manga_id": "6efcfb5e-7e5e-4883-b01a-758bd81b1134",
@@ -24999,12 +25018,18 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 44,
-      "source": "komik",
+      "total_chapters": 47,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "how-to-get-on-the-main-characters-flower-path",
+      "source_url": "https://luacomic.org/series/how-to-get-on-the-main-characters-flower-path",
+      "status": "Ongoing",
+      "cover_url": "api/komik/How to Get On the Main Character’s Flower Path/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:19:21Z"
     },
     {
       "manga_id": "c1893af2-6179-4a76-9633-38dd1555f556",
@@ -27898,10 +27923,10 @@
     {
       "title": "After Resignation, I Refuse the Obsession from the Male Leads",
       "folder": "After Resignation, I Refuse the Obsession from the Male Leads",
-      "source": "komik",
+      "source": "luacomic",
       "manga_id": "4f10dbdf-9b10-4eaf-b42c-d3a34f8f5d9d",
       "cover": "api/komik/After Resignation, I Refuse the Obsession from the Male Leads/Label/cover.jpg",
-      "total_chapters": 33,
+      "total_chapters": 37,
       "status": "Ongoing",
       "type": "Manhwa",
       "base": "komik",
@@ -27909,13 +27934,18 @@
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "7",
-      "kind": "Manhwa",
+      "kind": "Comic",
       "genres": [
         "romance",
         "fantasy",
         "isekai",
         "shoujo"
-      ]
+      ],
+      "slug": "after-resignation-i-refuse-the-obsession-from-the-male-leads",
+      "source_url": "https://luacomic.org/series/after-resignation-i-refuse-the-obsession-from-the-male-leads",
+      "cover_url": "api/komik/After Resignation, I Refuse the Obsession from the Male Leads/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:19:13Z"
     },
     {
       "title": "Big Shining",
@@ -35382,6 +35412,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T08:18:50Z",
+  "updated_at": "2026-12-26T08:19:42Z",
   "home_new_highlight": true
 }
