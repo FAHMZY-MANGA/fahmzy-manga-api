@@ -19428,7 +19428,7 @@
       "folder": "The World's Greatest Jegal Academy",
       "source": "shinigami",
       "manga_id": "943af057-0f0d-4fcc-8d04-aa5988db65a2",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795920020217_idn6eg.jpg",
+      "cover": "api/Komik1/The World's Greatest Jegal Academy/Kode/cover.jpg",
       "total_chapters": 18,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -19437,14 +19437,19 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "martial arts",
-        "murim"
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Murim"
       ],
       "latest_chapter": 18,
-      "updated_at": "2026-12-26T06:08:48Z"
+      "updated_at": "2026-12-26T15:27:27Z",
+      "slug": "the-worlds-greatest-jegal-academy",
+      "source_url": "https://s1.shinigami.mx/series/943af057-0f0d-4fcc-8d04-aa5988db65a2",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The World's Greatest Jegal Academy/Kode/cover.jpg",
+      "description": "Terkurung dalam formasi dan berlatih dalam pengasingan selama dua ratus tahun. Akhirnya dia kembali setelah menyempurnakan ilmu bela diri terkuat, tapi... \"Ada sedikit masalah.\" \"Apa itu?\" \"Kita tidak punya uang. Uang.\" Begitu pulang, klann"
     },
     {
       "manga_id": "30e12cda-cbdd-4c43-8a3b-a2dc53e5953a",
@@ -23190,12 +23195,22 @@
       "bucket": "komik2",
       "manga_id": "b9520dee-5af2-4cac-b76c-40f28f9098dd",
       "source": "shinigami",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1797550841268_ib3k77.webp",
+      "cover": "api/komik2/The Flawed Knight Returns With The Power Of The Phoenix/Kode/cover.jpg",
       "total_chapters": 16,
       "latest_chapter": 16,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T15:27:47Z",
       "kode_dir": "Kode",
-      "status": "Ongoing"
+      "status": "Ongoing",
+      "slug": "the-flawed-knight-returns-with-the-power-of-the-phoenix",
+      "source_url": "https://s1.shinigami.mx/series/b9520dee-5af2-4cac-b76c-40f28f9098dd",
+      "kind": "Manga",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Shounen"
+      ],
+      "cover_url": "api/komik2/The Flawed Knight Returns With The Power Of The Phoenix/Kode/cover.jpg",
+      "description": "Terlahir sebagai anak di luar nikah dari keluarga bangsawan terpandang, Kai sejak lama dipandang rendah karena menyandang \"Flawed Crest.\" Meski berhasil membangun kekuatannya melalui kerja keras tanpa henti, ia justru dibunuh oleh ayahnya s"
     },
     {
       "folder": "The Assassin Hero’s Astra Path",
@@ -52213,19 +52228,33 @@
       "manga_id": "75776a81-4095-4ee6-9313-4e98245fb2fa",
       "title": "Shadow Slave",
       "folder": "Shadow Slave",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795925803064_8immce.jpg",
+      "cover": "api/komik/Shadow Slave/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Tragedy",
+        "Mystery",
+        "Thriller"
       ],
       "rating": "8.7",
       "total_chapters": 18,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "shadow-slave",
+      "source_url": "https://s1.shinigami.mx/series/75776a81-4095-4ee6-9313-4e98245fb2fa",
+      "status": "Ongoing",
+      "latest_chapter": 18,
+      "updated_at": "2026-12-26T15:27:11Z",
+      "cover_url": "api/komik/Shadow Slave/Label/cover.jpg",
+      "description": "Tumbuh dalam kemiskinan, Sunny tidak pernah mengharapkan hal baik dari kehidupan.&#x20; Namun, bahkan dia pun tidak menduga akan terpilih oleh Nightmare Spell dan menjadi salah satu dari Awakened.&#x20; Kelompok elit orang-orang yang diberk"
     },
     {
       "manga_id": "3f69cbfe-5eae-4562-bc2e-eb0359c5c8f1",
@@ -52267,9 +52296,9 @@
     {
       "title": "Sovereign Of A Hundred Blades Heir To The Strongest Style",
       "folder": "Sovereign Of A Hundred Blades Heir To The Strongest Style",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "922a9dff-2e72-4611-a465-a4acc38edae6",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1779113560638_3fduxr.jpg",
+      "cover": "api/Komik1/Sovereign Of A Hundred Blades Heir To The Strongest Style/Kode/cover.jpg",
       "total_chapters": 18,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -52278,10 +52307,16 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "action",
-        "fantasy"
+        "Action",
+        "Fantasy"
       ],
-      "latest_chapter": 18
+      "latest_chapter": 18,
+      "slug": "sovereign-of-a-hundred-blades-heir-to-the-strongest-style",
+      "source_url": "https://s1.shinigami.mx/series/922a9dff-2e72-4611-a465-a4acc38edae6",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:27:18Z",
+      "cover_url": "api/Komik1/Sovereign Of A Hundred Blades Heir To The Strongest Style/Kode/cover.jpg",
+      "description": "Dahulu kala, di arena terpencil di perbatasan, hiduplah seorang pendekar pedang legendaris yang meraih seribu kemenangan tanpa satu pun kekalahan. Setelah itu, ia menghilang dari pandangan publik dan hanya dikenal sebagai pendekar pedang ha"
     },
     {
       "title": "The Demon King’s Friend",
@@ -52453,9 +52488,9 @@
     {
       "title": "Solo Leveling ARISE Hunter Origin",
       "folder": "Solo Leveling ARISE Hunter Origin",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "f436aae8-c2b2-4108-85c3-4f82e80179b6",
-      "cover": "https://cdn.shinigami.gg/assets/cover/22adb8e5fcfe.jpeg",
+      "cover": "api/Komik1/Solo Leveling ARISE Hunter Origin/Kode/cover.jpg",
       "total_chapters": 17,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -52465,12 +52500,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "solo-leveling-arise-hunter-origin",
+      "source_url": "https://s1.shinigami.mx/series/f436aae8-c2b2-4108-85c3-4f82e80179b6",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:27:38Z",
+      "cover_url": "api/Komik1/Solo Leveling ARISE Hunter Origin/Kode/cover.jpg",
+      "description": "Kisah dari Hunter yang ada di Game Solo Levelling Arise"
     },
     {
       "title": "The Northern Grand Duke’s Crazy Son-In-Law",
@@ -52874,9 +52915,9 @@
     {
       "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
       "folder": "The Newbie Civil Servant Hunts Villains Before Going Home",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "5d11cfe5-76ad-4323-96d4-2699821d6892",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795920171018_hffcvn.jpg",
+      "cover": "api/Komik1/The Newbie Civil Servant Hunts Villains Before Going Home/Kode/cover.jpg",
       "total_chapters": 15,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -52886,11 +52927,17 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "psychological"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Psychological"
+      ],
+      "slug": "the-newbie-civil-servant-hunts-villains-before-going-home",
+      "source_url": "https://s1.shinigami.mx/series/5d11cfe5-76ad-4323-96d4-2699821d6892",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:27:56Z",
+      "cover_url": "api/Komik1/The Newbie Civil Servant Hunts Villains Before Going Home/Kode/cover.jpg",
+      "description": "\"Jika tidak diizinkan pulang kerja, ya tinggal resign saja.&#x20; Jika tidak diizinkan resign, ya tinggal hancurkan saja perusahaannya.&#x20; 'Padahal saya sudah bilang untuk mematuhi surat perjanjian kerja.'&#x20; Ingat satu hal ini saja.\""
     },
     {
       "title": "The Otherworld General Store",
@@ -53214,9 +53261,9 @@
     {
       "title": "The Genius Knight Of A Fallen Race",
       "folder": "The Genius Knight Of A Fallen Race",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "a3d28d8c-7db1-4755-8fca-ab502001113c",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795924571315_fv4z1o.jpg",
+      "cover": "api/Komik1/The Genius Knight Of A Fallen Race/Kode/cover.jpg",
       "total_chapters": 13,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -53226,11 +53273,17 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "the-genius-knight-of-a-fallen-race",
+      "source_url": "https://s1.shinigami.mx/series/a3d28d8c-7db1-4755-8fca-ab502001113c",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:28:13Z",
+      "cover_url": "api/Komik1/The Genius Knight Of A Fallen Race/Kode/cover.jpg",
+      "description": "Dari author yang mengerjakan The Shepherd Wizard. Terlahir sebagai seorang \"Alto\", kelompok yang dicap sebagai \"iblis\". Shan diperlakukan layaknya budak oleh penduduk desanya sendiri.&#x20; Namun, ketika sekelompok tentara bayaran misterius"
     },
     {
       "title": "The Hero Is Beating Up the Bullies",
@@ -53300,7 +53353,7 @@
     {
       "title": "Martial Emperor Beyond Transcendence",
       "folder": "Martial Emperor Beyond Transcendence",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "a3ea51f3-eb48-4e50-9bfb-8adc83fc8588",
       "cover": "api/komik/Martial Emperor Beyond Transcendence/Label/cover.jpg",
       "total_chapters": 13,
@@ -53309,7 +53362,21 @@
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "8.5",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "martial-emperor-beyond-transcendence",
+      "source_url": "https://s1.shinigami.mx/series/a3ea51f3-eb48-4e50-9bfb-8adc83fc8588",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Murim"
+      ],
+      "latest_chapter": 13,
+      "updated_at": "2026-12-26T15:28:05Z",
+      "cover_url": "api/komik/Martial Emperor Beyond Transcendence/Label/cover.jpg",
+      "description": "Dunia seni bela diri tempat peperangan telah sirna. Namun, kedamaian pun menuntut tumbalnya sendiri. Di era di mana nasib suatu perguruan bergantung pada hasil sebuah duel, klan-klan bergengsi diam-diam memperdagangkan \"alat latihan hidup\" "
     },
     {
       "manga_id": "91a3bba2-a037-4f38-8d51-ac9c0a3e7fa7",
@@ -53968,7 +54035,7 @@
     {
       "title": "Man Of The Aftermath",
       "folder": "Man Of The Aftermath",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "9d9e65e2-fa55-4ddd-a48e-1934fb0850e7",
       "cover": "api/komik/Man Of The Aftermath/Label/cover.jpg",
       "total_chapters": 11,
@@ -53979,8 +54046,15 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action"
-      ]
+        "Action"
+      ],
+      "slug": "man-of-the-aftermath",
+      "source_url": "https://s1.shinigami.mx/series/9d9e65e2-fa55-4ddd-a48e-1934fb0850e7",
+      "status": "Ongoing",
+      "latest_chapter": 11,
+      "updated_at": "2026-12-26T15:28:21Z",
+      "cover_url": "api/komik/Man Of The Aftermath/Label/cover.jpg",
+      "description": "15 tahun yang lalu, Kemunculan \"Tower\" membawa umat manusia ke ambang kehancuran. \"Gitak\", salah satu \"Awakener\" yang muncul bersamaan dengan Tower, akhirnya berhasil menaklukkan Tower dan menjadi pahlawan umat manusia. Kini, di era setelah"
     },
     {
       "title": "Global Job Change Shadow Monarch, I’m Invincible, Do Whatever You Want",
@@ -54142,16 +54216,28 @@
     {
       "title": "Surviving On The Northern Front With Gukbap",
       "folder": "Surviving On The Northern Front With Gukbap",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "6db525c6-ef1e-4292-b169-dc4b6ade7484",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1796223061895_6qyr9j.jpg",
+      "cover": "api/komik/Surviving On The Northern Front With Gukbap/Label/cover.jpg",
       "total_chapters": 10,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "8.5",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "surviving-on-the-northern-front-with-gukbap",
+      "source_url": "https://s1.shinigami.mx/series/6db525c6-ef1e-4292-b169-dc4b6ade7484",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Magic"
+      ],
+      "latest_chapter": 10,
+      "updated_at": "2026-12-26T15:28:28Z",
+      "cover_url": "api/komik/Surviving On The Northern Front With Gukbap/Label/cover.jpg",
+      "description": "Lee Hanchul (Ian), pemain veteran yang telah menamatkan kesepuluh ending game \"Belkazium\". Suatu hari, saat membuka mata, ia mendapati dirinya terdampar di \"Garis Depan Utara\", wilayah paling kejam dan barbar di dalam game itu. Satu-satunya"
     },
     {
       "title": "Stone Age",
@@ -55635,5 +55721,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:27:02Z"
+  "updated_at": "2026-12-26T15:28:36Z"
 }
