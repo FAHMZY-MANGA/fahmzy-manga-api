@@ -21176,7 +21176,7 @@
       "folder": "The Heavenly Demon Wrecks The Tower",
       "source": "shinigami",
       "manga_id": "c0d74f90-cabd-4395-937f-4276cbacfc35",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1796047332182_01hg2i.jpg",
+      "cover": "api/Komik1/The Heavenly Demon Wrecks The Tower/Kode/cover.jpg",
       "total_chapters": 23,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -21185,15 +21185,20 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "shounen"
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Shounen"
       ],
       "latest_chapter": 23,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T15:25:56Z",
+      "slug": "the-heavenly-demon-wrecks-the-tower",
+      "source_url": "https://s1.shinigami.mx/series/c0d74f90-cabd-4395-937f-4276cbacfc35",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Heavenly Demon Wrecks The Tower/Kode/cover.jpg",
+      "description": "Dari Author The Martial God Who Regressed To Level 2 dan dari Studio yang mengerjakan Got a Gallery in the Wild dan Talent-Swallowing Magician! Sepuluh tahun setelah Menara Tak Terbatas muncul di seluruh dunia.&#x20; Lee Kanghan, seorang pr"
     },
     {
       "title": "Ninja Royale The Legendary Ninja Reborn After 500 Years",
@@ -22115,23 +22120,28 @@
       "folder": "Damn Reincarnation 2",
       "source": "shinigami",
       "manga_id": "75fe04d8-b729-4801-86b6-90231bee01be",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795909451425_4jfsu2.jpg",
+      "cover": "api/komik/Damn Reincarnation 2/Kode/cover.jpg",
       "total_chapters": 24,
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 24,
-      "updated_at": "2026-12-25T21:08:09Z",
+      "updated_at": "2026-12-26T15:25:26Z",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "9.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "magic"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Magic"
+      ],
+      "slug": "damn-reincarnation-2",
+      "source_url": "https://s1.shinigami.mx/series/75fe04d8-b729-4801-86b6-90231bee01be",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Damn Reincarnation 2/Kode/cover.jpg",
+      "description": "Warrior Hamel bertualang dengan temantemannya untuk mengalahkan Demon King Namun setelah mati tepat sebelum pertempuran terakhir dengan Raja Iblis Waaah Apaapaan ini Dia bereinkarnasi sebagai keturunan dari rekan pejuangnya Vermouth Hamel y"
     },
     {
       "title": "Ode Of The Brave",
@@ -50685,9 +50695,9 @@
     {
       "title": "The Invincible Of The East",
       "folder": "The Invincible Of The East",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "356a83dc-caf8-4fe7-87ab-739883970224",
-      "cover": "https://cdn.shinigami.gg/assets/cover/ac0362d31c5b.jpeg",
+      "cover": "api/Komik1/The Invincible Of The East/Kode/cover.jpg",
       "total_chapters": 24,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -50696,13 +50706,19 @@
       "rating": "8",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama"
       ],
-      "latest_chapter": 24
+      "latest_chapter": 24,
+      "slug": "the-invincible-of-the-east",
+      "source_url": "https://s1.shinigami.mx/series/356a83dc-caf8-4fe7-87ab-739883970224",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:25:36Z",
+      "cover_url": "api/Komik1/The Invincible Of The East/Kode/cover.jpg",
+      "description": "Dongfang Bubai atau yang juga dikenal sebagai Heavenly Enlightened Warrior adalah seseorang yang bisa menandingi 10000 musuh secara sekaligus Dia juga adalah seorang Saint Suci dari Kultus Sun and Moon Karena mengalami sesuatu yang tidak te"
     },
     {
       "manga_id": "7105a9e4-e661-4261-abb5-c9bf23275594",
@@ -50871,9 +50887,9 @@
     {
       "title": "Infinite Titles",
       "folder": "Infinite Titles",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "112a2b26-6a9e-4ca0-9992-6ec64fd06f62",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1792974488954_wt52s5.webp",
+      "cover": "api/komik/Infinite Titles/Kode/cover.jpg",
       "total_chapters": 23,
       "base": "komik",
       "bucket": "komik",
@@ -50882,10 +50898,16 @@
       "rating": "7.5",
       "kind": "Manga",
       "genres": [
-        "action",
-        "fantasy"
+        "Action",
+        "Fantasy"
       ],
-      "latest_chapter": 23
+      "latest_chapter": 23,
+      "slug": "infinite-titles",
+      "source_url": "https://s1.shinigami.mx/series/112a2b26-6a9e-4ca0-9992-6ec64fd06f62",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:25:46Z",
+      "cover_url": "api/komik/Infinite Titles/Kode/cover.jpg",
+      "description": "\\[Dari studio yang mengerjakan \\<Only I Have an EX-Grade Summon> dan \\<Necromancer's Evolutionary Traits>] Koutake Takeru, seorang Hunter Level 1. Hanya memperoleh seperseratus ribu bagian dari poin pengalaman yang seharusnya didapatkan bah"
     },
     {
       "title": "The Heavenly Path’s Annihilation",
@@ -51089,9 +51111,9 @@
     {
       "title": "Solo Leveling Side Story",
       "folder": "Solo Leveling Side Story",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "c997bb12-9d0a-4112-968e-55787fefb413",
-      "cover": "https://cdn.shinigami.gg/assets/cover/1ee5e6608288.jpeg",
+      "cover": "api/komik/Solo Leveling Side Story/Label/cover.jpg",
       "total_chapters": 22,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -51100,13 +51122,20 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Shounen"
+      ],
+      "slug": "solo-leveling-side-story",
+      "source_url": "https://s1.shinigami.mx/series/c997bb12-9d0a-4112-968e-55787fefb413",
+      "status": "Completed",
+      "latest_chapter": 21,
+      "updated_at": "2026-12-26T15:26:05Z",
+      "cover_url": "api/komik/Solo Leveling Side Story/Label/cover.jpg",
+      "description": "Cerita Lanjutan dari Ending Solo Leveling"
     },
     {
       "title": "Space Marines Now Have a Status Window",
@@ -51175,9 +51204,9 @@
     {
       "title": "The Regressed Former Sword Saint Becomes A Rebel Of The Necromancer House",
       "folder": "The Regressed Former Sword Saint Becomes A Rebel Of The Necromancer House",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "bd13e0c5-64e4-4daa-8a89-226ddbc6b1c9",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1779344864975_tm4eus.jpg",
+      "cover": "api/komik/The Regressed Former Sword Saint Becomes A Rebel Of The Necromancer House/Label/cover.jpg",
       "total_chapters": 22,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -51186,9 +51215,16 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "action",
-        "fantasy"
-      ]
+        "Action",
+        "Fantasy"
+      ],
+      "slug": "the-regressed-former-sword-saint-becomes-a-rebel-of-the-necromancer-house",
+      "source_url": "https://s1.shinigami.mx/series/bd13e0c5-64e4-4daa-8a89-226ddbc6b1c9",
+      "status": "Ongoing",
+      "latest_chapter": 22,
+      "updated_at": "2026-12-26T15:26:14Z",
+      "cover_url": "api/komik/The Regressed Former Sword Saint Becomes A Rebel Of The Necromancer House/Label/cover.jpg",
+      "description": "Pada hari yang menentukan itu, Chrono Gaius, Pendekar Pedang Terkuat di dunia, kehilangan segalanya. Dia terpaksa menyaksikan musuh bebuyutannya mengubah istri tercintanya dan bawahan setianya menjadi mayat hidup yang mengerikan.&#x20; Chro"
     },
     {
       "title": "The Revenge of the Regressed S-Class Hero",
@@ -51315,9 +51351,9 @@
     {
       "title": "Reborn As The Heavenly Martial Demon",
       "folder": "Reborn As The Heavenly Martial Demon",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "accc87fb-1389-4855-a66b-2993400c982e",
-      "cover": "https://cdn.shinigami.gg/assets/cover/72ac402f8ae8.jpeg",
+      "cover": "api/komik/Reborn As The Heavenly Martial Demon/Label/cover.jpg",
       "total_chapters": 21,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -51326,12 +51362,19 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "supernatural"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "reborn-as-the-heavenly-martial-demon",
+      "source_url": "https://s1.shinigami.mx/series/accc87fb-1389-4855-a66b-2993400c982e",
+      "status": "Ongoing",
+      "latest_chapter": 20,
+      "updated_at": "2026-12-26T15:26:23Z",
+      "cover_url": "api/komik/Reborn As The Heavenly Martial Demon/Label/cover.jpg",
+      "description": "Umat manusia kalah perang Pengusaha yang menjual rekan senegaranya Hunter yang berubah menjadi monster mayat manusia yang tak terhitung jumlahnya semuanya demi mendapatkan keuntungan Monster dunia lain yang memasuki dunia kita merajalela se"
     },
     {
       "title": "Seoul Ghost Story Civil Complaints Department",
@@ -51355,9 +51398,9 @@
     {
       "title": "The Seventh Prince Wants to Bail",
       "folder": "The Seventh Prince Wants to Bail",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "a364897a-784d-4a43-8a43-4cf75cb1c60f",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780243313054_2u59s9.jpg",
+      "cover": "api/Komik1/The Seventh Prince Wants to Bail/Kode/cover.jpg",
       "total_chapters": 21,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -51367,13 +51410,19 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "isekai",
-        "mystery"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai",
+        "Mystery"
+      ],
+      "slug": "the-seventh-prince-wants-to-bail",
+      "source_url": "https://s1.shinigami.mx/series/a364897a-784d-4a43-8a43-4cf75cb1c60f",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:26:30Z",
+      "cover_url": "api/Komik1/The Seventh Prince Wants to Bail/Kode/cover.jpg",
+      "description": "\\[Dari Studio yang mengerjakan \\<Solo Farming In The Tower>] Di penghujung hari yang melelahkan, rasa sakit tiba-tiba menyerang... dan aku mendapati diriku berpindah ke dalam novel fantasi \"Dark Header!\" Namun, dari semua orang… aku menjadi"
     },
     {
       "title": "With a No-Cooldown Cheat, I Can Transform Into an Undead Calamity!",
@@ -51605,9 +51654,9 @@
     {
       "title": "Survival Supremacy",
       "folder": "Survival Supremacy",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "c1e4d879-456c-4973-86c0-ec4fddaa0610",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1790770937044_w9qlng.jpg",
+      "cover": "api/komik/Survival Supremacy/Label/cover.jpg",
       "total_chapters": 20,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -51616,14 +51665,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "horror",
-        "isekai",
-        "sci-fi"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Horror",
+        "Isekai",
+        "Sci-Fi"
+      ],
+      "slug": "survival-supremacy",
+      "source_url": "https://s1.shinigami.mx/series/c1e4d879-456c-4973-86c0-ec4fddaa0610",
+      "status": "Ongoing",
+      "latest_chapter": 20,
+      "updated_at": "2026-12-26T15:26:41Z",
+      "cover_url": "api/komik/Survival Supremacy/Label/cover.jpg",
+      "description": "Sebuah bus sekolah tiba-tiba terlempar ke dunia lain yang dipenuhi monster. Di tengah situasi yang penuh keputusasaan ini, hanya Chat AI milik sang tokoh utama yang mulai berfungsi."
     },
     {
       "title": "The Bathroom Ghost",
@@ -51675,9 +51731,9 @@
     {
       "title": "The New Beggars’ Sect",
       "folder": "The New Beggars’ Sect",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "f1ff7a2b-b0d5-4256-b621-7a8f8ba4b94e",
-      "cover": "https://cdn.shinigami.gg/assets/cover/bfff11b4f9a2.jpeg",
+      "cover": "api/Komik1/The New Beggars’ Sect/Kode/cover.jpg",
       "total_chapters": 20,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -51687,14 +51743,20 @@
       "rating": "8.8",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "historical",
-        "mystery"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Historical",
+        "Mystery"
+      ],
+      "slug": "the-new-beggars-sect",
+      "source_url": "https://s1.shinigami.mx/series/f1ff7a2b-b0d5-4256-b621-7a8f8ba4b94e",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:26:51Z",
+      "cover_url": "api/Komik1/The New Beggars’ Sect/Kode/cover.jpg",
+      "description": "Sang protagonis yang mengembara di dunia murim bertemu dengan sosok legendaris dan bergabung dengan Sekte Pengemis Master yang memberikan seni bela diri absolut kepada protagonis menemui kematian misterius Dengan kematian sang guru yang mer"
     },
     {
       "title": "The Postman Walking Through the Apocalypse",
@@ -55573,5 +55635,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:25:18Z"
+  "updated_at": "2026-12-26T15:27:02Z"
 }
