@@ -1,17 +1,7 @@
 {
-  "manga_id": "0f7ae369-da11-4edd-9d29-02fecb41959a",
   "title": "The Vengeful Villain Slayer",
   "folder": "The Vengeful Villain Slayer",
-  "cover": "api/komik/The Vengeful Villain Slayer/Label/cover.jpg",
-  "country_id": "JP",
-  "genres": [
-    "action",
-    "fantasy",
-    "shounen"
-  ],
-  "rating": "7",
-  "description": "“Penghakiman ini tidak akan membiarkan satu jiwa pun lolos.” Orang tua asuh Kazuki dibunuh oleh para penjahat tepat di depan matanya. Tanpa daya untuk melawan, bocah itu hanya bisa merasakan ketidakberdayaan yang mutlak. “Tokyo Demon Realm”—sebuah wilayah yang menyatu dengan dunia lain—adalah zona tanpa hukum yang mengerikan; tempat di mana para penjahat menumpuk kekayaan dan hanya orang-orang jahat yang berjaya. Kini, Kazuki berada di ambang kehilangan bukan hanya orang tua asuhnya, melainkan juga adik perempuan tercintanya, Akina. Saat kebenciannya terhadap para penjahat memuncak, sesosok dewa jahat muncul di hadapannya dan menganugerahinya kekuatan misterius: \\[Villain Slayer]. Ini adalah kelas yang hanya mengizinkan pembunuhan terhadap orang-orang jahat—sebuah peran yang kekuatannya terus meningkat setiap kali ia merenggut nyawa. Sembari menyembunyikan amarahnya di balik topeng, Kazuki mulai membinasakan para pendosa menggunakan “Villain Scythe” miliknya yang berwarna hitam pekat. Demi menyelamatkan sang adik, perburuan tanpa ampun oleh sang pembalas dendam yang kesepian pun dimulai!",
-  "total_chapters": 14,
+  "manga_id": "0f7ae369-da11-4edd-9d29-02fecb41959a",
   "chapters": [
     {
       "chapter_id": "bb084d82-fed6-4b56-b692-5262944c8e89",
@@ -111,5 +101,8 @@
       "folder": "cp14",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 14,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
