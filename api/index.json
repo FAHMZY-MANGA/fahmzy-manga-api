@@ -2399,10 +2399,22 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/kanojo-wo-deresaseru-houhou-wo-shorai-kekon-suru-oredake-ga-shitteiru/",
-      "cover": "https://i0.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-29120-1798264211.jpg",
+      "cover": "api/Komik1/Kanojo wo Deresaseru Houhou wo, Shorai Kekon Suru Oredake ga Shitteiru/kode/cover.jpg",
       "total_chapters": 7,
       "latest_chapter": 6,
-      "updated_at": "2026-12-26T06:08:48Z"
+      "updated_at": "2026-12-26T08:59:13Z",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "School Life",
+        "Slice Of Life",
+        "Supernatural"
+      ],
+      "cover_url": "api/Komik1/Kanojo wo Deresaseru Houhou wo, Shorai Kekon Suru Oredake ga Shitteiru/kode/cover.jpg",
+      "description": "Suatu hari, seorang siswa biasa tiba-tiba mengingat masa depan di mana ia menikah dengan gadis tercantik dan paling dingin di sekolah. Dari memori itu, ia tahu rahasia kecil, kebiasaan lucu, sampai pemicu yang bisa mengubah sikap tsundere s"
     },
     {
       "manga_id": "30e12cda-cbdd-4c43-8a3b-a2dc53e5953a",
@@ -3903,10 +3915,19 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/its-too-precious-and-hard-to-read-4p-short-stories/",
-      "cover": "https://i0.wp.com/komiknesia.web.id/wp-content/uploads/2026/11/cover-75-1795872958.jpg",
+      "cover": "api/Komik1/“It’s too precious and hard to read !!” 4P Short Stories/kode/cover.jpg",
       "total_chapters": 6,
       "latest_chapter": 36,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T08:59:06Z",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Romance",
+        "School Life",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/Komik1/“It’s too precious and hard to read !!” 4P Short Stories/kode/cover.jpg",
+      "description": "Komik ini mengisahkan beragam cerita singkat yang menyentuh hati dan menghadirkan situasi penuh makna dalam waktu singkat. Setiap cerita mengeksplorasi emosi dan pengalaman karakter dengan cara yang unik dan mengundang refleksi mendalam."
     },
     {
       "title": "The Butler of the Swordmaster Family Was the Hero Emperor",
@@ -4688,11 +4709,22 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/hack-g-u/",
-      "cover": "https://i2.wp.com/komiknesia.web.id/wp-content/uploads/2026/11/1795910120-2039-6f913a53-672b-4212-8422-cd265bbe439b.jpg",
+      "cover": "api/Komik1/hack G.U.+/Kode/cover.jpg",
       "total_chapters": 6,
       "latest_chapter": 6,
-      "updated_at": "2026-12-26T02:03:36Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T08:58:43Z",
+      "kode_dir": "Kode",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Magic",
+        "Mecha"
+      ],
+      "cover_url": "api/Komik1/hack G.U.+/Kode/cover.jpg",
+      "description": "Dalam dunia virtual bernama The World, seorang pemain bernama Haseo berusaha memulihkan temannya yang terjebak di dalam game akibat sebuah virus misterius. Perjalanan Haseo membawanya bertemu dengan berbagai karakter yang memiliki tujuan da"
     },
     {
       "folder": "World Trigger",
@@ -7795,13 +7827,26 @@
     {
       "title": "Yami Sute Ana",
       "folder": "Yami Sute Ana",
-      "cover": "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/1_7b4342.webp",
+      "cover": "api/Komik1/Yami Sute Ana/kode/cover.jpg",
       "total_chapters": 6,
-      "source": "komiknesia.web.id",
-      "updated_at": "2026-12-17T17:35:29Z",
+      "source": "komiknesia",
+      "updated_at": "2026-12-26T08:58:59Z",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/yami-sute-ana/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "School Life",
+        "Shounen",
+        "Supernatural"
+      ],
+      "cover_url": "api/Komik1/Yami Sute Ana/kode/cover.jpg",
+      "description": "Belum ada isi. \n Belum ada isi."
     },
     {
       "title": "Dungeon Ni Sunde ita Ossan, Saikyou Haishin-sha Ni Naru Shokugyou tekisei thief SSS No Sei De Tsuihou sareta Ore, Musou Suru Tokoro ga Yatara Bazutte Densetsu Ni Naru",
@@ -36872,12 +36917,24 @@
     {
       "title": "Ogamida-san wa Hetare-Gao ga Mitai",
       "folder": "Ogamida-san wa Hetare-Gao ga Mitai",
-      "cover": "https://img.mangaku.top/upload5/ogamida-san-wa-hetare-gao-ga-mitai/11/2026-12-16/1.webp",
-      "total_chapters": 6,
-      "source": "komiknesia.web.id",
+      "cover": "api/komik/Ogamida-san wa Hetare-Gao ga Mitai/kode/cover.jpg",
+      "total_chapters": 11,
+      "source": "komiknesia",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/ogamida-san-wa-hetare-gao-ga-mitai/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Romance",
+        "Slice Of Life"
+      ],
+      "updated_at": "2026-12-26T08:58:51Z",
+      "cover_url": "api/komik/Ogamida-san wa Hetare-Gao ga Mitai/kode/cover.jpg",
+      "description": "Di sekolah, Ogamida-san yang tampak garang namun elegan punya hobi unik: ia ingin melihat hetare-gao, yaitu wajah paling kikuk dan kelabakan, dari seorang cowok pendiam yang selalu terlihat tenang. Demi misi itu, ia melancarkan godaan front"
     },
     {
       "title": "60 Frames My Own Time",
@@ -37878,6 +37935,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T08:58:36Z",
+  "updated_at": "2026-12-26T08:59:21Z",
   "home_new_highlight": true
 }
