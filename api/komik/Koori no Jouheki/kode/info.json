@@ -1,80 +1,68 @@
 {
   "title": "Koori no Jouheki",
-  "cover": "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/1.webp",
-  "source": "komiknesia.web.id",
+  "cover": "api/komik/Koori no Jouheki/kode/cover.jpg",
+  "source": "komiknesia",
   "chapters": [
     {
-      "id": "cp5",
-      "no": 5,
-      "chapter_number": 5,
-      "title": "Chapter 5",
-      "date": "2026-12-09",
-      "thumb": "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/1.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/2.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/3.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/4.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/5.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/6.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/7.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/8.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/9.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/10.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/11.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/12.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/13.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/1.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/2.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/3.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/4.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/5.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/6.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/7.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/8.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/9.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/10.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/11.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/12.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/5/2026-12-09/13.webp"
-      ]
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "chapter_url": "https://komiknesia.web.id/koori-no-jouheki-chapter-1/",
+      "date": "November 11, 2026"
     },
     {
-      "id": "cp6",
-      "no": 6,
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "chapter_url": "https://komiknesia.web.id/koori-no-jouheki-chapter-2/",
+      "date": "November 18, 2026"
+    },
+    {
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "chapter_url": "https://komiknesia.web.id/koori-no-jouheki-chapter-3/",
+      "date": "November 25, 2026"
+    },
+    {
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "chapter_url": "https://komiknesia.web.id/koori-no-jouheki-chapter-4/",
+      "date": "Desember 2, 2026"
+    },
+    {
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "chapter_url": "https://komiknesia.web.id/koori-no-jouheki-chapter-5/",
+      "date": "Desember 9, 2026"
+    },
+    {
       "chapter_number": 6,
-      "title": "Chapter 6",
-      "date": "2026-12-16",
-      "thumb": "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/1.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/2.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/3.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/4.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/5.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/6.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/7.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/8.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/9.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/10.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/11.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/1.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/2.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/3.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/4.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/5.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/6.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/7.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/8.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/9.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/10.webp",
-        "https://img.mangaku.top/upload5/koori-no-jouheki/6/2026-12-16/11.webp"
-      ]
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "chapter_url": "https://komiknesia.web.id/koori-no-jouheki-chapter-6/",
+      "date": "Desember 16, 2026"
     }
   ],
-  "total_chapters": 2
+  "total_chapters": 6,
+  "folder": "Koori no Jouheki",
+  "slug": "koori-no-jouheki",
+  "source_url": "https://komiknesia.web.id/manga/koori-no-jouheki/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Drama",
+    "Josei",
+    "Romance",
+    "School"
+  ],
+  "description": "Koyuki dikenal sebagai siswi yang sulit didekati. Ia cenderung menjaga jarak dari orang lain, terutama laki-laki, sehingga banyak orang menganggapnya dingin dan tidak ramah. Di balik sikap tersebut, Koyuki sebenarnya menyimpan kesulitan dalam berkomunikasi serta pengalaman yang membuatnya membangun tembok pelindung di sekitar dirinya.",
+  "synopsis": "Koyuki dikenal sebagai siswi yang sulit didekati. Ia cenderung menjaga jarak dari orang lain, terutama laki-laki, sehingga banyak orang menganggapnya dingin dan tidak ramah. Di balik sikap tersebut, Koyuki sebenarnya menyimpan kesulitan dalam berkomunikasi serta pengalaman yang membuatnya membangun tembok pelindung di sekitar dirinya.",
+  "updated_at": "2026-12-26T08:54:21Z",
+  "cover_url": "api/komik/Koori no Jouheki/kode/cover.jpg"
 }
