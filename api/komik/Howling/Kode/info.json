@@ -1,17 +1,7 @@
 {
-  "manga_id": "9c9a8ee0-84d2-472f-aa60-ba7b2c88dfb1",
   "title": "Howling",
   "folder": "Howling",
-  "cover": "api/komik/Howling/Label/cover.jpg",
-  "country_id": "KR",
-  "genres": [
-    "action",
-    "fantasy",
-    "shounen"
-  ],
-  "rating": "7.5",
-  "description": "Seoul porak-poranda akibat “Wabah Binatang”—sebuah bencana yang mengubah manusia menjadi monster. Lir, seorang pemuda dengan naluri tajam, berjuang untuk bertahan hidup sembari merawat adiknya yang sakit. Suatu hari, sebuah peristiwa misterius terjadi di rumah sakit. Demi melindungi satu-satunya keluarga yang ia miliki, Lir terbangun di ambang batas antara manusia dan binatang. “Aku berjanji padamu—aku akan mengembalikanmu, apa pun yang terjadi.” “Bahkan jika aku harus menjadi binatang untuk mewujudkannya.”",
-  "total_chapters": 14,
+  "manga_id": "9c9a8ee0-84d2-472f-aa60-ba7b2c88dfb1",
   "chapters": [
     {
       "chapter_id": "561de56f-0310-47a7-a601-a03767215b51",
@@ -110,6 +100,17 @@
       "label": "Chapter 14",
       "folder": "cp14",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "53fc6f65-dc54-42ea-a7b9-3d7cf2ef2ba3",
+      "chapter_number": 15,
+      "label": "Chapter 15",
+      "folder": "cp15",
+      "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 15,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795571888190_9fc93t.webp"
 }
