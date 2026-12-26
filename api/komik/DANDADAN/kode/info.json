@@ -2,11 +2,11 @@
   "manga_id": "4a971905-5fe5-4c34-adb6-4edbe975714a",
   "title": "DANDADAN",
   "folder": "DANDADAN",
-  "cover": "api/komik/DANDADAN/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/c4ae719cdd25.jpeg",
   "country_id": "JP",
   "rating": "8.8",
   "description": "Sebuah Manga yang direkomendasikan oleh mangaka Chainsaw man and Jigokuraku Ken Takakura seorang anak lakilaki yang merupakan fanatik okultisme yang tidak percaya pada hantu dan Momo Ayase seorang gadis yang tidak percaya pada alien menghadapi keanehan luar biasa yang melampaui saling pengertian mereka Sebuah cerita okultisme yang tidak biasa",
-  "total_chapters": 258,
+  "total_chapters": 259,
   "chapters": [
     {
       "chapter_id": "ea074730-a950-41fb-88bc-2c76414f0f2b",
@@ -1813,6 +1813,15 @@
       "label": "Chapter 255",
       "folder": "cp255",
       "total_pages": 18
+    },
+    {
+      "chapter_id": "e758075d-584a-41d4-a51c-0449fa43bee3",
+      "chapter_number": 256,
+      "label": "Chapter 256",
+      "folder": "cp256",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
