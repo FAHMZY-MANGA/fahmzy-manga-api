@@ -22719,21 +22719,26 @@
       "folder": "Off Work Today Too",
       "source": "shinigami",
       "manga_id": "9ad0275f-64d9-47a9-a7dc-e2793a95ff2f",
-      "cover": "https://cdn.shinigami.gg/assets/image/49c072f7-f13c-4a53-bc7f-63c0d7cc28ac.jpg",
+      "cover": "api/komik/Off Work Today Too/Kode/cover.jpg",
       "total_chapters": 67,
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 67,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T14:47:53Z",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "slice of life",
-        "drama",
-        "seinen"
-      ]
+        "Slice Of Life",
+        "Drama",
+        "Seinen"
+      ],
+      "slug": "off-work-today-too",
+      "source_url": "https://s1.shinigami.mx/series/9ad0275f-64d9-47a9-a7dc-e2793a95ff2f",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Off Work Today Too/Kode/cover.jpg",
+      "description": "Min-su Lee adalah pemimpin tim ESG di konglomerat besar Soya Group. Wajahnya selalu datar, hidupnya sederhana, dan prinsipnya cuma satu: “Kerja boleh ribet, tapi pulang harus tepat waktu!” Sayangnya, kedamaian itu buyar begitu Kang Chae-eun"
     },
     {
       "manga_id": "44b1c34e-1d54-4a00-8541-d2cc68f0aec5",
@@ -38815,9 +38820,9 @@
     {
       "title": "Top Star Sent by God",
       "folder": "Top Star Sent by God",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "5ccf663f-7927-442b-8c09-aafef03feb96",
-      "cover": "https://cdn.shinigami.gg/assets/image/3d067c98-59cd-439b-b835-f19f101b6aaf.jpg",
+      "cover": "api/Komik1/Top Star Sent by God/Kode/cover.jpg",
       "total_chapters": 68,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -38827,10 +38832,16 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "drama",
-        "seinen",
-        "supernatural"
-      ]
+        "Drama",
+        "Seinen",
+        "Supernatural"
+      ],
+      "slug": "top-star-sent-by-god",
+      "source_url": "https://s1.shinigami.mx/series/5ccf663f-7927-442b-8c09-aafef03feb96",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:47:12Z",
+      "cover_url": "api/Komik1/Top Star Sent by God/Kode/cover.jpg",
+      "description": "Dengan kemampuan spiritual bawaannya, Kang Yeon-woo ‘ditakdirkan untuk menjadi seorang dukun atau penghibur, setelah selamat dari peristiwa yang mengancam jiwa, dia mendapatkan kemampuan untuk memperpanjang hidupnya dengan menyelesaikan den"
     },
     {
       "manga_id": "6fb15741-a691-4575-a620-aa5b2cdafaeb",
@@ -38929,9 +38940,9 @@
     {
       "title": "Special Civil Servant",
       "folder": "Special Civil Servant",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "412313c5-a18f-4e18-b529-a89688e8bba0",
-      "cover": "https://cdn.shinigami.gg/assets/image/f8ffb5ea-54fc-4111-9ef3-31f187c4fc22.jpg",
+      "cover": "api/komik/Special Civil Servant/Label/cover.jpg",
       "total_chapters": 68,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -38940,21 +38951,28 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "drama",
-        "seinen",
-        "supernatural",
-        "mystery"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Seinen",
+        "Supernatural",
+        "Mystery"
+      ],
+      "slug": "special-civil-servant",
+      "source_url": "https://s1.shinigami.mx/series/412313c5-a18f-4e18-b529-a89688e8bba0",
+      "status": "Ongoing",
+      "latest_chapter": 68,
+      "updated_at": "2026-12-26T14:46:48Z",
+      "cover_url": "api/komik/Special Civil Servant/Label/cover.jpg",
+      "description": "Setelah empat kali gagal dalam ujian pegawai negeri sipil Kelas Sembilan dan melalui banyak liku-liku, Han Maru akhirnya berhasil menjadi pegawai negeri sipil khusus di bawah Kementerian Lingkungan Hidup. Selamat tinggal, gosiwon! Selamat t"
     },
     {
       "title": "Spirit Realm Wanderer",
       "folder": "Spirit Realm Wanderer",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ba2ee3ea-d540-496b-8480-0afaa3ae07e0",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1772180306487_eq3lxb.jpg",
+      "cover": "api/komik/Spirit Realm Wanderer/Label/cover.jpg",
       "total_chapters": 68,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -38963,11 +38981,18 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "spirit-realm-wanderer",
+      "source_url": "https://s1.shinigami.mx/series/ba2ee3ea-d540-496b-8480-0afaa3ae07e0",
+      "status": "Ongoing",
+      "latest_chapter": 68,
+      "updated_at": "2026-12-26T14:47:01Z",
+      "cover_url": "api/komik/Spirit Realm Wanderer/Label/cover.jpg",
+      "description": "Sepanjang sejarah, banyak legenda beredar tentang keberadaan alam spiritual. Keyakinan ini diperdebatkan sama banyak cendekiawan dari berbagai dinasti, termasuk satu puisi yang bilang: ‘Dari dinasti Qi sampai Tang, gunung ini tandus dan sep"
     },
     {
       "title": "The Villain of the Octagon",
@@ -39078,7 +39103,7 @@
     {
       "title": "Legendary Blacksmith’s Vengeance",
       "folder": "Legendary Blacksmith’s Vengeance",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "89c7adba-a03c-4e7c-a212-e558aeeddf1c",
       "cover": "api/komik/Legendary Blacksmith’s Vengeance/Label/cover.jpg",
       "total_chapters": 67,
@@ -39089,18 +39114,25 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "legendary-blacksmiths-vengeance",
+      "source_url": "https://s1.shinigami.mx/series/89c7adba-a03c-4e7c-a212-e558aeeddf1c",
+      "status": "Ongoing",
+      "latest_chapter": 67,
+      "updated_at": "2026-12-26T14:47:27Z",
+      "cover_url": "api/komik/Legendary Blacksmith’s Vengeance/Label/cover.jpg",
+      "description": "Berserker Bartz seorang pemain solo legendaris di Arpedia Online suatu hari mendapati karakternya diretas dan dihapus Sial Mana mungkin aku menyerah Aku tidak tahu siapa kau tapi aku akan mencari dan menghancurkanmu Setelah kehilangan karak"
     },
     {
       "title": "Monopolizing All Opportunities",
       "folder": "Monopolizing All Opportunities",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "b5d163ed-816e-43f9-bf9f-158576985259",
       "cover": "api/komik/Monopolizing All Opportunities/Label/cover.jpg",
       "total_chapters": 67,
@@ -39111,18 +39143,25 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Shounen"
+      ],
+      "slug": "monopolizing-all-opportunities",
+      "source_url": "https://s1.shinigami.mx/series/b5d163ed-816e-43f9-bf9f-158576985259",
+      "status": "Ongoing",
+      "latest_chapter": 67,
+      "updated_at": "2026-12-26T14:47:40Z",
+      "cover_url": "api/komik/Monopolizing All Opportunities/Label/cover.jpg",
+      "description": "Do Tong-dal, seorang pria berusia enam puluh tahun, berada di ambang kematian. Setelah mengabdikan empat puluh dua tahun hidupnya untuk dunia kriminal, yang tersisa baginya hanyalah lima belas koin. Tanpa menghasilkan apa-apa, ia bersiap me"
     },
     {
       "title": "The Star Of A Supreme Ruler",
       "folder": "The Star Of A Supreme Ruler",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "427af75b-856a-4067-aa6a-06d6eff51a0a",
-      "cover": "https://cdn.shinigami.gg/assets/cover/78a26fbb6bae.jpeg",
+      "cover": "api/komik/The Star Of A Supreme Ruler/Label/cover.jpg",
       "total_chapters": 67,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -39131,13 +39170,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "historical"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Historical"
+      ],
+      "slug": "the-star-of-a-supreme-ruler",
+      "source_url": "https://s1.shinigami.mx/series/427af75b-856a-4067-aa6a-06d6eff51a0a",
+      "status": "Ongoing",
+      "latest_chapter": 67,
+      "updated_at": "2026-12-26T14:48:08Z",
+      "cover_url": "api/komik/The Star Of A Supreme Ruler/Label/cover.jpg",
+      "description": "Bintang merah perkasa dari penguasa tertinggi telah muncul Anak yang menerima energi bintang ini akan tumbuh menjadi pemimpin tertinggi dan juga menjadi bintang legendaris yang akan menguasai dunia Cheon Ryuyeong seseorang yang tumbuh dari "
     },
     {
       "manga_id": "438cbe03-fded-48f2-9905-aeb3ba40ce99",
@@ -39300,7 +39346,7 @@
     {
       "title": "Ice Lord",
       "folder": "Ice Lord",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "88e7c6f4-0da7-43da-b7af-b53e3376a988",
       "cover": "api/komik/Ice Lord/Label/cover.jpg",
       "total_chapters": 66,
@@ -39311,19 +39357,26 @@
       "rating": "8.6",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "isekai",
-        "wuxia"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Isekai",
+        "Wuxia"
+      ],
+      "slug": "ice-lord",
+      "source_url": "https://s1.shinigami.mx/series/88e7c6f4-0da7-43da-b7af-b53e3376a988",
+      "status": "Completed",
+      "latest_chapter": 65,
+      "updated_at": "2026-12-26T14:48:21Z",
+      "cover_url": "api/komik/Ice Lord/Label/cover.jpg",
+      "description": "Seol Mudok seorang swordmaster menjadi Lord di Northern Sea Ice Palace Jatuh ke dalam keputusasaan setelah kematian kekasihnya ia menemukan dengan bunga legendaris Lotus of Love kekasihnya yang telah meninggal telah bereinkarnasi Dalam penc"
     },
     {
       "title": "Is This Hunter For Real",
       "folder": "Is This Hunter For Real",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "b9a0d91a-ddbf-4446-a8d0-f60ffb01c2a9",
       "cover": "api/komik/Is This Hunter For Real/Label/cover.jpg",
       "total_chapters": 66,
@@ -39334,15 +39387,22 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "tragedy",
-        "shounen"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Tragedy",
+        "Shounen"
+      ],
+      "slug": "is-this-hunter-for-real",
+      "source_url": "https://s1.shinigami.mx/series/b9a0d91a-ddbf-4446-a8d0-f60ffb01c2a9",
+      "status": "Ongoing",
+      "latest_chapter": 67,
+      "updated_at": "2026-12-26T14:48:34Z",
+      "cover_url": "api/komik/Is This Hunter For Real/Label/cover.jpg",
+      "description": "Choi GangSik adalah Kameramen biasa tetapi takdir memilihnya untuk menjadi luar biasa Mencoba bertahan hidup di dunia yang dikuasai oleh monster kuat dia bertujuan untuk menjadi Monster Streamer nomor satu sehingga suatu hari dia bisa memba"
     },
     {
       "title": "Not Over",
@@ -39388,20 +39448,32 @@
       "manga_id": "aa362ff7-fb0c-445e-8685-7f227a4966ad",
       "title": "Love Letter From The Future",
       "folder": "Love Letter From The Future",
-      "cover": "https://cdn.shinigami.gg/assets/image/8c02902b-256f-4b32-bd2d-2a67c0309b57.jpg",
+      "cover": "api/komik/Love Letter From The Future/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Historical",
+        "Mystery"
       ],
       "rating": "8.1",
       "total_chapters": 66,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 65.5,
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "love-letter-from-the-future",
+      "source_url": "https://s1.shinigami.mx/series/aa362ff7-fb0c-445e-8685-7f227a4966ad",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:48:47Z",
+      "cover_url": "api/komik/Love Letter From The Future/kode/cover.jpg",
+      "description": "Ian Percus, seorang mahasiswa tahun ketiga dari departemen ilmu pedang Akademi, terbangun suatu pagi dan menemukan kalender flip di mejanya serta sebuah surat yang tidak ia ingat pernah menerimanya. Surat itu berisi pesan misterius: “Jika k"
     },
     {
       "title": "Dark Haired Tactical Genius",
@@ -53718,5 +53790,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T14:46:36Z"
+  "updated_at": "2026-12-26T14:48:59Z"
 }
