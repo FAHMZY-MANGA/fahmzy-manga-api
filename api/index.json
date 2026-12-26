@@ -22138,26 +22138,31 @@
       "folder": "Ode Of The Brave",
       "source": "shinigami",
       "manga_id": "832db5a4-bc6a-4f55-906c-2add30881568",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795909192931_r5gmba.jpg",
-      "total_chapters": 25,
+      "cover": "api/komik/Ode Of The Brave/Kode/cover.jpg",
+      "total_chapters": 26,
       "base": "komik",
       "bucket": "komik",
-      "latest_chapter": 23,
-      "updated_at": "2026-12-25T21:08:09Z",
+      "latest_chapter": 24,
+      "updated_at": "2026-12-26T15:24:57Z",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "supernatural",
-        "tragedy",
-        "psychological",
-        "historical",
-        "mystery"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural",
+        "Tragedy",
+        "Psychological",
+        "Historical",
+        "Mystery"
+      ],
+      "slug": "ode-of-the-brave",
+      "source_url": "https://s1.shinigami.mx/series/832db5a4-bc6a-4f55-906c-2add30881568",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Ode Of The Brave/Kode/cover.jpg",
+      "description": "Dari studio yang mengerjakan Solo Leveling, Omniscient Reader's Viewpoint, Revenge of the Iron-Blooded Sword Hound, Pick Me Up, dan masih banyak lagi! Hanya jiwa murni yang bisa menjadi bintang paling terang, dan bintang paling terang selal"
     },
     {
       "manga_id": "684788e1-8835-43aa-b134-de23e196b6f6",
@@ -23320,11 +23325,11 @@
     {
       "title": "The Blind Avenger With A Divine Eye",
       "folder": "The Blind Avenger With A Divine Eye",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d2f4edfb-5823-41cf-bab6-6f353d14441d",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1790655716779_iz6b1o.webp",
+      "cover": "api/Komik1/The Blind Avenger With A Divine Eye/Kode/cover.jpg",
       "total_chapters": 27,
-      "updated_at": "2026-12-23T07:53:20Z",
+      "updated_at": "2026-12-26T15:24:39Z",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 27,
@@ -23333,9 +23338,14 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "action",
-        "fantasy"
-      ]
+        "Action",
+        "Fantasy"
+      ],
+      "slug": "the-blind-avenger-with-a-divine-eye",
+      "source_url": "https://s1.shinigami.mx/series/d2f4edfb-5823-41cf-bab6-6f353d14441d",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Blind Avenger With A Divine Eye/Kode/cover.jpg",
+      "description": "Di dunia tempat monster bermunculan dari Gate misterius dan mengancam umat manusia, Rihito Arimiya mengalami tragedi mengerikan saat masih kecil. Akibat kutukan dari jenis monster tingkat tinggi yang dikenal sebagai Iblis, kakak laki-lakiny"
     },
     {
       "title": "MEMORY DIVER",
@@ -23451,11 +23461,11 @@
     {
       "title": "The Third Generation Of Chaebols That Dominate",
       "folder": "The Third Generation Of Chaebols That Dominate",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "9938a4cf-2d02-4bf1-b14b-dc7473bcba18",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795922023097_9i0fx0.jpg",
+      "cover": "api/Komik1/The Third Generation Of Chaebols That Dominate/Kode/cover.jpg",
       "total_chapters": 25,
-      "updated_at": "2026-12-21T17:17:21Z",
+      "updated_at": "2026-12-26T15:25:07Z",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 25,
@@ -23464,12 +23474,17 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "seinen",
-        "psychological",
-        "mystery"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Seinen",
+        "Psychological",
+        "Mystery"
+      ],
+      "slug": "the-third-generation-of-chaebols-that-dominate",
+      "source_url": "https://s1.shinigami.mx/series/9938a4cf-2d02-4bf1-b14b-dc7473bcba18",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Third Generation Of Chaebols That Dominate/Kode/cover.jpg",
+      "description": "Kim Min-jae, cucu kesayangan yang sangat dimanjakan dari keluarga chaebol. Namun, perusahaan kakeknya bangkrut dan Min-jae meninggal sambil memuntahkan darah di sudut sebuah gosiwon. Ia membuka mata setelah kembali ke suatu hari di usianya "
     },
     {
       "manga_id": "a2ba8fcf-f554-4568-95ea-f0cc997ab394",
@@ -49049,7 +49064,7 @@
     {
       "title": "I’m an Ex-class Hunter",
       "folder": "I’m an Ex-class Hunter",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "a545b58d-148e-4d7b-ab2f-2f61cc533498",
       "cover": "api/komik/I’m an Ex-class Hunter/Label/cover.jpg",
       "total_chapters": 30,
@@ -49060,14 +49075,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "shounen"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Shounen"
+      ],
+      "slug": "im-an-ex-class-hunter",
+      "source_url": "https://s1.shinigami.mx/series/a545b58d-148e-4d7b-ab2f-2f61cc533498",
+      "status": "Ongoing",
+      "latest_chapter": 32,
+      "updated_at": "2026-12-26T15:23:37Z",
+      "cover_url": "api/komik/I’m an Ex-class Hunter/Label/cover.jpg",
+      "description": "Delapan ras bergandengan tangan melawan musuh yang tidak dikenal untuk menantangnya dalam satu pertempuran terakhir Namun delapan ras tersebut sayangnya musnah kecuali satu orang seorang pahlawan ras manusia Arden Dengan menggunakan ingatan"
     },
     {
       "title": "Kenka Oji-san – Namo Naki Chuunen, Tsuyo Sugiru (Fighting Uncle)",
@@ -49177,9 +49199,9 @@
     {
       "title": "The Academy’s Weapon Replicator",
       "folder": "The Academy’s Weapon Replicator",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "bbccfb30-f05c-4b7d-ab20-1046e81ff1fd",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795919252329_66y7kt.jpg",
+      "cover": "api/komik/The Academy’s Weapon Replicator/Label/cover.jpg",
       "total_chapters": 30,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49188,11 +49210,18 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "isekai"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "the-academys-weapon-replicator",
+      "source_url": "https://s1.shinigami.mx/series/bbccfb30-f05c-4b7d-ab20-1046e81ff1fd",
+      "status": "Ongoing",
+      "latest_chapter": 30,
+      "updated_at": "2026-12-26T15:23:47Z",
+      "cover_url": "api/komik/The Academy’s Weapon Replicator/Label/cover.jpg",
+      "description": "Dari studio yang mengerjakan The Novel’s Extra dan A Villain's Will to Survive. Sebuah game yang tak seorang pun pernah berhasil menaklukkannya: Etius. \\[GAME OVER] Saat segala strategi yang mungkin dilakukan telah gagal... “Siswa Frondier?"
     },
     {
       "title": "The Dignity of a Chaebol",
@@ -49216,9 +49245,9 @@
     {
       "title": "Zombie Papa",
       "folder": "Zombie Papa",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "46015e1d-4e3d-4dbd-8556-21ce062cd21f",
-      "cover": "https://cdn.shinigami.gg/assets/image/ed350974-1c20-40ee-a4b8-811459953f39.jpg",
+      "cover": "api/Komik1/Zombie Papa/Kode/cover.jpg",
       "total_chapters": 30,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49227,12 +49256,18 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "supernatural",
-        "tragedy",
-        "mystery"
+        "Action",
+        "Supernatural",
+        "Tragedy",
+        "Mystery"
       ],
-      "latest_chapter": 30
+      "latest_chapter": 30,
+      "slug": "zombie-papa",
+      "source_url": "https://s1.shinigami.mx/series/46015e1d-4e3d-4dbd-8556-21ce062cd21f",
+      "status": "Completed",
+      "updated_at": "2026-12-26T15:23:56Z",
+      "cover_url": "api/Komik1/Zombie Papa/Kode/cover.jpg",
+      "description": "\"Selama Dami masih hidup, aku bahkan tidak akan mati!\" Dunia yang dipenuhi zombie, dan 100 kesempatan untuk menyelamatkan sang putri. Tepat saat kegagalan ke-100 terjadi... Ayah, bangkit kembali?! Kisah bertahan hidup di tengah kiamat zombi"
     },
     {
       "manga_id": "f32c876f-ebe6-42fa-8eec-8cb32eecd5b2",
@@ -49369,9 +49404,9 @@
     {
       "title": "Solo Swordmaster",
       "folder": "Solo Swordmaster",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "8d36d3f0-b356-45c3-a78a-695fbbde92db",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795920287916_qnc3nl.jpg",
+      "cover": "api/komik/Solo Swordmaster/Label/cover.jpg",
       "total_chapters": 29,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49380,18 +49415,25 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "supernatural"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "solo-swordmaster",
+      "source_url": "https://s1.shinigami.mx/series/8d36d3f0-b356-45c3-a78a-695fbbde92db",
+      "status": "Ongoing",
+      "latest_chapter": 29,
+      "updated_at": "2026-12-26T15:24:09Z",
+      "cover_url": "api/komik/Solo Swordmaster/Label/cover.jpg",
+      "description": "Di era saat semua orang mengandalkan kekuatan Konstelasi, hanya satu pria yang memercayai pedangnya. Seorang pria yang mencapai puncak hanya dengan pedang di dunia diman skill menentukan kekuatan. Sang Swordmaster terakhir, Rimon Asphelder."
     },
     {
       "title": "Son’s Retribution",
       "folder": "Son’s Retribution",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "dc6ee7d3-5295-4f09-9ccd-b3656f9afb22",
-      "cover": "https://cdn.shinigami.gg/assets/cover/cd3e53ac3a39.webp",
+      "cover": "api/Komik1/Son’s Retribution/Kode/cover.jpg",
       "total_chapters": 29,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49401,11 +49443,17 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "drama",
-        "seinen"
-      ]
+        "Action",
+        "Adventure",
+        "Drama",
+        "Seinen"
+      ],
+      "slug": "sons-retribution",
+      "source_url": "https://s1.shinigami.mx/series/dc6ee7d3-5295-4f09-9ccd-b3656f9afb22",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:24:19Z",
+      "cover_url": "api/Komik1/Son’s Retribution/Kode/cover.jpg",
+      "description": "Kang Pildu seorang jaksa psikopat berdarah dingin menerima kabar kematian ibunya Dia menemukan bahwa Seonhwa Group yang dipimpin oleh ayah dan kakakkakaknya terlibat dalam kematiannya Demikianlah dimulai rencana balas dendam nekadnya untuk "
     },
     {
       "title": "Surviving the Inverted World with Omnipotent Skills",
@@ -49559,9 +49607,9 @@
     {
       "title": "Wild Ranker",
       "folder": "Wild Ranker",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "3f1a1dda-eb45-45d7-acaf-0654aaf5d5ee",
-      "cover": "https://cdn.shinigami.gg/assets/image/7ee29383-afb0-45c4-8ed1-69a916e5e1fd.jpg",
+      "cover": "api/Komik1/Wild Ranker/Kode/cover.jpg",
       "total_chapters": 29,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49571,11 +49619,17 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "wild-ranker",
+      "source_url": "https://s1.shinigami.mx/series/3f1a1dda-eb45-45d7-acaf-0654aaf5d5ee",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:24:29Z",
+      "cover_url": "api/Komik1/Wild Ranker/Kode/cover.jpg",
+      "description": "Segala sesuatu memiliki peringkatnya di dunia ini. Low, anak pendiam dari Desa Tuwuri kehilangan segalanya akibat kekuatan yang tidak diketahui… Desanya musnah tanpa tersisa diakibatkan kekuatan yang hanya dikenal sebagai Pulau Dewa. Kenapa"
     },
     {
       "manga_id": "d832b6db-4b8e-43d2-8560-80512811a55c",
@@ -50003,7 +50057,7 @@
     {
       "title": "Jujutsu Kaisen Modulo",
       "folder": "Jujutsu Kaisen Modulo",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "d164bccb-8cb5-42e1-96fe-e6b7057cedc2",
       "cover": "api/komik/Jujutsu Kaisen Modulo/Label/cover.jpg",
       "total_chapters": 26,
@@ -50014,13 +50068,20 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "action",
-        "martial arts",
-        "drama",
-        "supernatural",
-        "shounen",
-        "sci-fi"
-      ]
+        "Action",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Shounen",
+        "Sci-Fi"
+      ],
+      "slug": "jujutsu-kaisen-modulo",
+      "source_url": "https://s1.shinigami.mx/series/d164bccb-8cb5-42e1-96fe-e6b7057cedc2",
+      "status": "Ongoing",
+      "latest_chapter": 25.5,
+      "updated_at": "2026-12-26T15:24:50Z",
+      "cover_url": "api/komik/Jujutsu Kaisen Modulo/Label/cover.jpg",
+      "description": "Sudah 68 tahun sejak terjadinya Game Pemusnahan. Pada tahun 2086, ras alien yang dikenal sebagai Simurian tiba di Bumi dengan pesawat luar angkasa. Nasib dunia berada di tangan dua penyihir jujutsu, Yuka dan Tsurugi Okkotsu. Penyihir jujuts"
     },
     {
       "title": "Looking for a Top-Tier Combat Coach",
@@ -55512,5 +55573,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:23:28Z"
+  "updated_at": "2026-12-26T15:25:18Z"
 }
