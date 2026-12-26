@@ -1,20 +1,7 @@
 {
-  "manga_id": "08888cf1-daa0-4189-ada9-d06416f333fa",
   "title": "The 18 Year Old Demon King",
   "folder": "The 18 Year Old Demon King",
-  "cover": "https://assets.shngm.id/thumbnail/cover/banner_1772287408519_sf253t.jpg",
-  "country_id": "KR",
-  "genres": [
-    "comedy",
-    "slice of life",
-    "action",
-    "adventure",
-    "fantasy",
-    "girls' love"
-  ],
-  "rating": "7",
-  "description": "Ravis Vindica, putra dari Raja Iblis Agung yang menguasai Dunia Iblis. Karena bertindak sewenang-wenang dan memusnahkan satu keluarga iblis yang memberontak, ia dijatuhi hukuman berupa pengasingan ke Dunia Manusia. Saat menjalani kehidupan dalam tubuh seorang siswa biasa, ia menyadari bahwa kekuatan sihir iblis yang seharusnya tidak bisa ia gunakan ternyata bereaksi terhadap “kejahatan”. Sedikit demi sedikit ia mulai memahami cara menggunakan kekuatannya, dan ia pun memulai pencarian petunjuk untuk kembali ke Dunia Iblis.",
-  "total_chapters": 50,
+  "manga_id": "08888cf1-daa0-4189-ada9-d06416f333fa",
   "chapters": [
     {
       "chapter_id": "c6c100e5-70eb-4abc-8e75-f5b6366e3026",
@@ -366,5 +353,8 @@
       "folder": "cp50",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 50,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
