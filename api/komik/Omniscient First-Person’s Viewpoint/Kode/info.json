@@ -2,9 +2,9 @@
   "manga_id": "a3c32fda-ad14-4b6a-a3a6-dcb28c207e6a",
   "title": "Omniscient First-Person’s Viewpoint",
   "folder": "Omniscient First-Person’s Viewpoint",
-  "cover": "api/komik/Omniscient First-Person’s Viewpoint/Label/cover.jpg",
-  "total_chapters": 20,
-  "updated_at": "2026-12-18T23:11:37Z",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1797551080199_4k9ehw.webp",
+  "total_chapters": 21,
+  "updated_at": "2026-12-26T10:49:49Z",
   "chapters": [
     {
       "chapter_id": "9f3f1ede-d431-4dee-8224-c2f3aaaaf35a",
@@ -145,6 +145,14 @@
       "label": "Chapter 20",
       "folder": "cp20",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "593c5074-8a43-4f2c-ad6f-c37e122399fd",
+      "chapter_number": 21,
+      "label": "Chapter 21",
+      "folder": "cp21",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami"
 }
