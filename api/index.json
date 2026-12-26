@@ -2564,7 +2564,7 @@
       "manga_id": "5b4a479f-37ed-41b3-8cb0-0358f4b8fdfc",
       "title": "Trash Of The Count’s Family",
       "folder": "Trash Of The Count’s Family",
-      "cover": "https://cdn.shinigami.gg/assets/image/a7756115-9935-4f7d-ade7-aec87f7fa568.jpg",
+      "cover": "api/Komik1/Trash Of The Count’s Family/kode/cover.jpg",
       "country_id": "KR",
       "rating": "8.8",
       "total_chapters": 202,
@@ -2574,7 +2574,20 @@
       "kode_dir": "kode",
       "kind": "Manhwa",
       "latest_chapter": 200,
-      "updated_at": "2026-12-26T10:49:49Z"
+      "updated_at": "2026-12-26T12:02:11Z",
+      "slug": "trash-of-the-counts-family",
+      "source_url": "https://s1.shinigami.mx/series/5b4a479f-37ed-41b3-8cb0-0358f4b8fdfc",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "cover_url": "api/Komik1/Trash Of The Count’s Family/kode/cover.jpg",
+      "description": "Manhwa Trash of the Counts Family yang dibuat oleh komikus bernama ini bercerita tentang Ketika saya membuka mata saya berada di dalam sebuah novel Kelahiran Pahlawan The Birth of a Hero adalah novel yang berfokus pada petualangan karakter "
     },
     {
       "manga_id": "11adc193-f845-47c2-9740-1b696ccb5ec7",
@@ -21664,7 +21677,7 @@
       "manga_id": "4751525f-359c-423a-9fdb-44d40ac8105d",
       "title": "The Return Of the Crazy Demon",
       "folder": "The Return Of the Crazy Demon",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795913167055_9q6kdc.jpg",
+      "cover": "api/komik/The Return Of the Crazy Demon/Label/cover.jpg",
       "country_id": "KR",
       "rating": "9.5",
       "total_chapters": 225,
@@ -21672,9 +21685,27 @@
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 225,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T12:01:45Z",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-return-of-the-crazy-demon",
+      "source_url": "https://s1.shinigami.mx/series/4751525f-359c-423a-9fdb-44d40ac8105d",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Murim",
+        "Drama",
+        "Supernatural",
+        "Historical",
+        "Thriller",
+        "Wuxia"
+      ],
+      "cover_url": "api/komik/The Return Of the Crazy Demon/Label/cover.jpg",
+      "description": "Yi Zaha Crazy Demon yang tergilagila pada seni bela diri Saat dia melarikan diri setelah mencuri Heavenly Pearl dari Lord Kultus Demonic dia jatuh dari tebing Setelah berpikir bahwa semuanya sudah berakhir dia membuka matanya untuk melihat "
     },
     {
       "title": "Chronicles Of The Demon Faction",
@@ -23951,30 +23982,64 @@
     {
       "title": "Murim Login",
       "folder": "Murim Login",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "ab331ca6-22e4-4bfc-afa4-9813ab345de0",
       "cover": "api/komik/Murim Login/Label/cover.jpg",
-      "total_chapters": 258,
+      "total_chapters": 259,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "8.8",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "murim-login",
+      "source_url": "https://s1.shinigami.mx/series/ab331ca6-22e4-4bfc-afa4-9813ab345de0",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Isekai",
+        "Sci-Fi",
+        "Wuxia"
+      ],
+      "latest_chapter": 258,
+      "updated_at": "2026-12-26T11:59:49Z",
+      "cover_url": "api/komik/Murim Login/Label/cover.jpg",
+      "description": "Sebuah era di mana para hunter hidup dengan berburu monster yang berasal dari Dungeon Jin TaeKyung adalah hunter tingkat rendah yang mengambil mesin VR dan secara tidak sengaja masuk ke dalam game yang diatur dalam dunia Seni Bela Diri Sete"
     },
     {
       "manga_id": "0e4ccd4c-8f98-41d5-aefd-3f50fd4a141b",
       "title": "The Max Level Hero has Returned!",
       "folder": "The Max Level Hero has Returned!",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1769332123952_quyar1.jpg",
+      "cover": "api/komik/The Max Level Hero has Returned!/Label/cover.jpg",
       "country_id": "KR",
       "rating": "8.5",
-      "total_chapters": 257,
-      "source": "Komik1",
+      "total_chapters": 258,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-max-level-hero-has-returned",
+      "source_url": "https://s1.shinigami.mx/series/0e4ccd4c-8f98-41d5-aefd-3f50fd4a141b",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural",
+        "Isekai"
+      ],
+      "latest_chapter": 258,
+      "updated_at": "2026-12-26T12:00:14Z",
+      "cover_url": "api/komik/The Max Level Hero has Returned!/Label/cover.jpg",
+      "description": "Pangeran lemah dari sebuah negara kecil Davey.&#x20; Setelah dalam keadaan koma jiwanya pergi ke sebuah kuil di mana para jiwa pahlawan berkumpul. Dia berlatih selama ribuan tahun dan sekarang telah kembali sebagai pahlawan level tertinggi&"
     },
     {
       "title": "Memoir Of The King Of War",
@@ -24143,19 +24208,34 @@
       "manga_id": "3d7cb9bd-9ecf-44ed-9ad0-1c714b06d218",
       "title": "Tensei Shitara dai Nana Ouji datta node, Kimama ni Majutsu o Kiwamemasu",
       "folder": "Tensei Shitara dai Nana Ouji datta node, Kimama ni Majutsu o Kiwamemasu",
-      "cover": "https://cdn.shinigami.gg/assets/cover/22d51a3a600f.jpeg",
+      "cover": "api/komik/Tensei Shitara dai Nana Ouji datta node, Kimama ni Majutsu o Kiwamemasu/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "School Life",
+        "Shounen"
       ],
       "rating": "8.8",
-      "total_chapters": 244,
-      "source": "Komik1",
+      "total_chapters": 245,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "tensei-shitara-dai-nana-ouji-datta-node-kimama-ni-majutsu-o-kiwamemasu",
+      "source_url": "https://s1.shinigami.mx/series/3d7cb9bd-9ecf-44ed-9ad0-1c714b06d218",
+      "status": "Ongoing",
+      "latest_chapter": 229,
+      "updated_at": "2026-12-26T12:00:41Z",
+      "cover_url": "api/komik/Tensei Shitara dai Nana Ouji datta node, Kimama ni Majutsu o Kiwamemasu/Label/cover.jpg",
+      "description": "Kehidupan seorang magus berakhir setelah pertemuan mengerikan dengan para bangsawan yang mengakhiri hidupnya dengan mantra yang kuat Keinginan terakhirnya bisa belajar dan menguasai lebih banyak sihir telah terjawab ketika dia bereinkarnasi"
     },
     {
       "title": "Worn and Torn Newbie",
@@ -24237,17 +24317,30 @@
     {
       "title": "Return Of Frozen Player",
       "folder": "Return Of Frozen Player",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "e4e70fb1-c2eb-4b84-be6a-42c1cbe5220c",
-      "cover": "https://cdn.shinigami.gg/assets/image/3e8024b4-28ea-4b59-b447-44612cc4831a.jpg",
-      "total_chapters": 239,
+      "cover": "api/Komik1/Return Of Frozen Player/kode/cover.jpg",
+      "total_chapters": 240,
       "base": "Komik1",
       "bucket": "Komik1",
-      "latest_chapter": 238,
+      "latest_chapter": 239,
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "8",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "return-of-frozen-player",
+      "source_url": "https://s1.shinigami.mx/series/e4e70fb1-c2eb-4b84-be6a-42c1cbe5220c",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural",
+        "Shounen"
+      ],
+      "updated_at": "2026-12-26T12:01:03Z",
+      "cover_url": "api/Komik1/Return Of Frozen Player/kode/cover.jpg",
+      "description": "Pemain Beku"
     },
     {
       "title": "My Dad Is Too Strong",
@@ -24428,16 +24521,29 @@
       "cover": "api/komik/Necromancer Academy’s Genius Summoner/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Supernatural"
       ],
       "rating": "8.4",
-      "total_chapters": 229,
-      "source": "komik",
+      "total_chapters": 230,
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "necromancer-academys-genius-summoner",
+      "source_url": "https://s1.shinigami.mx/series/088e0611-f9d9-4732-a030-ede3c6f92a03",
+      "status": "Ongoing",
+      "latest_chapter": 230,
+      "updated_at": "2026-12-26T12:01:25Z",
+      "cover_url": "api/komik/Necromancer Academy’s Genius Summoner/Label/cover.jpg",
+      "description": "Para Necromancer telah menjadikan nama mereka terkenal sebagai praktisi Magic menakutkan yang mampu membuat seluruh kerajaan bertekuk lutut Simon Follentia adalah seorang Necromancer dengan bakat terpendam yang luar biasa Setelah direkrut o"
     },
     {
       "manga_id": "8a83b805-a44f-4a18-8a8f-659c3951a389",
@@ -25504,10 +25610,10 @@
     {
       "title": "Tsuihou Sareta Tenshou Juu Kishi wa Game Chishiki de Musou Suru",
       "folder": "Tsuihou Sareta Tenshou Juu Kishi wa Game Chishiki de Musou Suru",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "9408fa2e-5d6b-45c7-ae66-5d6064f95947",
-      "cover": "https://cdn.shinigami.gg/assets/cover/13f2d012b550.jpeg",
-      "total_chapters": 189,
+      "cover": "api/komik/Tsuihou Sareta Tenshou Juu Kishi wa Game Chishiki de Musou Suru/Label/cover.jpg",
+      "total_chapters": 190,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -25515,13 +25621,20 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "seinen",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Seinen",
+        "Isekai"
+      ],
+      "slug": "tsuihou-sareta-tenshou-juu-kishi-wa-game-chishiki-de-musou-suru",
+      "source_url": "https://s1.shinigami.mx/series/9408fa2e-5d6b-45c7-ae66-5d6064f95947",
+      "status": "Ongoing",
+      "latest_chapter": 189,
+      "updated_at": "2026-12-26T12:02:36Z",
+      "cover_url": "api/komik/Tsuihou Sareta Tenshou Juu Kishi wa Game Chishiki de Musou Suru/Label/cover.jpg",
+      "description": "Dasar Bjingan tidak berguna Kau adalah putra dari sword saint tapi kau mendapatkan Class cacat seperti itu Elma 15 tahun keturunan sword saints mendapatkan class lemah yang dikenal sebagai heavy knight Saat Divine Blessing Ceremony dan posi"
     },
     {
       "title": "Taming Master",
@@ -25694,19 +25807,34 @@
       "manga_id": "663a860f-a115-49ae-bb92-ec0e6fb47272",
       "title": "Spy X Family",
       "folder": "Spy X Family",
-      "cover": "https://cdn.shinigami.gg/assets/cover/0956d81944ba.jpeg",
+      "cover": "api/komik/Spy X Family/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "School Life",
+        "Supernatural"
       ],
       "rating": "8.8",
-      "total_chapters": 179,
-      "source": "Komik1",
+      "total_chapters": 180,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "spy-x-family",
+      "source_url": "https://s1.shinigami.mx/series/663a860f-a115-49ae-bb92-ec0e6fb47272",
+      "status": "Ongoing",
+      "latest_chapter": 146,
+      "updated_at": "2026-12-26T12:02:58Z",
+      "cover_url": "api/komik/Spy X Family/Label/cover.jpg",
+      "description": "Seorang Matamata utama yang diberi kode sandi dan telah menghabiskan hariharinya untuk misi penyamaran semua dunia agar jadi lebih baik Tetapi suatu hari ia menerima perintah baru yang sangat sulit dari komando dan Untuk misinya itu ia haru"
     },
     {
       "manga_id": "e3234563-f9ba-4ebe-ad9e-85e341b5be27",
@@ -25891,16 +26019,30 @@
     {
       "title": "Lazy Prince Becomes A Genius",
       "folder": "Lazy Prince Becomes A Genius",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "37e72b5f-6a11-4603-9b35-738e4a1d9997",
       "cover": "api/komik/Lazy Prince Becomes A Genius/Label/cover.jpg",
-      "total_chapters": 173,
+      "total_chapters": 174,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "9.1",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "lazy-prince-becomes-a-genius",
+      "source_url": "https://s1.shinigami.mx/series/37e72b5f-6a11-4603-9b35-738e4a1d9997",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama"
+      ],
+      "latest_chapter": 173,
+      "updated_at": "2026-12-26T12:03:20Z",
+      "cover_url": "api/komik/Lazy Prince Becomes A Genius/Label/cover.jpg",
+      "description": "Setelah menyaksikan kematian ibunya yang mengejutkan Airen Farreira muda menggunakan tidur untuk melarikan diri dari kenyataan yang menyakitkan membuatnya mendapat julukan tuan yang malas Namun terlepas dari ejekan dan bisikan orang lain Ai"
     },
     {
       "title": "FFF-Class Trashero",
@@ -50076,5 +50218,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T11:59:32Z"
+  "updated_at": "2026-12-26T12:03:31Z"
 }
