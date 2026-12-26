@@ -2,11 +2,15 @@
   "manga_id": "osananajimi-wo-miru-me-ga-kawatte-shimatta",
   "title": "Osananajimi wo Miru Me ga Kawatte Shimatta",
   "folder": "Osananajimi wo Miru Me ga Kawatte Shimatta",
-  "cover": "api/komik/Osananajimi wo Miru Me ga Kawatte Shimatta/Label/cover.jpg",
+  "cover": "api/komik/Osananajimi wo Miru Me ga Kawatte Shimatta/kode/cover.jpg",
   "country_id": "JP",
-  "genres": [],
+  "genres": [
+    "Comedy",
+    "Romance",
+    "Slice Of Life"
+  ],
   "rating": "8.5",
-  "description": "Baca Osananajimi wo Miru Me ga Kawatte Shimatta bahasa Indonesia di FAHMZY.",
+  "description": "Suatu hari yang tampak biasa, seorang siswa SMA menyadari ada yang berbeda dari sahabat masa kecilnya. Bukan sekadar potongan rambut baru atau seragam yang lebih rapi, melainkan cara ia tertawa, cara menatap, dan kepercayaan diri yang pelan-pelan tumbuh. Perubahan kecil itu bikin hati ikut berdebar. Ia mulai waspada terhadap hal-hal yang dulu terasa sepele, seperti pulang bareng sehabis kelas atau berbagi payung saat hujan, karena kini semua terasa punya makna lebih.\n\nSeiring hari-hari berjalan, keduanya belajar membaca sinyal yang samar, antara nyaman sebagai sahabat dan deg-degan sebagai seseorang yang lebih dari itu. Ada cemburu yang malu-malu, ada jarak yang tiba-tiba terasa, tetapi juga ada keberanian untuk jujur. Di tengah rutinitas sekolah dan obrolan ringan, mereka pelan-pelan mencari jawaban: apakah hubungan ini tetap aman sebagai teman, atau naik level menjadi sesuatu yang baru.",
   "total_chapters": 19,
   "chapters": [
     {
@@ -145,5 +149,15 @@
   ],
   "sinopsis": "Baca Osananajimi wo Miru Me ga Kawatte Shimatta bahasa Indonesia di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manga"
+  "type": "Manga",
+  "slug": "osananajimi-wo-miru-me-ga-kawatte-shimatta",
+  "source": "komiknesia",
+  "source_url": "https://komiknesia.web.id/manga/osananajimi-wo-miru-me-ga-kawatte-shimatta/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "synopsis": "Suatu hari yang tampak biasa, seorang siswa SMA menyadari ada yang berbeda dari sahabat masa kecilnya. Bukan sekadar potongan rambut baru atau seragam yang lebih rapi, melainkan cara ia tertawa, cara menatap, dan kepercayaan diri yang pelan-pelan tumbuh. Perubahan kecil itu bikin hati ikut berdebar. Ia mulai waspada terhadap hal-hal yang dulu terasa sepele, seperti pulang bareng sehabis kelas atau berbagi payung saat hujan, karena kini semua terasa punya makna lebih.\n\nSeiring hari-hari berjalan, keduanya belajar membaca sinyal yang samar, antara nyaman sebagai sahabat dan deg-degan sebagai seseorang yang lebih dari itu. Ada cemburu yang malu-malu, ada jarak yang tiba-tiba terasa, tetapi juga ada keberanian untuk jujur. Di tengah rutinitas sekolah dan obrolan ringan, mereka pelan-pelan mencari jawaban: apakah hubungan ini tetap aman sebagai teman, atau naik level menjadi sesuatu yang baru.",
+  "updated_at": "2026-12-26T09:07:34Z",
+  "cover_url": "api/komik/Osananajimi wo Miru Me ga Kawatte Shimatta/kode/cover.jpg"
 }
