@@ -132,94 +132,189 @@ def discover_comic_buckets(api_root=Path("api")):
         return (int(m.group(1)) if (m and m.group(1)) else 0, n.lower())
     return sorted(found, key=_key) if found else ["komik", "Komik1", "komik2"]
 
-for base_name in discover_comic_buckets(Path("api")):
-    base_dir = Path("api") / base_name
-    if not base_dir.exists():
-        continue
-    for folder in sorted([p for p in base_dir.iterdir() if p.is_dir()]):
+def load_index_updated_map(api_root=Path("api")):
+    idx_p = api_root / "index.json"
+    out = {}
+    if not idx_p.exists():
+        return out
+    try:
+        raw = json.loads(idx_p.read_text(encoding="utf-8"))
+        items = raw if isinstance(raw, list) else (raw.get("items") or [])
+        for it in items:
+            bk = str(it.get("bucket") or it.get("base") or "").strip().lower()
+            fld = str(it.get("folder") or it.get("title") or "").strip().lower()
+            upd = str(it.get("updated_at") or "").strip()
+            if bk and fld and upd:
+                out[(bk, fld)] = upd
+    except Exception:
+        pass
+    return out
+
+def load_cache(cache_path):
+    if cache_path.exists():
+        try:
+            loaded = json.loads(cache_path.read_text(encoding="utf-8"))
+            if isinstance(loaded, dict):
+                return loaded
+        except Exception:
+            pass
+    return {}
+
+def scan_all_comics():
+    upd_map = load_index_updated_map(Path("api"))
+    entries = []
+    buckets = discover_comic_buckets(Path("api"))
+    for b_idx, base_name in enumerate(buckets):
+        base_dir = Path("api") / base_name
+        if not base_dir.exists():
+            continue
+        for folder in sorted([p for p in base_dir.iterdir() if p.is_dir()]):
+            # Utamakan kode/ (kecil) lalu fallback Kode/ (besar), tanpa ubah nama folder
+            kdir = (
+                folder / "kode"
+                if (folder / "kode" / "info.json").exists()
+                else (folder / "Kode" if (folder / "Kode" / "info.json").exists() else None)
+            )
+            if not kdir:
+                continue
+            info_path = kdir / "info.json"
+            try:
+                info = json.loads(info_path.read_text(encoding="utf-8"))
+            except Exception:
+                continue
+            chapters = info.get("chapters") if isinstance(info.get("chapters"), list) else []
+            if not chapters:
+                continue
+            cache_path = kdir / "pages_cache.json"
+            cache = load_cache(cache_path)
+            has_cp = any(kdir.glob("cp*.json"))
+            src_str = str(info.get("source") or "").lower()
+            src_url = str(info.get("source_url") or "").lower()
+            is_kn = ("komiknesia" in src_str) or ("komiknesia" in src_url)
+            upd = upd_map.get((base_name.lower(), folder.name.lower()), "")
+            entries.append({
+                "base_name": base_name,
+                "folder_name": folder.name,
+                "kdir": kdir,
+                "info_path": info_path,
+                "cache_path": cache_path,
+                "info": info,
+                "chapters": chapters,
+                "cache": cache,
+                "cached_count": len(cache),
+                "has_cp": has_cp,
+                "is_kn": is_kn,
+                "upd": upd,
+                "b_idx": b_idx,
+            })
+    # Prioritas: 0 cache dulu -> KomikNesia dulu -> updated_at terbaru dulu -> urutan bucket & nama
+    entries.sort(key=lambda e: (
+        0 if (e["cached_count"] == 0 and not e["has_cp"]) else 1,
+        0 if e["is_kn"] else 1,
+        "" if not e["upd"] else ("0_" + "".join(chr(255 - ord(ch)) if ord(ch) < 255 else ch for ch in e["upd"])),
+        e["b_idx"],
+        e["folder_name"].lower(),
+    ))
+    return entries
+
+def process_entry(e, max_per_entry):
+    global shini_fetched, kn_fetched, cover_fixed
+    info = e["info"]
+    cache = e["cache"]
+    chapters = e["chapters"]
+    changed_cache = False
+    changed_info = False
+    done_here = 0
+
+    src_url = str(info.get("source_url") or "").strip()
+    if not str(info.get("cover") or "").startswith("http") and src_url.startswith("https://komiknesia") and kn_fetched < MAX_KN_PER_RUN:
+        h = fetch_html(src_url)
+        if h:
+            cov = extract_kn_cover(h)
+            if cov:
+                info["cover"] = cov
+                changed_info = True
+                cover_fixed += 1
+        kn_fetched += 1
+
+    for c in order_priority(chapters):
+        if done_here >= max_per_entry:
+            break
         if shini_fetched >= MAX_SHINI_PER_RUN and kn_fetched >= MAX_KN_PER_RUN:
             break
-        kdir = folder / "kode" if (folder / "kode" / "info.json").exists() else (folder / "Kode" if (folder / "Kode" / "info.json").exists() else None)
-        if not kdir:
+        if not isinstance(c, dict):
             continue
-        info_path = kdir / "info.json"
-        try:
-            info = json.loads(info_path.read_text(encoding="utf-8"))
-        except Exception:
+        if isinstance(c.get("pages"), list) and len(c["pages"]) > 0:
             continue
-        chapters = info.get("chapters") if isinstance(info.get("chapters"), list) else []
-        if not chapters:
-            continue
+        cid = str(c.get("chapter_id") or "").strip()
+        curl = str(c.get("chapter_url") or (cid if cid.startswith("http") else "")).strip()
 
-        cache_path = kdir / "pages_cache.json"
-        cache = {}
-        if cache_path.exists():
-            try:
-                loaded = json.loads(cache_path.read_text(encoding="utf-8"))
-                if isinstance(loaded, dict):
-                    cache = loaded
-            except Exception:
-                cache = {}
-
-        changed_cache = False
-        changed_info = False
-
-        # Backfill cover KomikNesia bila kosong
-        src_url = str(info.get("source_url") or "").strip()
-        if not str(info.get("cover") or "").startswith("http") and src_url.startswith("https://komiknesia") and kn_fetched < MAX_KN_PER_RUN:
-            h = fetch_html(src_url)
-            if h:
-                cov = extract_kn_cover(h)
-                if cov:
-                    info["cover"] = cov
+        if shini_online and is_uuid(cid) and shini_fetched < MAX_SHINI_PER_RUN:
+            if cid in cache and len(cache[cid]) > 0:
+                continue
+            det = fetch_json(f"/chapter/detail/{cid}")
+            if det:
+                pages = extract_shini_pages(det)
+                if pages:
+                    cache[cid] = pages
+                    c["total_pages"] = len(pages)
+                    changed_cache = True
                     changed_info = True
-                    cover_fixed += 1
+            shini_fetched += 1
+            done_here += 1
+            time.sleep(0.18)
+        elif curl.startswith("https://komiknesia") and kn_fetched < MAX_KN_PER_RUN:
+            key = cid or curl
+            if key in cache and len(cache[key]) > 0:
+                continue
+            h = fetch_html(curl)
+            if h:
+                pages = extract_kn_pages(h)
+                if pages:
+                    cache[key] = pages
+                    c["total_pages"] = len(pages)
+                    changed_cache = True
+                    changed_info = True
             kn_fetched += 1
+            done_here += 1
+            time.sleep(0.22)
 
-        for c in order_priority(chapters):
-            if not isinstance(c, dict):
-                continue
-            if isinstance(c.get("pages"), list) and len(c["pages"]) > 0:
-                continue
-            cid = str(c.get("chapter_id") or "").strip()
-            curl = str(c.get("chapter_url") or (cid if cid.startswith("http") else "")).strip()
+    if changed_cache:
+        e["cache_path"].write_text(json.dumps(cache, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        e["cached_count"] = len(cache)
+    if changed_info:
+        e["info_path"].write_text(json.dumps(info, ensure_ascii=False, indent=2), encoding="utf-8")
+    return changed_cache or changed_info
 
-            # 1) Shinigami UUID
-            if shini_online and is_uuid(cid) and shini_fetched < MAX_SHINI_PER_RUN:
-                if cid in cache and len(cache[cid]) > 0:
-                    continue
-                det = fetch_json(f"/chapter/detail/{cid}")
-                if det:
-                    pages = extract_shini_pages(det)
-                    if pages:
-                        cache[cid] = pages
-                        c["total_pages"] = len(pages)
-                        changed_cache = True
-                        changed_info = True
-                shini_fetched += 1
-                time.sleep(0.2)
-            # 2) KomikNesia URL (ts_reader.run)
-            elif curl.startswith("https://komiknesia") and kn_fetched < MAX_KN_PER_RUN:
-                key = cid or curl
-                if key in cache and len(cache[key]) > 0:
-                    continue
-                h = fetch_html(curl)
-                if h:
-                    pages = extract_kn_pages(h)
-                    if pages:
-                        cache[key] = pages
-                        c["total_pages"] = len(pages)
-                        changed_cache = True
-                        changed_info = True
-                kn_fetched += 1
-                time.sleep(0.25)
+entries = scan_all_comics()
+print(f"Total folder dipindai: {len(entries)} (uncached={sum(1 for x in entries if x['cached_count']==0 and not x['has_cp'])})", flush=True)
+updated_set = set()
 
-        if changed_cache:
-            cache_path.write_text(json.dumps(cache, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-        if changed_info:
-            info_path.write_text(json.dumps(info, ensure_ascii=False, indent=2), encoding="utf-8")
-        if changed_cache or changed_info:
-            saved_comics += 1
-            print(f"[CACHE] {base_name}/{folder.name} ({len(cache)} ch cached)")
+# Pass 1: anti-starvation — maksimal 2 chapter prioritas per judul (latest + ch1) untuk semua judul kosong/baru update
+for e in entries:
+    if shini_fetched >= MAX_SHINI_PER_RUN and kn_fetched >= MAX_KN_PER_RUN:
+        break
+    if e["is_kn"] and kn_fetched >= MAX_KN_PER_RUN:
+        continue
+    if (not e["is_kn"]) and (not shini_online or shini_fetched >= MAX_SHINI_PER_RUN):
+        continue
+    if process_entry(e, max_per_entry=2):
+        key = (e["base_name"], e["folder_name"])
+        updated_set.add(key)
+        print(f"[P1] {e['base_name']}/{e['folder_name']} ({e['kdir'].name}, {len(e['cache'])} ch)", flush=True)
 
-print(f"SELESAI! Shini={shini_fetched}, KN={kn_fetched}, cover_fixed={cover_fixed}, komik_updated={saved_comics}")
+# Pass 2: backfill sisa kuota, dibatasi maks 15 ch/judul agar 1 komik panjang tidak menghabiskan budget
+for e in entries:
+    if shini_fetched >= MAX_SHINI_PER_RUN and kn_fetched >= MAX_KN_PER_RUN:
+        break
+    if e["is_kn"] and kn_fetched >= MAX_KN_PER_RUN:
+        continue
+    if (not e["is_kn"]) and (not shini_online or shini_fetched >= MAX_SHINI_PER_RUN):
+        continue
+    if process_entry(e, max_per_entry=15):
+        key = (e["base_name"], e["folder_name"])
+        updated_set.add(key)
+        print(f"[P2] {e['base_name']}/{e['folder_name']} ({e['kdir'].name}, {len(e['cache'])} ch)", flush=True)
+
+saved_comics = len(updated_set)
+print(f"SELESAI! Shini={shini_fetched}, KN={kn_fetched}, cover_fixed={cover_fixed}, komik_updated={saved_comics}", flush=True)
