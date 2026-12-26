@@ -1,18 +1,7 @@
 {
-  "manga_id": "ab8d3207-93e3-4f7c-935f-1bda1c2fc605",
   "title": "The Rookie In The Baseball Team Is Performing Exceptionally Well",
   "folder": "The Rookie In The Baseball Team Is Performing Exceptionally Well",
-  "cover": "https://assets.shngm.id/thumbnail/cover/467930077217.jpeg",
-  "country_id": "KR",
-  "genres": [
-    "sports",
-    "drama",
-    "supernatural",
-    "shounen"
-  ],
-  "rating": "7",
-  "description": "Kisah seorang pemuda yang memiliki kemampuan luar biasa untuk membaca pikiran lawannya dan yang mengakhiri kariernya sebagai pelempar bola yang kurang terkenal tetapi kesempatan kedua menghampirinya Babak kedua karier bisbolnya dimulai",
-  "total_chapters": 46,
+  "manga_id": "ab8d3207-93e3-4f7c-935f-1bda1c2fc605",
   "chapters": [
     {
       "chapter_id": "d449e8fc-92af-4119-bc96-44f892ad5d57",
@@ -336,5 +325,8 @@
       "folder": "cp46",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 46,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
