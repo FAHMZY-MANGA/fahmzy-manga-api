@@ -834,30 +834,24 @@
     {
       "title": "Hero Killer",
       "folder": "Hero Killer",
-      "source": "shinigami",
+      "source": "luacomic",
       "manga_id": "46ec4b71-5b9a-4199-b11e-5a570450ad65",
       "cover": "https://cdn.shinigami.gg/assets/cover/e99b34fdb266.jpeg",
-      "total_chapters": 18,
+      "total_chapters": 294,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "8.8",
-      "kind": "Manhwa",
-      "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "supernatural",
-        "sci-fi",
-        "mystery",
-        "crime"
-      ],
+      "kind": "Comic",
+      "genres": [],
       "latest_chapter": 173,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T08:12:51Z",
+      "slug": "hero-killer",
+      "source_url": "https://luacomic.org/series/hero-killer",
+      "status": "Ongoing",
+      "cover_url": "https://cdn.shinigami.gg/assets/cover/e99b34fdb266.jpeg",
+      "is_new": true
     },
     {
       "title": "The Reincarnation of the Forbidden Archmage",
@@ -14072,20 +14066,26 @@
       "manga_id": "9889aa4d-ca70-465c-83f4-19316baedabc",
       "title": "Baby Tyrant",
       "folder": "Baby Tyrant",
-      "cover": "https://cdn.shinigami.gg/assets/image/23ca0cc4-0de4-474b-8d0e-1f6b8182ab11.jpg",
+      "cover": "api/komik/Baby Tyrant/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
         "thriller",
         "romance"
       ],
       "rating": "7.5",
-      "total_chapters": 106,
-      "source": "komik",
+      "total_chapters": 131,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa",
-      "latest_chapter": 106
+      "kind": "Comic",
+      "latest_chapter": 106,
+      "slug": "baby-tyrant",
+      "source_url": "https://luacomic.org/series/baby-tyrant",
+      "status": "Hiatus",
+      "cover_url": "api/komik/Baby Tyrant/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:14:22Z"
     },
     {
       "title": "Akari the Final Boss Girl",
@@ -17469,17 +17469,17 @@
     {
       "title": "Surviving as a Tyrant’s Daughter",
       "folder": "Surviving as a Tyrant’s Daughter",
-      "source": "Komik1",
+      "source": "luacomic",
       "manga_id": "054077d6-27df-4d06-b8c8-de892ba8ca1e",
       "cover": "https://cdn.shinigami.gg/assets/cover/banner_1781074060575_smjs98.jpg",
-      "total_chapters": 80,
+      "total_chapters": 255,
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 80,
       "kode_dir": "Kode",
       "country_id": "CN",
       "rating": "7",
-      "kind": "Manhua",
+      "kind": "Comic",
       "genres": [
         "slice of life",
         "fantasy",
@@ -17487,7 +17487,13 @@
         "isekai",
         "shoujo",
         "historical"
-      ]
+      ],
+      "slug": "surviving-as-a-tyrants-daughter",
+      "source_url": "https://luacomic.org/series/surviving-as-a-tyrants-daughter",
+      "status": "Completed",
+      "cover_url": "https://cdn.shinigami.gg/assets/cover/banner_1781074060575_smjs98.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:13:53Z"
     },
     {
       "title": "The Heavenly Demon Will Give You a Massage",
@@ -27754,13 +27760,19 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 34,
-      "source": "komik",
+      "total_chapters": 94,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 34,
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "my-sister-is-the-main-character",
+      "source_url": "https://luacomic.org/series/my-sister-is-the-main-character",
+      "status": "Completed",
+      "cover_url": "https://cdn.shinigami.gg/assets/cover/banner_1784710500680_g9trh5.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:14:35Z"
     },
     {
       "manga_id": "125c60ef-f4dc-4e7d-96ed-abea699f8b75",
@@ -33715,11 +33727,14 @@
       "base": "komik",
       "kode_dir": "kode",
       "country_id": "KR",
-      "kind": "Manhwa",
-      "total_chapters": 65,
+      "kind": "Comic",
+      "total_chapters": 185,
       "cover": "api/komik/Dreaming Freedom/kode/cover.jpg",
       "cover_url": "api/komik/Dreaming Freedom/kode/cover.jpg",
-      "is_new": true
+      "is_new": true,
+      "status": "Completed",
+      "genres": [],
+      "updated_at": "2026-12-26T08:14:09Z"
     },
     {
       "title": "Dancer",
@@ -35217,6 +35232,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T08:08:18Z",
+  "updated_at": "2026-12-26T08:14:45Z",
   "home_new_highlight": true
 }
