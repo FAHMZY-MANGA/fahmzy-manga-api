@@ -18483,18 +18483,20 @@
         "romance"
       ],
       "rating": "7.5",
-      "total_chapters": 66,
-      "source": "luacomic",
+      "total_chapters": 56,
+      "source": "komiku",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Comic",
       "slug": "the-villainess-i-possessed-is-raising-hell",
-      "source_url": "https://luacomic.org/series/the-villainess-i-possessed-is-raising-hell",
+      "source_url": "https://komiku.org/manga/the-villainess-i-possessed-is-raising-hell/",
       "status": "Dropped",
       "cover_url": "api/komik/The Villainess I Possessed Is Raising Hell/Label/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T08:16:21Z"
+      "updated_at": "2026-12-26T14:06:17Z",
+      "lang": "id",
+      "latest_chapter": 58
     },
     {
       "manga_id": "a2b3340e-201d-4167-965d-9d0eac8135ed",
@@ -52749,5 +52751,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T14:06:07Z"
+  "updated_at": "2026-12-26T14:06:27Z"
 }
