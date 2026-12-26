@@ -18819,7 +18819,7 @@
       "folder": "The Rebirth of the Hero’s Party’s Archmage",
       "source": "shinigami",
       "manga_id": "60371b6a-0993-4f09-a201-42a0fe490697",
-      "cover": "https://cdn.shinigami.gg/assets/image/84d2fa56-3c80-40b3-ae22-8c589e7528b9.jpg",
+      "cover": "api/Komik1/The Rebirth of the Hero’s Party’s Archmage/Kode/cover.jpg",
       "total_chapters": 172,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -18828,12 +18828,17 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen"
+        "Action",
+        "Fantasy",
+        "Shounen"
       ],
       "latest_chapter": 168,
-      "updated_at": "2026-12-26T06:08:48Z"
+      "updated_at": "2026-12-26T13:14:56Z",
+      "slug": "the-rebirth-of-the-heros-partys-archmage",
+      "source_url": "https://s1.shinigami.mx/series/60371b6a-0993-4f09-a201-42a0fe490697",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Rebirth of the Hero’s Party’s Archmage/Kode/cover.jpg",
+      "description": "Pertempuran dengan archnemesis dilanjutkan setelah 300 tahun. Si jenius penyihir, Lynn, memulai perjalanan besar, pada usia 13 tahun. Bersama dengan rombongan hero yang dipimpin oleh Esther, mereka bertujuan untuk mengalahkan kejahatan besa"
     },
     {
       "title": "Regressor Of The Fallen Family",
@@ -19474,7 +19479,7 @@
       "folder": "The Reincarnation of the Forbidden Archmage",
       "source": "shinigami",
       "manga_id": "f4e5d01c-dd1f-4ae7-afe4-e603ab422209",
-      "cover": "https://cdn.shinigami.gg/assets/cover/6df3443f3a32.png",
+      "cover": "api/Komik1/The Reincarnation of the Forbidden Archmage/Kode/cover.jpg",
       "total_chapters": 168,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -19484,14 +19489,19 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "shounen"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Shounen"
       ],
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T13:17:49Z",
+      "slug": "the-reincarnation-of-the-forbidden-archmage",
+      "source_url": "https://s1.shinigami.mx/series/f4e5d01c-dd1f-4ae7-afe4-e603ab422209",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Reincarnation of the Forbidden Archmage/Kode/cover.jpg",
+      "description": "Suatu hari dungeon muncul tibatiba Manusia dengan kekuatan yang telah di bangkitkan kemudian menghadapi dungeon ini demi harapan dan kekayaan Protagonis kita saeki tidak memiliki kemampuan Demi menghasilkan uang yang cukup untuk perawatan a"
     },
     {
       "manga_id": "00f58f96-3f87-445d-8516-6131bb25188e",
@@ -27126,9 +27136,9 @@
     {
       "title": "To Hell With Being A Saint, I’m a Doctor",
       "folder": "To Hell With Being A Saint, I’m a Doctor",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "661ab516-19d9-4ed4-968c-60e453f03bb7",
-      "cover": "https://cdn.shinigami.gg/assets/cover/b1bd3521bd83.webp",
+      "cover": "api/Komik1/To Hell With Being A Saint, I’m a Doctor/Kode/cover.jpg",
       "total_chapters": 172,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -27138,20 +27148,26 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "medical",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Medical",
+        "Isekai"
+      ],
+      "slug": "to-hell-with-being-a-saint-im-a-doctor",
+      "source_url": "https://s1.shinigami.mx/series/661ab516-19d9-4ed4-968c-60e453f03bb7",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:15:17Z",
+      "cover_url": "api/Komik1/To Hell With Being A Saint, I’m a Doctor/Kode/cover.jpg",
+      "description": "Yusung adalah seorang dokter jenius yang terkenal di dunia medis Dia yang menghabiskan seluruh hidupnya di ruang operasi meninggal dalam kecelakaan lalu lintas dan ketika dia bangun dia berada di dunia lain Tapi orang suci Sebuah kerajaan s"
     },
     {
       "title": "Wandering Warrior Of Wudang",
       "folder": "Wandering Warrior Of Wudang",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ce718378-6248-45d4-bc70-2b2364bb55f7",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1776347457009_xr4tyo.jpg",
+      "cover": "api/komik/Wandering Warrior Of Wudang/Label/cover.jpg",
       "total_chapters": 172,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -27160,14 +27176,21 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "historical",
-        "wuxia"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Historical",
+        "Wuxia"
+      ],
+      "slug": "wandering-warrior-of-wudang",
+      "source_url": "https://s1.shinigami.mx/series/ce718378-6248-45d4-bc70-2b2364bb55f7",
+      "status": "Ongoing",
+      "latest_chapter": 172,
+      "updated_at": "2026-12-26T13:15:40Z",
+      "cover_url": "api/komik/Wandering Warrior Of Wudang/Label/cover.jpg",
+      "description": "Jika malaikat maut memanggil namamu 3 kali Kau akan dibawa ke dunia bawah Hyeokryeon Mugang Hyeokryeon Mugang Hyeokryeon Mu Bajingan Aku ingin hidup lebih lama Enyahlah Setelah matimatian mencari dan memakan ramuan keabadian aku tidak menya"
     },
     {
       "title": "Lord of Summons! Sudden Mutation",
@@ -27199,9 +27222,9 @@
     {
       "title": "I Took Over The System Player",
       "folder": "I Took Over The System Player",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "8759148c-29b3-403e-a5b4-3006398d97e5",
-      "cover": "https://cdn.shinigami.gg/assets/image/ffc2176b-b7d1-49f3-ab48-bbdaf75dbfbb.jpg",
+      "cover": "api/komik/I Took Over The System Player/Kode/cover.jpg",
       "total_chapters": 171,
       "base": "komik",
       "bucket": "komik",
@@ -27211,13 +27234,19 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Shounen"
+      ],
+      "slug": "i-took-over-the-system-player",
+      "source_url": "https://s1.shinigami.mx/series/8759148c-29b3-403e-a5b4-3006398d97e5",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:16:01Z",
+      "cover_url": "api/komik/I Took Over The System Player/Kode/cover.jpg",
+      "description": "Mahasiswa Xing Ye mendapatkan kemampuan untuk mengambil alih tubuh orang lain dengan tingkat keberhasilan 100%. Namun, secara kebetulan, ia malah mengambil alih tubuh seorang necromancer. Ternyata, necromancer ini adalah pemilik dari sebuah"
     },
     {
       "title": "Player Who Returned 10,000 Years Later",
@@ -27284,19 +27313,32 @@
       "manga_id": "53e97c67-a1af-4c15-a60c-5577aa0f5a4d",
       "title": "The Great Villain Senior Brother and All of His Yandere Junior Sisters",
       "folder": "The Great Villain Senior Brother and All of His Yandere Junior Sisters",
-      "cover": "https://cdn.shinigami.gg/assets/image/aef59478-ae8e-4047-8241-514a0599d631.jpg",
+      "cover": "api/komik/The Great Villain Senior Brother and All of His Yandere Junior Sisters/Label/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Isekai",
+        "Wuxia"
       ],
       "rating": "7.5",
       "total_chapters": 170,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "the-great-villain-senior-brother-and-all-of-his-yandere-junior-sisters",
+      "source_url": "https://s1.shinigami.mx/series/53e97c67-a1af-4c15-a60c-5577aa0f5a4d",
+      "status": "Ongoing",
+      "latest_chapter": 170,
+      "updated_at": "2026-12-26T13:16:23Z",
+      "cover_url": "api/komik/The Great Villain Senior Brother and All of His Yandere Junior Sisters/Label/cover.jpg",
+      "description": "Setelah Ter-Isekai ke novel harem, Lin Xiao menjadi senior yang jahat dari sekte Azure Mist! Dengan mengikuti alur cerita aslinya dan menjadi penjahat yang menyebalkan, dia akhirnya bisa mendapatkan hadiah menajadi Immortal! karena tidak pu"
     },
     {
       "title": "Chronicles Of The Martial God’s Return",
@@ -27359,7 +27401,7 @@
     {
       "title": "Leveling Up with Skills",
       "folder": "Leveling Up with Skills",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "1c37f25f-3e42-4bdf-9dff-cb75bb1e5baf",
       "cover": "api/komik/Leveling Up with Skills/Label/cover.jpg",
       "total_chapters": 168,
@@ -27370,16 +27412,23 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts"
+      ],
+      "slug": "leveling-up-with-skills",
+      "source_url": "https://s1.shinigami.mx/series/1c37f25f-3e42-4bdf-9dff-cb75bb1e5baf",
+      "status": "Ongoing",
+      "latest_chapter": 167,
+      "updated_at": "2026-12-26T13:16:46Z",
+      "cover_url": "api/komik/Leveling Up with Skills/Label/cover.jpg",
+      "description": "Empat opsi disajikan kepada umat manusia di bawah bahaya dari monster misterius yang melahap umat manusia pada tahun 2020 Pemain yang telah menyelesaikan labirin di setiap mode harus kembali ke Bumi dan bersiap untuk invasi dewa kuno Mode m"
     },
     {
       "title": "Martial Evolution Start by Awakening the King of Monsters",
       "folder": "Martial Evolution Start by Awakening the King of Monsters",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "ef589bec-e0f1-42d6-a501-73d28d77c619",
       "cover": "api/komik/Martial Evolution Start by Awakening the King of Monsters/Label/cover.jpg",
       "total_chapters": 168,
@@ -27390,19 +27439,26 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "martial arts",
-        "supernatural"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Supernatural"
+      ],
+      "slug": "martial-evolution-start-by-awakening-the-king-of-monsters",
+      "source_url": "https://s1.shinigami.mx/series/ef589bec-e0f1-42d6-a501-73d28d77c619",
+      "status": "Ongoing",
+      "latest_chapter": 168,
+      "updated_at": "2026-12-26T13:17:08Z",
+      "cover_url": "api/komik/Martial Evolution Start by Awakening the King of Monsters/Label/cover.jpg",
+      "description": "Seorang pemuda bernama Yi He terlahir kembali ke dunia seni bela diri yang kuat dan membangkitkan Raja Monster dengan garis keturunan terkuat!"
     },
     {
       "title": "The Descent Of The Demonic Master",
       "folder": "The Descent Of The Demonic Master",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "a9a97ec8-41cf-4824-a530-9a15d23bea19",
-      "cover": "https://cdn.shinigami.gg/assets/cover/fe24e05b3b11.jpeg",
+      "cover": "api/komik/The Descent Of The Demonic Master/Label/cover.jpg",
       "total_chapters": 168,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -27411,14 +27467,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "slice of life",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "supernatural",
-        "wuxia"
-      ]
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Supernatural",
+        "Wuxia"
+      ],
+      "slug": "the-descent-of-the-demonic-master",
+      "source_url": "https://s1.shinigami.mx/series/a9a97ec8-41cf-4824-a530-9a15d23bea19",
+      "status": "Ongoing",
+      "latest_chapter": 168,
+      "updated_at": "2026-12-26T13:17:28Z",
+      "cover_url": "api/komik/The Descent Of The Demonic Master/Label/cover.jpg",
+      "description": "Kehidupan pertama Setelah kecelakaan tragis dan kehilangan keluarga dan dia juga kehilangam kakinya ia mengakhiri hidupnya sendiri Lalu di Kehidupan kedua Dia mendapatkan ketenaran sebagai Master Setan Merah di Zhongyuan tetapi dikhianati o"
     },
     {
       "title": "Becoming a Legendary Ace Employee",
@@ -27448,7 +27511,7 @@
     {
       "title": "My Unbeatable Passive Skill Lets Me Deal Massive Damage!",
       "folder": "My Unbeatable Passive Skill Lets Me Deal Massive Damage!",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "2f0e9280-3b55-4139-88f7-1c0493523da2",
       "cover": "api/komik/My Unbeatable Passive Skill Lets Me Deal Massive Damage!/Label/cover.jpg",
       "total_chapters": 167,
@@ -27459,12 +27522,19 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Isekai"
+      ],
+      "slug": "my-unbeatable-passive-skill-lets-me-deal-massive-damage",
+      "source_url": "https://s1.shinigami.mx/series/2f0e9280-3b55-4139-88f7-1c0493523da2",
+      "status": "Ongoing",
+      "latest_chapter": 167,
+      "updated_at": "2026-12-26T13:18:11Z",
+      "cover_url": "api/komik/My Unbeatable Passive Skill Lets Me Deal Massive Damage!/Label/cover.jpg",
+      "description": "Di kehidupan sebelumnya, Cheng Qianmo mendapatkan gelar dewa untuk semua profesi di game “Apocalypse”, dan akan berdiri di puncak dunia, tetapi ia kalah dengan menyesal ketika ia hanya selangkah lagi dari menjadi orang pertama di game. Namu"
     },
     {
       "manga_id": "1d21befa-09ca-4967-9216-10eaeb94186d",
@@ -51642,5 +51712,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T13:14:38Z"
+  "updated_at": "2026-12-26T13:18:22Z"
 }
