@@ -19282,11 +19282,18 @@
       "manga_id": "6acc7daa-ba1e-451f-bd04-701477e3ea0b",
       "title": "Top Tier Providence",
       "folder": "Top Tier Providence",
-      "cover": "https://assets.shngm.id/thumbnail/cover/01c73020b1ea.jpeg",
+      "cover": "api/Komik1/Top Tier Providence/kode/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Isekai",
+        "Wuxia"
       ],
       "rating": "8.1",
       "total_chapters": 294,
@@ -19296,7 +19303,12 @@
       "latest_chapter": 291,
       "kode_dir": "kode",
       "kind": "Manhua",
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T12:42:40Z",
+      "slug": "top-tier-providence",
+      "source_url": "https://s1.shinigami.mx/series/6acc7daa-ba1e-451f-bd04-701477e3ea0b",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Top Tier Providence/kode/cover.jpg",
+      "description": "Bereinkarnasi di dunia kultivasi Han Jue menyadari bahwa dia dapat menjalani hidupnya seperti video game Dia mengendalikan potensi kultivasi dan pemeliharaan bawaannya Dalam mengejar umur panjang Han Jue memutuskan untuk berkultivasi dengan"
     },
     {
       "manga_id": "4a971905-5fe5-4c34-adb6-4edbe975714a",
@@ -21725,28 +21737,33 @@
       "folder": "It All Starts With Trillions Of Nether Currency",
       "source": "shinigami",
       "manga_id": "e95b9e7e-9be5-44fd-92e3-96fb356227fb",
-      "cover": "https://cdn.shinigami.gg/assets/image/0db335d7-7158-42ca-a299-d6f56bcadcc4.jpg",
+      "cover": "api/komik/It All Starts With Trillions Of Nether Currency/Kode/cover.jpg",
       "total_chapters": 294,
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 294,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T12:42:12Z",
       "kode_dir": "Kode",
       "country_id": "CN",
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "horror",
-        "supernatural",
-        "shounen",
-        "historical",
-        "mystery"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Horror",
+        "Supernatural",
+        "Shounen",
+        "Historical",
+        "Mystery"
+      ],
+      "slug": "it-all-starts-with-trillions-of-nether-currency",
+      "source_url": "https://s1.shinigami.mx/series/e95b9e7e-9be5-44fd-92e3-96fb356227fb",
+      "status": "Ongoing",
+      "cover_url": "api/komik/It All Starts With Trillions Of Nether Currency/Kode/cover.jpg",
+      "description": "Setelah menentang cengkeraman kematian, Yu Lin membangunkan “Sistem Tycoon Ilahi”, yang memberinya pembayaran tunai harian. Namun ada kendalanya: uang tersebut adalah Token Nether yang tidak dapat digunakan. Bertahun-tahun kemudian, dia ter"
     },
     {
       "title": "Tougen Anki",
@@ -23759,7 +23776,7 @@
     {
       "title": "One Punch Man",
       "folder": "One Punch Man",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "b112f871-7ea4-4adb-a311-711ae31a1e1f",
       "cover": "api/komik/One Punch Man/Label/cover.jpg",
       "total_chapters": 315,
@@ -23770,16 +23787,23 @@
       "rating": "9",
       "kind": "Manga",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "supernatural",
-        "sci-fi",
-        "mystery"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Sci-Fi",
+        "Mystery"
+      ],
+      "slug": "one-punch-man",
+      "source_url": "https://s1.shinigami.mx/series/b112f871-7ea4-4adb-a311-711ae31a1e1f",
+      "status": "Ongoing",
+      "latest_chapter": 314,
+      "updated_at": "2026-12-26T12:37:47Z",
+      "cover_url": "api/komik/One Punch Man/Label/cover.jpg",
+      "description": "Saitama dulunya hanyalah lelaki biasa dalam dunia dimana pahlawan menjadi sebuah pekerjaan Tetapi ketika Ia bertemu dengan seorang anak lelaki yang sedang diserang monster dia mengingat citacita masa kecilnya untuk menjadi pahlawan Lalu dia"
     },
     {
       "manga_id": "bdc51ea0-45f0-4767-9cc2-db47a2e953f6",
@@ -23803,9 +23827,9 @@
     {
       "title": "Rise From The Rubble",
       "folder": "Rise From The Rubble",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "0d09e0df-a52d-49f8-9487-9ffc552eec9d",
-      "cover": "https://cdn.shinigami.gg/assets/cover/5c67e50f8967.jpeg",
+      "cover": "api/Komik1/Rise From The Rubble/Kode/cover.jpg",
       "total_chapters": 307,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -23815,12 +23839,18 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "shounen",
-        "sci-fi"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen",
+        "Sci-Fi"
+      ],
+      "slug": "rise-from-the-rubble",
+      "source_url": "https://s1.shinigami.mx/series/0d09e0df-a52d-49f8-9487-9ffc552eec9d",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T12:39:46Z",
+      "cover_url": "api/Komik1/Rise From The Rubble/Kode/cover.jpg",
+      "description": "10 tahun setelah malam kelaparan kota S dihancurkan oleh wabah monster terbesar yang tercatat dalam sejarah Zuo Fan membawa nama Anak pengkhianat serta cadangan prajurit bintang jatuh paling tidak berguna yang melarikan diri membangunkan Si"
     },
     {
       "title": "Otherworldly Sword King’s Survival Records",
@@ -23855,7 +23885,7 @@
     {
       "title": "Manager Kim",
       "folder": "Manager Kim",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "771ac688-4e0a-4e4e-9c6c-7be5029239b1",
       "cover": "api/komik/Manager Kim/Label/cover.jpg",
       "total_chapters": 311,
@@ -23866,19 +23896,26 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "mystery"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Mystery"
+      ],
+      "slug": "manager-kim",
+      "source_url": "https://s1.shinigami.mx/series/771ac688-4e0a-4e4e-9c6c-7be5029239b1",
+      "status": "Ongoing",
+      "latest_chapter": 272,
+      "updated_at": "2026-12-26T12:38:25Z",
+      "cover_url": "api/komik/Manager Kim/Label/cover.jpg",
+      "description": "Tolong jangan sentuh pria berkacamataKepala departemen Kim yang berhenti dari pekerjaannya sebagai agen khusus hanya untuk putrinya Minji dan memilih untuk menjadi normal Kemudian suatu hari Minji menghilang tanpa suara dan Manajer Kim mula"
     },
     {
       "title": "The Undefeatable Swordsman",
       "folder": "The Undefeatable Swordsman",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "3a5f5151-bc8b-4710-b98b-36f45564967f",
-      "cover": "https://cdn.shinigami.gg/assets/cover/29e6677ceec2.jpeg",
+      "cover": "api/Komik1/The Undefeatable Swordsman/Kode/cover.jpg",
       "total_chapters": 310,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -23887,13 +23924,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "martial arts",
-        "drama",
-        "wuxia"
+        "Action",
+        "Adventure",
+        "Martial Arts",
+        "Drama",
+        "Wuxia"
       ],
-      "latest_chapter": 308
+      "latest_chapter": 308,
+      "slug": "the-undefeatable-swordsman",
+      "source_url": "https://s1.shinigami.mx/series/3a5f5151-bc8b-4710-b98b-36f45564967f",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T12:39:04Z",
+      "cover_url": "api/Komik1/The Undefeatable Swordsman/Kode/cover.jpg",
+      "description": "Ini adalah kisah Song Woo Mun Putra pemilik penginapan desa Song Woo Mun lemah sebagai anak muda yang kondisinya hanya ketika ia menderita kehilangan kecerdasannya karena Sansuhwa lukisan yang diberikan oleh seorang Sage Tetapi tanpa diketa"
     },
     {
       "title": "Eternal Club",
@@ -23921,7 +23964,7 @@
     {
       "title": "Lanke Special Destiny",
       "folder": "Lanke Special Destiny",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "f91cca66-0fd5-4954-8548-bd34b88e5835",
       "cover": "api/komik/Lanke Special Destiny/Label/cover.jpg",
       "total_chapters": 301,
@@ -23932,21 +23975,28 @@
       "rating": "8.3",
       "kind": "Manhwa",
       "genres": [
-        "slice of life",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "supernatural",
-        "isekai",
-        "historical",
-        "wuxia"
-      ]
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Supernatural",
+        "Isekai",
+        "Historical",
+        "Wuxia"
+      ],
+      "slug": "lanke-special-destiny",
+      "source_url": "https://s1.shinigami.mx/series/f91cca66-0fd5-4954-8548-bd34b88e5835",
+      "status": "Ongoing",
+      "latest_chapter": 302,
+      "updated_at": "2026-12-26T12:40:23Z",
+      "cover_url": "api/komik/Lanke Special Destiny/Label/cover.jpg",
+      "description": "The leaves of the chess game beside Lanke, and the chess game between the old trees is uninteresting, causing Tian Yuan's son, and then looking back at the vast mountains and seas... When he wakes up, Ji Yuan has become a half-blind beggar "
     },
     {
       "title": "MookHyang – Dark Lady",
       "folder": "MookHyang – Dark Lady",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "ffde34e4-dd0f-4b3f-bf07-f4b0b9a71033",
       "cover": "api/komik/MookHyang – Dark Lady/Label/cover.jpg",
       "total_chapters": 300,
@@ -23957,22 +24007,29 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "murim",
-        "drama",
-        "shounen",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Murim",
+        "Drama",
+        "Shounen",
+        "Isekai"
+      ],
+      "slug": "mookhyang-dark-lady",
+      "source_url": "https://s1.shinigami.mx/series/ffde34e4-dd0f-4b3f-bf07-f4b0b9a71033",
+      "status": "Ongoing",
+      "latest_chapter": 301,
+      "updated_at": "2026-12-26T12:40:59Z",
+      "cover_url": "api/komik/MookHyang – Dark Lady/Label/cover.jpg",
+      "description": "Sebagai master dari School of Unholy Arts dan sebagai iblis tak bertopeng yang tidak terkalahkan MookHyang sayangnya jatuh ke dunia fantasi yang aneh oleh sihir musuhmusuhnya School of Blood Arts Di dunia baru peri penyihir ksatria dan naga"
     },
     {
       "title": "The Tutorial Is Too Hard",
       "folder": "The Tutorial Is Too Hard",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "b9c491f2-3bad-460c-824a-be627d4f2172",
-      "cover": "https://cdn.shinigami.gg/assets/cover/3452a4cceca4.jpeg",
+      "cover": "api/Komik1/The Tutorial Is Too Hard/Kode/cover.jpg",
       "total_chapters": 300,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -23982,33 +24039,50 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "isekai",
-        "psychological"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Isekai",
+        "Psychological"
+      ],
+      "slug": "the-tutorial-is-too-hard",
+      "source_url": "https://s1.shinigami.mx/series/b9c491f2-3bad-460c-824a-be627d4f2172",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T12:41:34Z",
+      "cover_url": "api/Komik1/The Tutorial Is Too Hard/Kode/cover.jpg",
+      "description": "Pada suatu hari yang membosankan muncul pesan window yang mengundangnya masuk ke tutorial kisah perjalanan lee hojae dan caranya keluar dari tutorial sayangnya dia malah memilih tingkat kesulitan hell"
     },
     {
       "manga_id": "2aeb3a71-a6f6-4e4b-b463-12df48db80e3",
       "title": "I’m Trapped in This Day for One Thousand Years",
       "folder": "I’m Trapped in This Day for One Thousand Years",
-      "cover": "https://cdn.shinigami.gg/assets/cover/1f5f5b90c23a.webp",
+      "cover": "api/komik/I’m Trapped in This Day for One Thousand Years/kode/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
       ],
       "rating": "8.8",
       "total_chapters": 292,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 292,
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "im-trapped-in-this-day-for-one-thousand-years",
+      "source_url": "https://s1.shinigami.mx/series/2aeb3a71-a6f6-4e4b-b463-12df48db80e3",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T12:43:11Z",
+      "cover_url": "api/komik/I’m Trapped in This Day for One Thousand Years/kode/cover.jpg",
+      "description": "Wu Chen melakukan perjalanan melalui dunia baru tetapi terjebak pada 7 Juli 2020 dan terus bereinkarnasi Dia pernah memanjakan diri dengan sembrono melakukan segala macam kejahatan dan melarikan diri dengan putus asa tetapi setiap hari baru"
     },
     {
       "title": "Peerless Dad",
@@ -50911,5 +50985,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T12:37:17Z"
+  "updated_at": "2026-12-26T12:43:24Z"
 }
