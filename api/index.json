@@ -20218,28 +20218,33 @@
       "folder": "The Villain Wants To Live",
       "source": "shinigami",
       "manga_id": "59bfff84-ee6b-4ad0-bd1d-2107dd39872d",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795912774514_2tikp0.jpg",
+      "cover": "api/Komik1/The Villain Wants To Live/Kode/cover.jpg",
       "total_chapters": 77,
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 77,
-      "updated_at": "2026-12-26T05:07:12Z",
+      "updated_at": "2026-12-26T14:39:42Z",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "8.7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "school life",
-        "supernatural",
-        "tragedy",
-        "isekai",
-        "psychological"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Supernatural",
+        "Tragedy",
+        "Isekai",
+        "Psychological"
+      ],
+      "slug": "the-villain-wants-to-live",
+      "source_url": "https://s1.shinigami.mx/series/59bfff84-ee6b-4ad0-bd1d-2107dd39872d",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Villain Wants To Live/Kode/cover.jpg",
+      "description": "Oleh penulis <The Novel's Extra>: Middle-biss daru dari game kelas AAA yang diproduksi oleh perusahaan. Villainyang mati 999 dari 1.000 kali. Deculein.  Orang itu sekarang, adalah aku. “Kau akan mati di hampir semua rute.”  Deculein, sepert"
     },
     {
       "title": "The Magic Tower's Problem Child",
@@ -26097,9 +26102,9 @@
     {
       "title": "Superhuman Era",
       "folder": "Superhuman Era",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "9caf5837-8086-4fc6-9c53-08fd622db393",
-      "cover": "https://cdn.shinigami.gg/assets/image/410cf280-c570-4af4-a8d9-f3cc7440e68a.jpg",
+      "cover": "api/Komik1/Superhuman Era/Kode/cover.jpg",
       "total_chapters": 77,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -26109,14 +26114,20 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "school life",
-        "supernatural",
-        "tragedy",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Supernatural",
+        "Tragedy",
+        "Shounen"
+      ],
+      "slug": "superhuman-era",
+      "source_url": "https://s1.shinigami.mx/series/9caf5837-8086-4fc6-9c53-08fd622db393",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:39:27Z",
+      "cover_url": "api/Komik1/Superhuman Era/Kode/cover.jpg",
+      "description": "Jika seseorang mengatakan Manusia Super benarbenar ada apa kau akan percaya Setiap kali ada monster yang muncul seorang pelajar atau setidaknya orang yang kelihatan seperti pelajar berkekuatan super membunuh monsternya Namun siapa sebenarny"
     },
     {
       "title": "Baek XX",
@@ -37238,9 +37249,9 @@
     {
       "title": "Somebody Stop the Pope",
       "folder": "Somebody Stop the Pope",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "41e49b93-626a-4e53-ba8d-1f23acdc70b5",
-      "cover": "https://cdn.shinigami.gg/assets/image/679abad2-3a85-4a9a-898c-60012c37aa51.jpg",
+      "cover": "api/komik/Somebody Stop the Pope/Label/cover.jpg",
       "total_chapters": 78,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -37249,13 +37260,20 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "shounen",
-        "isekai"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Shounen",
+        "Isekai"
+      ],
+      "slug": "somebody-stop-the-pope",
+      "source_url": "https://s1.shinigami.mx/series/41e49b93-626a-4e53-ba8d-1f23acdc70b5",
+      "status": "Ongoing",
+      "latest_chapter": 78,
+      "updated_at": "2026-12-26T14:38:58Z",
+      "cover_url": "api/komik/Somebody Stop the Pope/Label/cover.jpg",
+      "description": "Saya adalah Pope (Paus), dan menghabiskan 10 tahun menyelamatkan dunia dari ambang kehancuran. Aku menghadapi dan mengatasi kematian berkali-kali untuk menyelamatkan dunia dan nyaris tidak kembali ke Bumi, tetapi kemudian… [Peringatan! Jika"
     },
     {
       "title": "The Dark Swordsman Returns",
@@ -37355,7 +37373,7 @@
     {
       "title": "King of The Mound",
       "folder": "King of The Mound",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "c3d24671-a4a7-4196-a3d0-8383d3ee6b4d",
       "cover": "api/komik/King of The Mound/Label/cover.jpg",
       "total_chapters": 77,
@@ -37366,15 +37384,22 @@
       "rating": "8.2",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "sports",
-        "action",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "shounen"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Sports",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Shounen"
+      ],
+      "slug": "king-of-the-mound",
+      "source_url": "https://s1.shinigami.mx/series/c3d24671-a4a7-4196-a3d0-8383d3ee6b4d",
+      "status": "Completed",
+      "latest_chapter": 77,
+      "updated_at": "2026-12-26T14:39:13Z",
+      "cover_url": "api/komik/King of The Mound/Label/cover.jpg",
+      "description": "Dari Author yang sama dengan Kill the Hero Melalui kombinasi dari banyak cedera tulang yang lemah dan kesulitan ekonomi protagonis Lee Jinyong menyerah pada citacitanya untuk menjadi atlet bisbol dan hidup sebagai karyawan pabrik sebagai ga"
     },
     {
       "title": "Solo Leveling  Ragnarok",
@@ -37468,16 +37493,30 @@
       "cover": "api/komik/My Harem Grew So Large, I Was Forced to Ascend/Label/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Ecchi",
+        "Isekai",
+        "Wuxia"
       ],
       "rating": "8.8",
       "total_chapters": 76,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "my-harem-grew-so-large-i-was-forced-to-ascend",
+      "source_url": "https://s1.shinigami.mx/series/c0556c6e-414e-4212-b7de-0f43ff8b5ec9",
+      "status": "Ongoing",
+      "latest_chapter": 76,
+      "updated_at": "2026-12-26T14:39:58Z",
+      "cover_url": "api/komik/My Harem Grew So Large, I Was Forced to Ascend/Label/cover.jpg",
+      "description": "Ye Gulou merupakan orang pertama yang dapat melakukan kultivasi abadi lewat jalan tersulit yakni Yang murni tak terikat Ia menjadi salah satu dari 6 orang terkuat di muka bumi Tapi melakukan kultivasi lewat Yang murni tak terikat artinya ia"
     },
     {
       "title": "Burnout Shock",
@@ -37525,9 +37564,9 @@
     {
       "title": "The Demonic Cult Instructor Returns",
       "folder": "The Demonic Cult Instructor Returns",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ef42e30b-453e-4968-ac65-908987871f7d",
-      "cover": "https://cdn.shinigami.gg/assets/image/cd6ba180-e7fc-4ebe-9603-dd0d114b1748.jpg",
+      "cover": "api/komik/The Demonic Cult Instructor Returns/Label/cover.jpg",
       "total_chapters": 76,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -37536,13 +37575,20 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "supernatural"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "the-demonic-cult-instructor-returns",
+      "source_url": "https://s1.shinigami.mx/series/ef42e30b-453e-4968-ac65-908987871f7d",
+      "status": "Ongoing",
+      "latest_chapter": 76,
+      "updated_at": "2026-12-26T14:40:11Z",
+      "cover_url": "api/komik/The Demonic Cult Instructor Returns/Label/cover.jpg",
+      "description": "Dataran Tengah jatuh ke tangan invasi dari Dunia Iblis. Seorang pendekar bela diri, Sa Bigang, akhirnya terseret ke dunia neraka itu. Setelah bertahan di ambang kematian dan melewati penderitaan yang tak terbayangkan, ia terbangun sepuluh t"
     },
     {
       "title": "The Returned C-Rank Tank Won’t Die!",
@@ -37654,19 +37700,33 @@
       "manga_id": "84d1ef45-21d3-4f1d-9eb6-feee89a72e0f",
       "title": "Records of the Demonic Path’s Return",
       "folder": "Records of the Demonic Path’s Return",
-      "cover": "https://cdn.shinigami.gg/assets/cover/e6aae1987e2e.jpeg",
+      "cover": "api/komik/Records of the Demonic Path’s Return/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Shounen",
+        "Historical",
+        "Thriller",
+        "Wuxia"
       ],
       "rating": "8.8",
       "total_chapters": 75,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "records-of-the-demonic-paths-return",
+      "source_url": "https://s1.shinigami.mx/series/84d1ef45-21d3-4f1d-9eb6-feee89a72e0f",
+      "status": "Ongoing",
+      "latest_chapter": 75,
+      "updated_at": "2026-12-26T14:40:40Z",
+      "cover_url": "api/komik/Records of the Demonic Path’s Return/Label/cover.jpg",
+      "description": "Myeong Woon melarikan diri ke desa terpencil untuk menghindari perebutan kepimpinan kultus divine heavenly demon Namun meskipun dia tidak tertarik dengan kursi kepimpinan dia tetap tidak bisa menghindari pertarungan melawan saudarasaudarany"
     },
     {
       "title": "Demon God of Apocalyptic Behemoth",
@@ -37737,9 +37797,9 @@
     {
       "title": "The Childe",
       "folder": "The Childe",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "dbc1e726-d9fa-463c-a225-38515a8e7ff7",
-      "cover": "https://cdn.shinigami.gg/assets/cover/b9fc177e1c68.webp",
+      "cover": "api/komik/The Childe/Label/cover.jpg",
       "total_chapters": 75,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -37748,18 +37808,25 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "drama",
-        "seinen",
-        "crime"
-      ]
+        "Action",
+        "Drama",
+        "Seinen",
+        "Crime"
+      ],
+      "slug": "the-childe",
+      "source_url": "https://s1.shinigami.mx/series/dbc1e726-d9fa-463c-a225-38515a8e7ff7",
+      "status": "Ongoing",
+      "latest_chapter": 75,
+      "updated_at": "2026-12-26T14:40:54Z",
+      "cover_url": "api/komik/The Childe/Label/cover.jpg",
+      "description": "Dari Author yang membawakan Terror Man dan Studio YLAB yang membawakan True Education The Great War Hanlim Gym dan King Game Jin Taeha adaalah penerus Cheongu salah satu perusahaan terkemuka di Korea dan juga satusatunya orang yang selamat "
     },
     {
       "title": "The Shaman’s Blade",
       "folder": "The Shaman’s Blade",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "bb34109b-ae98-44c7-8f0b-bf6d2b500923",
-      "cover": "https://cdn.shinigami.gg/assets/cover/e0fc24506ae7.webp",
+      "cover": "api/komik/The Shaman’s Blade/Label/cover.jpg",
       "total_chapters": 75,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -37768,13 +37835,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "martial arts",
-        "supernatural",
-        "shounen"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Supernatural",
+        "Shounen"
+      ],
+      "slug": "the-shamans-blade",
+      "source_url": "https://s1.shinigami.mx/series/bb34109b-ae98-44c7-8f0b-bf6d2b500923",
+      "status": "Ongoing",
+      "latest_chapter": 75,
+      "updated_at": "2026-12-26T14:41:07Z",
+      "cover_url": "api/komik/The Shaman’s Blade/Label/cover.jpg",
+      "description": "Protagonis Kwon Yongjin yang tidak percaya pada takhayul menemukan dirinya menghadapi peristiwaperistiwa yang tidak dapat dipercaya tepat setelah ulang tahunnya yang ke16"
     },
     {
       "manga_id": "c81007a9-de9c-4031-8e83-4e834f9380f5",
@@ -37783,16 +37857,30 @@
       "cover": "api/komik/My Empress Disciple Is About to Turn Dark/Label/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Shounen",
+        "Isekai"
       ],
       "rating": "7.5",
       "total_chapters": 75,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "my-empress-disciple-is-about-to-turn-dark",
+      "source_url": "https://s1.shinigami.mx/series/c81007a9-de9c-4031-8e83-4e834f9380f5",
+      "status": "Ongoing",
+      "latest_chapter": 74,
+      "updated_at": "2026-12-26T14:40:26Z",
+      "cover_url": "api/komik/My Empress Disciple Is About to Turn Dark/Label/cover.jpg",
+      "description": "Setelah bereinkarnasi ke dunia fantasi, ia menjadi guru dari Sang Kaisar Wanita sebelum ia beralih ke kegelapan. Murid kecil yang dulunya sering diperlakukan dengan kejam tiba-tiba menyadari bahwa gurunya kini menjadi lebih lembut, lebih ku"
     },
     {
       "manga_id": "f2f55099-e90a-425f-a0ea-ade1f761ed8f",
@@ -53485,5 +53573,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T14:38:45Z"
+  "updated_at": "2026-12-26T14:41:19Z"
 }
