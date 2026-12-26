@@ -11,7 +11,7 @@
   ],
   "rating": "7.5",
   "description": "Saat sebelum ledakan global dungeon – akhir dunia. Dan… ketika aku membuka mataku lagi, itu adalah dua puluh tahun sebelum akhir. Aku, Woo Hwijae, harus menghentikan kiamat untuk mengamankan rencana pensiunku!",
-  "total_chapters": 111,
+  "total_chapters": 112,
   "chapters": [
     {
       "chapter_id": "324543bf-4e35-4198-8dd5-2ae2426122a9",
@@ -789,8 +789,15 @@
       "label": "Chapter 111",
       "folder": "cp111",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "c337b160-7746-4c82-a019-9f0831e21445",
+      "chapter_number": 112,
+      "label": "Chapter 112",
+      "folder": "cp112",
+      "total_pages": 0
     }
   ],
   "source": "shinigami",
-  "updated_at": "2026-12-25T15:29:31Z"
+  "updated_at": "2026-12-26T10:49:49Z"
 }
