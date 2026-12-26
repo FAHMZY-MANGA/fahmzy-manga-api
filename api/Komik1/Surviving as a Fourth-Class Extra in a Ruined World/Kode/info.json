@@ -1,17 +1,7 @@
 {
-  "manga_id": "a04d3822-1c0a-4cc7-b657-5bc98d0847c3",
   "title": "Surviving as a Fourth-Class Extra in a Ruined World",
   "folder": "Surviving as a Fourth-Class Extra in a Ruined World",
-  "cover": "api/komik/Surviving as a Fourth-Class Extra in a Ruined World/Label/cover.jpg",
-  "country_id": "JP",
-  "genres": [
-    "action",
-    "adventure",
-    "fantasy"
-  ],
-  "rating": "7.5",
-  "description": "ari studio yang menghadirkan Regressor of the Fallen Family dan masih banyak karya lainnya! Enam tahun lalu, Morita Eisuke memutuskan berhenti dari pekerjaannya. Sejak saat itu, hidupnya terus terpuruk. Ia kesulitan mencari pekerjaan baru, hanya mengandalkan pekerjaan paruh waktu untuk bertahan hidup. Namun, suatu hari, tanpa peringatan apa pun, dunia tiba-tiba mengalami kehancuran dan sebuah sistem bernama “System Reset” pun diaktifkan secara paksa. Di tengah kebingungannya, Eisuke terpaksa mengikuti tahap pertama dari proses reset tersebut, yaitu “Voting”. Di sana, ia menyaksikan pemandangan mengerikan: setiap orang dipaksa memilih siapa yang harus dihapus dari dunia. Mereka yang terpilih pun lenyap begitu saja, seolah tak pernah ada. Saat dunia semakin kacau, Eisuke harus menjalani berbagai macam misi demi bertahan hidup. Mampukah ia mengulang kembali hidupnya dan bangkit dari seorang “Fourth-Class Extra” menjadi sosok legendaris?!",
-  "total_chapters": 22,
+  "manga_id": "a04d3822-1c0a-4cc7-b657-5bc98d0847c3",
   "chapters": [
     {
       "chapter_id": "ce065855-eca0-4398-90a2-fbf7c3d69ab4",
@@ -166,6 +156,23 @@
       "label": "Chapter 22",
       "folder": "cp22",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "5e270e1a-54b2-4013-9446-b4c89de506db",
+      "chapter_number": 23,
+      "label": "Chapter 23",
+      "folder": "cp23",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "93578046-ef73-4090-9d7c-e7830afd02a1",
+      "chapter_number": 24,
+      "label": "Chapter 24",
+      "folder": "cp24",
+      "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 24,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
