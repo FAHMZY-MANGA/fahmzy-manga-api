@@ -2,7 +2,7 @@
   "manga_id": "6d7ee25d-83c0-417d-aae4-6800cc839214",
   "title": "Agent Reborn",
   "folder": "Agent Reborn",
-  "cover": "api/komik/Agent Reborn/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795779667714_ykmxox.jpg",
   "country_id": "JP",
   "genres": [
     "action",
@@ -12,7 +12,7 @@
   ],
   "rating": "7.5",
   "description": "Di Jepang masa depan yang porak-poranda akibat narkoba misterius bernama “G-SAP,” penyelidik keamanan publik Jin Kurosaki menjadi satu-satunya polisi yang bersih dan bertekad kuat untuk menghancurkan sindikat narkoba tersebut. Namun, perjuangannya berakhir tragis saat ia dikalahkan oleh pemimpin sindikat—seorang pria dengan tato harimau—dan tewas bersama putri tercintanya, Asahi. Saat membuka mata, Jin mendapati dirinya secara ajaib kembali ke masa 20 tahun yang lalu—ke saat istri dan putrinya masih hidup! Mengingat nasihat penting dari kehidupan sebelumnya—bahwa cara terbaik untuk menghancurkan sebuah organisasi adalah dari dalam—Jin pun menanggalkan lencana kepolisiannya. Bertekad untuk membasmi perdagangan narkoba dari balik bayang-bayang, ia mendekati sindikat Yakuza yang ditakuti, Keluarga Kazama. Dengan menggagalkan upaya pembunuhan terhadap pemimpin mereka, Kaito Kazama, Jin berhasil menyusup ke dalam dunia kriminal. Berbekal pengetahuannya tentang masa depan serta kemampuan tempur kepolisian yang mumpuni, ia mulai meniti jalan kejam menuju puncak hierarki Yakuza demi mengubah takdir tragis keluarganya!",
-  "total_chapters": 19,
+  "total_chapters": 20,
   "chapters": [
     {
       "chapter_id": "b9c06cd2-89b3-4ca0-8a54-8b4687507627",
@@ -146,9 +146,18 @@
       "label": "Chapter 19",
       "folder": "cp19",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "40a3c092-ec62-4912-ac2d-fa022a5f705c",
+      "chapter_number": 20,
+      "label": "Chapter 20",
+      "folder": "cp20",
+      "total_pages": 0
     }
   ],
   "sinopsis": "Baca Agent Reborn dengan update chapter terbaru di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manhwa"
+  "type": "Manhwa",
+  "source": "shinigami",
+  "updated_at": "2026-12-26T10:49:49Z"
 }
