@@ -2,11 +2,15 @@
   "manga_id": "kimi-no-kami-ga-ki-ni-naru-nda",
   "title": "Kimi no Kami ga Ki ni Naru nda",
   "folder": "Kimi no Kami ga Ki ni Naru nda",
-  "cover": "api/komik/Kimi no Kami ga Ki ni Naru nda/Label/cover.jpg",
+  "cover": "api/komik/Kimi no Kami ga Ki ni Naru nda/kode/cover.jpg",
   "country_id": "JP",
-  "genres": [],
+  "genres": [
+    "Romance",
+    "Slice Of Life",
+    "Sports"
+  ],
   "rating": "8.5",
-  "description": "Baca Kimi no Kami ga Ki ni Naru nda bahasa Indonesia di FAHMZY.",
+  "description": "Belum ada isi. \n Belum ada isi.",
   "total_chapters": 13,
   "chapters": [
     {
@@ -103,5 +107,15 @@
   ],
   "sinopsis": "Baca Kimi no Kami ga Ki ni Naru nda bahasa Indonesia di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manga"
+  "type": "Manga",
+  "slug": "kimi-no-kami-ga-ki-ni-naru-nda",
+  "source": "komiknesia",
+  "source_url": "https://komiknesia.web.id/manga/kimi-no-kami-ga-ki-ni-naru-nda/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "synopsis": "Belum ada isi. \n Belum ada isi.",
+  "updated_at": "2026-12-26T09:03:24Z",
+  "cover_url": "api/komik/Kimi no Kami ga Ki ni Naru nda/kode/cover.jpg"
 }
