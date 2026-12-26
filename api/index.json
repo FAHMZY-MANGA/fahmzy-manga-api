@@ -23674,13 +23674,19 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 49,
-      "source": "komik",
+      "total_chapters": 55,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 49,
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "how-to-survive-as-the-daughter-of-the-emperor-who-killed-me",
+      "source_url": "https://luacomic.org/series/how-to-survive-as-the-daughter-of-the-emperor-who-killed-me",
+      "status": "Ongoing",
+      "cover_url": "https://cdn.shinigami.gg/assets/cover/banner_1786720598519_2ezw94.webp",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:18:42Z"
     },
     {
       "manga_id": "ff19dc2e-fc57-489d-853c-bec2465fa87d",
@@ -29532,19 +29538,25 @@
       "manga_id": "9d346ad5-f356-48ed-b718-2b6d0628b9b1",
       "title": "Rita and the Oracle",
       "folder": "Rita and the Oracle",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787500035869_fy5qcp.jpg",
+      "cover": "api/komik/Rita and the Oracle/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
         "thriller",
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 27,
-      "source": "Komik1",
+      "total_chapters": 35,
+      "source": "luacomic",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Comic",
+      "slug": "rita-and-the-oracle",
+      "source_url": "https://luacomic.org/series/rita-and-the-oracle",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Rita and the Oracle/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:18:23Z"
     },
     {
       "manga_id": "0e65aff8-2b74-404a-8664-4363d0b9e45e",
@@ -31286,12 +31298,18 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 21,
-      "source": "komik",
+      "total_chapters": 30,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Comic",
+      "slug": "i-ended-up-raising-my-younger-self",
+      "source_url": "https://luacomic.org/series/i-ended-up-raising-my-younger-self",
+      "status": "Hiatus",
+      "cover_url": "api/komik/I Ended Up Raising My Younger Self/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:18:15Z"
     },
     {
       "manga_id": "1fdfa75e-66b1-4fbf-8c78-6f51a2761cc7",
@@ -33260,19 +33278,25 @@
       "manga_id": "9dad7acf-dae6-44f9-8e34-1257d76a66bf",
       "title": "Your Highness, Why Do You Dote on Me So Much",
       "folder": "Your Highness, Why Do You Dote on Me So Much",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1781019545059_apg9ka.jpg",
+      "cover": "api/komik/Your Highness, Why Do You Dote on Me So Much/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
         "thriller",
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 12,
-      "source": "Komik1",
+      "total_chapters": 20,
+      "source": "luacomic",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Comic",
+      "slug": "your-highness-why-do-you-dote-on-me-so-much",
+      "source_url": "https://luacomic.org/series/your-highness-why-do-you-dote-on-me-so-much",
+      "status": "Dropped",
+      "cover_url": "api/komik/Your Highness, Why Do You Dote on Me So Much/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:18:29Z"
     },
     {
       "manga_id": "564017f5-1ca3-4270-b8ce-29652a7ed003",
@@ -33285,12 +33309,18 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 12,
-      "source": "komik",
+      "total_chapters": 20,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Comic",
+      "slug": "my-favorite-idol-is-protected-by-the-strongest-fiance",
+      "source_url": "https://luacomic.org/series/my-favorite-idol-is-protected-by-the-strongest-fiance",
+      "status": "Dropped",
+      "cover_url": "api/komik/My Favorite Idol Is Protected by the Strongest Fiancé/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:18:36Z"
     },
     {
       "manga_id": "2d5531cf-3aae-4ca4-a5cc-5c8d812288aa",
@@ -35352,6 +35382,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T08:18:09Z",
+  "updated_at": "2026-12-26T08:18:50Z",
   "home_new_highlight": true
 }
