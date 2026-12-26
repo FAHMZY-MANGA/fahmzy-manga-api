@@ -3976,8 +3976,8 @@
     {
       "title": "Kujibiki Tokushou: Musou Harem-ken",
       "folder": "Kujibiki Tokushou Musou Harem-ken",
-      "cover": "https://i3.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-16716-1797435898-720x1024.jpg",
-      "total_chapters": 60,
+      "cover": "api/komik/Kujibiki Tokushou Musou Harem-ken/kode/cover.jpg",
+      "total_chapters": 107,
       "source": "komiknesia",
       "base": "komik",
       "bucket": "komik",
@@ -3985,7 +3985,20 @@
       "manga_id": "",
       "source_url": "https://komiknesia.web.id/manga/kujibiki-tokushou-musou-harem-ken/",
       "latest_chapter": 60,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T09:14:45Z",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Harem",
+        "Isekai"
+      ],
+      "cover_url": "api/komik/Kujibiki Tokushou Musou Harem-ken/kode/cover.jpg",
+      "description": "Komik Kujibiki Tokushou: Musou Harem-ken mengikuti kisah seorang pemuda yang secara tidak sengaja mendapatkan kekuatan luar biasa setelah mengikuti sebuah undian misterius. Dengan kekuatan barunya, ia memulai perjalanan penuh tantangan dala"
     },
     {
       "title": "Foresighting Politician The Politician Who Can See the Future",
@@ -4098,8 +4111,8 @@
     {
       "title": "S-Rank Party Kara Kaikosareta “Jugushi” – “Noroi no Item” Shika Tsukuremasen ga, Sono Seinou wa Artifact-kyuu nari……!",
       "folder": "S-Rank Party Kara Kaikosareta “Jugushi” – “Noroi no Item” Shika Tsukuremasen ga, Sono Seinou wa Artifact-kyuu nari……!",
-      "cover": "https://i2.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-17191-1797437299-720x1024.jpg",
-      "total_chapters": 52,
+      "cover": "api/Komik1/S-Rank Party Kara Kaikosareta “Jugushi” – “Noroi no Item” Shika Tsukuremasen ga, Sono Seinou wa Artifact-kyuu nari……!/kode/cover.jpg",
+      "total_chapters": 70,
       "source": "komiknesia",
       "base": "Komik1",
       "bucket": "Komik1",
@@ -4107,7 +4120,19 @@
       "manga_id": "",
       "source_url": "https://komiknesia.web.id/manga/s-rank-party-kara-kaikosareta-jugushi-noroi-no-item-shika-tsukuremasen-ga-sono-seinou-wa-artifact-kyuu-nari/",
       "latest_chapter": 52,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T09:14:08Z",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Magic",
+        "Shounen"
+      ],
+      "cover_url": "api/Komik1/S-Rank Party Kara Kaikosareta “Jugushi” – “Noroi no Item” Shika Tsukuremasen ga, Sono Seinou wa Artifact-kyuu nari……!/kode/cover.jpg",
+      "description": "Cerita ini mengisahkan tentang seorang anggota partai S-Rank yang sering diacuhkan dan dianggap sebagai “jugushi” atau pembuat barang kutukan dengan kemampuan terbatas. Meskipun hanya mampu menciptakan item terkutuk, bakat dan kekuatannya t"
     },
     {
       "title": "The 18 Year Old Demon King",
@@ -5647,11 +5672,22 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/seitokai-ni-mo-ana-wa-aru/",
-      "cover": "https://i3.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-22054-1797949921.jpg",
-      "total_chapters": 60,
+      "cover": "api/Komik1/Seitokai ni mo Ana wa Aru!/Kode/cover.jpg",
+      "total_chapters": 61,
       "latest_chapter": 60,
-      "updated_at": "2026-12-25T21:08:09Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T09:14:58Z",
+      "kode_dir": "Kode",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "School Life",
+        "Shounen",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/Komik1/Seitokai ni mo Ana wa Aru!/Kode/cover.jpg",
+      "description": "Komik ini mengangkat kisah sebuah dewan siswa di sekolah menengah yang tampak sempurna dan terorganisir dengan baik. Namun, di balik kemewahan dan kekuasaan yang mereka pegang, tersimpan berbagai konflik dan rahasia yang membuat hubungan an"
     },
     {
       "manga_id": "3dd24a33-14bb-426b-a820-d5bed1b7d63f",
@@ -6744,11 +6780,23 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/ryoushin-no-shakkin-wo-katagawari-shite-morau-jouken-wa-nihonichi-kawaii-joshikousei-to-issho-ni-kurasu-koto-deshita/",
-      "cover": "https://i0.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-27971-1798197411.jpg",
-      "total_chapters": 50,
+      "cover": "api/Komik1/Ryoushin no Shakkin wo Katagawari Shite Morau Jouken wa Nihon’ichi Kawaii Joshikousei to Issho ni Kurasu Koto Deshita/Kode/cover.jpg",
+      "total_chapters": 52,
       "latest_chapter": 50,
-      "updated_at": "2026-12-25T15:29:31Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T09:13:46Z",
+      "kode_dir": "Kode",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Romance",
+        "School Life",
+        "Shounen",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/Komik1/Ryoushin no Shakkin wo Katagawari Shite Morau Jouken wa Nihon’ichi Kawaii Joshikousei to Issho ni Kurasu Koto Deshita/Kode/cover.jpg",
+      "description": "Cerita ini mengikuti kehidupan seorang pria yang terjebak dalam kondisi finansial sulit akibat hutang orang tuanya. Ia dihadapkan pada sebuah syarat unik untuk melunasi hutang tersebut, yaitu harus tinggal bersama seorang siswi SMA yang dik"
     },
     {
       "manga_id": "7928491f-078a-470d-b12c-ebcb85b7ddae",
@@ -8393,13 +8441,24 @@
     {
       "title": "Tokimori-san ga Muboubi desu!!",
       "folder": "Tokimori-san ga Muboubi desu!!",
-      "cover": "https://img.mangaku.top/upload5/tokimori-san-ga-muboubi-desu/59/2026-12-14/1.webp",
-      "total_chapters": 59,
-      "source": "komiknesia.web.id",
-      "updated_at": "2026-12-17T17:35:29Z",
+      "cover": "api/Komik1/Tokimori-san ga Muboubi desu!!/kode/cover.jpg",
+      "total_chapters": 60,
+      "source": "komiknesia",
+      "updated_at": "2026-12-26T09:14:21Z",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/tokimori-san-ga-muboubi-desu/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Romance",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/Komik1/Tokimori-san ga Muboubi desu!!/kode/cover.jpg",
+      "description": "Tokimori-san adalah seorang gadis dengan kepribadian yang ceria sekaligus unik. Meskipun terkesan ceroboh dan terkadang konyol, ia memiliki sisi jujur dan tulus yang membuatnya menonjol di antara teman-temannya. Cerita mengikuti kesehariann"
     },
     {
       "title": "Tanbo de Hirotta Onna Kishi, Inaka de Ore no Yome da to Omowareteiru",
@@ -39134,6 +39193,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T09:15:16Z",
+  "updated_at": "2026-12-26T09:15:41Z",
   "home_new_highlight": true
 }
