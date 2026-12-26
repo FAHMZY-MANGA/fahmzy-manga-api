@@ -2993,11 +2993,17 @@
       "manga_id": "43374cc9-4a60-4daf-999d-2cb17222d8cf",
       "title": "The Supreme Prodigy",
       "folder": "The Supreme Prodigy",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795326216651_3jf2lv.jpg",
+      "cover": "api/Komik1/The Supreme Prodigy/kode/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Supernatural",
+        "Tragedy",
+        "Shounen"
       ],
       "rating": "8.8",
       "total_chapters": 26,
@@ -3007,7 +3013,12 @@
       "kode_dir": "kode",
       "kind": "Manhua",
       "latest_chapter": 26,
-      "updated_at": "2026-12-26T10:49:49Z"
+      "updated_at": "2026-12-26T15:44:19Z",
+      "slug": "the-supreme-prodigy",
+      "source_url": "https://s1.shinigami.mx/series/43374cc9-4a60-4daf-999d-2cb17222d8cf",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Supreme Prodigy/kode/cover.jpg",
+      "description": "Yang Lin memiliki sedikit pengetahuan kultivasi dan beberapa mantra sederhana. Dia sangat kuat, sangat brutal, dan sangat memuaskan! Dia mempermalukan para ahli waris generasi kedua, menginjak-injak harga diri mereka yang kuat, dan secara s"
     },
     {
       "folder": "Omniscient First-Person’s Viewpoint",
@@ -19390,7 +19401,7 @@
       "folder": "Wall Street Genius’s Time-Limited Investment Method",
       "source": "shinigami",
       "manga_id": "6cd3ba19-a8b3-4c49-af9a-13e739b432db",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789023989972_cb2hxf.png",
+      "cover": "api/Komik1/Wall Street Genius’s Time-Limited Investment Method/kode/cover.jpg",
       "total_chapters": 23,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -19399,7 +19410,16 @@
       "rating": "7",
       "kind": "Manhwa",
       "latest_chapter": 23,
-      "updated_at": "2026-12-26T06:08:48Z"
+      "updated_at": "2026-12-26T15:43:00Z",
+      "slug": "wall-street-geniuss-time-limited-investment-method",
+      "source_url": "https://s1.shinigami.mx/series/6cd3ba19-a8b3-4c49-af9a-13e739b432db",
+      "status": "Ongoing",
+      "genres": [
+        "Fantasy",
+        "Drama"
+      ],
+      "cover_url": "api/Komik1/Wall Street Genius’s Time-Limited Investment Method/kode/cover.jpg",
+      "description": "Ha Si-heon adalah seorang investor jenius yang berhasil membangun kekayaan hingga ratusan miliar won di Wall Street. Namun, ketika hidupnya hampir berakhir akibat penyakit langka yang bahkan tidak dapat disembuhkan dengan uang, ia tiba-tiba"
     },
     {
       "title": "The Old Man Vows Revenge Against His Demon Wife",
@@ -21166,7 +21186,7 @@
       "folder": "Surviving as a Fourth-Class Extra in a Ruined World",
       "source": "shinigami",
       "manga_id": "a04d3822-1c0a-4cc7-b657-5bc98d0847c3",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795956303374_xx1lab.webp",
+      "cover": "api/Komik1/Surviving as a Fourth-Class Extra in a Ruined World/Kode/cover.jpg",
       "total_chapters": 24,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -21175,12 +21195,17 @@
       "rating": "7.5",
       "kind": "Manga",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy"
+        "Action",
+        "Adventure",
+        "Fantasy"
       ],
       "latest_chapter": 24,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T15:43:19Z",
+      "slug": "surviving-as-a-fourth-class-extra-in-a-ruined-world",
+      "source_url": "https://s1.shinigami.mx/series/a04d3822-1c0a-4cc7-b657-5bc98d0847c3",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Surviving as a Fourth-Class Extra in a Ruined World/Kode/cover.jpg",
+      "description": "ari studio yang menghadirkan Regressor of the Fallen Family dan masih banyak karya lainnya! Enam tahun lalu, Morita Eisuke memutuskan berhenti dari pekerjaannya. Sejak saat itu, hidupnya terus terpuruk. Ia kesulitan mencari pekerjaan baru, "
     },
     {
       "title": "The Heavenly Demon Wrecks The Tower",
@@ -50457,9 +50482,9 @@
     {
       "title": "The Crow",
       "folder": "The Crow",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "0632b3a2-b228-4122-b73d-8b190a831610",
-      "cover": "https://cdn.shinigami.gg/assets/image/2897c1cb-68b7-4328-a449-6329bf191d08.jpg",
+      "cover": "api/Komik1/The Crow/Kode/cover.jpg",
       "total_chapters": 26,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -50469,47 +50494,70 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "horror"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Horror"
+      ],
+      "slug": "the-crow",
+      "source_url": "https://s1.shinigami.mx/series/0632b3a2-b228-4122-b73d-8b190a831610",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:43:33Z",
+      "cover_url": "api/Komik1/The Crow/Kode/cover.jpg",
+      "description": "Orang-orang menjadi ‘hantu’ saat meninggal, dan akan memasuki dunia fisik melalui sebuah pintu untuk menyebabkan kekacauan. Zhang Zha, seorang kurir pengantar barang, secara tidak sengaja memasuki sebuah rumah berhantu, dan mengakibatkan kr"
     },
     {
       "manga_id": "0d073f64-c740-4ebb-862f-f45438953645",
       "title": "The Beauty of Class 8",
       "folder": "The Beauty of Class 8",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1784711879273_mfn3nh.jpg",
+      "cover": "api/komik/The Beauty of Class 8/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "School Life",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 25,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-beauty-of-class-8",
+      "source_url": "https://s1.shinigami.mx/series/0d073f64-c740-4ebb-862f-f45438953645",
+      "status": "Ongoing",
+      "latest_chapter": 25,
+      "updated_at": "2026-12-26T15:44:02Z",
+      "cover_url": "api/komik/The Beauty of Class 8/Label/cover.jpg",
+      "description": "Tahun 2009, sebuah era di mana batas antara dunia analog dan digital mulai kabur. Bertempat tinggal di Busan, Lee Eojin, seorang siswi SMA biasa, menjalani kehidupan rahasia sebagai penulis terkenal di internet bernama “Lee Jeong-dok.” Dia "
     },
     {
       "manga_id": "c387d9d1-1724-4573-86e5-e92433ac95b4",
       "title": "Vote for Your Knight!",
       "folder": "Vote for Your Knight!",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787675111988_9ssmy1.jpg",
+      "cover": "api/komik/Vote for Your Knight!/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 25,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "vote-for-your-knight",
+      "source_url": "https://s1.shinigami.mx/series/c387d9d1-1724-4573-86e5-e92433ac95b4",
+      "status": "Ongoing",
+      "latest_chapter": 25,
+      "updated_at": "2026-12-26T15:44:30Z",
+      "cover_url": "api/komik/Vote for Your Knight!/Label/cover.jpg",
+      "description": "Seorang produser ternama acara \\*survival\\* idola bereinkarnasi menjadi putri satu-satunya dari kaisar yang baru saja naik takhta setelah sebuah revolusi menggulingkan seorang tiran. Di tengah hancurnya reputasi keluarga kekaisaran, ia bert"
     },
     {
       "title": "Kinenbi Manga",
@@ -50622,9 +50670,9 @@
     {
       "title": "The Former Mercenary’s Life as a Prosecutor",
       "folder": "The Former Mercenary’s Life as a Prosecutor",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ca78b1f4-1154-4b6b-8e65-b40800961c72",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1778136615373_kmpz4z.jpg",
+      "cover": "api/komik/The Former Mercenary’s Life as a Prosecutor/Label/cover.jpg",
       "total_chapters": 25,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -50633,36 +50681,52 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "the-former-mercenarys-life-as-a-prosecutor",
+      "source_url": "https://s1.shinigami.mx/series/ca78b1f4-1154-4b6b-8e65-b40800961c72",
+      "status": "Ongoing",
+      "latest_chapter": 25,
+      "updated_at": "2026-12-26T15:44:11Z",
+      "cover_url": "api/komik/The Former Mercenary’s Life as a Prosecutor/Label/cover.jpg",
+      "description": "Orang-orang yang telah mencuri hidupku sepenuhnya… Mereka akan membayar harganya. Untuk mengungkap rahasia di balik kematian ibunya, Lee Jung-hwan, seorang tentara bayaran legendaris, kembali sebagai jaksa. Balas dendam dimulai terhadap mer"
     },
     {
       "manga_id": "f56aacb4-282f-4f39-88b9-ab9acea3e3a5",
       "title": "Revenge of Reborn Villainess",
       "folder": "Revenge of Reborn Villainess",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787241399913_ds0g2b.jpg",
+      "cover": "api/komik/Revenge of Reborn Villainess/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Isekai",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 25,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "revenge-of-reborn-villainess",
+      "source_url": "https://s1.shinigami.mx/series/f56aacb4-282f-4f39-88b9-ab9acea3e3a5",
+      "status": "Ongoing",
+      "latest_chapter": 25,
+      "updated_at": "2026-12-26T15:43:50Z",
+      "cover_url": "api/komik/Revenge of Reborn Villainess/Label/cover.jpg",
+      "description": "Setelah bertahun-tahun mengalami perlakuan buruk dari keluarga suaminya demi cinta, seorang wanita mengetahui bahwa suaminya berselingkuh dengan temannya. Setelah kecelakaan serius, kenangan tentang kehidupan masa lalunya tiba-tiba kembali,"
     },
     {
       "title": "We’re Not a Couple!",
       "folder": "We’re Not a Couple!",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "267a0b4a-5759-4102-bd61-98a987a44ce2",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1786605440765_2ywmi7.jpg",
+      "cover": "api/komik/We’re Not a Couple!/Label/cover.jpg",
       "total_chapters": 25,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -50671,11 +50735,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "romance",
-        "comedy",
-        "drama",
-        "josei"
-      ]
+        "Romance",
+        "Comedy",
+        "Drama",
+        "Josei"
+      ],
+      "slug": "were-not-a-couple",
+      "source_url": "https://s1.shinigami.mx/series/267a0b4a-5759-4102-bd61-98a987a44ce2",
+      "status": "Ongoing",
+      "latest_chapter": 25,
+      "updated_at": "2026-12-26T15:44:41Z",
+      "cover_url": "api/komik/We’re Not a Couple!/Label/cover.jpg",
+      "description": "Sepasang kekasih yang sama-sama bersekolah di SMA seni sempat berpacaran lalu sama-sama terjun ke dunia akting; namun, sang mantan, Sun-ho, kini menjadi bintang papan atas yang terkenal, sementara Na-eun hanyalah aktris yang belum dikenal… "
     },
     {
       "title": "A Match with Me",
@@ -50857,9 +50928,9 @@
     {
       "title": "Rebuild Of Icy Mount Hua Sect",
       "folder": "Rebuild Of Icy Mount Hua Sect",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "6b7ef493-48f9-4f53-976c-a01e4659ae03",
-      "cover": "https://cdn.shinigami.gg/assets/cover/947afa9c3c60.jpeg",
+      "cover": "api/Komik1/Rebuild Of Icy Mount Hua Sect/Kode/cover.jpg",
       "total_chapters": 24,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -50869,12 +50940,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "historical"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Historical"
+      ],
+      "slug": "rebuild-of-icy-mount-hua-sect",
+      "source_url": "https://s1.shinigami.mx/series/6b7ef493-48f9-4f53-976c-a01e4659ae03",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:43:11Z",
+      "cover_url": "api/Komik1/Rebuild Of Icy Mount Hua Sect/Kode/cover.jpg",
+      "description": "Di atas es aku akan membuat mekar bunga plum biru Sekte Gunung Hua yang runtuh dalam semalam akibat aliansi antara sekte ortodoks dan nonortodoks Lee Seon mengeluarkan perintah militer untuk mengejar Cheon Bi yang melarikan diri Cheon Bi lo"
     },
     {
       "title": "The Invincible Of The East",
@@ -87555,12 +87632,12 @@
       "is_new": true
     }
   ],
-  "total": 3976,
+  "total": 3934,
   "total_komik": 2293,
   "buckets": [
     "komik",
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:41:11Z"
+  "updated_at": "2026-12-26T15:44:50Z"
 }
