@@ -19233,7 +19233,7 @@
       "folder": "Sword God's Livestream",
       "source": "shinigami",
       "manga_id": "2f7d8e13-c8f7-4a5f-a86f-186fbfa8a861",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795920235075_z7lnba.jpg",
+      "cover": "api/Komik1/Sword God's Livestream/Kode/cover.jpg",
       "total_chapters": 50,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -19242,13 +19242,18 @@
       "rating": "8.2",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "game"
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Game"
       ],
       "latest_chapter": 50,
-      "updated_at": "2026-12-26T06:08:48Z"
+      "updated_at": "2026-12-26T15:08:00Z",
+      "slug": "sword-gods-livestream",
+      "source_url": "https://s1.shinigami.mx/series/2f7d8e13-c8f7-4a5f-a86f-186fbfa8a861",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Sword God's Livestream/Kode/cover.jpg",
+      "description": "“Apa gunanya menjadi Sword God di kehidupan masa laluku?”&#x20; Entah kenapa, saat kecil aku jadi teringat kehidupan masa laluku. Apa mungkin itu alasan kenapa aku sangat menikmati game VR yang kumainkan? Namun, kelainan bawaan yang kuidap "
     },
     {
       "title": "The Lucky Plan of an Idol in His Second Life",
@@ -20654,7 +20659,7 @@
       "folder": "The 18 Year Old Demon King",
       "source": "shinigami",
       "manga_id": "08888cf1-daa0-4189-ada9-d06416f333fa",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1772287408519_sf253t.jpg",
+      "cover": "api/Komik1/The 18 Year Old Demon King/Kode/cover.jpg",
       "total_chapters": 50,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -20664,14 +20669,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "action",
-        "adventure",
-        "fantasy",
-        "girls' love"
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Girls' Love"
       ],
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T15:08:14Z",
+      "slug": "the-18-year-old-demon-king",
+      "source_url": "https://s1.shinigami.mx/series/08888cf1-daa0-4189-ada9-d06416f333fa",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The 18 Year Old Demon King/Kode/cover.jpg",
+      "description": "Ravis Vindica, putra dari Raja Iblis Agung yang menguasai Dunia Iblis. Karena bertindak sewenang-wenang dan memusnahkan satu keluarga iblis yang memberontak, ia dijatuhi hukuman berupa pengasingan ke Dunia Manusia.  Saat menjalani kehidupan"
     },
     {
       "title": "The Primordial World Starting by Taking the Minghe as My Adopted Stepdaughter",
@@ -43243,7 +43253,7 @@
     {
       "title": "Overbearing Tyrant",
       "folder": "Overbearing Tyrant",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "f47fbf98-9677-4549-8634-14892393320b",
       "cover": "api/komik/Overbearing Tyrant/Label/cover.jpg",
       "total_chapters": 50,
@@ -43254,19 +43264,26 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "overbearing-tyrant",
+      "source_url": "https://s1.shinigami.mx/series/f47fbf98-9677-4549-8634-14892393320b",
+      "status": "Ongoing",
+      "latest_chapter": 53,
+      "updated_at": "2026-12-26T15:07:08Z",
+      "cover_url": "api/komik/Overbearing Tyrant/Label/cover.jpg",
+      "description": "Manhwa Isekai Alien"
     },
     {
       "title": "Poison-Eating Healer",
       "folder": "Poison-Eating Healer",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "885bdce9-583c-48df-9c42-36ff85212154",
-      "cover": "https://cdn.shinigami.gg/assets/cover/ee72b4ce0e59.jpeg",
+      "cover": "api/komik/Poison-Eating Healer/Kode/cover.jpg",
       "total_chapters": 50,
       "base": "komik",
       "bucket": "komik",
@@ -43275,12 +43292,18 @@
       "rating": "8.6",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "shounen"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen"
       ],
-      "latest_chapter": 50
+      "latest_chapter": 50,
+      "slug": "poison-eating-healer",
+      "source_url": "https://s1.shinigami.mx/series/885bdce9-583c-48df-9c42-36ff85212154",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:07:21Z",
+      "cover_url": "api/komik/Poison-Eating Healer/Kode/cover.jpg",
+      "description": "Cerita tentang Seorang Pemuda yang sakit parah karena seluruh organnya suka terhadap racun lalu suatu ketika kekuatannya bangkit ketika melihat noona nya"
     },
     {
       "title": "Prosecutor Kim Seojin",
@@ -43307,9 +43330,9 @@
     {
       "title": "Reborn on the Demonic Cult Battlefield",
       "folder": "Reborn on the Demonic Cult Battlefield",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ce8b1a32-92be-476d-aae7-6c20616b553e",
-      "cover": "https://cdn.shinigami.gg/assets/image/aaee7d79-a5fe-4811-abb3-2dd3666e2de8.jpg",
+      "cover": "api/Komik1/Reborn on the Demonic Cult Battlefield/Kode/cover.jpg",
       "total_chapters": 50,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -43318,18 +43341,24 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts"
+        "Action",
+        "Fantasy",
+        "Martial Arts"
       ],
-      "latest_chapter": 50
+      "latest_chapter": 50,
+      "slug": "reborn-on-the-demonic-cult-battlefield",
+      "source_url": "https://s1.shinigami.mx/series/ce8b1a32-92be-476d-aae7-6c20616b553e",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:07:33Z",
+      "cover_url": "api/Komik1/Reborn on the Demonic Cult Battlefield/Kode/cover.jpg",
+      "description": "Dulu aib klan, sekarang master memori dengan kemampuan bela diri tingkat maksimal?! Mati hidup kembali, kembali ke garis depan, kali ini aku benar-benar bukan babi!"
     },
     {
       "title": "Surviving in a Romance Fantasy Novel",
       "folder": "Surviving in a Romance Fantasy Novel",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "b4c735a8-a5ed-4a9e-b7e6-839c10ac3d8d",
-      "cover": "https://cdn.shinigami.gg/assets/image/8422fdaf-a894-42da-89df-4bb64b7f895e.jpg",
+      "cover": "api/Komik1/Surviving in a Romance Fantasy Novel/Kode/cover.jpg",
       "total_chapters": 50,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -43339,18 +43368,24 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "fantasy",
-        "drama",
-        "isekai"
-      ]
+        "Comedy",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "surviving-in-a-romance-fantasy-novel",
+      "source_url": "https://s1.shinigami.mx/series/b4c735a8-a5ed-4a9e-b7e6-839c10ac3d8d",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:07:47Z",
+      "cover_url": "api/Komik1/Surviving in a Romance Fantasy Novel/Kode/cover.jpg",
+      "description": "Suatu hari, Seo Tae-pyung akhirnya bertransmigrasi sebagai adik dari tokoh utama wanita dalam novel romansa fantasi Celestial Love. Meski tempat ini seharusnya romantis, dia terlalu sibuk mencoba beradaptasi dengan kehidupan baruku. Romanti"
     },
     {
       "title": "The Best Martial Arts Instructor In The World",
       "folder": "The Best Martial Arts Instructor In The World",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "6edd913d-7129-4232-8498-7a2dc97b0fdd",
-      "cover": "https://cdn.shinigami.gg/assets/image/c352ef3c-80ca-43b5-9175-71304844f1bd.jpg",
+      "cover": "api/Komik1/The Best Martial Arts Instructor In The World/Kode/cover.jpg",
       "total_chapters": 50,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -43360,18 +43395,24 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama"
+      ],
+      "slug": "the-best-martial-arts-instructor-in-the-world",
+      "source_url": "https://s1.shinigami.mx/series/6edd913d-7129-4232-8498-7a2dc97b0fdd",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:08:29Z",
+      "cover_url": "api/Komik1/The Best Martial Arts Instructor In The World/Kode/cover.jpg",
+      "description": "Pemimpin Kultus Iblis, Seok Woncho, adalah monster yang bahkan melampaui Pemimpin Kultus Darah. Tahukah Anda siapa yang membunuhnya? “Ha Mu-baek.” “Tapi mengapa Anda mengungkitnya…?” “Karena dia datang ke Akademi Mengryong kita sebagai inst"
     },
     {
       "title": "The Black-Haired British Doctor",
       "folder": "The Black-Haired British Doctor",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d1193644-ae95-4f67-89a6-08b2fc45b891",
-      "cover": "https://cdn.shinigami.gg/assets/image/d5832773-c743-486b-85ec-f47c7677a9e6.jpg",
+      "cover": "api/komik/The Black-Haired British Doctor/Label/cover.jpg",
       "total_chapters": 50,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -43380,15 +43421,22 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "adventure",
-        "fantasy",
-        "drama",
-        "seinen",
-        "supernatural",
-        "medical",
-        "historical",
-        "mystery"
-      ]
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Seinen",
+        "Supernatural",
+        "Medical",
+        "Historical",
+        "Mystery"
+      ],
+      "slug": "the-black-haired-british-doctor",
+      "source_url": "https://s1.shinigami.mx/series/d1193644-ae95-4f67-89a6-08b2fc45b891",
+      "status": "Ongoing",
+      "latest_chapter": 50,
+      "updated_at": "2026-12-26T15:08:42Z",
+      "cover_url": "api/komik/The Black-Haired British Doctor/Label/cover.jpg",
+      "description": "9TaePyong, profesor operasi dengan masa depan yang menjanjikan terlahir kembali di desa pinggiran inggris pada abad 19 dengan membawa semua ingatan dari kehidupan pertamanya. Dia sekali lagi memperdalam impiannya menjadi seorang dokter. Nam"
     },
     {
       "title": "The Book-Eating Actor",
@@ -43436,9 +43484,9 @@
     {
       "title": "The Reversal of My Life as a Side Character",
       "folder": "The Reversal of My Life as a Side Character",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "744cbe4c-5c98-434e-a7d3-3ae1ff3de2fc",
-      "cover": "https://cdn.shinigami.gg/assets/cover/1e1cf067a96a.jpeg",
+      "cover": "api/Komik1/The Reversal of My Life as a Side Character/Kode/cover.jpg",
       "total_chapters": 50,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -43448,19 +43496,25 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "isekai"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Isekai"
+      ],
+      "slug": "the-reversal-of-my-life-as-a-side-character",
+      "source_url": "https://s1.shinigami.mx/series/744cbe4c-5c98-434e-a7d3-3ae1ff3de2fc",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:08:55Z",
+      "cover_url": "api/Komik1/The Reversal of My Life as a Side Character/Kode/cover.jpg",
+      "description": "Di tengah kehidupan seharihari yang monoton dan membosankan sebuah permainan muncul seolaholah itu adalah takdir Heroes Destiny Setelah menghabiskan sepuluh tahun memainkannya saya akhirnya menyelesaikan permainan itu tetapi yang tersisa ha"
     },
     {
       "title": "The Sword Emperor Who Surpasses His Previous Life",
       "folder": "The Sword Emperor Who Surpasses His Previous Life",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "0db71626-8190-4486-8e3d-6ff41fa62432",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1778050333535_6r60bn.webp",
+      "cover": "api/komik/The Sword Emperor Who Surpasses His Previous Life/Label/cover.jpg",
       "total_chapters": 50,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -43469,12 +43523,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "the-sword-emperor-who-surpasses-his-previous-life",
+      "source_url": "https://s1.shinigami.mx/series/0db71626-8190-4486-8e3d-6ff41fa62432",
+      "status": "Ongoing",
+      "latest_chapter": 50,
+      "updated_at": "2026-12-26T15:09:07Z",
+      "cover_url": "api/komik/The Sword Emperor Who Surpasses His Previous Life/Label/cover.jpg",
+      "description": "Keluarga Cardenas, pedang legendaris yang melindungi Kekaisaran Arcadia, ditakuti sebagai pusat kekuatan bela diri yang mutlak. Dikabarkan bahwa keturunan langsung mereka memiliki darah naga, yang terwujud dalam kekuatan gaib yang dikenal s"
     },
     {
       "title": "The Vehement Emperor of Steel",
@@ -54948,5 +55009,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:04:49Z"
+  "updated_at": "2026-12-26T15:09:17Z"
 }
