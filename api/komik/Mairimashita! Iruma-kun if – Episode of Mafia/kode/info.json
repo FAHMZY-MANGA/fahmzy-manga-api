@@ -2,11 +2,19 @@
   "manga_id": "mairimashita-iruma-kun-if-episode-of-mafia",
   "title": "Mairimashita! Iruma-kun if – Episode of Mafia",
   "folder": "Mairimashita! Iruma-kun if – Episode of Mafia",
-  "cover": "api/komik/Mairimashita! Iruma-kun if – Episode of Mafia/Label/cover.jpg",
+  "cover": "api/komik/Mairimashita! Iruma-kun if – Episode of Mafia/kode/cover.jpg",
   "country_id": "JP",
-  "genres": [],
+  "genres": [
+    "Action",
+    "Comedy",
+    "Crime",
+    "Demons",
+    "Police",
+    "Shounen",
+    "Slice Of Life"
+  ],
   "rating": "8.5",
-  "description": "Baca Mairimashita! Iruma-kun if – Episode of Mafia bahasa Indonesia di FAHMZY.",
+  "description": "Cerita ini mengikuti Iruma Suzuki yang secara tak terduga masuk ke dunia mafia setelah kejadian misterius menimpanya. Dalam dunia yang gelap dan penuh intrik ini, Iruma harus belajar menghadapi konflik kekuasaan serta memutuskan siapa yang bisa dipercaya di sekitarnya. Di samping itu, dirinya juga berusaha mempertahankan sisi kebaikan dan kejujurannya meski dikelilingi oleh kekejaman yang nyata.",
   "total_chapters": 47,
   "chapters": [
     {
@@ -341,5 +349,15 @@
   ],
   "sinopsis": "Baca Mairimashita! Iruma-kun if – Episode of Mafia bahasa Indonesia di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manga"
+  "type": "Manga",
+  "slug": "mairimashita-iruma-kun-if-episode-of-mafia",
+  "source": "komiknesia",
+  "source_url": "https://komiknesia.web.id/manga/mairimashita-iruma-kun-if-episode-of-mafia/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "synopsis": "Cerita ini mengikuti Iruma Suzuki yang secara tak terduga masuk ke dunia mafia setelah kejadian misterius menimpanya. Dalam dunia yang gelap dan penuh intrik ini, Iruma harus belajar menghadapi konflik kekuasaan serta memutuskan siapa yang bisa dipercaya di sekitarnya. Di samping itu, dirinya juga berusaha mempertahankan sisi kebaikan dan kejujurannya meski dikelilingi oleh kekejaman yang nyata.",
+  "updated_at": "2026-12-26T09:12:50Z",
+  "cover_url": "api/komik/Mairimashita! Iruma-kun if – Episode of Mafia/kode/cover.jpg"
 }
