@@ -4332,12 +4332,23 @@
       "bucket": "komik2",
       "manga_id": "",
       "source": "komiknesia",
-      "cover": "https://i1.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-26269-1798079023.jpg",
+      "cover": "api/komik2/Ore no Ichizu wo Jama Suru Aitsu/Kode/cover.jpg",
       "total_chapters": 19,
       "latest_chapter": 19,
-      "updated_at": "2026-12-26T05:07:12Z",
+      "updated_at": "2026-12-26T09:07:20Z",
       "kode_dir": "Kode",
-      "source_url": "https://komiknesia.web.id/manga/ore-no-ichizu-wo-jama-suru-aitsu/"
+      "source_url": "https://komiknesia.web.id/manga/ore-no-ichizu-wo-jama-suru-aitsu/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Romance",
+        "School Life",
+        "Shounen"
+      ],
+      "cover_url": "api/komik2/Ore no Ichizu wo Jama Suru Aitsu/Kode/cover.jpg",
+      "description": "Sang protagonis hidup dengan satu prinsip sederhana: fokus total pada tujuan. Jadwalnya rapi, targetnya jelas, dan reputasinya sebagai siswa teladan tidak tertandingi. Semua itu mulai goyah saat hadir seorang cowok yang serba spontan dan su"
     },
     {
       "title": "Offering Kimchi Cup Noodles to the Gods’ Group Chat",
@@ -6518,11 +6529,22 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/dore-dake-doryoku-shite-mo-mannen-level-0-no-ore-wa-tsuihou-sareta/",
-      "cover": "https://i3.wp.com/komiknesia.web.id/wp-content/uploads/2026/11/cover-44-1795869567.jpg",
+      "cover": "api/komik/Dore dake Doryoku Shite mo Mannen Level 0 no Ore wa Tsuihou Sareta/Kode/cover.jpg",
       "total_chapters": 19,
       "latest_chapter": 19,
-      "updated_at": "2026-12-25T15:29:31Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T09:07:04Z",
+      "kode_dir": "Kode",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Seinen"
+      ],
+      "cover_url": "api/komik/Dore dake Doryoku Shite mo Mannen Level 0 no Ore wa Tsuihou Sareta/Kode/cover.jpg",
+      "description": "Cerita ini mengikuti perjalanan seorang pemuda yang meskipun telah berusaha keras, tetap berada di level nol dalam dunia di mana level menentukan segala sesuatu. Karena dianggap tidak memiliki potensi, ia dihukum dengan pengasingan dari mas"
     },
     {
       "title": "Winning With Drawings",
@@ -6553,11 +6575,20 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/sangeki/",
-      "cover": "https://i3.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-20790-1797868834.jpg",
+      "cover": "api/Komik1/Sangeki/Kode/cover.jpg",
       "total_chapters": 18,
       "latest_chapter": 18,
-      "updated_at": "2026-12-25T15:29:31Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T09:06:57Z",
+      "kode_dir": "Kode",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological"
+      ],
+      "cover_url": "api/Komik1/Sangeki/Kode/cover.jpg",
+      "description": "Raka, kru magang tata panggung di teater tua Rantabaya, menemukan naskah berjudul Sangeki yang dipenuhi coretan tinta merah. Setelah sesi baca pertama, kecelakaan aneh menimpa salah satu kru persis seperti catatan pinggir pada naskah itu. B"
     },
     {
       "title": "Pick Up a Grimoire, Become a Mage",
@@ -6692,15 +6723,25 @@
       "title": "Kajidaikou no Arbeit wo Hajimetara Gakuen Ichi no Bishoujo no Kazoku ni Kiniirarechaimashita",
       "folder": "Kajidaikou no Arbeit wo Hajimetara Gakuen Ichi no Bishoujo no Kazoku ni Kiniirarechaimashita",
       "source": "komiknesia",
-      "cover": "https://images.komiknesia.biz.id/komiku/upload5/kajidaikou-no-arbeit-wo-hajimetara-/18.5/2026-12-07/1.webp",
-      "total_chapters": 19,
-      "updated_at": "2026-12-25T07:28:58Z",
+      "cover": "api/komik/Kajidaikou no Arbeit wo Hajimetara Gakuen Ichi no Bishoujo no Kazoku ni Kiniirarechaimashita/kode/cover.jpg",
+      "total_chapters": 29,
+      "updated_at": "2026-12-26T09:07:11Z",
       "base": "komik",
       "bucket": "komik",
       "manga_id": "",
       "latest_chapter": 19,
       "source_url": "https://komiknesia.web.id/manga/kajidaikou-no-arbeit-wo-hajimetara-gakuen-ichi-no-bishoujo-no-kazoku-ni-kiniirarechaimashita/",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "School Life",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/komik/Kajidaikou no Arbeit wo Hajimetara Gakuen Ichi no Bishoujo no Kazoku ni Kiniirarechaimashita/kode/cover.jpg",
+      "description": "Cerita ini mengikuti perjalanan seorang siswa SMA yang memulai pekerjaan paruh waktu di sebuah klub masa lalu yang unik. Tanpa disangka, ia menemukan dirinya dekat dengan gadis paling populer di sekolah yang ternyata menganggapnya sebagai b"
     },
     {
       "title": "“Bijin de Okane Mochi no Kanojo ga Hoshii” to Ittara, Wake Ari Joshi ga Yattekita Ken",
@@ -34918,12 +34959,24 @@
     {
       "title": "Tonikaku Kawaii",
       "folder": "Tonikaku Kawaii",
-      "cover": "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/1.webp",
-      "total_chapters": 17,
-      "source": "komiknesia.web.id",
+      "cover": "api/Komik1/Tonikaku Kawaii/kode/cover.jpg",
+      "total_chapters": 320,
+      "source": "komiknesia",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/tonikaku-kawaii/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Shounen",
+        "Slice Of Life"
+      ],
+      "updated_at": "2026-12-26T09:06:26Z",
+      "cover_url": "api/Komik1/Tonikaku Kawaii/kode/cover.jpg",
+      "description": "Tonikaku Kawaii mengisahkan tentang Nasa Yuzaki yang kehidupan sekolah dan akademiknya biasa saja hingga sebuah pertemuan dengan seorang gadis misterius mengubah seluruh pandangannya tentang cinta. Setelah sebuah insiden kecelakaan, gadis t"
     },
     {
       "title": "Dragon Rearing Scales Against the Sky",
@@ -38412,6 +38465,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T09:06:27Z",
+  "updated_at": "2026-12-26T09:07:28Z",
   "home_new_highlight": true
 }
