@@ -20841,7 +20841,7 @@
       "folder": "The Female Lead Does It All",
       "source": "shinigami",
       "manga_id": "301d8ee1-fd62-4fb5-9963-af7368c7a752",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789725463289_pi0xi0.jpg",
+      "cover": "api/Komik1/The Female Lead Does It All/Kode/cover.jpg",
       "total_chapters": 35,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -20850,21 +20850,27 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "fantasy",
-        "shoujo"
+        "Fantasy",
+        "Shoujo"
       ],
       "latest_chapter": 34,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T15:54:49Z",
+      "slug": "the-female-lead-does-it-all",
+      "source_url": "https://s1.shinigami.mx/series/301d8ee1-fd62-4fb5-9963-af7368c7a752",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Female Lead Does It All/Kode/cover.jpg",
+      "description": "Nivelia Deamor. Usianya 4 tahun. Di kehidupan sebelumnya, dia adalah kucing milik sang santa. Di kehidupan ini, dia adalah cucu perempuan sang santa.  “Nini akan jadi wanita yang menghasilkan banyak uang!”  Tujuan masa depannya adalah mengu"
     },
     {
       "manga_id": "26566d44-01bc-404e-bbfa-ce7e5333b58c",
       "title": "Unofficial Campus Couple",
       "folder": "Unofficial Campus Couple",
-      "cover": "https://assets.shngm.id/thumbnail/cover/banner_1781074278985_nxz293.png",
+      "cover": "api/Komik1/Unofficial Campus Couple/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Drama",
+        "Josei"
       ],
       "rating": "7",
       "total_chapters": 32,
@@ -20874,16 +20880,20 @@
       "latest_chapter": 33,
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "updated_at": "2026-12-26T05:07:12Z",
+      "updated_at": "2026-12-26T15:54:37Z",
       "titleNo": 11163,
-      "source_url": "https://www.webtoons.com/id/romance/unofficial-campus-couple/list?title_no=11163&sort=NEWEST"
+      "source_url": "https://s1.shinigami.mx/series/26566d44-01bc-404e-bbfa-ce7e5333b58c",
+      "slug": "unofficial-campus-couple",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Unofficial Campus Couple/kode/cover.jpg",
+      "description": "Seorang mahasiswa diam-diam berkencan dengan salah satu pria paling populer di kampus, tetapi dia menyembunyikan rahasia. Ketika dia terjerat dengan orang lain yang tahu kebenaran, hubungannya mulai terurai. Saat keinginan yang saling berte"
     },
     {
       "title": "Money Keeps Piling Up No Matter How Much I Spend",
       "folder": "Money Keeps Piling Up No Matter How Much I Spend",
       "source": "shinigami",
       "manga_id": "56fba5b2-6e4c-420c-b687-f1c98994e1df",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795607821947_t0lt3m.jpg",
+      "cover": "api/komik/Money Keeps Piling Up No Matter How Much I Spend/Kode/cover.jpg",
       "total_chapters": 32,
       "base": "komik",
       "bucket": "komik",
@@ -20892,12 +20902,17 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "fantasy",
-        "drama",
-        "shounen"
+        "Fantasy",
+        "Drama",
+        "Shounen"
       ],
       "latest_chapter": 32,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T15:52:30Z",
+      "slug": "money-keeps-piling-up-no-matter-how-much-i-spend",
+      "source_url": "https://s1.shinigami.mx/series/56fba5b2-6e4c-420c-b687-f1c98994e1df",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Money Keeps Piling Up No Matter How Much I Spend/Kode/cover.jpg",
+      "description": "Di era di mana angka pengangguran mencapai satu juta orang, Jung Jinho hanyalah seorang pengangguran tanpa kualifikasi.\n\n“Kau, masuklah ke perusahaanku.”\n\nBerawal dari tawaran sang CEO sebuah perusahaan sekuritas—yang ternyata adalah Guild "
     },
     {
       "manga_id": "02a204f8-41dc-4138-9ed9-c74ef8ab6bed",
@@ -48385,9 +48400,9 @@
     {
       "title": "The Boss Is Too Strong",
       "folder": "The Boss Is Too Strong",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "4374a0a3-bfee-4b52-8aef-dc1e9a0fc3c0",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1770006715116_4hzllw.jpg",
+      "cover": "api/komik/The Boss Is Too Strong/Label/cover.jpg",
       "total_chapters": 33,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -48396,17 +48411,24 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "the-boss-is-too-strong",
+      "source_url": "https://s1.shinigami.mx/series/4374a0a3-bfee-4b52-8aef-dc1e9a0fc3c0",
+      "status": "Ongoing",
+      "latest_chapter": 33,
+      "updated_at": "2026-12-26T15:53:24Z",
+      "cover_url": "api/komik/The Boss Is Too Strong/Label/cover.jpg",
+      "description": "Pemilik bar di sebuah pub lokal favorit ternyata adalah mantan pemburu legendaris. Para pelanggan biasa terkejut ketika \"bos\" mereka yang sederhana mengungkapkan kekuatan dan keterampilan luar biasa yang jauh melampaui kemampuan bartender b"
     },
     {
       "title": "The Modern Life of the Absolute",
       "folder": "The Modern Life of the Absolute",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "54915a34-9daa-43b2-8c63-e45b12e9c40d",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1774598420186_krfoi2.jpg",
+      "cover": "api/komik/The Modern Life of the Absolute/Label/cover.jpg",
       "total_chapters": 33,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -48415,9 +48437,16 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "fantasy",
-        "seinen"
-      ]
+        "Fantasy",
+        "Seinen"
+      ],
+      "slug": "the-modern-life-of-the-absolute",
+      "source_url": "https://s1.shinigami.mx/series/54915a34-9daa-43b2-8c63-e45b12e9c40d",
+      "status": "Ongoing",
+      "latest_chapter": 33,
+      "updated_at": "2026-12-26T15:53:34Z",
+      "cover_url": "api/komik/The Modern Life of the Absolute/Label/cover.jpg",
+      "description": "Sinopsis by TS : seorang awakend yang pensi karna piaraannya jadi telur dan hidup di kutub utara dan tepat di tahun baru piaraannya terlahir kembali. Sinopsis by TL : Bukan jadi telur jir, tapi piaraannya mati terus ada telur (anaknya) pas "
     },
     {
       "title": "The Sword Emperor’s Path To Namgung",
@@ -48451,9 +48480,9 @@
     {
       "title": "Tiki-Taka",
       "folder": "Tiki-Taka",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "82e193cd-146e-4eeb-a651-cfdd2d156861",
-      "cover": "https://cdn.shinigami.gg/assets/image/7e052821-9ecd-476d-9cc6-99b1249d45c3.jpg",
+      "cover": "api/Komik1/Tiki-Taka/Kode/cover.jpg",
       "total_chapters": 33,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -48462,10 +48491,16 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "sports",
-        "school life"
+        "Sports",
+        "School Life"
       ],
-      "latest_chapter": 33
+      "latest_chapter": 33,
+      "slug": "tiki-taka",
+      "source_url": "https://s1.shinigami.mx/series/82e193cd-146e-4eeb-a651-cfdd2d156861",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:54:25Z",
+      "cover_url": "api/Komik1/Tiki-Taka/Kode/cover.jpg",
+      "description": "Dia berhenti bermain Handball karena cedera bahu, tetapi kakinya baik-baik saja, bukan? Kali ini, dia menerima tantangan itu dengan menggunakan kakinya, bukan tangannya! Kisah Harang, yang memiliki 100% kecerdasan tetapi 0% kekuatan fisik, "
     },
     {
       "title": "Destined Murderer",
@@ -48511,20 +48546,28 @@
       "manga_id": "74cb4887-9176-4759-882d-575d6c62f5b2",
       "title": "The Obsessive Male Leads Want to Eat Me Alive",
       "folder": "The Obsessive Male Leads Want to Eat Me Alive",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1784711998252_rv37bl.jpg",
+      "cover": "api/Komik1/The Obsessive Male Leads Want to Eat Me Alive/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Isekai",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 32,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "latest_chapter": 32
+      "latest_chapter": 32,
+      "slug": "the-obsessive-male-leads-want-to-eat-me-alive",
+      "source_url": "https://s1.shinigami.mx/series/74cb4887-9176-4759-882d-575d6c62f5b2",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:53:13Z",
+      "cover_url": "api/Komik1/The Obsessive Male Leads Want to Eat Me Alive/kode/cover.jpg",
+      "description": "Aku bertemu dengan seorang seme muda yang obsesif di dalam sebuah novel BL dewasa yang gelap. Namanya Sislein, seme putra mahkota, yang akhirnya menjadi jahat setelah disiksa oleh uke dan melakukan berbagai macam perbuatan buruk. “Jika dia "
     },
     {
       "title": "Contract Killer Enrollment",
@@ -48564,9 +48607,9 @@
     {
       "title": "The Corrupt Official Hides the Status Window",
       "folder": "The Corrupt Official Hides the Status Window",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "0a6d4236-3c87-4720-b0aa-a108fa2b5a05",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1772180414520_jj0h8p.jpg",
+      "cover": "api/komik/The Corrupt Official Hides the Status Window/Label/cover.jpg",
       "total_chapters": 32,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -48575,14 +48618,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen",
-        "historical"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen",
+        "Historical"
+      ],
+      "slug": "the-corrupt-official-hides-the-status-window",
+      "source_url": "https://s1.shinigami.mx/series/0a6d4236-3c87-4720-b0aa-a108fa2b5a05",
+      "status": "Ongoing",
+      "latest_chapter": 32,
+      "updated_at": "2026-12-26T15:52:41Z",
+      "cover_url": "api/komik/The Corrupt Official Hides the Status Window/Label/cover.jpg",
+      "description": "Kim Woon Haeng menjalani hidup yang ditentukan oleh satu tujuan: lulus ujian pegawai negeri. Pada suatu malam, saat berjalan di jalanan Noryangjin yang sudah dikenalnya, dia mampir ke sebuah kedai untuk makan malam. Namun, pemilik kedai men"
     },
     {
       "title": "Heavenly Demon Goes to High School",
@@ -48612,19 +48662,28 @@
       "manga_id": "710b1878-9e42-4d18-a523-c6e690a98426",
       "title": "The Little Sprout Who Bloomed in the Villainous Duke’s Family",
       "folder": "The Little Sprout Who Bloomed in the Villainous Duke’s Family",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1788540643122_efbj4a.webp",
+      "cover": "api/komik/The Little Sprout Who Bloomed in the Villainous Duke’s Family/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Drama",
+        "Shoujo"
       ],
       "rating": "7",
-      "total_chapters": 32,
-      "source": "Komik1",
+      "total_chapters": 33,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-little-sprout-who-bloomed-in-the-villainous-dukes-family",
+      "source_url": "https://s1.shinigami.mx/series/710b1878-9e42-4d18-a523-c6e690a98426",
+      "status": "Ongoing",
+      "latest_chapter": 33,
+      "updated_at": "2026-12-26T15:53:02Z",
+      "cover_url": "api/komik/The Little Sprout Who Bloomed in the Villainous Duke’s Family/Label/cover.jpg",
+      "description": "Terlahir tanpa kekuatan khusus seperti keluarganya, Clover diasingkan untuk tinggal bersama kerabat dari pihak ibu, di mana ia harus menanggung perlakuan kejam dari bibi dan sepupunya. Meskipun terus disiksa, Clover tidak pernah menyerah; i"
     },
     {
       "manga_id": "3d5b4d4e-0793-41dc-9d41-96e390a57aa7",
@@ -48657,20 +48716,28 @@
       "manga_id": "a6053ad2-808c-4690-b4af-62308bd2bbf8",
       "title": "The Grand Duke’s New Daughter-in-Law Is a Little Fierce",
       "folder": "The Grand Duke’s New Daughter-in-Law Is a Little Fierce",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1782396030835_ndiwem.jpg",
+      "cover": "api/Komik1/The Grand Duke’s New Daughter-in-Law Is a Little Fierce/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Drama",
+        "Isekai",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 32,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "latest_chapter": 32
+      "latest_chapter": 32,
+      "slug": "the-grand-dukes-new-daughter-in-law-is-a-little-fierce",
+      "source_url": "https://s1.shinigami.mx/series/a6053ad2-808c-4690-b4af-62308bd2bbf8",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:52:51Z",
+      "cover_url": "api/Komik1/The Grand Duke’s New Daughter-in-Law Is a Little Fierce/kode/cover.jpg",
+      "description": "Setelah meninggal sebagai prajurit pasukan khusus yang tak terkalahkan, saya terbangun bereinkarnasi di dunia lain sebagai anak berusia lima tahun. Lebih buruk lagi, kehidupan baru ini sudah menuju masa depan yang tidak bahagia. Sekarang te"
     },
     {
       "manga_id": "53d9418c-acac-4332-8539-aa0685b56415",
@@ -87740,5 +87807,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:52:21Z"
+  "updated_at": "2026-12-26T15:55:29Z"
 }
