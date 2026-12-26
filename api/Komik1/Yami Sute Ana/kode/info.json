@@ -1,6 +1,6 @@
 {
   "title": "Yami Sute Ana",
-  "cover": "https://images.komiknesia.biz.id/komiku/upload5/yami-sute-ana/6/2026-12-07/1_7b4342.webp",
+  "cover": "api/Komik1/Yami Sute Ana/kode/cover.jpg",
   "source": "komiknesia",
   "chapters": [
     {
@@ -61,5 +61,22 @@
   "total_chapters": 6,
   "folder": "Yami Sute Ana",
   "source_url": "https://komiknesia.web.id/manga/yami-sute-ana/",
-  "updated_at": "2026-12-17T17:35:29Z"
+  "updated_at": "2026-12-26T08:58:59Z",
+  "slug": "yami-sute-ana",
+  "bucket": "Komik1",
+  "base": "Komik1",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Drama",
+    "Horror",
+    "Mystery",
+    "School Life",
+    "Shounen",
+    "Supernatural"
+  ],
+  "description": "Belum ada isi. \n Belum ada isi.",
+  "synopsis": "Belum ada isi. \n Belum ada isi.",
+  "cover_url": "api/Komik1/Yami Sute Ana/kode/cover.jpg"
 }
