@@ -1,18 +1,15 @@
 {
   "title": "Futago Matomete Kanojo Ni Shinai",
-  "manga_id": "",
-  "source": "komiknesia",
-  "source_url": "https://komiknesia.web.id/manga/futago-matomete-kanojo-ni-shinai/",
-  "cover": "https://komiknesia.web.id/wp-content/uploads/2026/12/cover-24486-1798025210.webp",
+  "folder": "Futago Matomete Kanojo Ni Shinai",
   "chapters": [
     {
-      "chapter_id": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-1-5/",
-      "chapter_url": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-1-5/",
+      "chapter_id": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-1/",
+      "chapter_url": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-1/",
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
       "source": "komiknesia",
-      "total_pages": 7
+      "total_pages": 0
     },
     {
       "chapter_id": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-2-2/",
@@ -21,7 +18,7 @@
       "label": "Chapter 2",
       "folder": "cp2",
       "source": "komiknesia",
-      "total_pages": 16
+      "total_pages": 0
     },
     {
       "chapter_id": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-3-3/",
@@ -30,7 +27,7 @@
       "label": "Chapter 3",
       "folder": "cp3",
       "source": "komiknesia",
-      "total_pages": 13
+      "total_pages": 0
     },
     {
       "chapter_id": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-4-2/",
@@ -42,8 +39,8 @@
       "total_pages": 0
     },
     {
-      "chapter_id": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-5-3/",
-      "chapter_url": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-5-3/",
+      "chapter_id": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-5-5/",
+      "chapter_url": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-5-5/",
       "chapter_number": 5,
       "label": "Chapter 5",
       "folder": "cp5",
@@ -69,8 +66,8 @@
       "total_pages": 0
     },
     {
-      "chapter_id": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-8-2/",
-      "chapter_url": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-8-2/",
+      "chapter_id": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-8-1/",
+      "chapter_url": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-8-1/",
       "chapter_number": 8,
       "label": "Chapter 8",
       "folder": "cp8",
@@ -78,8 +75,8 @@
       "total_pages": 0
     },
     {
-      "chapter_id": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-9-1/",
-      "chapter_url": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-9-1/",
+      "chapter_id": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-9-3/",
+      "chapter_url": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-9-3/",
       "chapter_number": 9,
       "label": "Chapter 9",
       "folder": "cp9",
@@ -105,8 +102,8 @@
       "total_pages": 0
     },
     {
-      "chapter_id": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-12-3/",
-      "chapter_url": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-12-3/",
+      "chapter_id": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-12-1/",
+      "chapter_url": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-12-1/",
       "chapter_number": 12,
       "label": "Chapter 12",
       "folder": "cp12",
@@ -132,8 +129,8 @@
       "total_pages": 0
     },
     {
-      "chapter_id": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-15-1/",
-      "chapter_url": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-15-1/",
+      "chapter_id": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-15-2/",
+      "chapter_url": "https://komiknesia.web.id/futago-matomete-kanojo-ni-shinai-chapter-15-2/",
       "chapter_number": 15,
       "label": "Chapter 15",
       "folder": "cp15",
@@ -237,10 +234,12 @@
       "label": "Chapter 37",
       "folder": "cp37",
       "source": "komiknesia",
-      "total_pages": 15
+      "total_pages": 0
     }
   ],
   "total_chapters": 26,
-  "updated_at": "2026-12-25T15:29:31Z",
-  "folder": "Futago Matomete Kanojo Ni Shinai"
+  "source": "komiknesia",
+  "source_url": "https://komiknesia.web.id/manga/futago-matomete-kanojo-ni-shinai/",
+  "cover": "https://komiknesia.web.id/wp-content/uploads/2026/12/cover-24486-1798025210.webp",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
