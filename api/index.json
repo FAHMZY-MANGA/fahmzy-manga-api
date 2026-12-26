@@ -2705,21 +2705,26 @@
       "folder": "I’ll Retire After Saving the World",
       "source": "shinigami",
       "manga_id": "98bc5ad5-6313-4319-9701-7cefa34d86e0",
-      "cover": "https://cdn.shinigami.gg/assets/image/01dfc26e-e52b-4dc1-a222-f6412d501f61.jpg",
+      "cover": "api/komik/I’ll Retire After Saving the World/Kode/cover.jpg",
       "total_chapters": 112,
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 112,
-      "updated_at": "2026-12-26T10:49:49Z",
+      "updated_at": "2026-12-26T13:55:05Z",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "slug": "ill-retire-after-saving-the-world",
+      "source_url": "https://s1.shinigami.mx/series/98bc5ad5-6313-4319-9701-7cefa34d86e0",
+      "status": "Ongoing",
+      "cover_url": "api/komik/I’ll Retire After Saving the World/Kode/cover.jpg",
+      "description": "Saat sebelum ledakan global dungeon – akhir dunia. Dan… ketika aku membuka mataku lagi, itu adalah dua puluh tahun sebelum akhir. Aku, Woo Hwijae, harus menghentikan kiamat untuk mengamankan rencana pensiunku!"
     },
     {
       "title": "Tono no Kanri o Shite Miyou",
@@ -22324,41 +22329,62 @@
       "folder": "Brother, Am I Cute",
       "source": "shinigami",
       "manga_id": "68ddf8ef-2d12-4161-a0ba-a556a15d3c6d",
-      "cover": "https://cdn.shinigami.gg/assets/image/8e8c7d18-4111-4bb0-b17b-fe4be18a3969.jpg",
+      "cover": "api/komik/Brother, Am I Cute/Kode/cover.jpg",
       "total_chapters": 111,
       "status": "Ongoing",
       "type": "Manhwa",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 111,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T13:54:52Z",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "slice of life",
-        "fantasy",
-        "drama",
-        "seinen",
-        "supernatural"
-      ]
+        "Slice Of Life",
+        "Fantasy",
+        "Drama",
+        "Seinen",
+        "Supernatural"
+      ],
+      "slug": "brother-am-i-cute",
+      "source_url": "https://s1.shinigami.mx/series/68ddf8ef-2d12-4161-a0ba-a556a15d3c6d",
+      "cover_url": "api/komik/Brother, Am I Cute/Kode/cover.jpg",
+      "description": "Cerita tentang seorang kakak yang bersusah payah merawat adik kecilnya setelah kehilangan kedua orang tua mereka karena kecelakaan."
     },
     {
       "title": "I Took over The Academy With a Single Sashimi Knife",
       "folder": "I Took over The Academy With a Single Sashimi Knife",
       "source": "shinigami",
       "manga_id": "dbe6a27e-7757-4175-86b9-4d9e2d0b3aab",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795918308334_zun0dr.jpg",
+      "cover": "api/komik/I Took over The Academy With a Single Sashimi Knife/kode/cover.jpg",
       "total_chapters": 110,
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 107,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T13:55:20Z",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "8.6",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "i-took-over-the-academy-with-a-single-sashimi-knife",
+      "source_url": "https://s1.shinigami.mx/series/dbe6a27e-7757-4175-86b9-4d9e2d0b3aab",
+      "status": "Ongoing",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Supernatural",
+        "Isekai",
+        "Mystery"
+      ],
+      "cover_url": "api/komik/I Took over The Academy With a Single Sashimi Knife/kode/cover.jpg",
+      "description": "Target akan langsung terpotong jika aku menebasnya Aku yang dulu pernah disebut sebagai pemotong sashimi terhebat di Korea Selatan telah terperosok ke dalam mobile game yang membuatku menghabiskan banyak uang Bahkan sudah topup pun game amp"
     },
     {
       "manga_id": "d318686b-44be-430f-a853-0b3cc8bda228",
@@ -32030,9 +32056,9 @@
     {
       "title": "Tales of A Shinning Sword",
       "folder": "Tales of A Shinning Sword",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "a725cf55-d893-4539-8be0-c6a4419e16cf",
-      "cover": "https://cdn.shinigami.gg/assets/cover/ed8d6d6b6191.png",
+      "cover": "api/Komik1/Tales of A Shinning Sword/Kode/cover.jpg",
       "total_chapters": 114,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -32042,16 +32068,22 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "murim",
-        "drama",
-        "supernatural",
-        "shounen",
-        "historical"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Murim",
+        "Drama",
+        "Supernatural",
+        "Shounen",
+        "Historical"
+      ],
+      "slug": "tales-of-a-shinning-sword",
+      "source_url": "https://s1.shinigami.mx/series/a725cf55-d893-4539-8be0-c6a4419e16cf",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:53:01Z",
+      "cover_url": "api/Komik1/Tales of A Shinning Sword/Kode/cover.jpg",
+      "description": "Eunho yang terkuat di dunia yokai Dia memperoleh kesempatan untuk menjadi manusia setelah kehilangan wanita yang dicintainya dan membunuh yokai yang tak terhitung jumlahnya Setelah melewati gerbang reinkarnasi dengan mengumpulkan pahala sel"
     },
     {
       "title": "Supreme Academy Genius",
@@ -32157,9 +32189,9 @@
     {
       "title": "Superstar From Age 0",
       "folder": "Superstar From Age 0",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "9d4c8cd0-d916-438d-b1f9-305d117c4dee",
-      "cover": "https://cdn.shinigami.gg/assets/cover/1d7e7ba3eeaf.jpeg",
+      "cover": "api/komik/Superstar From Age 0/Label/cover.jpg",
       "total_chapters": 114,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -32168,20 +32200,27 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "superstar-from-age-0",
+      "source_url": "https://s1.shinigami.mx/series/9d4c8cd0-d916-438d-b1f9-305d117c4dee",
+      "status": "Ongoing",
+      "latest_chapter": 114,
+      "updated_at": "2026-12-26T13:52:44Z",
+      "cover_url": "api/komik/Superstar From Age 0/Label/cover.jpg",
+      "description": "Dari peri peri slime bendabenda hadiah iblis dan banyak lagi tak terhitung berapa banyak reinkarnasi yang telah terjadi untuk mendapatkan kehidupan yang baru Aku Lee Seo Jun telah terlahir kembali sebagai anak manusia Di perpustakaan kehidu"
     },
     {
       "title": "The Delivery Man From Murim",
       "folder": "The Delivery Man From Murim",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "42836921-4a71-45c5-923f-ebf692fc4ee4",
-      "cover": "https://cdn.shinigami.gg/assets/cover/e2dda3a0c4d0.webp",
+      "cover": "api/Komik1/The Delivery Man From Murim/Kode/cover.jpg",
       "total_chapters": 114,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -32191,13 +32230,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "the-delivery-man-from-murim",
+      "source_url": "https://s1.shinigami.mx/series/42836921-4a71-45c5-923f-ebf692fc4ee4",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:53:21Z",
+      "cover_url": "api/Komik1/The Delivery Man From Murim/Kode/cover.jpg",
+      "description": "Sang dewa bela diri Murim menjadi kurir pengantar super cepat Sebelum mencapai usia 40 tahun sang dewa bela diri Kang So telah menaklukkan dunia Ketika dia sedang di tengah mengkonsolidasikan energinya setelah mencapai pencerahan dia tibati"
     },
     {
       "manga_id": "db64192e-f547-42cf-b302-b40060870ab1",
@@ -32251,20 +32296,31 @@
       "manga_id": "6b942d3b-32f9-470e-b073-e5bb04497e46",
       "title": "Tears on a Withered Flower",
       "folder": "Tears on a Withered Flower",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1773139434038_qu4lmw.webp",
+      "cover": "api/Komik1/Tears on a Withered Flower/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Slice Of Life",
+        "Drama",
+        "Mature",
+        "Psychological",
+        "Adult",
+        "Josei"
       ],
       "rating": "7",
       "total_chapters": 113,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 113,
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "tears-on-a-withered-flower",
+      "source_url": "https://s1.shinigami.mx/series/6b942d3b-32f9-470e-b073-e5bb04497e46",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:53:53Z",
+      "cover_url": "api/Komik1/Tears on a Withered Flower/kode/cover.jpg",
+      "description": "Kehidupan Na Hae-soo berubah ketika suaminya mengkhianatinya dengan berselingkuh, membuatnya terlilit hutang dan kehilangan anak mereka. Setelah itu, ia mendapati suaminya bersama seorang wanita yang lebih muda. Dengan perasaan hancur dan p"
     },
     {
       "title": "I'm Not a Villain",
@@ -32289,9 +32345,9 @@
     {
       "title": "The Dark Mage’s Return to Enlistment",
       "folder": "The Dark Mage’s Return to Enlistment",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "984f4cf3-5e64-42fe-9148-4d3f342025f5",
-      "cover": "https://cdn.shinigami.gg/assets/cover/99c953588996.jpeg",
+      "cover": "api/komik/The Dark Mage’s Return to Enlistment/Label/cover.jpg",
       "total_chapters": 113,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -32300,19 +32356,26 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "the-dark-mages-return-to-enlistment",
+      "source_url": "https://s1.shinigami.mx/series/984f4cf3-5e64-42fe-9148-4d3f342025f5",
+      "status": "Ongoing",
+      "latest_chapter": 113,
+      "updated_at": "2026-12-26T13:54:10Z",
+      "cover_url": "api/komik/The Dark Mage’s Return to Enlistment/Label/cover.jpg",
+      "description": "Kim MinJun anak sekolah menengah biasa tibatiba dipanggil ke dunia lain yang membuatnya menjadi penyihir hitam Demi kembali ke dunia asalnya dia melewati berbagai kesulitan dan menyelamatkan dunia lain dengan kekuatan sihir hitam sebelum di"
     },
     {
       "title": "The Emperor’s Sword",
       "folder": "The Emperor’s Sword",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "14688693-71a7-4de9-9f10-abbd21e2bc9d",
-      "cover": "https://cdn.shinigami.gg/assets/cover/19e46e95eae7.webp",
+      "cover": "api/komik/The Emperor’s Sword/Label/cover.jpg",
       "total_chapters": 113,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -32321,13 +32384,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "seinen",
-        "supernatural",
-        "historical"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Seinen",
+        "Supernatural",
+        "Historical"
+      ],
+      "slug": "the-emperors-sword",
+      "source_url": "https://s1.shinigami.mx/series/14688693-71a7-4de9-9f10-abbd21e2bc9d",
+      "status": "Ongoing",
+      "latest_chapter": 113,
+      "updated_at": "2026-12-26T13:54:35Z",
+      "cover_url": "api/komik/The Emperor’s Sword/Label/cover.jpg",
+      "description": "Zhu Yunwen yang hampir tidak selamat dari kampanye Jingnan menerima jiwa dari dua seniman bela diri terkuat di dunia Iblis Surgawi Pertama dari Kultus Iblis dan Huineng Patriark Keenam Kuil Shaolin di dalam tubuhnya dan terlahir kembali seb"
     },
     {
       "manga_id": "0785e921-252e-492e-bc22-749e0bc39993",
@@ -32336,16 +32406,27 @@
       "cover": "api/komik/Max Level Player/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi"
       ],
       "rating": "8.8",
       "total_chapters": 113,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "max-level-player",
+      "source_url": "https://s1.shinigami.mx/series/0785e921-252e-492e-bc22-749e0bc39993",
+      "status": "Ongoing",
+      "latest_chapter": 113,
+      "updated_at": "2026-12-26T13:53:37Z",
+      "cover_url": "api/komik/Max Level Player/Label/cover.jpg",
+      "description": "Permainan realitas virtual Olympus Sebuah sarana untuk mendukung realita setelah semua pengetahuan dan catatan yang dikumpulkan oleh umat manusia menghilang dalam semalam Kehidupan realitaku dimulai sekarang"
     },
     {
       "manga_id": "1619f737-e946-42be-99bd-7e1b047347f2",
@@ -52605,5 +52686,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T13:57:58Z"
+  "updated_at": "2026-12-26T13:58:09Z"
 }
