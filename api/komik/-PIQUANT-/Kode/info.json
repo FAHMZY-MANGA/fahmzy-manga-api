@@ -24,6 +24,20 @@
   "total_chapters": 2,
   "source": "komiknesia",
   "source_url": "https://komiknesia.web.id/manga/piquant/",
-  "cover": "https://i0.wp.com/komiknesia.web.id/wp-content/uploads/2026/11/1795910093-5389-76362873-eb44-4dce-ad1e-5d0330e81d4c-725x1024.jpg",
-  "updated_at": "2026-12-26T05:07:12Z"
+  "cover": "api/komik/-PIQUANT-/Kode/cover.jpg",
+  "updated_at": "2026-12-26T08:53:01Z",
+  "slug": "piquant",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "Kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Comedy",
+    "School Life",
+    "Slice Of Life"
+  ],
+  "description": "Komik PIQUANT menggambarkan perjalanan seorang chef muda yang penuh semangat dalam menguasai seni memasak dengan cita rasa yang tajam dan unik. Dalam usahanya membuka restoran sendiri, ia menghadapi berbagai tantangan mulai dari persaingan ketat hingga konflik internal yang menguji tekad dan kreativitasnya.",
+  "synopsis": "Komik PIQUANT menggambarkan perjalanan seorang chef muda yang penuh semangat dalam menguasai seni memasak dengan cita rasa yang tajam dan unik. Dalam usahanya membuka restoran sendiri, ia menghadapi berbagai tantangan mulai dari persaingan ketat hingga konflik internal yang menguji tekad dan kreativitasnya.",
+  "cover_url": "api/komik/-PIQUANT-/Kode/cover.jpg"
 }
