@@ -10,7 +10,7 @@
   ],
   "rating": "7",
   "description": "Bereinkarnasi menjadi novel sebagai gadis yang sakit parah dengan penyakit langka, dia menyadari bahwa dia akan mati bahkan sebelum cerita dimulai. Untuk bertahan hidup, dia mendekati adipati gelap yang terkenal saat dia masih hancur dan terisolasi, berharap untuk mendorongnya untuk menemukan obatnya lebih awal. Dia dengan berani menawarkan untuk menjadi keluarganya dan memenangkan jalannya ke dalam hidupnya sebelum waktu habis.",
-  "total_chapters": 43,
+  "total_chapters": 44,
   "chapters": [
     {
       "chapter_id": "99f89a61-1bf9-4ba9-bc59-baf96f105598",
@@ -312,6 +312,15 @@
       "label": "Chapter 43",
       "folder": "cp43",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "57a331a4-b998-4756-8c6f-2f47e9d20492",
+      "chapter_number": 44,
+      "label": "Chapter 44",
+      "folder": "cp44",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T06:08:48Z"
 }
