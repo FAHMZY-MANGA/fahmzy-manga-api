@@ -6,15 +6,30 @@
   "chapter_number": 1,
   "label": "Chapter 1",
   "chapter_label_image": "",
+  "images": [
+    "https://cdn.shinigami.gg/chapter/manga_f166beb7-67d8-47ea-9fa2-54aea1df6dd7/chapter_dd2b27db-9cc5-4a2e-bb63-54fe84a15c7e/1-c4f1262f4609.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f166beb7-67d8-47ea-9fa2-54aea1df6dd7/chapter_dd2b27db-9cc5-4a2e-bb63-54fe84a15c7e/2-314c04d61c03.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f166beb7-67d8-47ea-9fa2-54aea1df6dd7/chapter_dd2b27db-9cc5-4a2e-bb63-54fe84a15c7e/3-a43d4796008c.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f166beb7-67d8-47ea-9fa2-54aea1df6dd7/chapter_dd2b27db-9cc5-4a2e-bb63-54fe84a15c7e/4-9c958abffff4.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f166beb7-67d8-47ea-9fa2-54aea1df6dd7/chapter_dd2b27db-9cc5-4a2e-bb63-54fe84a15c7e/5-cd57153f26f3.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f166beb7-67d8-47ea-9fa2-54aea1df6dd7/chapter_dd2b27db-9cc5-4a2e-bb63-54fe84a15c7e/6-37f269e61955.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f166beb7-67d8-47ea-9fa2-54aea1df6dd7/chapter_dd2b27db-9cc5-4a2e-bb63-54fe84a15c7e/7-9ad0a4d1ac36.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f166beb7-67d8-47ea-9fa2-54aea1df6dd7/chapter_dd2b27db-9cc5-4a2e-bb63-54fe84a15c7e/8-2db4cbb80cf5.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f166beb7-67d8-47ea-9fa2-54aea1df6dd7/chapter_dd2b27db-9cc5-4a2e-bb63-54fe84a15c7e/9-b3b962dbee96.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f166beb7-67d8-47ea-9fa2-54aea1df6dd7/chapter_dd2b27db-9cc5-4a2e-bb63-54fe84a15c7e/10-235c40186f5d.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f166beb7-67d8-47ea-9fa2-54aea1df6dd7/chapter_dd2b27db-9cc5-4a2e-bb63-54fe84a15c7e/11-90d7802f3beb.jpg"
+  ],
   "pages": [
-    "api/komik/The Villain Of Destiny/Chapter/cp1/001.jpg",
-    "api/komik/The Villain Of Destiny/Chapter/cp1/002.jpg",
-    "api/komik/The Villain Of Destiny/Chapter/cp1/003.jpg",
-    "api/komik/The Villain Of Destiny/Chapter/cp1/004.jpg",
-    "api/komik/The Villain Of Destiny/Chapter/cp1/005.jpg",
-    "api/komik/The Villain Of Destiny/Chapter/cp1/006.jpg",
-    "api/komik/The Villain Of Destiny/Chapter/cp1/007.jpg",
-    "api/komik/The Villain Of Destiny/Chapter/cp1/008.jpg",
-    "api/komik/The Villain Of Destiny/Chapter/cp1/009.jpg"
+    "https://cdn.shinigami.gg/chapter/manga_f166beb7-67d8-47ea-9fa2-54aea1df6dd7/chapter_dd2b27db-9cc5-4a2e-bb63-54fe84a15c7e/1-c4f1262f4609.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f166beb7-67d8-47ea-9fa2-54aea1df6dd7/chapter_dd2b27db-9cc5-4a2e-bb63-54fe84a15c7e/2-314c04d61c03.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f166beb7-67d8-47ea-9fa2-54aea1df6dd7/chapter_dd2b27db-9cc5-4a2e-bb63-54fe84a15c7e/3-a43d4796008c.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f166beb7-67d8-47ea-9fa2-54aea1df6dd7/chapter_dd2b27db-9cc5-4a2e-bb63-54fe84a15c7e/4-9c958abffff4.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f166beb7-67d8-47ea-9fa2-54aea1df6dd7/chapter_dd2b27db-9cc5-4a2e-bb63-54fe84a15c7e/5-cd57153f26f3.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f166beb7-67d8-47ea-9fa2-54aea1df6dd7/chapter_dd2b27db-9cc5-4a2e-bb63-54fe84a15c7e/6-37f269e61955.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f166beb7-67d8-47ea-9fa2-54aea1df6dd7/chapter_dd2b27db-9cc5-4a2e-bb63-54fe84a15c7e/7-9ad0a4d1ac36.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f166beb7-67d8-47ea-9fa2-54aea1df6dd7/chapter_dd2b27db-9cc5-4a2e-bb63-54fe84a15c7e/8-2db4cbb80cf5.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f166beb7-67d8-47ea-9fa2-54aea1df6dd7/chapter_dd2b27db-9cc5-4a2e-bb63-54fe84a15c7e/9-b3b962dbee96.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f166beb7-67d8-47ea-9fa2-54aea1df6dd7/chapter_dd2b27db-9cc5-4a2e-bb63-54fe84a15c7e/10-235c40186f5d.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f166beb7-67d8-47ea-9fa2-54aea1df6dd7/chapter_dd2b27db-9cc5-4a2e-bb63-54fe84a15c7e/11-90d7802f3beb.jpg"
   ]
 }
