@@ -8318,7 +8318,7 @@
       "manga_id": "0f1b13dd-f1cb-48a4-93c5-b541207d5cb3",
       "title": "The Knight King Who Returned With A God",
       "folder": "The Knight King Who Returned With A God",
-      "cover": "https://assets.shngm.id/thumbnail/image/4404c3b9-1b89-4e9c-9894-7c7e837db72f.jpg",
+      "cover": "api/komik/The Knight King Who Returned With A God/Label/cover.jpg",
       "country_id": "KR",
       "rating": "8.5",
       "total_chapters": 189,
@@ -8328,7 +8328,20 @@
       "latest_chapter": 188,
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T10:21:47Z",
+      "slug": "the-knight-king-who-returned-with-a-god",
+      "source_url": "https://s1.shinigami.mx/series/0f1b13dd-f1cb-48a4-93c5-b541207d5cb3",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "cover_url": "api/komik/The Knight King Who Returned With A God/Label/cover.jpg",
+      "description": "Aku kembali ke Bumi setelah berburu Demon selama 300 tahun di dunia lain Tetapi aku tidak kembali sendirian"
     },
     {
       "title": "Scoring the Sacred Body of the Ancients from the Get-go",
@@ -14444,12 +14457,28 @@
       "cover": "api/komik/Martial Peak/Label/cover.jpg",
       "country_id": "CN",
       "rating": "8.8",
-      "total_chapters": 1800,
-      "source": "komik",
+      "total_chapters": 3862,
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "martial-peak",
+      "source_url": "https://s1.shinigami.mx/series/3c495f42-03d3-4264-948d-4b0d0c093f6a",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Supernatural",
+        "Wuxia"
+      ],
+      "latest_chapter": 3862,
+      "updated_at": "2026-12-26T10:17:26Z",
+      "cover_url": "api/komik/Martial Peak/Label/cover.jpg",
+      "description": "Perjalanan ke puncak bela diri adalah yang sepi soliter dan panjang Dalam menghadapi kesulitan Anda harus bertahan dan tetap pantang menyerah Hanya dengan begitu Anda dapat menerobos dan dan melanjutkan perjalanan Anda untuk menjadi yang te"
     },
     {
       "title": "Apotheosis",
@@ -15433,16 +15462,31 @@
       "manga_id": "382c9001-1710-4bfa-83fc-0636142df6ec",
       "title": "The Great Mage Return After 4000 Years",
       "folder": "The Great Mage Return After 4000 Years",
-      "cover": "https://cdn.shinigami.gg/assets/image/d3ade66b-bb3a-4572-ac2f-3b4d3820bdd4.jpg",
+      "cover": "api/komik/The Great Mage Return After 4000 Years/Label/cover.jpg",
       "country_id": "KR",
       "rating": "8.1",
       "total_chapters": 283,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 283,
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-great-mage-return-after-4000-years",
+      "source_url": "https://s1.shinigami.mx/series/382c9001-1710-4bfa-83fc-0636142df6ec",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Shounen",
+        "Isekai",
+        "Historical"
+      ],
+      "updated_at": "2026-12-26T10:20:21Z",
+      "cover_url": "api/komik/The Great Mage Return After 4000 Years/Label/cover.jpg",
+      "description": "Cerita Tentang Lukas Trowman yang merupaka archmage terhebat sepanjang sejarah lalu ia dikutuk oleh demigod untuk menjalani keabadian tanpa akal sehat suatu hari jiwanya pindah kedalam seorang murid sihir bernama frey blake yang dikenal seb"
     },
     {
       "title": "Mercenary Enrollment",
@@ -17436,16 +17480,31 @@
     {
       "title": "Revenge Of The Iron-Blooded Sword Hound",
       "folder": "Revenge Of The Iron-Blooded Sword Hound",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "703f6c7a-ad78-4d50-b5cc-c768c0a12fdb",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795924968475_nen7cy.jpg",
+      "cover": "api/komik/Revenge Of The Iron-Blooded Sword Hound/Label/cover.jpg",
       "total_chapters": 190,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "9.7",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "revenge-of-the-iron-blooded-sword-hound",
+      "source_url": "https://s1.shinigami.mx/series/703f6c7a-ad78-4d50-b5cc-c768c0a12fdb",
+      "status": "Ongoing",
+      "genres": [
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Mystery"
+      ],
+      "latest_chapter": 190,
+      "updated_at": "2026-12-26T10:21:28Z",
+      "cover_url": "api/komik/Revenge Of The Iron-Blooded Sword Hound/Label/cover.jpg",
+      "description": "Anjing pemburu dari keluarga Baskerville Dia dicap sebagai seorang pengkhianat dan dieksekusi lau dia ditinggalkan di saat terakhirnya Sekarang dia sudah kembali ke 40 tahun yang lalu Sekarang mereka akan menjadi mangsaku dan aku akan mengg"
     },
     {
       "title": "Return of the Legend",
@@ -41770,16 +41829,31 @@
     {
       "title": "Reality Quest",
       "folder": "Reality Quest",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "4db59224-242e-43b0-8bfe-0c7d3ccb2196",
-      "cover": "https://cdn.shinigami.gg/assets/cover/f6b28b6b3634.webp",
-      "total_chapters": 14,
+      "cover": "api/Komik1/Reality Quest/kode/cover.jpg",
+      "total_chapters": 239,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "8.7",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "reality-quest",
+      "source_url": "https://s1.shinigami.mx/series/4db59224-242e-43b0-8bfe-0c7d3ccb2196",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Supernatural"
+      ],
+      "latest_chapter": 236,
+      "updated_at": "2026-12-26T10:20:52Z",
+      "cover_url": "api/Komik1/Reality Quest/kode/cover.jpg",
+      "description": "Karena ancaman pengganggu sekolah untuk memberinya item game Ha Dowan shuttle game yang tidak beruntung meninggal setelah bermain game sepanjang malam selama seminggu Saat dia meninggal dia dibangkitkan kembali ke ruang kelas satu minggu se"
     },
     {
       "title": "Dan-chan Wa Gohan o Toritai",
@@ -44556,6 +44630,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T10:22:18Z",
+  "updated_at": "2026-12-26T10:22:26Z",
   "home_new_highlight": true
 }
