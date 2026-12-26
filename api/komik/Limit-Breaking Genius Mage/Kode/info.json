@@ -1,17 +1,7 @@
 {
-  "manga_id": "d8efab60-cada-4d99-be3a-e813f75ba72f",
   "title": "Limit-Breaking Genius Mage",
   "folder": "Limit-Breaking Genius Mage",
-  "cover": "api/komik/Limit-Breaking Genius Mage/Label/cover.jpg",
-  "country_id": "KR",
-  "genres": [
-    "action",
-    "fantasy",
-    "drama"
-  ],
-  "rating": "8.5",
-  "description": "Dari studio yang mengerjakan <The S-Classes That I Raised> Batas Pertumbuhan, Rank 1. Verdan, seorang peneliti yang tidak memiliki bakat sebagai penyihir, bercita-cita untuk mencapai puncak Magic Tower melalui kecerdasannya yang jenius. Namun, setelah menarik perhatian Master Tower, ia dijadikan salah satu subjek eksperimen tersebut. Setelah bertahun-tahun menanggung penghinaan dan keputusasaan selama tujuh tahun, Verdan akhirnya mulai bergerak, bertekad untuk menembus batas dirinya sendiri menggunakan teori-teori yang ia kembangkan dan sumber kekuatan Magic Tower!",
-  "total_chapters": 64,
+  "manga_id": "d8efab60-cada-4d99-be3a-e813f75ba72f",
   "chapters": [
     {
       "chapter_id": "ab0eb2e0-bdf6-4ec2-bad9-35f5617aa429",
@@ -461,5 +451,9 @@
       "folder": "cp64",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 64,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/image/7c8859c2-dbb0-4642-ac3a-11db77ee4e39.jpg"
 }
