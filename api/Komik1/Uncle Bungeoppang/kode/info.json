@@ -2,11 +2,11 @@
   "manga_id": "25c4695d-197e-4022-b136-67c3b8a95031",
   "title": "Uncle Bungeoppang",
   "folder": "Uncle Bungeoppang",
-  "cover": "api/komik/Uncle Bungeoppang/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/1e8e6252-25dc-48ee-81d6-d131447331ac.jpg",
   "country_id": "KR",
   "rating": "7.5",
   "description": "Meng Hoseok, seekor harimau yang bermimpi untuk menjual kue-kue manis. Dia pernah menjadi anggota organisasi yang menakutkan, tapi dia telah membersihkan diri dari organisasi tersebut dan memulai bisnisnya sendiri… menjual roti taiyaki! Tapi kehidupan barunya tidak berjalan mulus… bisakah dia menyesuaikan diri dengan para tetangga dan memenuhi mimpinya untuk berjualan manisan di tengah prasangka buruk dan anggapan buruk? Kisah mengharukan tentang harimau yang besar tapi lembut, Hoseok, dan para tetangganya yang lucu!",
-  "total_chapters": 67,
+  "total_chapters": 69,
   "chapters": [
     {
       "chapter_id": "a62bcd0f-eb94-476e-8b1e-0c6b7d116026",
@@ -488,6 +488,22 @@
       "label": "Chapter 66",
       "folder": "cp66",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "8d95a7e0-620e-4275-b8c5-65614932bd9c",
+      "chapter_number": 67,
+      "label": "Chapter 67",
+      "folder": "cp67",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "86b4dd06-1e5a-47c8-a310-14b193ab8d97",
+      "chapter_number": 68,
+      "label": "Chapter 68",
+      "folder": "cp68",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
