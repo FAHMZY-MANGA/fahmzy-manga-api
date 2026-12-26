@@ -19188,26 +19188,51 @@
       "folder": "Demonic Emperor",
       "source": "shinigami",
       "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795910351628_td9mbb.jpg",
+      "cover": "api/komik/Demonic Emperor/kode/cover.jpg",
       "total_chapters": 955,
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 953,
-      "updated_at": "2026-12-26T05:07:12Z",
+      "updated_at": "2026-12-26T12:20:00Z",
       "kode_dir": "kode",
       "country_id": "CN",
       "rating": "8.6",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "demonic-emperor",
+      "source_url": "https://s1.shinigami.mx/series/c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
+      "status": "Ongoing",
+      "genres": [
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Wuxia"
+      ],
+      "cover_url": "api/komik/Demonic Emperor/kode/cover.jpg",
+      "description": "Karena dia memiliki warisan Ancient Demonic emperor Demonic Emperor Zhuo Yifan menemui nasib sial karena dikhianati dan dibunuh oleh murid kepercayaannya Setelah terlahir kembali kultivasinya kembali ke nol dan dia terjebak oleh heart demon"
     },
     {
       "manga_id": "9986d06b-0225-42d7-85e3-7c29ac7839df",
       "title": "Release That Witch",
       "folder": "Release That Witch",
-      "cover": "https://cdn.shinigami.gg/assets/cover/f02a581c21f4.jpeg",
+      "cover": "api/Komik1/Release That Witch/kode/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Seinen",
+        "Supernatural",
+        "Tragedy",
+        "Isekai",
+        "Psychological",
+        "Mystery"
       ],
       "rating": "8.8",
       "total_chapters": 650,
@@ -19217,7 +19242,12 @@
       "latest_chapter": 654,
       "kode_dir": "kode",
       "kind": "Manhua",
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T12:23:59Z",
+      "slug": "release-that-witch",
+      "source_url": "https://s1.shinigami.mx/series/9986d06b-0225-42d7-85e3-7c29ac7839df",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Release That Witch/kode/cover.jpg",
+      "description": "Seorang insinyur lakilaki pindah ke dunia lain dan menjadi pangeran Tempat ini sangat mirip dengan Abad Pertengahan Eropa tetapi pada saat yang sama rasanya agak berbeda Penyihir benarbenar ada dan mereka bahkan memiliki kekuatan sihir Keku"
     },
     {
       "manga_id": "6acc7daa-ba1e-451f-bd04-701477e3ea0b",
@@ -21538,7 +21568,7 @@
       "manga_id": "684788e1-8835-43aa-b134-de23e196b6f6",
       "title": "The Ultimate of All Ages",
       "folder": "The Ultimate of All Ages",
-      "cover": "https://cdn.shinigami.gg/assets/cover/4cf349a5e882.jpeg",
+      "cover": "api/Komik1/The Ultimate of All Ages/kode/cover.jpg",
       "country_id": "CN",
       "rating": "8.8",
       "total_chapters": 594,
@@ -21546,19 +21576,41 @@
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 594,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T12:27:11Z",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "the-ultimate-of-all-ages",
+      "source_url": "https://s1.shinigami.mx/series/684788e1-8835-43aa-b134-de23e196b6f6",
+      "status": "Ongoing",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Shounen",
+        "Wuxia"
+      ],
+      "cover_url": "api/Komik1/The Ultimate of All Ages/kode/cover.jpg",
+      "description": "Pertama di antara sepuluh kaisar bela diri Kaisar Bela Diri Peerless Gu Feiyang menemui ajalnya di pegunungan Tiandang Dia bereinkarnasi lima belas tahun kemudian sebagai Li Yun Xiao dari Bangsa Tianshui dan dengan demikian memulai pertempu"
     },
     {
       "manga_id": "4c5a6b1c-91c4-4927-af8f-4150747863a0",
       "title": "Tales Of Demons And Gods",
       "folder": "Tales Of Demons And Gods",
-      "cover": "https://cdn.shinigami.gg/assets/cover/e676e4bd65c6.jpeg",
+      "cover": "api/Komik1/Tales Of Demons And Gods/kode/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Historical",
+        "Wuxia"
       ],
       "rating": "8.8",
       "total_chapters": 1008,
@@ -21566,9 +21618,14 @@
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 542.5,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T12:18:17Z",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "tales-of-demons-and-gods",
+      "source_url": "https://s1.shinigami.mx/series/4c5a6b1c-91c4-4927-af8f-4150747863a0",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Tales Of Demons And Gods/kode/cover.jpg",
+      "description": "Nie Lie Demon Spiritist yang terkuat dikehidupan masa lalunya yang berdiri di puncak dunia persilatan namun dia kehilangan nyawanya saat pertarungan dengan Sage Emperor dan keenam dewa berperingkat binatang jiwanya kemudian terlahir kembali"
     },
     {
       "title": "Legend of Star General",
@@ -23016,16 +23073,26 @@
       "cover": "api/komik/Kingdom/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Action",
+        "Adventure",
+        "Drama",
+        "Historical",
+        "Thriller"
       ],
       "rating": "8.8",
       "total_chapters": 893,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "kingdom",
+      "source_url": "https://s1.shinigami.mx/series/293d11e3-cd50-444d-82e2-b248f84284d8",
+      "status": "Ongoing",
+      "latest_chapter": 897,
+      "updated_at": "2026-12-26T12:21:32Z",
+      "cover_url": "api/komik/Kingdom/Label/cover.jpg",
+      "description": "During the Warring States period in China Xin Li and Piao are two brotherlike youngsters who dream of becoming Great Generals despite their low status as orphaned slaves One day they encounter a man of nobility who gives Piao an opportunity"
     },
     {
       "title": "Against the Gods",
@@ -23056,25 +23123,37 @@
       "manga_id": "1430f1de-797a-42c6-9cb8-fbe6981a4f4a",
       "title": "Yuan Zun",
       "folder": "Yuan Zun",
-      "cover": "https://cdn.shinigami.gg/assets/cover/5bf61d82228c.jpeg",
+      "cover": "api/Komik1/Yuan Zun/kode/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Wuxia"
       ],
       "rating": "8.8",
       "total_chapters": 695,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Manhua",
-      "latest_chapter": 652.5
+      "latest_chapter": 652.5,
+      "slug": "yuan-zun",
+      "source_url": "https://s1.shinigami.mx/series/1430f1de-797a-42c6-9cb8-fbe6981a4f4a",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T12:22:50Z",
+      "cover_url": "api/Komik1/Yuan Zun/kode/cover.jpg",
+      "description": "Seorang remaja memegang sebuah pena sementara sang naga suci dalam kekacauan Di dunia ini apakah ular python yang akan menelan naga itu atau apakah naga suci itu yang akan bangkit"
     },
     {
       "title": "I’m Actually A Cultivation Bigshot",
       "folder": "I’m Actually A Cultivation Bigshot",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "a83dc669-7b8e-4097-9600-7f659b1de797",
       "cover": "api/komik/I’m Actually A Cultivation Bigshot/Label/cover.jpg",
       "total_chapters": 609,
@@ -23085,14 +23164,21 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "comedy",
-        "slice of life",
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "wuxia"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Wuxia"
+      ],
+      "slug": "im-actually-a-cultivation-bigshot",
+      "source_url": "https://s1.shinigami.mx/series/a83dc669-7b8e-4097-9600-7f659b1de797",
+      "status": "Ongoing",
+      "latest_chapter": 609,
+      "updated_at": "2026-12-26T12:25:05Z",
+      "cover_url": "api/komik/I’m Actually A Cultivation Bigshot/Label/cover.jpg",
+      "description": "Anjing yang dia adopsi menjadi raja iblis dari satu generasi ketika dia melihat puisi dan lukisannya Itu berhasil menekan seluruh dunia Pohon yang dia tanam di belakang rumahnya menjadi Pohon Dunia setelah mendengarkan musik sitarnya memben"
     },
     {
       "manga_id": "f3d40191-a9f5-4dfc-b12e-c7a60d7a0a15",
@@ -23101,16 +23187,30 @@
       "cover": "api/komik/Keep A Low Profile, Sect Leader/Label/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Isekai",
+        "Historical",
+        "Wuxia"
       ],
       "rating": "8.4",
       "total_chapters": 594,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "keep-a-low-profile-sect-leader",
+      "source_url": "https://s1.shinigami.mx/series/f3d40191-a9f5-4dfc-b12e-c7a60d7a0a15",
+      "status": "Ongoing",
+      "latest_chapter": 594,
+      "updated_at": "2026-12-26T12:26:09Z",
+      "cover_url": "api/komik/Keep A Low Profile, Sect Leader/Label/cover.jpg",
+      "description": "Bepergian ke dunia Tian Xuan aku tidak percaya telah menjadi pemimpin sekte yang tidak berguna Membayar uang di kota untuk dilahirkan kembali di dunia game Menjadikan para pemain sebagai pekerjaku mengumpulkan karakter utama dari dunia seba"
     },
     {
       "manga_id": "5094aff0-e7b5-4a6c-a703-f72b86c08074",
@@ -23119,34 +23219,59 @@
       "cover": "api/komik/I’m An Evil God/Label/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Isekai",
+        "Wuxia"
       ],
       "rating": "8.8",
       "total_chapters": 573,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "im-an-evil-god",
+      "source_url": "https://s1.shinigami.mx/series/5094aff0-e7b5-4a6c-a703-f72b86c08074",
+      "status": "Ongoing",
+      "latest_chapter": 567,
+      "updated_at": "2026-12-26T12:28:13Z",
+      "cover_url": "api/komik/I’m An Evil God/Label/cover.jpg",
+      "description": "Di dunia ini ada dewa jahat dan paling tampan dalam sejarah Pria tampan tak tertandingi Xie Yan menyeberang dan jatuh ke sarang vixen Agar tidak kehabisan seluruh kekuatan hidupnya ia melakukan perjalanan di berbagai kerajaan membunuh anak "
     },
     {
       "manga_id": "aaa1bcc1-ccbe-4289-bd86-8badc575976f",
       "title": "To Be The Castellan King",
       "folder": "To Be The Castellan King",
-      "cover": "https://cdn.shinigami.gg/assets/cover/6c204cec3608.jpeg",
+      "cover": "api/komik/To Be The Castellan King/Label/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai"
       ],
       "rating": "8.8",
       "total_chapters": 556,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "to-be-the-castellan-king",
+      "source_url": "https://s1.shinigami.mx/series/aaa1bcc1-ccbe-4289-bd86-8badc575976f",
+      "status": "Ongoing",
+      "latest_chapter": 552,
+      "updated_at": "2026-12-26T12:29:17Z",
+      "cover_url": "api/komik/To Be The Castellan King/Label/cover.jpg",
+      "description": "Ketika seorang otaku sedang bermain game dia tidak sengaja menginjak kabel listrik Dan membuatnya tersetrum dan dia di bawa ke dua isekai Di sana dia meliat manusia yang bertelinga kucing bertelinga kelinci dan lainlain Dia memikir kan apak"
     },
     {
       "manga_id": "848437eb-1345-40d1-b7f8-55f371e199f8",
@@ -50674,5 +50799,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T12:17:00Z"
+  "updated_at": "2026-12-26T12:29:41Z"
 }
