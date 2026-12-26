@@ -916,6 +916,33 @@ def main():
                 "total_komik": len(final_list), "buckets": sorted(ACTIVE_BUCKETS, key=bucket_order_key),
                 "updated_at": now_iso,
             }
+        def _lc_ensure_tahap_d_slugs():
+            if not isinstance(new_idx_data, dict) or not isinstance(new_idx_data.get("items"), list):
+                return
+            items_ref = new_idx_data["items"]
+            seen = {_lc_norm_key(x.get("slug")) or _lc_norm_key(x.get("folder")) or _lc_norm_key(x.get("title")) for x in items_ref if isinstance(x, dict)}
+            for sl in (LUACOMIC_SLUGS or []):
+                nk = _lc_norm_key(sl)
+                if not nk or nk in seen:
+                    continue
+                fld = sl.replace("-", " ").title()
+                bkt = _pick_sharded_bucket(items_ref, max_per_bucket=1000)
+                chs = _lc_chapters(sl) if _lc_chapters else []
+                ent = {
+                    "title": fld, "folder": fld, "slug": sl,
+                    "source": "luacomic", "source_url": f"https://luacomic.org/series/{sl}",
+                    "bucket": bkt, "base": bkt, "kode_dir": "kode",
+                    "country_id": "KR", "kind": "Manhwa", "total_chapters": len(chs),
+                }
+                if chs:
+                    pages = _lc_pages(chs[0]["chapter_url"], sl) if _lc_pages else []
+                    _lc_put_json_safe(f"api/{bkt}/{fld}/kode/info.json", {**ent, "status": "Ongoing", "chapters": sorted(chs, key=lambda x: float(x.get("chapter_number") or 0))}, f"auto-sync(luacomic): {fld} info")
+                    if pages:
+                        _lc_put_json_safe(f"api/{bkt}/{fld}/kode/pages_cache.json", {chs[0]["chapter_url"]: pages}, f"auto-sync(luacomic): {fld} pages")
+                _LC_PENDING_INDEX_ITEMS.append(ent)
+                seen.add(nk)
+                print(f"[luacomic] fallback queued {sl} -> bucket={bkt} ch={len(chs)}", flush=True)
+        _lc_ensure_tahap_d_slugs()
         if _LC_PENDING_INDEX_ITEMS and isinstance(new_idx_data, dict) and isinstance(new_idx_data.get("items"), list):
             _seen_keys = {_lc_norm_key(x.get("slug")) or _lc_norm_key(x.get("folder")) or _lc_norm_key(x.get("title")) for x in new_idx_data["items"] if isinstance(x, dict)}
             _merged = 0
