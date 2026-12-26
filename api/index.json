@@ -33058,21 +33058,6 @@
       ]
     },
     {
-      "folder": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu",
-      "title": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
-      "base": "komik2",
-      "bucket": "komik2",
-      "manga_id": "doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu",
-      "source": "komik2",
-      "cover": "api/komik2/Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu/Label/cover.jpg",
-      "total_chapters": 13,
-      "kode_dir": "kode",
-      "country_id": "JP",
-      "rating": "8.5",
-      "status": "Ongoing",
-      "kind": "Manga"
-    },
-    {
       "title": "The Locked Classroom",
       "folder": "The Locked Classroom",
       "source": "Komik1",
@@ -33712,9 +33697,10 @@
       "kode_dir": "kode",
       "country_id": "KR",
       "kind": "Manhwa",
-      "total_chapters": 38,
+      "total_chapters": 65,
       "cover": "api/komik/Dreaming Freedom/kode/cover.jpg",
-      "cover_url": "api/komik/Dreaming Freedom/kode/cover.jpg"
+      "cover_url": "api/komik/Dreaming Freedom/kode/cover.jpg",
+      "is_new": true
     },
     {
       "title": "Dancer",
@@ -35205,12 +35191,13 @@
       "kode_dir": "kode"
     }
   ],
-  "total": 1785,
+  "total": 1784,
   "total_komik": 1785,
   "buckets": [
     "komik",
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T06:08:48Z"
+  "updated_at": "2026-12-26T06:08:48Z",
+  "home_new_highlight": true
 }
