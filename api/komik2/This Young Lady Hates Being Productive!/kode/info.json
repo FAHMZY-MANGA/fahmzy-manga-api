@@ -1,0 +1,73 @@
+{
+  "title": "This Young Lady Hates Being Productive!",
+  "folder": "This Young Lady Hates Being Productive!",
+  "slug": "this-young-lady-hates-being-productive",
+  "source": "luacomic",
+  "source_url": "https://luacomic.org/series/this-young-lady-hates-being-productive",
+  "bucket": "komik2",
+  "base": "komik2",
+  "kode_dir": "kode",
+  "kind": "Comic",
+  "status": "Ongoing",
+  "genres": [],
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "chapter_url": "https://luacomic.org/series/this-young-lady-hates-being-productive/chapter-1"
+    },
+    {
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "chapter_url": "https://luacomic.org/series/this-young-lady-hates-being-productive/chapter-2"
+    },
+    {
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "chapter_url": "https://luacomic.org/series/this-young-lady-hates-being-productive/chapter-3"
+    },
+    {
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "chapter_url": "https://luacomic.org/series/this-young-lady-hates-being-productive/chapter-4"
+    },
+    {
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "chapter_url": "https://luacomic.org/series/this-young-lady-hates-being-productive/chapter-5"
+    },
+    {
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "chapter_url": "https://luacomic.org/series/this-young-lady-hates-being-productive/chapter-6"
+    },
+    {
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "chapter_url": "https://luacomic.org/series/this-young-lady-hates-being-productive/chapter-7"
+    },
+    {
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "chapter_url": "https://luacomic.org/series/this-young-lady-hates-being-productive/chapter-8"
+    },
+    {
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "chapter_url": "https://luacomic.org/series/this-young-lady-hates-being-productive/chapter-9"
+    }
+  ],
+  "total_chapters": 9,
+  "updated_at": "2026-12-26T11:03:55Z",
+  "cover": "api/komik2/This Young Lady Hates Being Productive!/kode/cover.jpg",
+  "cover_url": "api/komik2/This Young Lady Hates Being Productive!/kode/cover.jpg"
+}
