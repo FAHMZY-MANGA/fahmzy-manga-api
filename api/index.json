@@ -21352,9 +21352,9 @@
       "folder": "Fell Into The Murim With An Insta-Kill Skill",
       "source": "shinigami",
       "manga_id": "b99d0037-0dae-4022-a1c6-dee6327598f5",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1797034724964_x9zwjk.jpg",
+      "cover": "api/komik/Fell Into The Murim With An Insta-Kill Skill/Kode/cover.jpg",
       "total_chapters": 9,
-      "updated_at": "2026-12-26T05:07:12Z",
+      "updated_at": "2026-12-26T15:28:52Z",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 9,
@@ -21363,12 +21363,17 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts"
+      ],
+      "slug": "fell-into-the-murim-with-an-insta-kill-skill",
+      "source_url": "https://s1.shinigami.mx/series/b99d0037-0dae-4022-a1c6-dee6327598f5",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Fell Into The Murim With An Insta-Kill Skill/Kode/cover.jpg",
+      "description": "Yeon Sowol, seorang siswi tingkat akhir SMA asal Korea Selatan, sangat percaya diri dalam satu hal: belajar.\n\n\n\nPada hari pelaksanaan ujian masuk universitas (CSAT) yang telah lama dinanti, bus yang membawa Sowol menuju lokasi ujian terpero"
     },
     {
       "title": "I Will Remarry the Ex-Husband I Killed",
@@ -21398,7 +21403,7 @@
       "folder": "The Ten Thousandth Rebirth",
       "source": "shinigami",
       "manga_id": "c12501d2-5563-49ad-af10-b43172b397c5",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1773049407818_m3sioj.png",
+      "cover": "api/Komik1/The Ten Thousandth Rebirth/Kode/cover.jpg",
       "total_chapters": 6,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -21408,22 +21413,29 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "shounen"
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Shounen"
       ],
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T15:29:50Z",
+      "slug": "the-ten-thousandth-rebirth",
+      "source_url": "https://s1.shinigami.mx/series/c12501d2-5563-49ad-af10-b43172b397c5",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Ten Thousandth Rebirth/Kode/cover.jpg",
+      "description": "Chen Luo, seorang pria yang dikutuk untuk mengulang siklus kehidupan tiga bulan yang sama selama sepuluh ribu kali, memberinya pengetahuan luas tentang masa depan dan berbagai keterampilan. Dalam siklus terbarunya, alih-alih terlahir kembal"
     },
     {
       "manga_id": "8d51e7b9-de25-461c-a0b5-939b908eced7",
       "title": "Shuten Momoko Can’t Be Defeated",
       "folder": "Shuten Momoko Can’t Be Defeated",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1779261916102_54wjlq.webp",
+      "cover": "api/komik/Shuten Momoko Can’t Be Defeated/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Drama"
       ],
       "rating": "7",
       "total_chapters": 5,
@@ -21433,7 +21445,12 @@
       "kode_dir": "kode",
       "kind": "Manga",
       "latest_chapter": 5,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T15:29:29Z",
+      "slug": "shuten-momoko-cant-be-defeated",
+      "source_url": "https://s1.shinigami.mx/series/8d51e7b9-de25-461c-a0b5-939b908eced7",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Shuten Momoko Can’t Be Defeated/Label/cover.jpg",
+      "description": "Komedi romantis sekolah penuh rahasia dimulai! “Beberapa tahun dari sekarang, keluarga utama Minamoto akan dihancurkan oleh seorang oni.” Setelah menerima ramalan mengerikan tersebut, Minamoto Yoriteru memutuskan pergi ke dunia iblis untuk "
     },
     {
       "title": "Dream Cycle Reincarnation I Became the Supreme Martial God",
@@ -21481,11 +21498,16 @@
       "manga_id": "2c9df56a-2139-489b-a57f-3643d9861407",
       "title": "I Became A Childhood Friend of A Mid Level Boss",
       "folder": "I Became A Childhood Friend of A Mid Level Boss",
-      "cover": "https://cdn.shinigami.gg/assets/cover/19c3306b36df.jpeg",
+      "cover": "api/komik/I Became A Childhood Friend of A Mid Level Boss/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
       ],
       "rating": "8.8",
       "total_chapters": 33,
@@ -21493,9 +21515,14 @@
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 33,
-      "updated_at": "2026-12-26T02:03:36Z",
+      "updated_at": "2026-12-26T15:29:12Z",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "i-became-a-childhood-friend-of-a-mid-level-boss",
+      "source_url": "https://s1.shinigami.mx/series/2c9df56a-2139-489b-a57f-3643d9861407",
+      "status": "Ongoing",
+      "cover_url": "api/komik/I Became A Childhood Friend of A Mid Level Boss/kode/cover.jpg",
+      "description": "Do Kyunwoo adalah seorang domba hitam dari keluarga pendekar pedang tersohor Bahkan dia tidak mampu memburu kelinci Di hari pertama saat memasuki kelas 5 dia bertemu dengan murid pindahan dan mengingat kehidupannya yang lalu Dia telah berei"
     },
     {
       "title": "SSS-Level Paladin Who Breaks All Logic",
@@ -23233,12 +23260,24 @@
       "bucket": "komik2",
       "manga_id": "2532090e-bc50-4cbb-98ce-b5e97a9ce2ec",
       "source": "shinigami",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1798172413144_6sgkge.png",
+      "cover": "api/komik2/The Last Place Hero’s Return/Kode/cover.jpg",
       "total_chapters": 1,
       "latest_chapter": 1,
-      "updated_at": "2026-12-25T07:28:58Z",
+      "updated_at": "2026-12-26T15:29:01Z",
       "kode_dir": "Kode",
-      "status": "Ongoing"
+      "status": "Ongoing",
+      "slug": "the-last-place-heros-return",
+      "source_url": "https://s1.shinigami.mx/series/2532090e-bc50-4cbb-98ce-b5e97a9ce2ec",
+      "kind": "Manhwa",
+      "genres": [
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Harem"
+      ],
+      "cover_url": "api/komik2/The Last Place Hero’s Return/Kode/cover.jpg",
+      "description": "Dari Author yang mengerjakan Player Who Returned 10,000 Years Later. Pertama kali aku menyadari bahwa aku tidak bisa mati adalah saat aku berada di tahun ketiga sebagai kadet pahlawan, di tengah latihan lapangan. Seekor monster iblis tiba-t"
     },
     {
       "title": "Record of Lodoss War The Necromancer Queen",
@@ -54198,9 +54237,9 @@
     {
       "title": "The Prodigy's Return The World's Strongest Regresses To Shatter The Doomsday Ending",
       "folder": "The Prodigy's Return The World's Strongest Regresses To Shatter The Doomsday Ending",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "571bb944-f5bc-4b70-99c5-78bb36ded516",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1779113669795_l5syrj.jpg",
+      "cover": "api/komik/The Prodigy's Return The World's Strongest Regresses To Shatter The Doomsday Ending/Label/cover.jpg",
       "total_chapters": 10,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -54209,9 +54248,16 @@
       "rating": "7.5",
       "kind": "Manga",
       "genres": [
-        "action",
-        "fantasy"
-      ]
+        "Action",
+        "Fantasy"
+      ],
+      "slug": "the-prodigys-return-the-worlds-strongest-regresses-to-shatter-the-doomsday-ending",
+      "source_url": "https://s1.shinigami.mx/series/571bb944-f5bc-4b70-99c5-78bb36ded516",
+      "status": "Ongoing",
+      "latest_chapter": 9,
+      "updated_at": "2026-12-26T15:28:44Z",
+      "cover_url": "api/komik/The Prodigy's Return The World's Strongest Regresses To Shatter The Doomsday Ending/Label/cover.jpg",
+      "description": "Dungeon: labirin misterius yang menghubungkan dunia kita ke dimensi lain. Terpikat oleh janji sumber daya tak terbatas, umat manusia dengan antusias menjelajahinya. tanpa disadari memicu invasi mengerikan yang mendorong dunia ke ambang kepu"
     },
     {
       "title": "Surviving On The Northern Front With Gukbap",
@@ -54509,9 +54555,9 @@
     {
       "title": "The Possessed Grappler",
       "folder": "The Possessed Grappler",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "be86ce89-7d90-4401-aa45-47a5c836b85d",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785774559808_8db2x0.jpg",
+      "cover": "api/Komik1/The Possessed Grappler/Kode/cover.jpg",
       "total_chapters": 7,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -54520,15 +54566,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "school life",
-        "supernatural",
-        "shounen",
-        "mystery"
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "School Life",
+        "Supernatural",
+        "Shounen",
+        "Mystery"
       ],
-      "latest_chapter": 7
+      "latest_chapter": 7,
+      "slug": "the-possessed-grappler",
+      "source_url": "https://s1.shinigami.mx/series/be86ce89-7d90-4401-aa45-47a5c836b85d",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:29:58Z",
+      "cover_url": "api/Komik1/The Possessed Grappler/Kode/cover.jpg",
+      "description": "Ji Chul Min, sosok yang selalu bernasib sial, tiba-tiba memiliki kemampuan untuk melihat hantu. Karena mengungkap kemampuan ini akan membuat arwah-arwah terus mengganggunya, ia berusaha keras berpura-pura tidak bisa melihat mereka. Namun, s"
     },
     {
       "manga_id": "67b8d61a-6780-45c3-b796-f870c8d0f5aa",
@@ -54642,9 +54694,9 @@
     {
       "title": "The Saint Who Blooms Beyond Time",
       "folder": "The Saint Who Blooms Beyond Time",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "35dcb627-47d9-4c2d-8df9-2cf78984ad17",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785682367503_vt75ga.jpg",
+      "cover": "api/komik/The Saint Who Blooms Beyond Time/Label/cover.jpg",
       "total_chapters": 6,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -54653,9 +54705,16 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "fantasy",
-        "shoujo"
-      ]
+        "Fantasy",
+        "Shoujo"
+      ],
+      "slug": "the-saint-who-blooms-beyond-time",
+      "source_url": "https://s1.shinigami.mx/series/35dcb627-47d9-4c2d-8df9-2cf78984ad17",
+      "status": "Ongoing",
+      "latest_chapter": 6,
+      "updated_at": "2026-12-26T15:29:43Z",
+      "cover_url": "api/komik/The Saint Who Blooms Beyond Time/Label/cover.jpg",
+      "description": "Negeri Franchera diguncang oleh perang yang panjang dan tak berujung. Dipandu oleh suara-suara ramalan ilahi, Jeanne, seorang gadis desa, telah berulang kali mencegah kematian dirinya dan orang-orang yang dicintainya agar tak terjadi. Namun"
     },
     {
       "manga_id": "91691c60-1a84-44c3-8288-6c651d2dfce9",
@@ -54758,9 +54817,9 @@
     {
       "title": "The Stray Dogs War",
       "folder": "The Stray Dogs War",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "c3c65070-c39f-4d04-bc40-ca82b180e6e0",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1772266530166_qblikc.jpg",
+      "cover": "api/Komik1/The Stray Dogs War/Kode/cover.jpg",
       "total_chapters": 5,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -54769,9 +54828,15 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action"
+        "Action"
       ],
-      "latest_chapter": 5
+      "latest_chapter": 5,
+      "slug": "the-stray-dogs-war",
+      "source_url": "https://s1.shinigami.mx/series/c3c65070-c39f-4d04-bc40-ca82b180e6e0",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:29:35Z",
+      "cover_url": "api/Komik1/The Stray Dogs War/Kode/cover.jpg",
+      "description": "Buktikan kekuatanmu di Showdown!"
     },
     {
       "title": "Nito no Taidana Isekai Shoukougun",
@@ -54840,9 +54905,9 @@
     {
       "title": "The Subcontractor’s Blueprint",
       "folder": "The Subcontractor’s Blueprint",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "3131d4ab-24ae-4326-a549-6c0ea9472d85",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795695056275_bw05rr.png",
+      "cover": "api/Komik1/The Subcontractor’s Blueprint/Kode/cover.jpg",
       "total_chapters": 4,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -54852,9 +54917,15 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "drama",
-        "seinen"
-      ]
+        "Drama",
+        "Seinen"
+      ],
+      "slug": "the-subcontractors-blueprint",
+      "source_url": "https://s1.shinigami.mx/series/3131d4ab-24ae-4326-a549-6c0ea9472d85",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:29:22Z",
+      "cover_url": "api/Komik1/The Subcontractor’s Blueprint/Kode/cover.jpg",
+      "description": "Seorang pria yang dulunya bertugas menekan harga vendor subkontraktor di perusahaan besar, terbangun dalam tubuh seorang investigator Komisi Pengawas Persaingan Usaha (KPPU) setelah mengalami kecelakaan. Menghadapi perusahaan utama yang mer"
     },
     {
       "manga_id": "2d1a46c5-ebce-4b68-828f-1ffac08956ec",
@@ -55721,5 +55792,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:28:36Z"
+  "updated_at": "2026-12-26T15:30:06Z"
 }
