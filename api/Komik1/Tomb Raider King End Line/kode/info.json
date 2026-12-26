@@ -2,11 +2,18 @@
   "manga_id": "c12b2ddc-557f-4f2b-afd2-116926129899",
   "title": "Tomb Raider King End Line",
   "folder": "Tomb Raider King End Line",
-  "cover": "https://assets.shngm.id/thumbnail/cover/banner_1782376240675_wy288e.jpg",
+  "cover": "api/Komik1/Tomb Raider King End Line/kode/cover.jpg",
   "country_id": "KR",
   "genres": [
-    "thriller",
-    "romance"
+    "Romance",
+    "Comedy",
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Drama",
+    "Supernatural",
+    "Shounen",
+    "Mystery"
   ],
   "rating": "7",
   "description": "Di dunia tempat artefak mitologi menjadi sumber kekuatan dan kekayaan, ia berhasil menaklukkan segalanya hingga dinobatkan sebagai Raja Artefak. Namun, kemenangan itu ternyata hanyalah awal. Saat umat manusia di-reset dan Perang Majesty dimulai, semua yang pernah menjadi miliknya dirampas. Kini, ia kembali bukan untuk mengikuti aturan dunia, melainkan menciptakan hukumnya sendiri—merampas kembali setiap artefak, menghancurkan para pencuri, dan menjarah harta dari seluruh dunia.",
@@ -17,252 +24,335 @@
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/0bfe5f7c-31ad-4e14-9f09-4a1833484d8c",
+      "date": "2026-06-25"
     },
     {
       "chapter_id": "871af96b-c50f-409d-b75d-9d26648260e8",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/871af96b-c50f-409d-b75d-9d26648260e8",
+      "date": "2026-07-05"
     },
     {
       "chapter_id": "f662b1e1-7395-4e79-8b0d-3875c7c680b9",
       "chapter_number": 3,
       "label": "Chapter 3",
       "folder": "cp3",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/f662b1e1-7395-4e79-8b0d-3875c7c680b9",
+      "date": "2026-07-05"
     },
     {
       "chapter_id": "5f0018ad-cb93-46f5-afcb-14ef8b16921a",
       "chapter_number": 4,
       "label": "Chapter 4",
       "folder": "cp4",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/5f0018ad-cb93-46f5-afcb-14ef8b16921a",
+      "date": "2026-07-05"
     },
     {
       "chapter_id": "f1b00bbf-5c58-45c5-b167-b0d1291aeda5",
       "chapter_number": 5,
       "label": "Chapter 5",
       "folder": "cp5",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/f1b00bbf-5c58-45c5-b167-b0d1291aeda5",
+      "date": "2026-07-05"
     },
     {
       "chapter_id": "4a68de0f-f04e-4212-83a1-3d10224ade85",
       "chapter_number": 6,
       "label": "Chapter 6",
       "folder": "cp6",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/4a68de0f-f04e-4212-83a1-3d10224ade85",
+      "date": "2026-07-05"
     },
     {
       "chapter_id": "dfbecc60-5d32-4f43-8a4c-9669245d9287",
       "chapter_number": 7,
       "label": "Chapter 7",
       "folder": "cp7",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/dfbecc60-5d32-4f43-8a4c-9669245d9287",
+      "date": "2026-07-05"
     },
     {
       "chapter_id": "0d2bb635-79ea-4691-8334-6da1192c7f07",
       "chapter_number": 8,
       "label": "Chapter 8",
       "folder": "cp8",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/0d2bb635-79ea-4691-8334-6da1192c7f07",
+      "date": "2026-07-05"
     },
     {
       "chapter_id": "87787edf-dd62-4eee-84da-fdd2873593aa",
       "chapter_number": 9,
       "label": "Chapter 9",
       "folder": "cp9",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/87787edf-dd62-4eee-84da-fdd2873593aa",
+      "date": "2026-07-05"
     },
     {
       "chapter_id": "d56be9d6-2de1-4a3d-b321-1e66e2770bf2",
       "chapter_number": 10,
       "label": "Chapter 10",
       "folder": "cp10",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/d56be9d6-2de1-4a3d-b321-1e66e2770bf2",
+      "date": "2026-07-05"
     },
     {
       "chapter_id": "820de847-58ab-42cc-808d-c79b9b9b7584",
       "chapter_number": 11,
       "label": "Chapter 11",
       "folder": "cp11",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/820de847-58ab-42cc-808d-c79b9b9b7584",
+      "date": "2026-07-05"
     },
     {
       "chapter_id": "bcb9ee75-ecfa-4da8-b2e5-7eb58d98da89",
       "chapter_number": 12,
       "label": "Chapter 12",
       "folder": "cp12",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/bcb9ee75-ecfa-4da8-b2e5-7eb58d98da89",
+      "date": "2026-07-05"
     },
     {
       "chapter_id": "24a9eefe-e2eb-43c2-8185-010dd87af287",
       "chapter_number": 13,
       "label": "Chapter 13",
       "folder": "cp13",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/24a9eefe-e2eb-43c2-8185-010dd87af287",
+      "date": "2026-07-05"
     },
     {
       "chapter_id": "43227db8-40b1-4df8-8b14-6c326376b5ca",
       "chapter_number": 14,
       "label": "Chapter 14",
       "folder": "cp14",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/43227db8-40b1-4df8-8b14-6c326376b5ca",
+      "date": "2026-07-05"
     },
     {
       "chapter_id": "54697f6a-88dd-4223-8353-2bf5a0f70ed9",
       "chapter_number": 15,
       "label": "Chapter 15",
       "folder": "cp15",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/54697f6a-88dd-4223-8353-2bf5a0f70ed9",
+      "date": "2026-07-05"
     },
     {
       "chapter_id": "144112b2-7ff3-4d20-a3ac-d2319cb817bd",
       "chapter_number": 16,
       "label": "Chapter 16",
       "folder": "cp16",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/144112b2-7ff3-4d20-a3ac-d2319cb817bd",
+      "date": "2026-07-09"
     },
     {
       "chapter_id": "e63611db-4c34-4578-8adf-29fca3a266c5",
       "chapter_number": 17,
       "label": "Chapter 17",
       "folder": "cp17",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/e63611db-4c34-4578-8adf-29fca3a266c5",
+      "date": "2026-07-17"
     },
     {
       "chapter_id": "7f3c1fa0-6576-4d3e-9a6b-2bc1415514d6",
       "chapter_number": 18,
       "label": "Chapter 18",
       "folder": "cp18",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/7f3c1fa0-6576-4d3e-9a6b-2bc1415514d6",
+      "date": "2026-07-24"
     },
     {
       "chapter_id": "d3251489-fc89-4058-9ad3-9eb49e68589c",
       "chapter_number": 19,
       "label": "Chapter 19",
       "folder": "cp19",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/d3251489-fc89-4058-9ad3-9eb49e68589c",
+      "date": "2026-07-31"
     },
     {
       "chapter_id": "38c1a280-a82f-4db1-ad78-36a2ca8aacc6",
       "chapter_number": 20,
       "label": "Chapter 20",
       "folder": "cp20",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/38c1a280-a82f-4db1-ad78-36a2ca8aacc6",
+      "date": "2026-08-07"
     },
     {
       "chapter_id": "3f299984-cb1f-460a-93e2-5ff030447da0",
       "chapter_number": 21,
       "label": "Chapter 21",
       "folder": "cp21",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/3f299984-cb1f-460a-93e2-5ff030447da0",
+      "date": "2026-08-13"
     },
     {
       "chapter_id": "a5986e70-c986-4a4f-a0ab-82e607c35045",
       "chapter_number": 22,
       "label": "Chapter 22",
       "folder": "cp22",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/a5986e70-c986-4a4f-a0ab-82e607c35045",
+      "date": "2026-08-21"
     },
     {
       "chapter_id": "72ab1794-b66a-4157-9882-99744d075bd3",
       "chapter_number": 23,
       "label": "Chapter 23",
       "folder": "cp23",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/72ab1794-b66a-4157-9882-99744d075bd3",
+      "date": "2026-08-27"
     },
     {
       "chapter_id": "2a303724-c133-4ef1-bd59-6cf0d9d3be58",
       "chapter_number": 24,
       "label": "Chapter 24",
       "folder": "cp24",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/2a303724-c133-4ef1-bd59-6cf0d9d3be58",
+      "date": "2026-09-03"
     },
     {
       "chapter_id": "7bbab8f4-8765-46e4-8554-120de0190505",
       "chapter_number": 25,
       "label": "Chapter 25",
       "folder": "cp25",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/7bbab8f4-8765-46e4-8554-120de0190505",
+      "date": "2026-09-10"
     },
     {
       "chapter_id": "3ee9a0df-4873-41be-918f-980cb76670ae",
       "chapter_number": 26,
       "label": "Chapter 26",
       "folder": "cp26",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/3ee9a0df-4873-41be-918f-980cb76670ae",
+      "date": "2026-09-17"
     },
     {
       "chapter_id": "ed105e01-3671-4b5b-a466-2b6ac8011b41",
       "chapter_number": 27,
       "label": "Chapter 27",
       "folder": "cp27",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/ed105e01-3671-4b5b-a466-2b6ac8011b41",
+      "date": "2026-09-25"
     },
     {
       "chapter_id": "4890cf38-e7a1-4336-b400-f4a52e1a377e",
       "chapter_number": 28,
       "label": "Chapter 28",
       "folder": "cp28",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/4890cf38-e7a1-4336-b400-f4a52e1a377e",
+      "date": "2026-10-16"
     },
     {
       "chapter_id": "7f72a87a-1f0d-4e8c-8f9a-7096a2bb698d",
       "chapter_number": 29,
       "label": "Chapter 29",
       "folder": "cp29",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/7f72a87a-1f0d-4e8c-8f9a-7096a2bb698d",
+      "date": "2026-10-16"
     },
     {
       "chapter_id": "10e8e81c-d879-456c-a879-3668e606c8c8",
       "chapter_number": 30,
       "label": "Chapter 30",
       "folder": "cp30",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/10e8e81c-d879-456c-a879-3668e606c8c8",
+      "date": "2026-10-16"
     },
     {
       "chapter_id": "6942cd4a-3692-4534-8436-1cfe28e0d025",
       "chapter_number": 31,
       "label": "Chapter 31",
       "folder": "cp31",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/6942cd4a-3692-4534-8436-1cfe28e0d025",
+      "date": "2026-10-29"
     },
     {
       "chapter_id": "32011078-99f6-4f6a-9e8c-69a94ecffc42",
       "chapter_number": 32,
       "label": "Chapter 32",
       "folder": "cp32",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/32011078-99f6-4f6a-9e8c-69a94ecffc42",
+      "date": "2026-11-06"
     },
     {
       "chapter_id": "92aaa7a7-7672-453e-bd6a-0b1bca7cf09b",
       "chapter_number": 33,
       "label": "Chapter 33",
       "folder": "cp33",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/92aaa7a7-7672-453e-bd6a-0b1bca7cf09b",
+      "date": "2026-11-06"
     },
     {
       "chapter_id": "6c6e5dd8-7c0b-4453-8422-c34d8cfa69e4",
       "chapter_number": 34,
       "label": "Chapter 34",
       "folder": "cp34",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/6c6e5dd8-7c0b-4453-8422-c34d8cfa69e4",
+      "date": "2026-11-20"
     },
     {
       "chapter_id": "00403335-61c5-40af-82ae-82fb173ef678",
       "chapter_number": 35,
       "label": "Chapter 35",
       "folder": "cp35",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/00403335-61c5-40af-82ae-82fb173ef678",
+      "date": "2026-11-30"
     },
     {
       "chapter_id": "e8017d78-26b0-4d1e-8aa9-a6f1307545d3",
       "chapter_number": 36,
       "label": "Chapter 36",
       "folder": "cp36",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/e8017d78-26b0-4d1e-8aa9-a6f1307545d3",
+      "date": "2026-11-30"
     }
-  ]
+  ],
+  "slug": "tomb-raider-king-end-line",
+  "source": "shinigami",
+  "source_url": "https://s1.shinigami.mx/series/c12b2ddc-557f-4f2b-afd2-116926129899",
+  "bucket": "Komik1",
+  "base": "Komik1",
+  "kode_dir": "kode",
+  "kind": "Manhwa",
+  "status": "Ongoing",
+  "synopsis": "Di dunia tempat artefak mitologi menjadi sumber kekuatan dan kekayaan, ia berhasil menaklukkan segalanya hingga dinobatkan sebagai Raja Artefak. Namun, kemenangan itu ternyata hanyalah awal. Saat umat manusia di-reset dan Perang Majesty dimulai, semua yang pernah menjadi miliknya dirampas. Kini, ia kembali bukan untuk mengikuti aturan dunia, melainkan menciptakan hukumnya sendiri—merampas kembali setiap artefak, menghancurkan para pencuri, dan menjarah harta dari seluruh dunia.",
+  "updated_at": "2026-12-26T15:57:53Z",
+  "cover_url": "api/Komik1/Tomb Raider King End Line/kode/cover.jpg"
 }
