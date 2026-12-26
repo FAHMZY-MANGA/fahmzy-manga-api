@@ -21808,11 +21808,12 @@
       "manga_id": "3dd24a33-14bb-426b-a820-d5bed1b7d63f",
       "title": "My Husband Is The Possessed Main Character",
       "folder": "My Husband Is The Possessed Main Character",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1790091781165_79yx7z.png",
+      "cover": "api/komik/My Husband Is The Possessed Main Character/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Drama"
       ],
       "rating": "7",
       "total_chapters": 60,
@@ -21820,9 +21821,14 @@
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 59,
-      "updated_at": "2026-12-25T21:08:09Z",
+      "updated_at": "2026-12-26T16:59:55Z",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "my-husband-is-the-possessed-main-character",
+      "source_url": "https://s1.shinigami.mx/series/3dd24a33-14bb-426b-a820-d5bed1b7d63f",
+      "status": "Ongoing",
+      "cover_url": "api/komik/My Husband Is The Possessed Main Character/kode/cover.jpg",
+      "description": "Keluarga Myers sedang sial. Kaisar tiran tidak hanya mencabut gelar dan tanah mereka, tetapi Alexis, kepala keluarga, juga bunuh diri karena hal itu… Dan tidak ada yang lebih terkejut daripada istrinya, Louise, ketika ia tiba-tiba terbangun"
     },
     {
       "manga_id": "9a75fdd5-956d-4cd5-b418-239fb0476e90",
@@ -22938,11 +22944,13 @@
       "manga_id": "0556c4f5-f85d-448a-8a6a-c7505dfc684c",
       "title": "I’m Finding a New Husband",
       "folder": "I’m Finding a New Husband",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789657293681_i90wda.jpg",
+      "cover": "api/komik/I’m Finding a New Husband/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Drama",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 59,
@@ -22950,9 +22958,14 @@
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 62,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T17:00:37Z",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "im-finding-a-new-husband",
+      "source_url": "https://s1.shinigami.mx/series/0556c4f5-f85d-448a-8a6a-c7505dfc684c",
+      "status": "Ongoing",
+      "cover_url": "api/komik/I’m Finding a New Husband/kode/cover.jpg",
+      "description": "Setelah berkali-kali kembali ke masa lalu, Lyatte akhirnya berhasil lolos dari hukuman mati dengan membunuh suaminya yang berkhianat. Satu-satunya masalah adalah setiap kali dia kembali, itu menghabiskan setengah dari sisa hidupnya, dan sek"
     },
     {
       "title": "The Ordinary Lawyer's Subspace",
@@ -40439,10 +40452,10 @@
     {
       "title": "The Black-Haired American Grand Marshal",
       "folder": "The Black-Haired American Grand Marshal",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "5fd19e31-f258-41d3-90bd-b91d96b0353f",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771577459850_4a05lq.webp",
-      "total_chapters": 63,
+      "cover": "api/komik/The Black-Haired American Grand Marshal/Label/cover.jpg",
+      "total_chapters": 65,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -40450,19 +40463,26 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "historical"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Historical"
+      ],
+      "slug": "the-black-haired-american-grand-marshal",
+      "source_url": "https://s1.shinigami.mx/series/5fd19e31-f258-41d3-90bd-b91d96b0353f",
+      "status": "Ongoing",
+      "latest_chapter": 65,
+      "updated_at": "2026-12-26T17:00:51Z",
+      "cover_url": "api/komik/The Black-Haired American Grand Marshal/Label/cover.jpg",
+      "description": "Ia kembali ke Amerika tahun 1911, di tanah yang penuh diskriminasi rasial. Kim Yujin, yang telah menjalani kehidupan keduanya setelah kembali ke era 1910-an, mulai membalikkan jalannya sejarah dengan pengetahuan masa depan. Seorang letnan k"
     },
     {
       "title": "The Start of a Stunning and Feisty Master A System with Ten Pounds of Rebellion",
       "folder": "The Start of a Stunning and Feisty Master A System with Ten Pounds of Rebellion",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "57995ce2-d63c-44ba-8f24-714e02624986",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1773212105418_vrvel3.jpg",
+      "cover": "api/komik/The Start of a Stunning and Feisty Master A System with Ten Pounds of Rebellion/Label/cover.jpg",
       "total_chapters": 63,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -40471,23 +40491,30 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "ecchi",
-        "shounen",
-        "isekai"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Ecchi",
+        "Shounen",
+        "Isekai"
+      ],
+      "slug": "the-start-of-a-stunning-and-feisty-master-a-system-with-ten-pounds-of-rebellion",
+      "source_url": "https://s1.shinigami.mx/series/57995ce2-d63c-44ba-8f24-714e02624986",
+      "status": "Ongoing",
+      "latest_chapter": 63,
+      "updated_at": "2026-12-26T17:01:03Z",
+      "cover_url": "api/komik/The Start of a Stunning and Feisty Master A System with Ten Pounds of Rebellion/Label/cover.jpg",
+      "description": "Komedi + Sistem Transmigrasi. Namaku Xia Chi. Awalnya aku berpikir bahwa empat tuan wanita akan bertindak sebagai pengawalku dalam perjalanan menjadi dewa, tapi aku tidak tahu, masing-masing dari mereka memiliki motif tersembunyinya masing-"
     },
     {
       "title": "Zero Chronicle of the Nine Cloud Dreams",
       "folder": "Zero Chronicle of the Nine Cloud Dreams",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "835454ca-d058-4150-91fa-9b1b0261629e",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795695164963_o8pb13.webp",
-      "total_chapters": 63,
+      "cover": "api/komik/Zero Chronicle of the Nine Cloud Dreams/Label/cover.jpg",
+      "total_chapters": 66,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -40495,18 +40522,25 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "zero-chronicle-of-the-nine-cloud-dreams",
+      "source_url": "https://s1.shinigami.mx/series/835454ca-d058-4150-91fa-9b1b0261629e",
+      "status": "Ongoing",
+      "latest_chapter": 66,
+      "updated_at": "2026-12-26T17:01:16Z",
+      "cover_url": "api/komik/Zero Chronicle of the Nine Cloud Dreams/Label/cover.jpg",
+      "description": "Yang Soyu yang sangat arogan tiba-tiba ditarik ke dunia paralel melalui mimpinya oleh seorang master bela diri. Di dunia yang dipenuhi manusia super dan monster mutasi tersebut, ia dan rekannya yang sinis, Kara, ditugaskan memburu seekor na"
     },
     {
       "title": "Male God, Your Persona Has Collapsed!",
       "folder": "Male God, Your Persona Has Collapsed!",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "6c017c38-2f52-46b7-928c-2c8ea01c4cf2",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1790090880038_zirudb.webp",
+      "cover": "api/komik/Male God, Your Persona Has Collapsed!/Kode/cover.jpg",
       "total_chapters": 62,
       "base": "komik",
       "bucket": "komik",
@@ -40515,13 +40549,19 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen"
       ],
-      "latest_chapter": 63
+      "latest_chapter": 63,
+      "slug": "male-god-your-persona-has-collapsed",
+      "source_url": "https://s1.shinigami.mx/series/6c017c38-2f52-46b7-928c-2c8ea01c4cf2",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T17:01:29Z",
+      "cover_url": "api/komik/Male God, Your Persona Has Collapsed!/Kode/cover.jpg",
+      "description": "“Kembali ke Masa Kuliah” Setelah terlahir kembali ke masa kuliahnya, Zhou Yuwen menyadari betapa pentingnya citra diri dalam menentukan masa depan. Dengan pengalaman hidup dari masa lalu, kini ia tampil sebagai sosok yang dewasa, berbakat, "
     },
     {
       "title": "Become The Lord Of Cthulhu",
@@ -40934,19 +40974,29 @@
       "manga_id": "c2049160-e927-4b28-9f4f-9a7ba6aaa5c3",
       "title": "The New Hire Is the Demon Lord",
       "folder": "The New Hire Is the Demon Lord",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1774518483299_kwmlri.jpg",
+      "cover": "api/komik/The New Hire Is the Demon Lord/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Fantasy",
+        "Seinen"
       ],
       "rating": "7",
       "total_chapters": 60,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-new-hire-is-the-demon-lord",
+      "source_url": "https://s1.shinigami.mx/series/c2049160-e927-4b28-9f4f-9a7ba6aaa5c3",
+      "status": "Ongoing",
+      "latest_chapter": 60,
+      "updated_at": "2026-12-26T17:00:24Z",
+      "cover_url": "api/komik/The New Hire Is the Demon Lord/Label/cover.jpg",
+      "description": "Dullahan, penguasa setan yang pernah mengintimidasi dunia, akhirnya bangkit kembali di Korea modern saat ini, bersemangat untuk membalas dendam terhadap pahlawan yang mengalahkannya berabad-abad yang lalu. Tetapi semua yang dia dapat temuka"
     },
     {
       "manga_id": "44d9d71c-70a4-4049-8772-5bca74919cf0",
@@ -41256,20 +41306,34 @@
       "manga_id": "9a355838-8d1e-4158-9b43-1ea62513a29f",
       "title": "The 100 Curses of Illeston Mansion",
       "folder": "The 100 Curses of Illeston Mansion",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787067486863_2b5ap5.webp",
+      "cover": "api/Komik1/The 100 Curses of Illeston Mansion/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Horror",
+        "Supernatural",
+        "Isekai",
+        "Mystery",
+        "Josei"
       ],
       "rating": "7",
       "total_chapters": 60,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "latest_chapter": 60
+      "latest_chapter": 60,
+      "slug": "the-100-curses-of-illeston-mansion",
+      "source_url": "https://s1.shinigami.mx/series/9a355838-8d1e-4158-9b43-1ea62513a29f",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T17:00:09Z",
+      "cover_url": "api/Komik1/The 100 Curses of Illeston Mansion/kode/cover.jpg",
+      "description": "Tidak hanya merasuk ke dalam webtoon fantasi yang diproduksi secara massal, tetapi aku juga seorang ‘necromancer’ yang mengorbankan dirinya demi tokoh utama… . Tidak ada yang bisa kulakukan. Aku mungkin bukan seorang nona muda bangsawan yan"
     },
     {
       "manga_id": "42f88e95-c8b0-46ea-8bf4-c7d88167b205",
@@ -41439,19 +41503,29 @@
       "manga_id": "f69ed4ec-9de8-4c57-99c2-e47d9c00ea23",
       "title": "The Immoral Duke Needs to Be Homeschooled",
       "folder": "The Immoral Duke Needs to Be Homeschooled",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1779097690071_7mkovo.jpg",
+      "cover": "api/komik/The Immoral Duke Needs to Be Homeschooled/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Drama",
+        "Isekai",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 58,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-immoral-duke-needs-to-be-homeschooled",
+      "source_url": "https://s1.shinigami.mx/series/f69ed4ec-9de8-4c57-99c2-e47d9c00ea23",
+      "status": "Ongoing",
+      "latest_chapter": 58,
+      "updated_at": "2026-12-26T16:59:42Z",
+      "cover_url": "api/komik/The Immoral Duke Needs to Be Homeschooled/Label/cover.jpg",
+      "description": "Estella Margaret Montiel adalah seorang pengasuh yang setia bagi Keluarga Bertha. Namun, saat ini ia dihadapkan pada masalah yang jauh lebih mendesak daripada pelajaran matematika atau tata bahasa. Ia tahu bahwa saudara tiri murid-muridnya,"
     },
     {
       "title": "Asura",
@@ -43024,9 +43098,9 @@
     {
       "title": "VR Hero",
       "folder": "VR Hero",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d14a0398-e496-42af-8d25-e6213469d673",
-      "cover": "https://cdn.shinigami.gg/assets/cover/ee3ef8607192.jpeg",
+      "cover": "api/komik/VR Hero/Label/cover.jpg",
       "total_chapters": 52,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -43035,12 +43109,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama"
+      ],
+      "slug": "vr-hero",
+      "source_url": "https://s1.shinigami.mx/series/d14a0398-e496-42af-8d25-e6213469d673",
+      "status": "Ongoing",
+      "latest_chapter": 63,
+      "updated_at": "2026-12-26T17:01:41Z",
+      "cover_url": "api/komik/VR Hero/Label/cover.jpg",
+      "description": "Tokoh utama yang memiliki kehidupan yang sangat buruk di kehidupan nyata mengalami perubahan 180 derajat keadaannya setelah memasuki dunia maya Bitworld Manjae sebenarnya membayar harga yang lumayan bahkan jika dia senang telah menjadi yang"
     },
     {
       "manga_id": "270ec17b-367a-4ace-8cae-4e562b7863d5",
@@ -88220,5 +88301,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T16:59:31Z"
+  "updated_at": "2026-12-26T17:01:52Z"
 }
