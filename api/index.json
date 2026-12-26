@@ -458,14 +458,19 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 44,
-      "source": "shinigami",
+      "total_chapters": 45,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 44,
       "kode_dir": "kode",
-      "kind": "Manhwa",
-      "updated_at": "2026-12-26T06:08:48Z"
+      "kind": "Comic",
+      "updated_at": "2026-12-26T08:24:41Z",
+      "slug": "im-going-to-become-the-dark-dukes-family",
+      "source_url": "https://luacomic.org/series/im-going-to-become-the-dark-dukes-family",
+      "status": "Ongoing",
+      "cover_url": "https://assets.shngm.id/thumbnail/cover/banner_1782980007895_0qju03.jpg",
+      "is_new": true
     },
     {
       "title": "My Healing Skill Can Copy Anything, so I Conquered the Abyss",
@@ -20293,12 +20298,18 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 64,
-      "source": "komik",
+      "total_chapters": 65,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "i-live-with-my-villain-uncle",
+      "source_url": "https://luacomic.org/series/i-live-with-my-villain-uncle",
+      "status": "Hiatus",
+      "cover_url": "api/komik/I Live With My Villain Uncle/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:24:20Z"
     },
     {
       "manga_id": "9ca99b94-0852-444a-916b-3e06d97ca0d3",
@@ -24059,12 +24070,18 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 48,
-      "source": "komik",
+      "total_chapters": 49,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "i-faked-a-pregnancy-but-my-husband-returned",
+      "source_url": "https://luacomic.org/series/i-faked-a-pregnancy-but-my-husband-returned",
+      "status": "Hiatus",
+      "cover_url": "api/komik/I Faked a Pregnancy, but My Husband Returned/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:24:30Z"
     },
     {
       "manga_id": "23fc27b2-aa1e-4975-a278-447a29c9a06c",
@@ -24911,7 +24928,7 @@
       "manga_id": "fb324635-d138-451e-8e24-8feca0bb6380",
       "title": "The Forgotten Field",
       "folder": "The Forgotten Field",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1778066820299_u9y9xp.webp",
+      "cover": "api/komik/The Forgotten Field/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
         "thriller",
@@ -24919,11 +24936,17 @@
       ],
       "rating": "7",
       "total_chapters": 44,
-      "source": "Komik1",
+      "source": "luacomic",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "the-forgotten-field",
+      "source_url": "https://luacomic.org/series/the-forgotten-field",
+      "status": "Ongoing",
+      "cover_url": "api/komik/The Forgotten Field/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:25:00Z"
     },
     {
       "manga_id": "cf23cfe6-78a4-4ed4-b6ae-abc166af03f0",
@@ -27631,12 +27654,18 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 35,
-      "source": "komik",
+      "total_chapters": 36,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "erica-when-a-friend-is-obsessed-with-me",
+      "source_url": "https://luacomic.org/series/erica-when-a-friend-is-obsessed-with-me",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Erica, When a Friend Is Obsessed With Me/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:24:51Z"
     },
     {
       "manga_id": "a038e647-00f8-43bd-8558-4cd562cbde62",
@@ -35558,6 +35587,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T08:24:13Z",
+  "updated_at": "2026-12-26T08:25:07Z",
   "home_new_highlight": true
 }
