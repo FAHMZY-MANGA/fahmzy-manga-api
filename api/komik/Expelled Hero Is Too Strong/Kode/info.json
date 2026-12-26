@@ -1,34 +1,21 @@
 {
-  "manga_id": "35771b08-5d9e-4633-af81-f61c1c581ccb",
   "title": "Expelled Hero Is Too Strong",
   "folder": "Expelled Hero Is Too Strong",
-  "cover": "api/komik/Expelled Hero Is Too Strong/Label/cover.jpg",
-  "country_id": "KR",
-  "genres": [
-    "action",
-    "adventure",
-    "fantasy",
-    "martial arts",
-    "drama",
-    "shounen"
-  ],
-  "rating": "7",
-  "description": "Yu Jihan kamu tidak berguna Dengan katakata kasar itu Yu Jihan anggota berdedikasi dari guild bergengsi Keroes dan elit Partai Kim Hyuntae tibatiba diusir Setelah tujuh tahun mengabdi dia hanya menerima pesangon sebesar 10 juta won Tapi Yu Jihan memiliki kemampuan unik Sampling yang memungkinkan dia melihat probabilitas Kemungkinan Persekutuan Sangat Menyenangkan berkembang menjadi serikat besar 99 Aku pasti akan melampaui kalian semua",
-  "total_chapters": 70,
+  "manga_id": "35771b08-5d9e-4633-af81-f61c1c581ccb",
   "chapters": [
     {
       "chapter_id": "b67cd7db-71fc-4b96-bbbe-76ee13837ce3",
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "total_pages": 58
+      "total_pages": 0
     },
     {
       "chapter_id": "20ef3990-0b58-4d02-9e5d-92540376b81d",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "total_pages": 47
+      "total_pages": 0
     },
     {
       "chapter_id": "05311902-9f6f-4103-9dbe-a8aac39ac3e1",
@@ -506,5 +493,9 @@
       "folder": "cp70",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 70,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/cover/809a251bcf65.jpeg"
 }
