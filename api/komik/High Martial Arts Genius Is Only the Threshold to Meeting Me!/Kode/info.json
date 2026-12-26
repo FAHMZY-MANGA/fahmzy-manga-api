@@ -2,7 +2,7 @@
   "manga_id": "4ef2de39-1d9d-4556-8df9-87079f3d207a",
   "title": "High Martial Arts Genius Is Only the Threshold to Meeting Me!",
   "folder": "High Martial Arts Genius Is Only the Threshold to Meeting Me!",
-  "cover": "api/komik/High Martial Arts Genius Is Only the Threshold to Meeting Me!/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1773040563512_w6ha8e.png",
   "country_id": "CN",
   "genres": [
     "action",
@@ -12,7 +12,7 @@
   ],
   "rating": "7",
   "description": "Pernahkah kau melihat raksasa setinggi seratus meter berjalan santai di tengah kota manusia modern? Pernahkah kau membayangkan seekor burung ilahi yang membawa malapetaka dunia, tinggal di atas cakrawala, terus-menerus memandang ke bumi? Pernahkah kau mendengar tentang peradaban yang menyebut dirinya Dewa, datang dari sisi jauh bintang-bintang? Pernahkah kau mengunjungi web Soulscans selaku yang mengerjakan? Sejak tahun pertama SMA, Chen Du mengalami mimpi yang sama setiap hari. Dalam mimpi itu, ada sebuah kristal biru. Setelah 30 detik, gelombang monster muncul. Monster-monster ini memiliki satu tujuan yang sama: menghancurkan kristal tersebut. Selama 2 tahun dia jatuh koma, kemudian setelah itu kembali ke sekolah untuk mendominasi dan menorehkan pencapaian.",
-  "total_chapters": 44,
+  "total_chapters": 48,
   "chapters": [
     {
       "chapter_id": "4286fb4e-e76b-4a24-9f9f-3e2db60cce8b",
@@ -321,6 +321,36 @@
       "label": "Chapter 44",
       "folder": "cp44",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "9ec8e644-4b11-41c1-aea1-2dad66222cf2",
+      "chapter_number": 45,
+      "label": "Chapter 45",
+      "folder": "cp45",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "31d177fa-f7ec-499b-b745-b652516ad4c3",
+      "chapter_number": 46,
+      "label": "Chapter 46",
+      "folder": "cp46",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0e1fbcbe-60cf-4b7c-b619-6d1bfe3a343a",
+      "chapter_number": 47,
+      "label": "Chapter 47",
+      "folder": "cp47",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "908dba46-c820-4b32-b6ca-e8da057d680c",
+      "chapter_number": 48,
+      "label": "Chapter 48",
+      "folder": "cp48",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T21:26:46Z"
 }
