@@ -1,496 +1,908 @@
 {
   "title": "Ore dake Fuguu Skill no Isekai Shoukan Hangyakuki",
-  "cover": "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/1.webp",
-  "source": "komiknesia.web.id",
+  "cover": "api/komik/Ore dake Fuguu Skill no Isekai Shoukan Hangyakuki/kode/cover.jpg",
+  "source": "komiknesia",
   "chapters": [
     {
-      "id": "cp119",
-      "no": 119,
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-1/",
+      "date": "November 29, 2022"
+    },
+    {
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-2/",
+      "date": "November 29, 2022"
+    },
+    {
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-3/",
+      "date": "November 29, 2022"
+    },
+    {
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-4/",
+      "date": "Desember 4, 2022"
+    },
+    {
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-5/",
+      "date": "Desember 6, 2022"
+    },
+    {
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-6/",
+      "date": "Desember 14, 2022"
+    },
+    {
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-7/",
+      "date": "Desember 14, 2022"
+    },
+    {
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-8/",
+      "date": "Desember 14, 2022"
+    },
+    {
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-9/",
+      "date": "Desember 14, 2022"
+    },
+    {
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-10/",
+      "date": "Desember 14, 2022"
+    },
+    {
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-11/",
+      "date": "Desember 14, 2022"
+    },
+    {
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-12/",
+      "date": "Desember 15, 2022"
+    },
+    {
+      "chapter_number": 13,
+      "label": "Chapter 13",
+      "folder": "cp13",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-13/",
+      "date": "Desember 15, 2022"
+    },
+    {
+      "chapter_number": 14,
+      "label": "Chapter 14",
+      "folder": "cp14",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-14/",
+      "date": "Desember 19, 2022"
+    },
+    {
+      "chapter_number": 15,
+      "label": "Chapter 15",
+      "folder": "cp15",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-15/",
+      "date": "Desember 26, 2022"
+    },
+    {
+      "chapter_number": 16,
+      "label": "Chapter 16",
+      "folder": "cp16",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-16/",
+      "date": "Desember 26, 2022"
+    },
+    {
+      "chapter_number": 17,
+      "label": "Chapter 17",
+      "folder": "cp17",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-17/",
+      "date": "Desember 29, 2022"
+    },
+    {
+      "chapter_number": 18,
+      "label": "Chapter 18",
+      "folder": "cp18",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-18/",
+      "date": "Januari 11, 2023"
+    },
+    {
+      "chapter_number": 19,
+      "label": "Chapter 19",
+      "folder": "cp19",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-19/",
+      "date": "Januari 17, 2023"
+    },
+    {
+      "chapter_number": 20,
+      "label": "Chapter 20",
+      "folder": "cp20",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-20/",
+      "date": "Januari 24, 2023"
+    },
+    {
+      "chapter_number": 21,
+      "label": "Chapter 21",
+      "folder": "cp21",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-21/",
+      "date": "Januari 31, 2023"
+    },
+    {
+      "chapter_number": 22,
+      "label": "Chapter 22",
+      "folder": "cp22",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-22/",
+      "date": "Februari 7, 2023"
+    },
+    {
+      "chapter_number": 23,
+      "label": "Chapter 23",
+      "folder": "cp23",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-23/",
+      "date": "Februari 14, 2023"
+    },
+    {
+      "chapter_number": 24,
+      "label": "Chapter 24",
+      "folder": "cp24",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-24/",
+      "date": "Februari 21, 2023"
+    },
+    {
+      "chapter_number": 25,
+      "label": "Chapter 25",
+      "folder": "cp25",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-25/",
+      "date": "Maret 8, 2023"
+    },
+    {
+      "chapter_number": 26,
+      "label": "Chapter 26",
+      "folder": "cp26",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-26/",
+      "date": "Maret 8, 2023"
+    },
+    {
+      "chapter_number": 28,
+      "label": "Chapter 28",
+      "folder": "cp28",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-28/",
+      "date": "Maret 28, 2023"
+    },
+    {
+      "chapter_number": 29,
+      "label": "Chapter 29",
+      "folder": "cp29",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-29/",
+      "date": "Maret 28, 2023"
+    },
+    {
+      "chapter_number": 30,
+      "label": "Chapter 30",
+      "folder": "cp30",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-30/",
+      "date": "April 16, 2023"
+    },
+    {
+      "chapter_number": 31,
+      "label": "Chapter 31",
+      "folder": "cp31",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-31/",
+      "date": "April 24, 2023"
+    },
+    {
+      "chapter_number": 32,
+      "label": "Chapter 32",
+      "folder": "cp32",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-32/",
+      "date": "Mei 2, 2023"
+    },
+    {
+      "chapter_number": 33,
+      "label": "Chapter 33",
+      "folder": "cp33",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-33/",
+      "date": "Mei 5, 2023"
+    },
+    {
+      "chapter_number": 34,
+      "label": "Chapter 34",
+      "folder": "cp34",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-34/",
+      "date": "Mei 11, 2023"
+    },
+    {
+      "chapter_number": 35,
+      "label": "Chapter 35",
+      "folder": "cp35",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-35/",
+      "date": "Mei 26, 2023"
+    },
+    {
+      "chapter_number": 36,
+      "label": "Chapter 36",
+      "folder": "cp36",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-36/",
+      "date": "Juni 5, 2023"
+    },
+    {
+      "chapter_number": 37,
+      "label": "Chapter 37",
+      "folder": "cp37",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-37/",
+      "date": "Juni 19, 2023"
+    },
+    {
+      "chapter_number": 38,
+      "label": "Chapter 38",
+      "folder": "cp38",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-38/",
+      "date": "Juni 24, 2023"
+    },
+    {
+      "chapter_number": 39,
+      "label": "Chapter 39",
+      "folder": "cp39",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-39/",
+      "date": "Juli 4, 2023"
+    },
+    {
+      "chapter_number": 40,
+      "label": "Chapter 40",
+      "folder": "cp40",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-40/",
+      "date": "Juli 12, 2023"
+    },
+    {
+      "chapter_number": 41,
+      "label": "Chapter 41",
+      "folder": "cp41",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-41/",
+      "date": "Juli 18, 2023"
+    },
+    {
+      "chapter_number": 42,
+      "label": "Chapter 42",
+      "folder": "cp42",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-42/",
+      "date": "Juli 27, 2023"
+    },
+    {
+      "chapter_number": 43,
+      "label": "Chapter 43",
+      "folder": "cp43",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-43/",
+      "date": "Agustus 3, 2023"
+    },
+    {
+      "chapter_number": 44,
+      "label": "Chapter 44",
+      "folder": "cp44",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-44/",
+      "date": "November 12, 2023"
+    },
+    {
+      "chapter_number": 45,
+      "label": "Chapter 45",
+      "folder": "cp45",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-45/",
+      "date": "November 12, 2023"
+    },
+    {
+      "chapter_number": 46,
+      "label": "Chapter 46",
+      "folder": "cp46",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-46/",
+      "date": "Desember 23, 2023"
+    },
+    {
+      "chapter_number": 47,
+      "label": "Chapter 47",
+      "folder": "cp47",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-47/",
+      "date": "Maret 17, 2024"
+    },
+    {
+      "chapter_number": 48,
+      "label": "Chapter 48",
+      "folder": "cp48",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-48/",
+      "date": "Maret 17, 2024"
+    },
+    {
+      "chapter_number": 49,
+      "label": "Chapter 49",
+      "folder": "cp49",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-49/",
+      "date": "Maret 17, 2024"
+    },
+    {
+      "chapter_number": 50,
+      "label": "Chapter 50",
+      "folder": "cp50",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-50/",
+      "date": "Maret 18, 2024"
+    },
+    {
+      "chapter_number": 51,
+      "label": "Chapter 51",
+      "folder": "cp51",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-51/",
+      "date": "Agustus 4, 2024"
+    },
+    {
+      "chapter_number": 52,
+      "label": "Chapter 52",
+      "folder": "cp52",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-52/",
+      "date": "Agustus 5, 2024"
+    },
+    {
+      "chapter_number": 53,
+      "label": "Chapter 53",
+      "folder": "cp53",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-53/",
+      "date": "Agustus 6, 2024"
+    },
+    {
+      "chapter_number": 54,
+      "label": "Chapter 54",
+      "folder": "cp54",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-54/",
+      "date": "Agustus 21, 2024"
+    },
+    {
+      "chapter_number": 55,
+      "label": "Chapter 55",
+      "folder": "cp55",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-55/",
+      "date": "Agustus 22, 2024"
+    },
+    {
+      "chapter_number": 56,
+      "label": "Chapter 56",
+      "folder": "cp56",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-56/",
+      "date": "Agustus 23, 2024"
+    },
+    {
+      "chapter_number": 57,
+      "label": "Chapter 57",
+      "folder": "cp57",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-57/",
+      "date": "Agustus 24, 2024"
+    },
+    {
+      "chapter_number": 58,
+      "label": "Chapter 58",
+      "folder": "cp58",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-58/",
+      "date": "September 11, 2024"
+    },
+    {
+      "chapter_number": 59,
+      "label": "Chapter 59",
+      "folder": "cp59",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-59/",
+      "date": "September 12, 2024"
+    },
+    {
+      "chapter_number": 60,
+      "label": "Chapter 60",
+      "folder": "cp60",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-60/",
+      "date": "Oktober 8, 2024"
+    },
+    {
+      "chapter_number": 61,
+      "label": "Chapter 61",
+      "folder": "cp61",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-61/",
+      "date": "Oktober 10, 2024"
+    },
+    {
+      "chapter_number": 62,
+      "label": "Chapter 62",
+      "folder": "cp62",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-62/",
+      "date": "Oktober 11, 2024"
+    },
+    {
+      "chapter_number": 63,
+      "label": "Chapter 63",
+      "folder": "cp63",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-63/",
+      "date": "Oktober 12, 2024"
+    },
+    {
+      "chapter_number": 64,
+      "label": "Chapter 64",
+      "folder": "cp64",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-64/",
+      "date": "Oktober 17, 2024"
+    },
+    {
+      "chapter_number": 65,
+      "label": "Chapter 65",
+      "folder": "cp65",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-65/",
+      "date": "Oktober 19, 2024"
+    },
+    {
+      "chapter_number": 66,
+      "label": "Chapter 66",
+      "folder": "cp66",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-66/",
+      "date": "Oktober 28, 2024"
+    },
+    {
+      "chapter_number": 67,
+      "label": "Chapter 67",
+      "folder": "cp67",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-67/",
+      "date": "Oktober 31, 2024"
+    },
+    {
+      "chapter_number": 68,
+      "label": "Chapter 68",
+      "folder": "cp68",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-68/",
+      "date": "November 2, 2024"
+    },
+    {
+      "chapter_number": 69,
+      "label": "Chapter 69",
+      "folder": "cp69",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-69/",
+      "date": "November 3, 2024"
+    },
+    {
+      "chapter_number": 70,
+      "label": "Chapter 70",
+      "folder": "cp70",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-70/",
+      "date": "November 8, 2024"
+    },
+    {
+      "chapter_number": 71,
+      "label": "Chapter 71",
+      "folder": "cp71",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-71/",
+      "date": "November 12, 2024"
+    },
+    {
+      "chapter_number": 72,
+      "label": "Chapter 72",
+      "folder": "cp72",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-72/",
+      "date": "November 29, 2024"
+    },
+    {
+      "chapter_number": 73,
+      "label": "Chapter 73",
+      "folder": "cp73",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-73/",
+      "date": "Desember 1, 2024"
+    },
+    {
+      "chapter_number": 74,
+      "label": "Chapter 74",
+      "folder": "cp74",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-74/",
+      "date": "Desember 1, 2024"
+    },
+    {
+      "chapter_number": 75,
+      "label": "Chapter 75",
+      "folder": "cp75",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-75/",
+      "date": "Desember 2, 2024"
+    },
+    {
+      "chapter_number": 76,
+      "label": "Chapter 76",
+      "folder": "cp76",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-76/",
+      "date": "Mei 9, 2025"
+    },
+    {
+      "chapter_number": 77,
+      "label": "Chapter 77",
+      "folder": "cp77",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-77/",
+      "date": "Desember 6, 2024"
+    },
+    {
+      "chapter_number": 78,
+      "label": "Chapter 78",
+      "folder": "cp78",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-78/",
+      "date": "Desember 6, 2024"
+    },
+    {
+      "chapter_number": 79,
+      "label": "Chapter 79",
+      "folder": "cp79",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-79/",
+      "date": "Desember 7, 2024"
+    },
+    {
+      "chapter_number": 80,
+      "label": "Chapter 80",
+      "folder": "cp80",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-80/",
+      "date": "Desember 8, 2024"
+    },
+    {
+      "chapter_number": 81,
+      "label": "Chapter 81",
+      "folder": "cp81",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-81/",
+      "date": "Desember 9, 2024"
+    },
+    {
+      "chapter_number": 82,
+      "label": "Chapter 82",
+      "folder": "cp82",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-82/",
+      "date": "Januari 4, 2025"
+    },
+    {
+      "chapter_number": 83,
+      "label": "Chapter 83",
+      "folder": "cp83",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-83/",
+      "date": "Januari 7, 2025"
+    },
+    {
+      "chapter_number": 84,
+      "label": "Chapter 84",
+      "folder": "cp84",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-84/",
+      "date": "Januari 9, 2025"
+    },
+    {
+      "chapter_number": 85,
+      "label": "Chapter 85",
+      "folder": "cp85",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-85/",
+      "date": "Januari 12, 2025"
+    },
+    {
+      "chapter_number": 86,
+      "label": "Chapter 86",
+      "folder": "cp86",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-86/",
+      "date": "Januari 13, 2025"
+    },
+    {
+      "chapter_number": 87,
+      "label": "Chapter 87",
+      "folder": "cp87",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-87/",
+      "date": "Januari 15, 2025"
+    },
+    {
+      "chapter_number": 88,
+      "label": "Chapter 88",
+      "folder": "cp88",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-88/",
+      "date": "Januari 16, 2025"
+    },
+    {
+      "chapter_number": 89,
+      "label": "Chapter 89",
+      "folder": "cp89",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-89/",
+      "date": "Januari 20, 2025"
+    },
+    {
+      "chapter_number": 90,
+      "label": "Chapter 90",
+      "folder": "cp90",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-90/",
+      "date": "Januari 22, 2025"
+    },
+    {
+      "chapter_number": 91,
+      "label": "Chapter 91",
+      "folder": "cp91",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-91/",
+      "date": "Januari 23, 2025"
+    },
+    {
+      "chapter_number": 92,
+      "label": "Chapter 92",
+      "folder": "cp92",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-92/",
+      "date": "Januari 27, 2025"
+    },
+    {
+      "chapter_number": 93,
+      "label": "Chapter 93",
+      "folder": "cp93",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-93/",
+      "date": "Januari 31, 2025"
+    },
+    {
+      "chapter_number": 94,
+      "label": "Chapter 94",
+      "folder": "cp94",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-94/",
+      "date": "Februari 2, 2025"
+    },
+    {
+      "chapter_number": 95,
+      "label": "Chapter 95",
+      "folder": "cp95",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-95/",
+      "date": "Februari 8, 2025"
+    },
+    {
+      "chapter_number": 96,
+      "label": "Chapter 96",
+      "folder": "cp96",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-96/",
+      "date": "Februari 14, 2025"
+    },
+    {
+      "chapter_number": 97,
+      "label": "Chapter 97",
+      "folder": "cp97",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-97/",
+      "date": "Februari 16, 2025"
+    },
+    {
+      "chapter_number": 98,
+      "label": "Chapter 98",
+      "folder": "cp98",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-98/",
+      "date": "Februari 17, 2025"
+    },
+    {
+      "chapter_number": 99,
+      "label": "Chapter 99",
+      "folder": "cp99",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-99/",
+      "date": "Februari 22, 2025"
+    },
+    {
+      "chapter_number": 100,
+      "label": "Chapter 100",
+      "folder": "cp100",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-100/",
+      "date": "Februari 23, 2025"
+    },
+    {
+      "chapter_number": 101,
+      "label": "Chapter 101",
+      "folder": "cp101",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-101/",
+      "date": "Februari 24, 2025"
+    },
+    {
+      "chapter_number": 102,
+      "label": "Chapter 102",
+      "folder": "cp102",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-102/",
+      "date": "Maret 6, 2025"
+    },
+    {
+      "chapter_number": 103,
+      "label": "Chapter 103",
+      "folder": "cp103",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-103/",
+      "date": "Maret 9, 2025"
+    },
+    {
+      "chapter_number": 104,
+      "label": "Chapter 104",
+      "folder": "cp104",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-104/",
+      "date": "Maret 12, 2025"
+    },
+    {
+      "chapter_number": 105,
+      "label": "Chapter 105",
+      "folder": "cp105",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-105/",
+      "date": "Maret 17, 2025"
+    },
+    {
+      "chapter_number": 106,
+      "label": "Chapter 106",
+      "folder": "cp106",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-106/",
+      "date": "Maret 21, 2025"
+    },
+    {
+      "chapter_number": 107,
+      "label": "Chapter 107",
+      "folder": "cp107",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-107/",
+      "date": "Maret 25, 2025"
+    },
+    {
+      "chapter_number": 108,
+      "label": "Chapter 108",
+      "folder": "cp108",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-108/",
+      "date": "Maret 27, 2025"
+    },
+    {
+      "chapter_number": 109,
+      "label": "Chapter 109",
+      "folder": "cp109",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-109/",
+      "date": "April 2, 2025"
+    },
+    {
+      "chapter_number": 110,
+      "label": "Chapter 110",
+      "folder": "cp110",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-110/",
+      "date": "April 5, 2025"
+    },
+    {
+      "chapter_number": 111,
+      "label": "Chapter 111",
+      "folder": "cp111",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-111/",
+      "date": "April 6, 2025"
+    },
+    {
+      "chapter_number": 112,
+      "label": "Chapter 112",
+      "folder": "cp112",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-112/",
+      "date": "April 8, 2025"
+    },
+    {
+      "chapter_number": 113,
+      "label": "Chapter 113",
+      "folder": "cp113",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-113/",
+      "date": "April 13, 2025"
+    },
+    {
+      "chapter_number": 114,
+      "label": "Chapter 114",
+      "folder": "cp114",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-114/",
+      "date": "April 14, 2025"
+    },
+    {
+      "chapter_number": 115,
+      "label": "Chapter 115",
+      "folder": "cp115",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-115/",
+      "date": "Mei 13, 2025"
+    },
+    {
+      "chapter_number": 116,
+      "label": "Chapter 116",
+      "folder": "cp116",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-116/",
+      "date": "Mei 13, 2025"
+    },
+    {
+      "chapter_number": 117,
+      "label": "Chapter 117",
+      "folder": "cp117",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-117/",
+      "date": "Mei 13, 2025"
+    },
+    {
+      "chapter_number": 118,
+      "label": "Chapter 118",
+      "folder": "cp118",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-118/",
+      "date": "Mei 15, 2025"
+    },
+    {
       "chapter_number": 119,
-      "title": "Chapter 119",
-      "date": "2026-12-14",
-      "thumb": "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/13.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/14.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/15.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/16.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/17.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/18.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/19.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/20.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/13.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/14.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/15.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/16.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/17.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/18.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/19.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/119/2026-12-14/20.webp"
-      ]
+      "label": "Chapter 119",
+      "folder": "cp119",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-119/",
+      "date": "Desember 14, 2026"
     },
     {
-      "id": "cp120",
-      "no": 120,
       "chapter_number": 120,
-      "title": "Chapter 120",
-      "date": "2026-12-14",
-      "thumb": "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/13.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/14.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/15.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/16.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/17.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/18.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/19.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/20.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/21.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/13.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/14.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/15.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/16.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/17.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/18.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/19.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/20.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/120/2026-12-14/21.webp"
-      ]
+      "label": "Chapter 120",
+      "folder": "cp120",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-120/",
+      "date": "Desember 14, 2026"
     },
     {
-      "id": "cp121",
-      "no": 121,
       "chapter_number": 121,
-      "title": "Chapter 121",
-      "date": "2026-12-14",
-      "thumb": "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/13.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/14.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/15.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/16.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/17.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/18.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/19.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/20.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/21.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/13.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/14.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/15.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/16.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/17.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/18.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/19.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/20.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/121/2026-12-14/21.webp"
-      ]
+      "label": "Chapter 121",
+      "folder": "cp121",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-121/",
+      "date": "Desember 14, 2026"
     },
     {
-      "id": "cp122",
-      "no": 122,
       "chapter_number": 122,
-      "title": "Chapter 122",
-      "date": "2026-12-15",
-      "thumb": "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/1.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/2.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/3.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/4.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/5.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/6.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/7.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/8.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/9.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/10.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/11.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/12.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/13.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/14.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/15.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/16.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/17.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/18.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/19.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/20.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/21.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/1.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/2.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/3.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/4.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/5.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/6.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/7.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/8.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/9.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/10.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/11.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/12.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/13.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/14.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/15.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/16.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/17.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/18.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/19.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/20.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/122/2026-12-15/21.webp"
-      ]
+      "label": "Chapter 122",
+      "folder": "cp122",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-122/",
+      "date": "Desember 15, 2026"
     },
     {
-      "id": "cp123",
-      "no": 123,
       "chapter_number": 123,
-      "title": "Chapter 123",
-      "date": "2026-12-15",
-      "thumb": "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/1.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/2.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/3.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/4.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/5.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/6.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/7.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/8.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/9.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/10.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/11.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/12.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/13.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/14.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/15.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/16.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/17.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/18.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/19.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/20.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/21.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/1.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/2.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/3.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/4.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/5.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/6.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/7.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/8.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/9.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/10.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/11.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/12.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/13.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/14.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/15.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/16.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/17.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/18.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/19.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/20.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/123/2026-12-15/21.webp"
-      ]
+      "label": "Chapter 123",
+      "folder": "cp123",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-123/",
+      "date": "Desember 15, 2026"
     },
     {
-      "id": "cp124",
-      "no": 124,
       "chapter_number": 124,
-      "title": "Chapter 124",
-      "date": "2026-12-15",
-      "thumb": "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/1.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/2.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/3.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/4.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/5.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/6.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/7.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/8.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/9.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/10.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/11.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/12.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/13.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/14.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/15.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/16.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/17.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/18.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/19.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/20.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/21.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/1.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/2.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/3.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/4.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/5.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/6.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/7.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/8.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/9.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/10.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/11.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/12.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/13.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/14.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/15.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/16.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/17.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/18.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/19.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/20.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/124/2026-12-15/21.webp"
-      ]
+      "label": "Chapter 124",
+      "folder": "cp124",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-124/",
+      "date": "Desember 15, 2026"
     },
     {
-      "id": "cp125",
-      "no": 125,
       "chapter_number": 125,
-      "title": "Chapter 125",
-      "date": "2026-12-16",
-      "thumb": "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/1.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/2.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/3.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/4.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/5.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/6.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/7.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/8.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/9.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/10.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/11.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/12.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/13.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/14.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/15.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/16.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/17.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/18.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/19.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/20.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/21.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/1.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/2.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/3.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/4.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/5.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/6.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/7.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/8.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/9.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/10.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/11.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/12.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/13.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/14.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/15.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/16.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/17.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/18.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/19.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/20.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/125/2026-12-16/21.webp"
-      ]
+      "label": "Chapter 125",
+      "folder": "cp125",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-125/",
+      "date": "Desember 16, 2026"
     },
     {
-      "id": "cp126",
-      "no": 126,
       "chapter_number": 126,
-      "title": "Chapter 126",
-      "date": "2026-12-16",
-      "thumb": "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/1.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/2.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/3.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/4.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/5.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/6.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/7.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/8.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/9.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/10.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/11.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/12.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/13.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/14.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/15.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/16.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/17.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/18.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/19.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/20.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/21.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/1.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/2.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/3.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/4.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/5.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/6.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/7.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/8.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/9.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/10.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/11.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/12.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/13.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/14.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/15.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/16.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/17.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/18.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/19.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/20.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/126/2026-12-16/21.webp"
-      ]
+      "label": "Chapter 126",
+      "folder": "cp126",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-126/",
+      "date": "Desember 16, 2026"
     },
     {
-      "id": "cp127",
-      "no": 127,
       "chapter_number": 127,
-      "title": "Chapter 127",
-      "date": "2026-12-16",
-      "thumb": "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/1.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/2.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/3.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/4.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/5.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/6.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/7.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/8.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/9.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/10.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/11.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/12.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/13.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/14.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/15.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/16.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/17.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/18.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/19.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/20.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/21.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/22.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/23.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/1.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/2.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/3.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/4.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/5.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/6.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/7.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/8.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/9.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/10.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/11.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/12.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/13.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/14.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/15.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/16.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/17.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/18.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/19.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/20.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/21.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/22.webp",
-        "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/23.webp"
-      ]
+      "label": "Chapter 127",
+      "folder": "cp127",
+      "chapter_url": "https://komiknesia.web.id/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki-chapter-127/",
+      "date": "Desember 16, 2026"
     }
   ],
-  "total_chapters": 9
+  "total_chapters": 126,
+  "folder": "Ore dake Fuguu Skill no Isekai Shoukan Hangyakuki",
+  "slug": "ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki",
+  "source_url": "https://komiknesia.web.id/manga/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Seinen"
+  ],
+  "description": "Cerita ini mengikuti petualangan pria bernama Kaito yang tiba-tiba dipanggil ke dunia lain dengan kemampuan yang dianggap paling tidak berguna oleh banyak orang, yaitu skill pemalas. Namun, di balik kemampuannya itu, Kaito menemukan cara unik untuk bertahan dan melawan sistem yang ada di dunia barunya dengan menggunakan kemampuan tersebut secara kreatif dan cerdik.",
+  "synopsis": "Cerita ini mengikuti petualangan pria bernama Kaito yang tiba-tiba dipanggil ke dunia lain dengan kemampuan yang dianggap paling tidak berguna oleh banyak orang, yaitu skill pemalas. Namun, di balik kemampuannya itu, Kaito menemukan cara unik untuk bertahan dan melawan sistem yang ada di dunia barunya dengan menggunakan kemampuan tersebut secara kreatif dan cerdik.",
+  "updated_at": "2026-12-26T09:01:23Z",
+  "cover_url": "api/komik/Ore dake Fuguu Skill no Isekai Shoukan Hangyakuki/kode/cover.jpg"
 }
