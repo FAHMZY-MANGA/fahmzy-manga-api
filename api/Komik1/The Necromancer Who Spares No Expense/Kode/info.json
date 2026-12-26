@@ -1,19 +1,7 @@
 {
-  "manga_id": "d8da271a-ca8a-42c9-859e-71e6f8550216",
   "title": "The Necromancer Who Spares No Expense",
   "folder": "The Necromancer Who Spares No Expense",
-  "cover": "api/komik/The Necromancer Who Spares No Expense/Label/cover.jpg",
-  "country_id": "KR",
-  "genres": [
-    "comedy",
-    "action",
-    "adventure",
-    "fantasy",
-    "shounen"
-  ],
-  "rating": "7.5",
-  "description": "Sebuah game realitas virtual yang mereplikasi dunia modern para Hunter dan Gate, bernama Gate Hunter. Di dalamnya, Kim Woojin adalah pemain nomor satu yang tak tertandingi oleh siapa pun. Pemberitahuan: Tahap terakhir, Tahap 6, telah dibuka! Begitu pesan itu muncul, Kim Woojin mendapati dirinya berada di dalam tubuh seorang pewaris konglomerat kaya raya di dalam game. Sayangnya, tubuh tersebut sama sekali tidak memiliki bakat sebagai seorang Hunter. Kekayaan terbesar. Fisik terburuk. ‘Kalau begitu…’ Kekuatan seorang summon tidak ada hubungannya dengan bakat bawaan tuannya. Terlebih lagi, ia bisa membekali para summon miliknya dengan berbagai perlengkapan. Ini adalah kesempatan sempurna untuk memanfaatkan kekayaannya yang melimpah. Dan kelas yang mampu mengendalikan summon dalam jumlah terbanyak adalah… “Necromancer. Tentu saja.” Seorang Necromancer dengan kekayaan seorang pewaris konglomerat kini akan beraksi! “Akan kutunjukkan bagaimana rasanya menghamburkan uang seolah dunia akan kiamat besok!”",
-  "total_chapters": 28,
+  "manga_id": "d8da271a-ca8a-42c9-859e-71e6f8550216",
   "chapters": [
     {
       "chapter_id": "efad5e11-5f9f-444a-84e8-bf0f0e3ccfed",
@@ -210,6 +198,23 @@
       "label": "Chapter 28",
       "folder": "cp28",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "699ed4ec-436e-475d-87bf-443c9e05f860",
+      "chapter_number": 29,
+      "label": "Chapter 29",
+      "folder": "cp29",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "dcb8f164-da29-4c6e-8df2-80436dc0db1c",
+      "chapter_number": 30,
+      "label": "Chapter 30",
+      "folder": "cp30",
+      "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 30,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
