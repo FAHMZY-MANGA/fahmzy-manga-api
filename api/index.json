@@ -18738,7 +18738,7 @@
       "folder": "Overgeared",
       "source": "shinigami",
       "manga_id": "16778db0-17c0-43c4-aa4a-3a4a0df5ec0b",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795913306001_31w1zd.jpg",
+      "cover": "api/komik/Overgeared/kode/cover.jpg",
       "total_chapters": 354,
       "base": "komik",
       "bucket": "komik",
@@ -18747,14 +18747,28 @@
       "rating": "8.8",
       "kind": "Manhwa",
       "latest_chapter": 353,
-      "updated_at": "2026-12-26T06:08:48Z"
+      "updated_at": "2026-12-26T12:35:44Z",
+      "slug": "overgeared",
+      "source_url": "https://s1.shinigami.mx/series/16778db0-17c0-43c4-aa4a-3a4a0df5ec0b",
+      "status": "Ongoing",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Game",
+        "Sci-Fi"
+      ],
+      "cover_url": "api/komik/Overgeared/kode/cover.jpg",
+      "description": "Shin Youngwoo punya kehidupan yang bernasib sial Ia terpaksa bekerja kasar di sebuah tempat kontruksi untuk membayar biaya sekolah dan uang game yang ia gunakan Bahkan ia juga kerja kasar di VR Game yang bernama Satisfy Namun hidupnya mulai"
     },
     {
       "title": "Omniscient Reader’s Viewpoint",
       "folder": "Omniscient Reader’s Viewpoint",
       "source": "shinigami",
       "manga_id": "799eb33b-c086-47a6-b4e0-4516cb87bc77",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795920099150_qta9q7.jpg",
+      "cover": "api/komik/Omniscient Reader’s Viewpoint/kode/cover.jpg",
       "total_chapters": 322,
       "base": "komik",
       "bucket": "komik",
@@ -18763,7 +18777,22 @@
       "rating": "9.4",
       "kind": "Manhwa",
       "latest_chapter": 321,
-      "updated_at": "2026-12-26T06:08:48Z"
+      "updated_at": "2026-12-26T12:36:58Z",
+      "slug": "omniscient-readers-viewpoint",
+      "source_url": "https://s1.shinigami.mx/series/799eb33b-c086-47a6-b4e0-4516cb87bc77",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Shounen",
+        "Psychological",
+        "Mystery"
+      ],
+      "cover_url": "api/komik/Omniscient Reader’s Viewpoint/kode/cover.jpg",
+      "description": "Kim Dokja adalah pekerja kantoran biasa yang minat satusatunya adalah membaca novel web favoritnya Tiga Cara untuk Bertahan dari Kiamat Tetapi ketika novel itu tibatiba menjadi kenyataan dia adalah satusatunya orang yang tahu bagaimana duni"
     },
     {
       "manga_id": "2d8fbbc5-15ec-45ad-8d32-a418db97d93d",
@@ -21632,23 +21661,28 @@
       "folder": "Legend of Star General",
       "source": "shinigami",
       "manga_id": "6073d705-cd8b-4b71-a806-7c6ce6501ed3",
-      "cover": "https://cdn.shinigami.gg/assets/cover/cf1fce92ab4b.png",
+      "cover": "api/komik/Legend of Star General/Kode/cover.jpg",
       "total_chapters": 422,
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 416,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T12:32:56Z",
       "kode_dir": "Kode",
       "country_id": "CN",
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "drama",
-        "school life",
-        "shounen",
-        "sci-fi"
-      ]
+        "Action",
+        "Drama",
+        "School Life",
+        "Shounen",
+        "Sci-Fi"
+      ],
+      "slug": "legend-of-star-general",
+      "source_url": "https://s1.shinigami.mx/series/6073d705-cd8b-4b71-a806-7c6ce6501ed3",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Legend of Star General/Kode/cover.jpg",
+      "description": "Song Yunxiang Jenderal Jiwa Bintang terakhir dari Ras Manusia membawa sistem kembali ke era kampus Ketika remaja ia dibutakan oleh jiwa yang tidak utuh karena ia lemah dan hanya bisa menyaksikan kerabat dan temantemannya mati di hadapannya "
     },
     {
       "manga_id": "cd36aacc-23a5-4900-a362-841647151da7",
@@ -23277,19 +23311,32 @@
       "manga_id": "848437eb-1345-40d1-b7f8-55f371e199f8",
       "title": "Wind Breaker",
       "folder": "Wind Breaker",
-      "cover": "https://cdn.shinigami.gg/assets/cover/6114e92af590.webp",
+      "cover": "api/Komik1/Wind Breaker/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Sports",
+        "Action",
+        "Adventure",
+        "Drama",
+        "School Life"
       ],
       "rating": "7.5",
       "total_chapters": 556,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "wind-breaker",
+      "source_url": "https://s1.shinigami.mx/series/848437eb-1345-40d1-b7f8-55f371e199f8",
+      "status": "Ongoing",
+      "latest_chapter": 556,
+      "updated_at": "2026-12-26T12:30:23Z",
+      "cover_url": "api/Komik1/Wind Breaker/kode/cover.jpg",
+      "description": "Jay adalah presiden siswa SMA Sunny Dia tidak hanya seorang siswa yang cerdas tetapi seorang pengendara sepeda yang memiliki teknik tingkat tinggi Saat Anda mengikuti sepedanya Anda akan bertemu dengan teman cinta dan petualangannya Bertemu"
     },
     {
       "manga_id": "a280c3fc-69d8-4b1b-b576-8e4904ed9a16",
@@ -23313,19 +23360,31 @@
       "manga_id": "ffad1bc2-8ecd-4736-bbae-2d3ede350f49",
       "title": "The Demon King Who Lost His Job",
       "folder": "The Demon King Who Lost His Job",
-      "cover": "https://cdn.shinigami.gg/assets/cover/c93470f6295f.jpeg",
+      "cover": "api/komik/The Demon King Who Lost His Job/Label/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen"
       ],
       "rating": "8.8",
       "total_chapters": 473,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "the-demon-king-who-lost-his-job",
+      "source_url": "https://s1.shinigami.mx/series/ffad1bc2-8ecd-4736-bbae-2d3ede350f49",
+      "status": "Ongoing",
+      "latest_chapter": 471,
+      "updated_at": "2026-12-26T12:31:23Z",
+      "cover_url": "api/komik/The Demon King Who Lost His Job/Label/cover.jpg",
+      "description": "Kisah perjalanan Merlin Mantan Raja iblis Kesombongan dan Alice Mantan Pahlawan manusia Takdir mempertemukan mereka dalam medan perang Alice yang berusaha membunuh Merlin Lucifer III bersama pasukan Vatikan telah dikalahkan Alice yang telah"
     },
     {
       "manga_id": "d74d81b8-90ed-4b10-97f3-b4eb3f1088c4",
@@ -23334,16 +23393,28 @@
       "cover": "api/komik/My Wife Is From a Thousand Years Ago/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural"
       ],
       "rating": "7.5",
       "total_chapters": 456,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "my-wife-is-from-a-thousand-years-ago",
+      "source_url": "https://s1.shinigami.mx/series/d74d81b8-90ed-4b10-97f3-b4eb3f1088c4",
+      "status": "Ongoing",
+      "latest_chapter": 456,
+      "updated_at": "2026-12-26T12:32:11Z",
+      "cover_url": "api/komik/My Wife Is From a Thousand Years Ago/Label/cover.jpg",
+      "description": "Jiang He, seorang gadis dari Dinasti Tang, melakukan perjalanan selama seribu tahun dan datang ke Xu Qing. Takdir menyebabkan cinta yang membentang seribu tahun. Segala sesuatu yang familiar dengan gadis itu telah menjadi sejarah. Remaja ta"
     },
     {
       "manga_id": "c35812a6-fc63-44ee-a63f-56f830597111",
@@ -23442,20 +23513,32 @@
       "manga_id": "7d401ca2-228b-4323-8b9b-3a3fb06f4501",
       "title": "Tomb Raider King",
       "folder": "Tomb Raider King",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1782395344072_5vscom.webp",
+      "cover": "api/Komik1/Tomb Raider King/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Shounen"
       ],
       "rating": "7",
       "total_chapters": 410,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 411,
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "tomb-raider-king",
+      "source_url": "https://s1.shinigami.mx/series/7d401ca2-228b-4323-8b9b-3a3fb06f4501",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T12:33:46Z",
+      "cover_url": "api/Komik1/Tomb Raider King/kode/cover.jpg",
+      "description": "Makam Dewa mulai muncul di seluruh dunia. Karena peninggalan di dalam makam ini, banyak yang dapat menggunakan kekuatan legendaris ini untuk diri mereka sendiri, sementara yang lain diperbudak oleh para pengguna ini. Namun, Tomb Raider munc"
     },
     {
       "title": "Ao Ashi",
@@ -23513,23 +23596,38 @@
       "cover": "api/komik/It’s Over! The Queen’s Soft Rice Husband is Actually Invincible/Label/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Ecchi",
+        "Isekai",
+        "Wuxia"
       ],
       "rating": "8.8",
       "total_chapters": 390,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "its-over-the-queens-soft-rice-husband-is-actually-invincible",
+      "source_url": "https://s1.shinigami.mx/series/b88f4433-fa5c-43bc-a218-805d57c339d8",
+      "status": "Ongoing",
+      "latest_chapter": 390,
+      "updated_at": "2026-12-26T12:34:31Z",
+      "cover_url": "api/komik/It’s Over! The Queen’s Soft Rice Husband is Actually Invincible/Label/cover.jpg",
+      "description": "Xiao Tian manusia di bumi dipanggil oleh Permaisuri Zi Ruoyan ke Dinasti Yan Agung untuk menjadi suaminya pada saat keadaan hidup dan mati dan mendapatkan Sistem Tertinggi Terkuat tetapi Xiao Tian hanya ingin menjadi pangeran beras lunak te"
     },
     {
       "title": "Skeleton Soldier Couldn't Protect the Dungeon",
       "folder": "Skeleton Soldier Couldn't Protect the Dungeon",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "27b836e1-cc7c-45ec-b32b-8dc47bba8d04",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771827750343_92e9o2.webp",
+      "cover": "api/komik/Skeleton Soldier Couldn't Protect the Dungeon/Label/cover.jpg",
       "total_chapters": 374,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -23538,13 +23636,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "seinen"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Seinen"
+      ],
+      "slug": "skeleton-soldier-couldnt-protect-the-dungeon",
+      "source_url": "https://s1.shinigami.mx/series/27b836e1-cc7c-45ec-b32b-8dc47bba8d04",
+      "status": "Ongoing",
+      "latest_chapter": 374,
+      "updated_at": "2026-12-26T12:35:10Z",
+      "cover_url": "api/komik/Skeleton Soldier Couldn't Protect the Dungeon/Label/cover.jpg",
+      "description": "Tujuan satu-satunya adalah untuk melindungi tuannya. Namun dia tidak berdaya untuk melindunginya. Tapi takdir memiliki lebih banyak untuknya saat dia mendapat kesempatan lain untuk melindungi tuannya sekali lagi dan mengubah takdirnya."
     },
     {
       "title": "100.000 Layers Of Body Refining I Raise All Emperor",
@@ -23624,9 +23729,9 @@
     {
       "title": "Shark",
       "folder": "Shark",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "18290956-38f4-429d-a181-46e5aa69a47e",
-      "cover": "https://cdn.shinigami.gg/assets/cover/e7889475e1f5.jpeg",
+      "cover": "api/komik/Shark/Label/cover.jpg",
       "total_chapters": 332,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -23635,14 +23740,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "slice of life",
-        "action",
-        "adventure",
-        "martial arts",
-        "seinen",
-        "school life",
-        "crime"
-      ]
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Martial Arts",
+        "Seinen",
+        "School Life",
+        "Crime"
+      ],
+      "slug": "shark",
+      "source_url": "https://s1.shinigami.mx/series/18290956-38f4-429d-a181-46e5aa69a47e",
+      "status": "Ongoing",
+      "latest_chapter": 372,
+      "updated_at": "2026-12-26T12:36:25Z",
+      "cover_url": "api/komik/Shark/Label/cover.jpg",
+      "description": "Mantan korban salah satu teman sekolahnyanya dia pikir dia akan melarikan diri dengan pindah sekolah Sayangnya dia menemukan orang di sana yang berniat untuk menghancurkannya lagi Untuk membela diri dia menusuk matanya dan menusuknya 23 kal"
     },
     {
       "title": "One Punch Man",
@@ -50799,5 +50911,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T12:29:41Z"
+  "updated_at": "2026-12-26T12:37:17Z"
 }
