@@ -741,7 +741,22 @@ def main():
     # --- AUTO SYNC LUACOMIC.ORG ---
     if _lc_chapters and _lc_pages and LUACOMIC_SLUGS:
         print(f"[luacomic] Memeriksa {len(LUACOMIC_SLUGS)} slug ...", flush=True)
+        # Kumpulkan slug/judul yang sudah ada di api/index.json agar tidak duplikat
+        _lc_existing = set()
+        try:
+            _lc_items = (index_data.get('items') if isinstance(index_data, dict) else index_data) if 'index_data' in locals() else []
+            for _it in (_lc_items or []):
+                if isinstance(_it, dict):
+                    for _k in ('slug', 'folder', 'title'):
+                        _v = str(_it.get(_k) or '').strip()
+                        if _v:
+                            _lc_existing.add(slugify(_v) if 'slugify' in globals() else _v.lower())
+        except Exception:
+            pass
         for _lc_slug in LUACOMIC_SLUGS:
+            if _lc_slug.lower() in _lc_existing or _lc_slug.replace('-', ' ').lower() in _lc_existing:
+                print(f'  [luacomic] {_lc_slug}: skip (sudah ada di index.json)', flush=True)
+                continue
             try:
                 _chs = _lc_chapters(_lc_slug)
                 print(f"  [luacomic] {_lc_slug}: {len(_chs)} chapter terbaru", flush=True)
