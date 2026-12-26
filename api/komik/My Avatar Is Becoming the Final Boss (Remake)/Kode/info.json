@@ -2,7 +2,7 @@
   "manga_id": "92fd3c22-d61d-4192-a38e-651fb35bb69f",
   "title": "My Avatar Is Becoming the Final Boss (Remake)",
   "folder": "My Avatar Is Becoming the Final Boss (Remake)",
-  "cover": "api/komik/My Avatar Is Becoming the Final Boss (Remake)/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1779617068707_wbcqpo.jpg",
   "country_id": "CN",
   "genres": [
     "action",
@@ -13,7 +13,7 @@
   ],
   "rating": "7",
   "description": "Setelah menjalani kehidupan biasa selama lebih dari sepuluh tahun, suatu malam Ji Minghuan tiba-tiba membangkitkan kekuatan super aneh — kemampuan untuk menciptakan karakter game ke dunia nyata. Setiap karakter yang ia buat memiliki alur cerita utama sendiri serta sistem pohon skill yang unik. Sejak saat itu, hidup Ji Minghuan berubah total. Ia terus menciptakan karakter baru, mengembangkan skill tree mereka, dan memperkuat sistem yang dimiliki setiap karakter. Semakin tinggi popularitas sebuah karakter, semakin besar pula kekuatan yang mereka peroleh. Demi meningkatkan popularitas para karakternya, Ji Minghuan mulai membuat kekacauan di mana-mana tanpa henti. Ia melakukan berbagai hal gila demi menarik perhatian, bahkan bermain di antara kubu superhero dan supervillain sekaligus seperti seorang provokator sejati. Namun tanpa disadari, semua tindakannya perlahan membawa dunia menuju kehancuran. Ketika akhirnya tersadar, Ji Minghuan sudah duduk di atas bulan sambil menatap bumi biru yang penuh luka dan kehancuran. Di belakangnya berdiri deretan karakter overpower yang telah mencapai level maksimal. Dengan wajah polos, ia hanya bisa bergumam, “Aku bersumpah… aku benar-benar tidak berniat menghancurkan dunia!”",
-  "total_chapters": 76,
+  "total_chapters": 80,
   "chapters": [
     {
       "chapter_id": "cd7ff29a-6ea8-486d-aedf-2e54b9ccce11",
@@ -546,6 +546,36 @@
       "label": "Chapter 76",
       "folder": "cp76",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "0c29f245-85ae-46d5-9ee9-d860c89eb1ee",
+      "chapter_number": 77,
+      "label": "Chapter 77",
+      "folder": "cp77",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "fd0a647f-36cd-43c1-b18e-8180143b3f7e",
+      "chapter_number": 78,
+      "label": "Chapter 78",
+      "folder": "cp78",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "992501aa-2c76-4367-bc0c-f82501f00e6b",
+      "chapter_number": 79,
+      "label": "Chapter 79",
+      "folder": "cp79",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "fb599573-a84c-491e-b320-c3c42adef053",
+      "chapter_number": 80,
+      "label": "Chapter 80",
+      "folder": "cp80",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
