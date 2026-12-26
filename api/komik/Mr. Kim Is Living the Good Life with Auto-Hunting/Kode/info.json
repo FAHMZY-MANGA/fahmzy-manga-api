@@ -2,7 +2,7 @@
   "manga_id": "3706d22c-d0f9-4fc7-8dcd-eab3776dbde3",
   "title": "Mr. Kim Is Living the Good Life with Auto-Hunting",
   "folder": "Mr. Kim Is Living the Good Life with Auto-Hunting",
-  "cover": "api/komik/Mr. Kim Is Living the Good Life with Auto-Hunting/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789541488431_dpdsbz.webp",
   "country_id": "KR",
   "genres": [
     "comedy",
@@ -11,7 +11,7 @@
   ],
   "rating": "7",
   "description": "Ucapkan selamat tinggal pada kehidupan berbahaya seorang pemburu. Era berburu otomatis telah tiba. Mari kita serukan lagi hari ini: Keselamatan! Hebat! Hebat! Hebat!",
-  "total_chapters": 33,
+  "total_chapters": 34,
   "chapters": [
     {
       "chapter_id": "471a0b38-bd3b-4f2c-8005-4c1e5239317f",
@@ -243,6 +243,15 @@
       "label": "Chapter 33",
       "folder": "cp33",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "b79d34fb-ba1c-4b24-a806-4aff8eef8026",
+      "chapter_number": 34,
+      "label": "Chapter 34",
+      "folder": "cp34",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T10:49:49Z"
 }
