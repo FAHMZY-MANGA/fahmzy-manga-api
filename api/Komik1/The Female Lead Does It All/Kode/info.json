@@ -1,16 +1,7 @@
 {
-  "manga_id": "301d8ee1-fd62-4fb5-9963-af7368c7a752",
   "title": "The Female Lead Does It All",
   "folder": "The Female Lead Does It All",
-  "cover": "api/komik/The Female Lead Does It All/Label/cover.jpg",
-  "country_id": "KR",
-  "genres": [
-    "fantasy",
-    "shoujo"
-  ],
-  "rating": "7",
-  "description": "Nivelia Deamor. Usianya 4 tahun. Di kehidupan sebelumnya, dia adalah kucing milik sang santa. Di kehidupan ini, dia adalah cucu perempuan sang santa. “Nini akan jadi wanita yang menghasilkan banyak uang!” Tujuan masa depannya adalah mengumpulkan banyak uang untuk memberi makan dan membesarkan “serigala” yang akan ditemuinya lagi! Karena serigala itu adalah teman sekaligus bawahan Nini! Jadi, Nini bekerja keras mencari uang dengan jerih payahnya sendiri sejak usia dua tahun. Meski dua tahun pertama hidupnya penuh kegagalan, kali ini segalanya akan berbeda! Dia berhasil melakukan investasi untuk pertama kalinya. Dia menjalin kerja sama dengan teman-teman neneknya. Dia membentuk aliansi dengan para pengacara. Dia bahkan merintis bisnis atas namanya sendiri! Dia pikir dia akan meraih kesuksesan dengan mudah, tapi… Kau benar-benar menipuku. Kau seorang ‘transmigrator’, kan? ……………………………..? Jangan berpura-pura tidak tahu. Kau mengambil kisah orang lain dan menjadikan dirimu sendiri sebagai tokoh utamanya. Apa kau suka merebut segalanya dari para pria dan mengambil kekayaan mereka? Transmigrator? Apa itu?",
-  "total_chapters": 34,
+  "manga_id": "301d8ee1-fd62-4fb5-9963-af7368c7a752",
   "chapters": [
     {
       "chapter_id": "79a3bafd-a080-49e1-ac9d-a3ab19b8c4ad",
@@ -249,6 +240,16 @@
       "label": "Chapter 33",
       "folder": "cp33",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "d39f7842-ee6b-4c2b-87ef-29015902ce37",
+      "chapter_number": 34,
+      "label": "Chapter 34",
+      "folder": "cp34",
+      "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 35,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
