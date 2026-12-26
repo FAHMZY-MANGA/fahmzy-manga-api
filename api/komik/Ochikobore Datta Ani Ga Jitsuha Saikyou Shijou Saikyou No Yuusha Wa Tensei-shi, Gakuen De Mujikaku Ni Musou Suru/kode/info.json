@@ -1,76 +1,343 @@
 {
-  "title": "Ochikobore Datta Ani Ga Jitsuha Saikyou: Shijou Saikyou No Yuusha Wa Tensei-shi, Gakuen De Mujikaku Ni Musou Suru",
-  "cover": "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/1_part1.webp",
-  "source": "komiknesia.web.id",
+  "title": "Ochikobore Datta Ani Ga Jitsuha Saikyou Shijou Saikyou No Yuusha Wa Tensei-shi, Gakuen De Mujikaku Ni Musou Suru",
+  "cover": "api/komik/Ochikobore Datta Ani Ga Jitsuha Saikyou Shijou Saikyou No Yuusha Wa Tensei-shi, Gakuen De Mujikaku Ni Musou Suru/kode/cover.jpg",
+  "source": "komiknesia",
   "chapters": [
     {
-      "id": "cp41",
-      "no": 41,
-      "title": "Chapter 41",
-      "date": "2026-12-12",
-      "thumb": "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/1_part1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/1_part1.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/1_part2.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/1_part3.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/1_part4.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/1_part5.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/1_part6.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/2_part1.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/2_part2.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/2_part3.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/2_part4.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/2_part5.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/2_part6.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/3_part1.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/3_part2.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/3_part3.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/3_part4.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/3_part5.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/3_part6.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/4_part1.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/4_part2.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/4_part3.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/4_part4.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/4_part5.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/4_part6.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/5_part1.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/41/2026-12-12/5_part2.webp"
-      ]
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-1/",
+      "date": "Agustus 23, 2022"
     },
     {
-      "id": "cp42",
-      "no": 42,
-      "title": "Chapter 42",
-      "date": "2026-12-12",
-      "thumb": "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/1_part1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/1_part1.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/1_part2.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/1_part3.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/1_part4.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/1_part5.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/1_part6.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/2_part1.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/2_part2.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/2_part3.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/2_part4.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/2_part5.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/2_part6.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/3_part1.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/3_part2.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/3_part3.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/3_part4.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/3_part5.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/3_part6.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/4_part1.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/4_part2.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/4_part3.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/4_part4.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/4_part5.webp",
-        "https://img.mangaku.top/upload5/ochikobore-datta-ani-ga-jitsuha-sai/42/2026-12-12/4_part6.webp"
-      ]
+      "chapter_number": 2.1,
+      "label": "Chapter 2.1",
+      "folder": "cp2_1",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-2-1/",
+      "date": "Agustus 23, 2022"
+    },
+    {
+      "chapter_number": 2.2,
+      "label": "Chapter 2.2",
+      "folder": "cp2_2",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-2-2/",
+      "date": "Agustus 23, 2022"
+    },
+    {
+      "chapter_number": 2.3,
+      "label": "Chapter 2.3",
+      "folder": "cp2_3",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-2-3/",
+      "date": "Agustus 23, 2022"
+    },
+    {
+      "chapter_number": 2.4,
+      "label": "Chapter 2.4",
+      "folder": "cp2_4",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-2-4/",
+      "date": "Agustus 23, 2022"
+    },
+    {
+      "chapter_number": 2.5,
+      "label": "Chapter 2.5",
+      "folder": "cp2_5",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-2-5/",
+      "date": "Agustus 23, 2022"
+    },
+    {
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-3/",
+      "date": "Agustus 23, 2022"
+    },
+    {
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-4/",
+      "date": "Agustus 23, 2022"
+    },
+    {
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-5/",
+      "date": "Agustus 23, 2022"
+    },
+    {
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-6/",
+      "date": "Agustus 23, 2022"
+    },
+    {
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-7/",
+      "date": "Agustus 23, 2022"
+    },
+    {
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-8/",
+      "date": "Agustus 23, 2022"
+    },
+    {
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-9/",
+      "date": "Agustus 23, 2022"
+    },
+    {
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-12/",
+      "date": "Agustus 23, 2022"
+    },
+    {
+      "chapter_number": 13,
+      "label": "Chapter 13",
+      "folder": "cp13",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-13/",
+      "date": "September 30, 2022"
+    },
+    {
+      "chapter_number": 14,
+      "label": "Chapter 14",
+      "folder": "cp14",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-14/",
+      "date": "November 4, 2022"
+    },
+    {
+      "chapter_number": 15,
+      "label": "Chapter 15",
+      "folder": "cp15",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-15/",
+      "date": "Desember 5, 2022"
+    },
+    {
+      "chapter_number": 16,
+      "label": "Chapter 16",
+      "folder": "cp16",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-16/",
+      "date": "Januari 7, 2023"
+    },
+    {
+      "chapter_number": 17,
+      "label": "Chapter 17",
+      "folder": "cp17",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-17/",
+      "date": "Februari 17, 2023"
+    },
+    {
+      "chapter_number": 18,
+      "label": "Chapter 18",
+      "folder": "cp18",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-18/",
+      "date": "April 17, 2023"
+    },
+    {
+      "chapter_number": 19,
+      "label": "Chapter 19",
+      "folder": "cp19",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-19/",
+      "date": "Mei 3, 2023"
+    },
+    {
+      "chapter_number": 20,
+      "label": "Chapter 20",
+      "folder": "cp20",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-20/",
+      "date": "Juni 2, 2023"
+    },
+    {
+      "chapter_number": 21,
+      "label": "Chapter 21",
+      "folder": "cp21",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-21/",
+      "date": "Juli 15, 2023"
+    },
+    {
+      "chapter_number": 22,
+      "label": "Chapter 22",
+      "folder": "cp22",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-22/",
+      "date": "Oktober 22, 2023"
+    },
+    {
+      "chapter_number": 23,
+      "label": "Chapter 23",
+      "folder": "cp23",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-23/",
+      "date": "Juni 15, 2024"
+    },
+    {
+      "chapter_number": 24,
+      "label": "Chapter 24",
+      "folder": "cp24",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-24/",
+      "date": "Juni 22, 2024"
+    },
+    {
+      "chapter_number": 25,
+      "label": "Chapter 25",
+      "folder": "cp25",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-25/",
+      "date": "Juli 4, 2024"
+    },
+    {
+      "chapter_number": 26,
+      "label": "Chapter 26",
+      "folder": "cp26",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-26/",
+      "date": "Juli 4, 2024"
+    },
+    {
+      "chapter_number": 27,
+      "label": "Chapter 27",
+      "folder": "cp27",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-27/",
+      "date": "Juli 4, 2024"
+    },
+    {
+      "chapter_number": 28,
+      "label": "Chapter 28",
+      "folder": "cp28",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-28/",
+      "date": "Juli 7, 2024"
+    },
+    {
+      "chapter_number": 29,
+      "label": "Chapter 29",
+      "folder": "cp29",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-29/",
+      "date": "Juli 10, 2024"
+    },
+    {
+      "chapter_number": 30,
+      "label": "Chapter 30",
+      "folder": "cp30",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-30/",
+      "date": "Juli 11, 2024"
+    },
+    {
+      "chapter_number": 31,
+      "label": "Chapter 31",
+      "folder": "cp31",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-31/",
+      "date": "Oktober 30, 2024"
+    },
+    {
+      "chapter_number": 32,
+      "label": "Chapter 32",
+      "folder": "cp32",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-32/",
+      "date": "November 14, 2024"
+    },
+    {
+      "chapter_number": 33,
+      "label": "Chapter 33",
+      "folder": "cp33",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-33/",
+      "date": "Desember 21, 2024"
+    },
+    {
+      "chapter_number": 34,
+      "label": "Chapter 34",
+      "folder": "cp34",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-34/",
+      "date": "Maret 16, 2025"
+    },
+    {
+      "chapter_number": 35,
+      "label": "Chapter 35",
+      "folder": "cp35",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-35/",
+      "date": "Mei 13, 2025"
+    },
+    {
+      "chapter_number": 36,
+      "label": "Chapter 36",
+      "folder": "cp36",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-36/",
+      "date": "Mei 18, 2025"
+    },
+    {
+      "chapter_number": 37,
+      "label": "Chapter 37",
+      "folder": "cp37",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-37/",
+      "date": "Juni 15, 2026"
+    },
+    {
+      "chapter_number": 38,
+      "label": "Chapter 38",
+      "folder": "cp38",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-38/",
+      "date": "November 9, 2026"
+    },
+    {
+      "chapter_number": 39,
+      "label": "Chapter 39",
+      "folder": "cp39",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-39/",
+      "date": "November 25, 2026"
+    },
+    {
+      "chapter_number": 40,
+      "label": "Chapter 40",
+      "folder": "cp40",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-40/",
+      "date": "Desember 4, 2026"
+    },
+    {
+      "chapter_number": 41,
+      "label": "Chapter 41",
+      "folder": "cp41",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-41/",
+      "date": "Desember 12, 2026"
+    },
+    {
+      "chapter_number": 42,
+      "label": "Chapter 42",
+      "folder": "cp42",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-42/",
+      "date": "Desember 12, 2026"
+    },
+    {
+      "chapter_number": 43,
+      "label": "Chapter 43",
+      "folder": "cp43",
+      "chapter_url": "https://komiknesia.web.id/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru-chapter-43/",
+      "date": "Desember 22, 2026"
     }
   ],
-  "total_chapters": 2
+  "total_chapters": 45,
+  "folder": "Ochikobore Datta Ani Ga Jitsuha Saikyou Shijou Saikyou No Yuusha Wa Tensei-shi, Gakuen De Mujikaku Ni Musou Suru",
+  "slug": "ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru",
+  "source_url": "https://komiknesia.web.id/manga/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Harem",
+    "Reincarnation",
+    "Shounen"
+  ],
+  "description": "Cerita ini mengikuti kehidupan seorang pahlawan terkuat yang telah bereinkarnasi ke dunia baru setelah mengalahkan kegelapan. Di dunia barunya, dia masuk ke sebuah akademi sihir di mana dia menjelajahi kemampuan luar biasanya tanpa batas dan menghadapi berbagai tantangan di lingkungan sekolah. Meski tampak santai dan cuek, kekuatan serta pengalaman masa lalunya membuatnya sangat disegani.",
+  "synopsis": "Cerita ini mengikuti kehidupan seorang pahlawan terkuat yang telah bereinkarnasi ke dunia baru setelah mengalahkan kegelapan. Di dunia barunya, dia masuk ke sebuah akademi sihir di mana dia menjelajahi kemampuan luar biasanya tanpa batas dan menghadapi berbagai tantangan di lingkungan sekolah. Meski tampak santai dan cuek, kekuatan serta pengalaman masa lalunya membuatnya sangat disegani.",
+  "updated_at": "2026-12-26T08:55:05Z",
+  "cover_url": "api/komik/Ochikobore Datta Ani Ga Jitsuha Saikyou Shijou Saikyou No Yuusha Wa Tensei-shi, Gakuen De Mujikaku Ni Musou Suru/kode/cover.jpg"
 }
