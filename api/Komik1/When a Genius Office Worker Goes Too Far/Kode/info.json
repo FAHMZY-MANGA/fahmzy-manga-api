@@ -2,7 +2,7 @@
   "manga_id": "475d7ac6-38a7-4e6a-896d-dd05222ab071",
   "title": "When a Genius Office Worker Goes Too Far",
   "folder": "When a Genius Office Worker Goes Too Far",
-  "cover": "api/komik/When a Genius Office Worker Goes Too Far/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/6d202e8b-af37-4f63-a6b8-78b3512d7f1e.jpg",
   "country_id": "KR",
   "genres": [
     "slice of life",
@@ -11,7 +11,7 @@
   ],
   "rating": "7.5",
   "description": "Lee Hanrok, seorang pegawai marketing yang jenius dari divisi bisnis film! Dia mendadak dibenci semua orang karena mendapat penilaian terendah dalam evaluasi karyawan. Tak hanya sampai di situ, dia bahkan difitnah menerima suap sampai akhirnya didepak dari perusahaan. Namun, Hanrok tiba-tiba kembali ke lima tahun lalu saat segalanya mulai berantakan. Kini, dia tak mau jadi korban lagi dan mulai melangkahi batas! Tebak apa yang bakal terjadi?",
-  "total_chapters": 71,
+  "total_chapters": 73,
   "chapters": [
     {
       "chapter_id": "3e454b23-b239-49a6-a4cd-27c91c1c6959",
@@ -509,6 +509,22 @@
       "label": "Chapter 71",
       "folder": "cp71",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "9298d825-c7cc-4d7f-8aa4-a20e62adc275",
+      "chapter_number": 72,
+      "label": "Chapter 72",
+      "folder": "cp72",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "134d5197-fb01-4f3b-92a1-1f9f8e039695",
+      "chapter_number": 73,
+      "label": "Chapter 73",
+      "folder": "cp73",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T10:49:49Z"
 }
