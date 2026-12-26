@@ -2,7 +2,7 @@
   "manga_id": "11adc193-f845-47c2-9740-1b696ccb5ec7",
   "title": "Terminally-Ill Genius Dark Knight",
   "folder": "Terminally-Ill Genius Dark Knight",
-  "cover": "api/komik/Terminally-Ill Genius Dark Knight/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795914053239_cx2hvs.jpg",
   "country_id": "KR",
   "genres": [
     "action",
@@ -14,7 +14,7 @@
   ],
   "rating": "8.6",
   "description": "Dari author yang sama dengan I Obtained a Mythic Item Inner Lunatic adalah game fantasy RPG yang terkenal karena tingkat kesulitannya yang ekstrim Bagi Yoochan seorang anak muda yang didiagnosis amnesia beserta penyakit parah Game seperti ini adalah satusatunya tempat pelarian untuknya Namun sekarang hal itu malah menjadi kenyataan Dia harus hidup sebagai Knox von Reinhaver Penjahat utama yang ada di game itu Apakah dia akan tetap hidup sampai akhir cerita",
-  "total_chapters": 178,
+  "total_chapters": 179,
   "chapters": [
     {
       "chapter_id": "3c78f2fb-f1b1-48d4-b056-f05f43b65ebd",
@@ -1261,6 +1261,15 @@
       "label": "Chapter 177",
       "folder": "cp177",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "84f9a3ea-40ba-4828-8ee8-4bd3fb91d21a",
+      "chapter_number": 178,
+      "label": "Chapter 178",
+      "folder": "cp178",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T10:49:49Z"
 }
