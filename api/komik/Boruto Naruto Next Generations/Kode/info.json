@@ -1,34 +1,21 @@
 {
-  "manga_id": "9287bfd9-acb8-4392-afa5-4885b279067d",
   "title": "Boruto Naruto Next Generations",
   "folder": "Boruto Naruto Next Generations",
-  "cover": "api/komik/Boruto Naruto Next Generations/Label/cover.jpg",
-  "country_id": "JP",
-  "genres": [
-    "comedy",
-    "action",
-    "adventure",
-    "fantasy",
-    "drama",
-    "sci-fi"
-  ],
-  "rating": "7",
-  "description": "Boruto adalah putra dari Hokage ke7 Naruto yang benarbenar menolak ayahnya Di balik itu ia memiliki perasaan ingin melampaui Naruto yang dihormati sebagai pahlawan Dia akhirnya bertemu teman ayahnya Sasuke dan memintanya untuk menjadi muridnya Tirai pada cerita dari generasi baru naik sekarang",
-  "total_chapters": 51,
+  "manga_id": "9287bfd9-acb8-4392-afa5-4885b279067d",
   "chapters": [
     {
       "chapter_id": "c86930f6-b7b8-4f59-8008-2d29646acdba",
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "total_pages": 58
+      "total_pages": 0
     },
     {
       "chapter_id": "0e447f51-9ce7-4e31-9517-73291174d14e",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "total_pages": 47
+      "total_pages": 0
     },
     {
       "chapter_id": "df404aad-5168-457b-adf7-3608db878dff",
@@ -374,7 +361,8 @@
       "total_pages": 0
     }
   ],
-  "sinopsis": "Baca Boruto Naruto Next Generations dengan update chapter terbaru di FAHMZY.",
-  "status": "Ongoing",
-  "type": "Manhwa"
+  "total_chapters": 51,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/cover/6477b70b0d7e.jpeg"
 }
