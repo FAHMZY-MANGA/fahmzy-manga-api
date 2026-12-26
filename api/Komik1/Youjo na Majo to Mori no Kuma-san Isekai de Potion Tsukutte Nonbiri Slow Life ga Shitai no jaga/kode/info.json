@@ -1,6 +1,6 @@
 {
-  "title": "Youjo na Majo to Mori no Kuma-san: Isekai de Potion Tsukutte Nonbiri Slow Life ga Shitai no jaga?",
-  "cover": "https://img.mangaku.top/upload5/youjo-na-majo-to-mori-no-kuma-san-i/2.2/2026-12-13/1.webp",
+  "title": "Youjo na Majo to Mori no Kuma-san Isekai de Potion Tsukutte Nonbiri Slow Life ga Shitai no jaga",
+  "cover": "api/Komik1/Youjo na Majo to Mori no Kuma-san Isekai de Potion Tsukutte Nonbiri Slow Life ga Shitai no jaga/kode/cover.jpg",
   "source": "komiknesia",
   "chapters": [
     {
@@ -20,10 +20,40 @@
       "folder": "cp2",
       "source": "komiknesia",
       "total_pages": 17
+    },
+    {
+      "chapter_number": 2.1,
+      "label": "Chapter 2.1",
+      "folder": "cp2_1",
+      "chapter_url": "https://komiknesia.web.id/youjo-na-majo-to-mori-no-kuma-san-isekai-de-potion-tsukutte-nonbiri-slow-life-ga-shitai-no-jaga-chapter-2-1/",
+      "date": "Oktober 20, 2026"
+    },
+    {
+      "chapter_number": 2.2,
+      "label": "Chapter 2.2",
+      "folder": "cp2_2",
+      "chapter_url": "https://komiknesia.web.id/youjo-na-majo-to-mori-no-kuma-san-isekai-de-potion-tsukutte-nonbiri-slow-life-ga-shitai-no-jaga-chapter-2-2/",
+      "date": "Desember 13, 2026"
     }
   ],
-  "total_chapters": 2,
+  "total_chapters": 4,
   "folder": "Youjo na Majo to Mori no Kuma-san Isekai de Potion Tsukutte Nonbiri Slow Life ga Shitai no jaga",
   "source_url": "https://komiknesia.web.id/manga/youjo-na-majo-to-mori-no-kuma-san-isekai-de-potion-tsukutte-nonbiri-slow-life-ga-shitai-no-jaga/",
-  "updated_at": "2026-12-17T17:35:29Z"
+  "updated_at": "2026-12-26T08:56:24Z",
+  "slug": "youjo-na-majo-to-mori-no-kuma-san-isekai-de-potion-tsukutte-nonbiri-slow-life-ga-shitai-no-jaga",
+  "bucket": "Komik1",
+  "base": "Komik1",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Comedy",
+    "Fantasy",
+    "Isekai",
+    "Magic",
+    "Shounen"
+  ],
+  "description": "Seorang gadis kecil yang memiliki bakat sebagai penyihir tiba di dunia lain dengan keinginan sederhana: membuat ramuan, tinggal dengan tenang, dan menikmati kehidupan santai tanpa drama. Di tengah hutan, ia bertemu dengan sosok beruang misterius yang kemudian menjadi teman sekaligus pelindungnya. Bersama-sama, mereka mulai membangun kehidupan baru yang jauh dari hiruk-pikuk kota dan para petualang.",
+  "synopsis": "Seorang gadis kecil yang memiliki bakat sebagai penyihir tiba di dunia lain dengan keinginan sederhana: membuat ramuan, tinggal dengan tenang, dan menikmati kehidupan santai tanpa drama. Di tengah hutan, ia bertemu dengan sosok beruang misterius yang kemudian menjadi teman sekaligus pelindungnya. Bersama-sama, mereka mulai membangun kehidupan baru yang jauh dari hiruk-pikuk kota dan para petualang.",
+  "cover_url": "api/Komik1/Youjo na Majo to Mori no Kuma-san Isekai de Potion Tsukutte Nonbiri Slow Life ga Shitai no jaga/kode/cover.jpg"
 }
