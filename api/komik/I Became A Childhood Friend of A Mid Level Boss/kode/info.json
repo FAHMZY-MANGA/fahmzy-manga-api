@@ -2,7 +2,7 @@
   "manga_id": "2c9df56a-2139-489b-a57f-3643d9861407",
   "title": "I Became A Childhood Friend of A Mid Level Boss",
   "folder": "I Became A Childhood Friend of A Mid Level Boss",
-  "cover": "api/komik/I Became A Childhood Friend of A Mid Level Boss/Label/cover.jpg",
+  "cover": "https://assets.shngm.id/thumbnail/cover/19c3306b36df.jpeg",
   "country_id": "KR",
   "genres": [
     "thriller",
@@ -10,7 +10,7 @@
   ],
   "rating": "8.8",
   "description": "Do Kyunwoo adalah seorang domba hitam dari keluarga pendekar pedang tersohor Bahkan dia tidak mampu memburu kelinci Di hari pertama saat memasuki kelas 5 dia bertemu dengan murid pindahan dan mengingat kehidupannya yang lalu Dia telah bereinkarnasi ke dalam dunia game yang pernah dia mainkan bernama Brave Hearts Dia sudah pusing karena bereinkarnasi sebagai karakter cupu ditambah dengan murid pindahan itu adalah calon boss level menengah yang ditakdirkan untuk menghancurkan dunia Kenapa kamu baik kepadaku Karena aku ingin berteman denganmu Do Kyunwoo berencana untuk berteman dengan murid pindahan itu demi mencegah kehancuran dunia Agar dapat bertahan hidup di dunia ini dan mencapai ending yang dia dambakan Dia menjadi sahabat dari boss level menengah",
-  "total_chapters": 31,
+  "total_chapters": 33,
   "chapters": [
     {
       "chapter_id": "22feaec0-50a9-4504-9197-c9ebff84a8d4",
@@ -228,6 +228,22 @@
       "label": "Chapter 31",
       "folder": "cp31",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "8fb5d2a4-48c6-4572-bd8a-2b08d67faabd",
+      "chapter_number": 32,
+      "label": "Chapter 32",
+      "folder": "cp32",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "131e0abd-9ffd-42f1-af46-8a8dcfaef10e",
+      "chapter_number": 33,
+      "label": "Chapter 33",
+      "folder": "cp33",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T02:03:36Z"
 }
