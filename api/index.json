@@ -918,8 +918,8 @@
       "title": "I Want to Trick You",
       "folder": "I Want to Trick You",
       "slug": "i-want-to-trick-you",
-      "source": "luacomic",
-      "source_url": "https://luacomic.org/series/i-want-to-trick-you",
+      "source": "komiku",
+      "source_url": "https://komiku.org/manga/i-want-to-trick-you/",
       "bucket": "komik2",
       "base": "komik2",
       "kode_dir": "kode",
@@ -930,8 +930,10 @@
       "cover": "api/komik2/I Want to Trick You/kode/cover.jpg",
       "cover_url": "api/komik2/I Want to Trick You/kode/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T11:12:55Z",
-      "added_at": "2026-12-26T11:12:55Z"
+      "updated_at": "2026-12-26T13:55:51Z",
+      "added_at": "2026-12-26T11:12:55Z",
+      "lang": "id",
+      "latest_chapter": 46
     },
     {
       "title": "Picking Up a Suspicious Husband",
@@ -3776,8 +3778,8 @@
       "title": "The Pearl of Albrecht",
       "folder": "The Pearl of Albrecht",
       "slug": "the-pearl-of-albrecht",
-      "source": "luacomic",
-      "source_url": "https://luacomic.org/series/the-pearl-of-albrecht",
+      "source": "komiku",
+      "source_url": "https://komiku.org/manga/the-pearl-of-albrecht/",
       "bucket": "komik2",
       "base": "komik2",
       "kode_dir": "kode",
@@ -3788,8 +3790,10 @@
       "cover": "api/komik2/The Pearl of Albrecht/kode/cover.jpg",
       "cover_url": "api/komik2/The Pearl of Albrecht/kode/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T10:44:12Z",
-      "added_at": "2026-12-26T10:44:12Z"
+      "updated_at": "2026-12-26T13:55:41Z",
+      "added_at": "2026-12-26T10:44:12Z",
+      "lang": "id",
+      "latest_chapter": 49.2
     },
     {
       "title": "I Became the Cursed Idol Leader",
@@ -15467,8 +15471,8 @@
       "title": "Roxana",
       "folder": "Roxana",
       "slug": "roxana",
-      "source": "luacomic",
-      "source_url": "https://luacomic.org/series/roxana",
+      "source": "komiku",
+      "source_url": "https://komiku.org/manga/roxana/",
       "bucket": "Komik1",
       "base": "Komik1",
       "kode_dir": "kode",
@@ -15479,8 +15483,10 @@
       "cover": "api/Komik1/Roxana/kode/cover.jpg",
       "cover_url": "api/Komik1/Roxana/kode/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T08:49:16Z",
-      "added_at": "2026-12-26T08:49:16Z"
+      "updated_at": "2026-12-26T13:55:22Z",
+      "added_at": "2026-12-26T08:49:16Z",
+      "lang": "id",
+      "latest_chapter": 50
     },
     {
       "title": "The Youngest Is Hiding a Lot",
@@ -17268,17 +17274,19 @@
       ],
       "rating": "7",
       "total_chapters": 65,
-      "source": "luacomic",
+      "source": "komiku",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "kind": "Comic",
       "slug": "i-live-with-my-villain-uncle",
-      "source_url": "https://luacomic.org/series/i-live-with-my-villain-uncle",
+      "source_url": "https://komiku.org/manga/i-live-with-my-villain-uncle/",
       "status": "Hiatus",
       "cover_url": "api/komik/I Live With My Villain Uncle/Label/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T08:24:20Z"
+      "updated_at": "2026-12-26T13:54:59Z",
+      "lang": "id",
+      "latest_chapter": 65
     },
     {
       "manga_id": "1ffc8c36-f2be-4b5c-9c69-0cd4594431c4",
@@ -17580,24 +17588,25 @@
     {
       "title": "I May Be a Sickly Mom, but I’ll Raise My Fallen Son!",
       "folder": "I May Be a Sickly Mom, but I’ll Raise My Fallen Son!",
-      "source": "luacomic",
+      "source": "komiku",
       "manga_id": "8da1db7b-aeb3-43e9-a04c-d5f63e1c55bc",
       "cover": "https://cdn.shinigami.gg/assets/cover/banner_1784710794817_j94p5h.avif",
       "total_chapters": 54,
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 54,
-      "updated_at": "2026-12-26T08:21:49Z",
+      "updated_at": "2026-12-26T13:55:11Z",
       "kode_dir": "kode",
       "country_id": "JP",
       "rating": "7",
       "kind": "Comic",
       "slug": "i-may-be-a-sickly-mom-but-ill-raise-my-fallen-son",
-      "source_url": "https://luacomic.org/series/i-may-be-a-sickly-mom-but-ill-raise-my-fallen-son",
+      "source_url": "https://komiku.org/manga/i-may-be-a-sickly-mom-but-ill-raise-my-fallen-son/",
       "status": "Ongoing",
       "genres": [],
       "cover_url": "https://cdn.shinigami.gg/assets/cover/banner_1784710794817_j94p5h.avif",
-      "is_new": true
+      "is_new": true,
+      "lang": "id"
     },
     {
       "manga_id": "8ffc9e44-5211-4057-b92c-9d7040633a2e",
@@ -52580,5 +52589,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T13:54:48Z"
+  "updated_at": "2026-12-26T13:56:02Z"
 }
