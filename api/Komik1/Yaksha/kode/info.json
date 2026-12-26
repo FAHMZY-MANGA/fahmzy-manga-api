@@ -5,8 +5,11 @@
   "cover": "api/komik/Yaksha/Label/cover.jpg",
   "country_id": "KR",
   "genres": [
-    "thriller",
-    "romance"
+    "Action",
+    "Adventure",
+    "Drama",
+    "Seinen",
+    "Thriller"
   ],
   "rating": "7",
   "description": "Sepuluh tahun yang lalu, sebuah kudeta pecah di dalam Fraksi Haegang, dan sang protagonis, Kang Min, kehilangan kakak laki-lakinya—sosok yang sudah dianggapnya seperti ayah sendiri. Terbakar oleh amarah, Kang Min memburu dan menghukum para pengkhianat tersebut, namun ia justru tertangkap dalam prosesnya dan dijatuhi hukuman penjara seumur hidup. Lalu, sepuluh tahun kemudian, pihak kepolisian—yang berusaha mengendalikan Fraksi Haegang yang kini sudah tak terkendali—membebaskan Kang Min melalui penangguhan hukuman. Dan dari sinilah dimulai balas dendam berdarah dari Kang Min, sang Yaksha dari Neraka!",
@@ -17,126 +20,173 @@
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/6b840ebe-1829-448b-975b-bed60abaf171",
+      "date": "2026-04-06"
     },
     {
       "chapter_id": "8cc64f70-50da-4d37-aefa-c8d1d346f112",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/8cc64f70-50da-4d37-aefa-c8d1d346f112",
+      "date": "2026-04-06"
     },
     {
       "chapter_id": "29d3287b-1fb0-4cb5-a9d5-0cae24786adf",
       "chapter_number": 3,
       "label": "Chapter 3",
       "folder": "cp3",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/29d3287b-1fb0-4cb5-a9d5-0cae24786adf",
+      "date": "2026-04-06"
     },
     {
       "chapter_id": "27a36db4-386e-4d13-b2d9-aae450edc463",
       "chapter_number": 4,
       "label": "Chapter 4",
       "folder": "cp4",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/27a36db4-386e-4d13-b2d9-aae450edc463",
+      "date": "2026-04-06"
     },
     {
       "chapter_id": "11be1741-b222-405f-b021-323e9a7b3ca6",
       "chapter_number": 5,
       "label": "Chapter 5",
       "folder": "cp5",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/11be1741-b222-405f-b021-323e9a7b3ca6",
+      "date": "2026-04-10"
     },
     {
       "chapter_id": "c6cf8d05-8803-4051-add6-006d941e93d0",
       "chapter_number": 6,
       "label": "Chapter 6",
       "folder": "cp6",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/c6cf8d05-8803-4051-add6-006d941e93d0",
+      "date": "2026-04-15"
     },
     {
       "chapter_id": "8b3ccbc3-1988-489a-88da-3c5aa8d92cda",
       "chapter_number": 7,
       "label": "Chapter 7",
       "folder": "cp7",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/8b3ccbc3-1988-489a-88da-3c5aa8d92cda",
+      "date": "2026-04-18"
     },
     {
       "chapter_id": "e6419e61-41bb-4fba-86fc-c1052a94768f",
       "chapter_number": 8,
       "label": "Chapter 8",
       "folder": "cp8",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/e6419e61-41bb-4fba-86fc-c1052a94768f",
+      "date": "2026-04-23"
     },
     {
       "chapter_id": "9912f22c-abb3-4eee-be28-0d0cb8f7dee9",
       "chapter_number": 9,
       "label": "Chapter 9",
       "folder": "cp9",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/9912f22c-abb3-4eee-be28-0d0cb8f7dee9",
+      "date": "2026-04-30"
     },
     {
       "chapter_id": "51a24a13-61a7-4feb-b6d8-73b47f31f3db",
       "chapter_number": 10,
       "label": "Chapter 10",
       "folder": "cp10",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/51a24a13-61a7-4feb-b6d8-73b47f31f3db",
+      "date": "2026-05-04"
     },
     {
       "chapter_id": "c28ae66a-12f2-4858-9f58-37b1e6a2c69c",
       "chapter_number": 11,
       "label": "Chapter 11",
       "folder": "cp11",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/c28ae66a-12f2-4858-9f58-37b1e6a2c69c",
+      "date": "2026-05-09"
     },
     {
       "chapter_id": "7b229c06-4813-4eb0-9f95-6f2c510caf28",
       "chapter_number": 12,
       "label": "Chapter 12",
       "folder": "cp12",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/7b229c06-4813-4eb0-9f95-6f2c510caf28",
+      "date": "2026-05-14"
     },
     {
       "chapter_id": "e9d01f3e-f360-40dc-a389-93d287a25d34",
       "chapter_number": 13,
       "label": "Chapter 13",
       "folder": "cp13",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/e9d01f3e-f360-40dc-a389-93d287a25d34",
+      "date": "2026-05-19"
     },
     {
       "chapter_id": "308500b8-540b-44bf-a924-75d5005f9fd5",
       "chapter_number": 14,
       "label": "Chapter 14",
       "folder": "cp14",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/308500b8-540b-44bf-a924-75d5005f9fd5",
+      "date": "2026-05-24"
     },
     {
       "chapter_id": "f2725810-f63f-4857-a173-b43ec1685300",
       "chapter_number": 15,
       "label": "Chapter 15",
       "folder": "cp15",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/f2725810-f63f-4857-a173-b43ec1685300",
+      "date": "2026-05-30"
     },
     {
       "chapter_id": "f27336bd-d754-4121-a6a0-bc09476f7a16",
       "chapter_number": 16,
       "label": "Chapter 16",
       "folder": "cp16",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/f27336bd-d754-4121-a6a0-bc09476f7a16",
+      "date": "2026-06-04"
     },
     {
       "chapter_id": "da2cd111-3ba9-4ecd-b40a-d87417bb3ac0",
       "chapter_number": 17,
       "label": "Chapter 17",
       "folder": "cp17",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/da2cd111-3ba9-4ecd-b40a-d87417bb3ac0",
+      "date": "2026-06-09"
     },
     {
       "chapter_id": "2f1e41bb-5539-4495-8547-98869a48984c",
       "chapter_number": 18,
       "label": "Chapter 18",
       "folder": "cp18",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/2f1e41bb-5539-4495-8547-98869a48984c",
+      "date": "2026-06-13"
     }
-  ]
+  ],
+  "slug": "yaksha",
+  "source": "shinigami",
+  "source_url": "https://s1.shinigami.mx/series/e4039b43-57ac-4342-b1f9-e81feb138477",
+  "bucket": "Komik1",
+  "base": "Komik1",
+  "kode_dir": "kode",
+  "kind": "Manhwa",
+  "status": "Ongoing",
+  "synopsis": "Sepuluh tahun yang lalu, sebuah kudeta pecah di dalam Fraksi Haegang, dan sang protagonis, Kang Min, kehilangan kakak laki-lakinya—sosok yang sudah dianggapnya seperti ayah sendiri. Terbakar oleh amarah, Kang Min memburu dan menghukum para pengkhianat tersebut, namun ia justru tertangkap dalam prosesnya dan dijatuhi hukuman penjara seumur hidup. Lalu, sepuluh tahun kemudian, pihak kepolisian—yang berusaha mengendalikan Fraksi Haegang yang kini sudah tak terkendali—membebaskan Kang Min melalui penangguhan hukuman. Dan dari sinilah dimulai balas dendam berdarah dari Kang Min, sang Yaksha dari Neraka!",
+  "updated_at": "2026-12-26T15:38:03Z",
+  "cover_url": "api/komik/Yaksha/Label/cover.jpg"
 }
