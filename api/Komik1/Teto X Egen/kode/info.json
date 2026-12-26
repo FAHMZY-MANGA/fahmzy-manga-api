@@ -5,8 +5,10 @@
   "cover": "api/komik/Teto X Egen/Label/cover.jpg",
   "country_id": "KR",
   "genres": [
-    "thriller",
-    "romance"
+    "Romance",
+    "Slice Of Life",
+    "Drama",
+    "Shoujo"
   ],
   "rating": "7",
   "description": "Haeseon, seorang “gadis Teto” yang bersemangat yang seluruh hidupnya berputar di sekitar karirnya, dan Seonho, seorang “pria Egen” yang pendiam yang tidak menginginkan apa-apa selain tinggal di rumah bersama kucingnya. Hidup di dunia yang sama sekali berbeda, keduanya seperti garis paralel yang ditakdirkan untuk tidak pernah bersilang. Artinya, sampai mereka dipaksa ke tim Satuan Tugas yang sama—dan untuk memperburuk keadaan, mereka menemukan bahwa mereka tinggal tepat bersebelahan! Saat rutinitas sehari-hari mereka menjadi terjerat tanpa harapan, “cinta pertama” Seonho tiba-tiba masuk ke dalam gambar…! Apa yang akan terjadi dengan romansa yang kacau, menegangkan, dan anehnya berdebar-debar antara dua yang benar-benar berlawanan ini?",
@@ -17,224 +19,299 @@
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/ccb4f79a-fed9-46f5-9391-a41e21c0a65f",
+      "date": "2026-06-10"
     },
     {
       "chapter_id": "28e3a9fe-0a4f-4754-ab3a-acc72bb8c210",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/28e3a9fe-0a4f-4754-ab3a-acc72bb8c210",
+      "date": "2026-06-10"
     },
     {
       "chapter_id": "ab2f8237-e906-4dc0-a0eb-165e08788a90",
       "chapter_number": 3,
       "label": "Chapter 3",
       "folder": "cp3",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/ab2f8237-e906-4dc0-a0eb-165e08788a90",
+      "date": "2026-06-10"
     },
     {
       "chapter_id": "3c11a339-105a-42a2-8f75-b3305707d212",
       "chapter_number": 4,
       "label": "Chapter 4",
       "folder": "cp4",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/3c11a339-105a-42a2-8f75-b3305707d212",
+      "date": "2026-06-10"
     },
     {
       "chapter_id": "fa5558d4-b180-443f-9e4a-e422a6951802",
       "chapter_number": 5,
       "label": "Chapter 5",
       "folder": "cp5",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/fa5558d4-b180-443f-9e4a-e422a6951802",
+      "date": "2026-06-10"
     },
     {
       "chapter_id": "97b4de90-8123-4d9f-9b60-3c5e4054274c",
       "chapter_number": 6,
       "label": "Chapter 6",
       "folder": "cp6",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/97b4de90-8123-4d9f-9b60-3c5e4054274c",
+      "date": "2026-06-18"
     },
     {
       "chapter_id": "5335649b-ca64-4a0d-92cc-b033820a5455",
       "chapter_number": 7,
       "label": "Chapter 7",
       "folder": "cp7",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/5335649b-ca64-4a0d-92cc-b033820a5455",
+      "date": "2026-06-27"
     },
     {
       "chapter_id": "e93acff7-bb34-40c8-955f-0884111340df",
       "chapter_number": 8,
       "label": "Chapter 8",
       "folder": "cp8",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/e93acff7-bb34-40c8-955f-0884111340df",
+      "date": "2026-06-28"
     },
     {
       "chapter_id": "13b4d1ab-d036-4eeb-9c37-0177e0b58f41",
       "chapter_number": 9,
       "label": "Chapter 9",
       "folder": "cp9",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/13b4d1ab-d036-4eeb-9c37-0177e0b58f41",
+      "date": "2026-06-28"
     },
     {
       "chapter_id": "35d952ef-b59d-42dc-b30d-a2943bb4a424",
       "chapter_number": 10,
       "label": "Chapter 10",
       "folder": "cp10",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/35d952ef-b59d-42dc-b30d-a2943bb4a424",
+      "date": "2026-06-28"
     },
     {
       "chapter_id": "dcaec472-9671-4d46-8d38-f6e023ff8916",
       "chapter_number": 11,
       "label": "Chapter 11",
       "folder": "cp11",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/dcaec472-9671-4d46-8d38-f6e023ff8916",
+      "date": "2026-07-01"
     },
     {
       "chapter_id": "eb35e87e-ba5a-4341-ad5d-8dade781e140",
       "chapter_number": 12,
       "label": "Chapter 12",
       "folder": "cp12",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/eb35e87e-ba5a-4341-ad5d-8dade781e140",
+      "date": "2026-07-08"
     },
     {
       "chapter_id": "374e0a4f-6c85-4282-a463-caa0f1bb574e",
       "chapter_number": 13,
       "label": "Chapter 13",
       "folder": "cp13",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/374e0a4f-6c85-4282-a463-caa0f1bb574e",
+      "date": "2026-07-15"
     },
     {
       "chapter_id": "12c62303-e2cd-47e3-bafb-8b6df4502ab2",
       "chapter_number": 14,
       "label": "Chapter 14",
       "folder": "cp14",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/12c62303-e2cd-47e3-bafb-8b6df4502ab2",
+      "date": "2026-07-24"
     },
     {
       "chapter_id": "47569492-3f7f-4de8-89d5-0ecab7ef3c50",
       "chapter_number": 15,
       "label": "Chapter 15",
       "folder": "cp15",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/47569492-3f7f-4de8-89d5-0ecab7ef3c50",
+      "date": "2026-07-28"
     },
     {
       "chapter_id": "62e35226-bb5f-4921-8d65-de9ea998a900",
       "chapter_number": 16,
       "label": "Chapter 16",
       "folder": "cp16",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/62e35226-bb5f-4921-8d65-de9ea998a900",
+      "date": "2026-08-04"
     },
     {
       "chapter_id": "8c945877-e64d-4a20-9c37-89f36bf63fe8",
       "chapter_number": 17,
       "label": "Chapter 17",
       "folder": "cp17",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/8c945877-e64d-4a20-9c37-89f36bf63fe8",
+      "date": "2026-08-11"
     },
     {
       "chapter_id": "9b5931bb-7568-47f7-a91e-0ba0ca4b729f",
       "chapter_number": 18,
       "label": "Chapter 18",
       "folder": "cp18",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/9b5931bb-7568-47f7-a91e-0ba0ca4b729f",
+      "date": "2026-08-19"
     },
     {
       "chapter_id": "427cf4c2-f28e-40bf-8a05-b133bae9431b",
       "chapter_number": 19,
       "label": "Chapter 19",
       "folder": "cp19",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/427cf4c2-f28e-40bf-8a05-b133bae9431b",
+      "date": "2026-08-25"
     },
     {
       "chapter_id": "3ab6de02-477f-47ab-8321-402e86e9df62",
       "chapter_number": 20,
       "label": "Chapter 20",
       "folder": "cp20",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/3ab6de02-477f-47ab-8321-402e86e9df62",
+      "date": "2026-09-01"
     },
     {
       "chapter_id": "a134791b-3ef4-4e73-b08e-324c80c9d583",
       "chapter_number": 21,
       "label": "Chapter 21",
       "folder": "cp21",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/a134791b-3ef4-4e73-b08e-324c80c9d583",
+      "date": "2026-09-08"
     },
     {
       "chapter_id": "3652d61c-e814-495b-8727-9c7e636b3877",
       "chapter_number": 22,
       "label": "Chapter 22",
       "folder": "cp22",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/3652d61c-e814-495b-8727-9c7e636b3877",
+      "date": "2026-09-15"
     },
     {
       "chapter_id": "220db6a3-ce36-4dbb-b657-5c9a17813039",
       "chapter_number": 23,
       "label": "Chapter 23",
       "folder": "cp23",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/220db6a3-ce36-4dbb-b657-5c9a17813039",
+      "date": "2026-09-22"
     },
     {
       "chapter_id": "55a8b6e7-08d4-47e9-82cf-187de63a4639",
       "chapter_number": 24,
       "label": "Chapter 24",
       "folder": "cp24",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/55a8b6e7-08d4-47e9-82cf-187de63a4639",
+      "date": "2026-10-20"
     },
     {
       "chapter_id": "fe9a6303-b8d4-4645-8690-b3c43b62a0c2",
       "chapter_number": 25,
       "label": "Chapter 25",
       "folder": "cp25",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/fe9a6303-b8d4-4645-8690-b3c43b62a0c2",
+      "date": "2026-10-30"
     },
     {
       "chapter_id": "dc5429b1-8202-47ff-ac7a-d2caa53890e9",
       "chapter_number": 26,
       "label": "Chapter 26",
       "folder": "cp26",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/dc5429b1-8202-47ff-ac7a-d2caa53890e9",
+      "date": "2026-11-03"
     },
     {
       "chapter_id": "1b68af18-ec74-473a-9ea6-7047763ed0e6",
       "chapter_number": 27,
       "label": "Chapter 27",
       "folder": "cp27",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/1b68af18-ec74-473a-9ea6-7047763ed0e6",
+      "date": "2026-11-10"
     },
     {
       "chapter_id": "418cb401-395a-4998-b2b9-448a8945f3ba",
       "chapter_number": 28,
       "label": "Chapter 28",
       "folder": "cp28",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/418cb401-395a-4998-b2b9-448a8945f3ba",
+      "date": "2026-11-18"
     },
     {
       "chapter_id": "fd131fe8-437b-4386-aaba-3c905c6edb5c",
       "chapter_number": 29,
       "label": "Chapter 29",
       "folder": "cp29",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/fd131fe8-437b-4386-aaba-3c905c6edb5c",
+      "date": "2026-12-01"
     },
     {
       "chapter_id": "b6bef804-1ea8-40d7-8a34-2e1feecf5b84",
       "chapter_number": 30,
       "label": "Chapter 30",
       "folder": "cp30",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/b6bef804-1ea8-40d7-8a34-2e1feecf5b84",
+      "date": "2026-12-01"
     },
     {
       "chapter_id": "7ae10beb-d93f-4dee-9313-41436ec9d3a1",
       "chapter_number": 31,
       "label": "Chapter 31",
       "folder": "cp31",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/7ae10beb-d93f-4dee-9313-41436ec9d3a1",
+      "date": "2026-12-08"
     },
     {
       "chapter_id": "eebdf1e2-97ea-4cf1-9079-466a43aae4dc",
       "chapter_number": 32,
       "label": "Chapter 32",
       "folder": "cp32",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/eebdf1e2-97ea-4cf1-9079-466a43aae4dc",
+      "date": "2026-12-15"
     }
-  ]
+  ],
+  "slug": "teto-x-egen",
+  "source": "shinigami",
+  "source_url": "https://s1.shinigami.mx/series/3d5b4d4e-0793-41dc-9d41-96e390a57aa7",
+  "bucket": "Komik1",
+  "base": "Komik1",
+  "kode_dir": "kode",
+  "kind": "Manhwa",
+  "status": "Ongoing",
+  "synopsis": "Haeseon, seorang “gadis Teto” yang bersemangat yang seluruh hidupnya berputar di sekitar karirnya, dan Seonho, seorang “pria Egen” yang pendiam yang tidak menginginkan apa-apa selain tinggal di rumah bersama kucingnya. Hidup di dunia yang sama sekali berbeda, keduanya seperti garis paralel yang ditakdirkan untuk tidak pernah bersilang. Artinya, sampai mereka dipaksa ke tim Satuan Tugas yang sama—dan untuk memperburuk keadaan, mereka menemukan bahwa mereka tinggal tepat bersebelahan! Saat rutinitas sehari-hari mereka menjadi terjerat tanpa harapan, “cinta pertama” Seonho tiba-tiba masuk ke dalam gambar…! Apa yang akan terjadi dengan romansa yang kacau, menegangkan, dan anehnya berdebar-debar antara dua yang benar-benar berlawanan ini?",
+  "updated_at": "2026-12-26T15:22:31Z",
+  "cover_url": "api/komik/Teto X Egen/Label/cover.jpg"
 }
