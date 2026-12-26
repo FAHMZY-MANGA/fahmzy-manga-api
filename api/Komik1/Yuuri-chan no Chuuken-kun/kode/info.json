@@ -1,6 +1,6 @@
 {
   "title": "Yuuri-chan no Chuuken-kun",
-  "cover": "https://img.mangaku.top/upload5/yuuri-chan-no-chuuken-kun/3/2026-12-13/1_part1.webp",
+  "cover": "api/Komik1/Yuuri-chan no Chuuken-kun/kode/cover.jpg",
   "source": "komiknesia",
   "chapters": [
     {
@@ -34,5 +34,20 @@
   "total_chapters": 3,
   "folder": "Yuuri-chan no Chuuken-kun",
   "source_url": "https://komiknesia.web.id/manga/yuuri-chan-no-chuuken-kun/",
-  "updated_at": "2026-12-17T17:35:29Z"
+  "updated_at": "2026-12-26T08:57:39Z",
+  "slug": "yuuri-chan-no-chuuken-kun",
+  "bucket": "Komik1",
+  "base": "Komik1",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Comedy",
+    "Romance",
+    "School Life",
+    "Shoujo"
+  ],
+  "description": "Belum ada isi. \n Belum ada isi.",
+  "synopsis": "Belum ada isi. \n Belum ada isi.",
+  "cover_url": "api/Komik1/Yuuri-chan no Chuuken-kun/kode/cover.jpg"
 }
