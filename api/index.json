@@ -847,7 +847,7 @@
       "folder": "When a Genius Office Worker Goes Too Far",
       "source": "shinigami",
       "manga_id": "475d7ac6-38a7-4e6a-896d-dd05222ab071",
-      "cover": "https://cdn.shinigami.gg/assets/image/6d202e8b-af37-4f63-a6b8-78b3512d7f1e.jpg",
+      "cover": "api/Komik1/When a Genius Office Worker Goes Too Far/Kode/cover.jpg",
       "total_chapters": 73,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -856,12 +856,17 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "slice of life",
-        "fantasy",
-        "drama"
+        "Slice Of Life",
+        "Fantasy",
+        "Drama"
       ],
       "latest_chapter": 73,
-      "updated_at": "2026-12-26T10:49:49Z"
+      "updated_at": "2026-12-26T10:59:59Z",
+      "slug": "when-a-genius-office-worker-goes-too-far",
+      "source_url": "https://s1.shinigami.mx/series/475d7ac6-38a7-4e6a-896d-dd05222ab071",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/When a Genius Office Worker Goes Too Far/Kode/cover.jpg",
+      "description": "Lee Hanrok, seorang pegawai marketing yang jenius dari divisi bisnis film! Dia mendadak dibenci semua orang karena mendapat penilaian terendah dalam evaluasi karyawan. Tak hanya sampai di situ, dia bahkan difitnah menerima suap sampai akhir"
     },
     {
       "title": "I Owe A Billion Dollars And I am Forced to Become A Worker For An Evil God",
@@ -33467,10 +33472,10 @@
     {
       "title": "Return of the First Patriarch The Strongest Reincarnates into His Descendant 1000 Years Later",
       "folder": "Return of the First Patriarch The Strongest Reincarnates into His Descendant 1000 Years Later",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "52927d9f-b242-4340-ad59-2404502d612a",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1774597506240_86jbfx.jpg",
-      "total_chapters": 68,
+      "cover": "api/komik/Return of the First Patriarch The Strongest Reincarnates into His Descendant 1000 Years Later/Label/cover.jpg",
+      "total_chapters": 70,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -33478,14 +33483,21 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "seinen",
-        "supernatural"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Seinen",
+        "Supernatural"
+      ],
+      "slug": "return-of-the-first-patriarch-the-strongest-reincarnates-into-his-descendant-1000-years-later",
+      "source_url": "https://s1.shinigami.mx/series/52927d9f-b242-4340-ad59-2404502d612a",
+      "status": "Ongoing",
+      "latest_chapter": 70,
+      "updated_at": "2026-12-26T11:00:27Z",
+      "cover_url": "api/komik/Return of the First Patriarch The Strongest Reincarnates into His Descendant 1000 Years Later/Label/cover.jpg",
+      "description": "Gilphas Eldragon, patriark pendiri keluarga Eldragon, mendedikasikan seluruh hidupnya untuk mengejar kekuatan absolut. Demi menemukan pertarungan yang abadi, ia memakan buah legendaris yang konon memberi keabadian di bawah perlindungan naga"
     },
     {
       "title": "Special Civil Servant",
@@ -33762,19 +33774,30 @@
       "manga_id": "397b201a-9155-4eb8-9c3e-c5438d004446",
       "title": "The Baby Raises a Villain",
       "folder": "The Baby Raises a Villain",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1769497687175_bkbdh8.webp",
+      "cover": "api/Komik1/The Baby Raises a Villain/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shoujo"
       ],
       "rating": "8.8",
-      "total_chapters": 66,
-      "source": "Komik1",
+      "total_chapters": 68,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-baby-raises-a-villain",
+      "source_url": "https://s1.shinigami.mx/series/397b201a-9155-4eb8-9c3e-c5438d004446",
+      "status": "Ongoing",
+      "latest_chapter": 67,
+      "updated_at": "2026-12-26T11:00:40Z",
+      "cover_url": "api/Komik1/The Baby Raises a Villain/kode/cover.jpg",
+      "description": "Aku telah menjalani hidup empat kali. Tiga kali mengulang waktu—dan setiap akhir selalu sama: pengorbanan demi Anak Takdir. Namun suatu hari, Anak Takdir yang seharusnya kuselamatkan justru muncul dari dimensi lain. Sejak saat itu, aku tahu"
     },
     {
       "title": "Carnivorous Hunter",
@@ -34052,10 +34075,10 @@
     {
       "title": "Reincarnation Of The Demonic God",
       "folder": "Reincarnation Of The Demonic God",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d8f3a369-32d1-46be-b2f4-912c9a436210",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795913950592_ime5yc.jpg",
-      "total_chapters": 65,
+      "cover": "api/komik/Reincarnation Of The Demonic God/Label/cover.jpg",
+      "total_chapters": 67,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -34063,12 +34086,19 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama"
+      ],
+      "slug": "reincarnation-of-the-demonic-god",
+      "source_url": "https://s1.shinigami.mx/series/d8f3a369-32d1-46be-b2f4-912c9a436210",
+      "status": "Ongoing",
+      "latest_chapter": 67,
+      "updated_at": "2026-12-26T11:00:57Z",
+      "cover_url": "api/komik/Reincarnation Of The Demonic God/Label/cover.jpg",
+      "description": "Tokoh legendaris, Dewa Iblis Jeong Cheon, yang dulu pernah membawa badai pertumpahan darah ke dunia persilatan. Hanya namanya saja sudah cukup untuk menebarkan rasa takut ke seluruh negeri, dan pedangnya mampu membelah langit. Para pendekar"
     },
     {
       "title": "ReLife Player",
@@ -34117,10 +34147,10 @@
     {
       "title": "Starting with a Mythic Talent, I Cut Down Gods!",
       "folder": "Starting with a Mythic Talent, I Cut Down Gods!",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "7f37b8bb-20a4-4cbc-b21f-0d96365806c7",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1772000893346_15man2.jpg",
-      "total_chapters": 65,
+      "cover": "api/komik/Starting with a Mythic Talent, I Cut Down Gods!/Label/cover.jpg",
+      "total_chapters": 67,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -34128,12 +34158,19 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "starting-with-a-mythic-talent-i-cut-down-gods",
+      "source_url": "https://s1.shinigami.mx/series/7f37b8bb-20a4-4cbc-b21f-0d96365806c7",
+      "status": "Ongoing",
+      "latest_chapter": 67,
+      "updated_at": "2026-12-26T11:01:10Z",
+      "cover_url": "api/komik/Starting with a Mythic Talent, I Cut Down Gods!/Label/cover.jpg",
+      "description": "Su Ming dulunya adalah pembunuh nomor satu di dunia, seorang pahlawan yang telah menyelamatkan miliaran umat manusia dan dihormati sebagai salah satu dari Sepuluh Kekuatan Besar di Negara Naga. Namun, ia dikhianati oleh wanita yang dicintai"
     },
     {
       "title": "Surviving the Heat Apocalypse with My God-Tier Safehouse",
@@ -48058,5 +48095,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T11:03:04Z"
+  "updated_at": "2026-12-26T11:03:39Z"
 }
