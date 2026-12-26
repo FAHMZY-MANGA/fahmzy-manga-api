@@ -6,16 +6,28 @@
   "chapter_number": 2,
   "label": "Chapter 2",
   "chapter_label_image": "",
+  "images": [
+    "https://cdn.shinigami.gg/chapter/manga_dfb6bb8a-e703-4038-adbc-c5a330e4f27a/chapter_57b3acea-e008-432c-8101-72ed5e59a13f/01-38a1a4.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_dfb6bb8a-e703-4038-adbc-c5a330e4f27a/chapter_57b3acea-e008-432c-8101-72ed5e59a13f/02-fbad5c.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_dfb6bb8a-e703-4038-adbc-c5a330e4f27a/chapter_57b3acea-e008-432c-8101-72ed5e59a13f/03-ed947a.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_dfb6bb8a-e703-4038-adbc-c5a330e4f27a/chapter_57b3acea-e008-432c-8101-72ed5e59a13f/04-a6fe3c.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_dfb6bb8a-e703-4038-adbc-c5a330e4f27a/chapter_57b3acea-e008-432c-8101-72ed5e59a13f/05-d3ef2e.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_dfb6bb8a-e703-4038-adbc-c5a330e4f27a/chapter_57b3acea-e008-432c-8101-72ed5e59a13f/06-1ce23f.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_dfb6bb8a-e703-4038-adbc-c5a330e4f27a/chapter_57b3acea-e008-432c-8101-72ed5e59a13f/07-96677d.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_dfb6bb8a-e703-4038-adbc-c5a330e4f27a/chapter_57b3acea-e008-432c-8101-72ed5e59a13f/08-eabd19.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_dfb6bb8a-e703-4038-adbc-c5a330e4f27a/chapter_57b3acea-e008-432c-8101-72ed5e59a13f/09-1e57cd.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_dfb6bb8a-e703-4038-adbc-c5a330e4f27a/chapter_57b3acea-e008-432c-8101-72ed5e59a13f/10-a8edc6.jpg"
+  ],
   "pages": [
-    "api/komik/Shut Up, Evil Dragon! I don’t want to raise a child with you anymore/Chapter/cp2/001.jpg",
-    "api/komik/Shut Up, Evil Dragon! I don’t want to raise a child with you anymore/Chapter/cp2/002.jpg",
-    "api/komik/Shut Up, Evil Dragon! I don’t want to raise a child with you anymore/Chapter/cp2/003.jpg",
-    "api/komik/Shut Up, Evil Dragon! I don’t want to raise a child with you anymore/Chapter/cp2/004.jpg",
-    "api/komik/Shut Up, Evil Dragon! I don’t want to raise a child with you anymore/Chapter/cp2/005.jpg",
-    "api/komik/Shut Up, Evil Dragon! I don’t want to raise a child with you anymore/Chapter/cp2/006.jpg",
-    "api/komik/Shut Up, Evil Dragon! I don’t want to raise a child with you anymore/Chapter/cp2/007.jpg",
-    "api/komik/Shut Up, Evil Dragon! I don’t want to raise a child with you anymore/Chapter/cp2/008.jpg",
-    "api/komik/Shut Up, Evil Dragon! I don’t want to raise a child with you anymore/Chapter/cp2/009.jpg",
-    "api/komik/Shut Up, Evil Dragon! I don’t want to raise a child with you anymore/Chapter/cp2/010.jpg"
+    "https://cdn.shinigami.gg/chapter/manga_dfb6bb8a-e703-4038-adbc-c5a330e4f27a/chapter_57b3acea-e008-432c-8101-72ed5e59a13f/01-38a1a4.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_dfb6bb8a-e703-4038-adbc-c5a330e4f27a/chapter_57b3acea-e008-432c-8101-72ed5e59a13f/02-fbad5c.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_dfb6bb8a-e703-4038-adbc-c5a330e4f27a/chapter_57b3acea-e008-432c-8101-72ed5e59a13f/03-ed947a.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_dfb6bb8a-e703-4038-adbc-c5a330e4f27a/chapter_57b3acea-e008-432c-8101-72ed5e59a13f/04-a6fe3c.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_dfb6bb8a-e703-4038-adbc-c5a330e4f27a/chapter_57b3acea-e008-432c-8101-72ed5e59a13f/05-d3ef2e.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_dfb6bb8a-e703-4038-adbc-c5a330e4f27a/chapter_57b3acea-e008-432c-8101-72ed5e59a13f/06-1ce23f.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_dfb6bb8a-e703-4038-adbc-c5a330e4f27a/chapter_57b3acea-e008-432c-8101-72ed5e59a13f/07-96677d.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_dfb6bb8a-e703-4038-adbc-c5a330e4f27a/chapter_57b3acea-e008-432c-8101-72ed5e59a13f/08-eabd19.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_dfb6bb8a-e703-4038-adbc-c5a330e4f27a/chapter_57b3acea-e008-432c-8101-72ed5e59a13f/09-1e57cd.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_dfb6bb8a-e703-4038-adbc-c5a330e4f27a/chapter_57b3acea-e008-432c-8101-72ed5e59a13f/10-a8edc6.jpg"
   ]
 }
