@@ -34617,9 +34617,9 @@
     {
       "title": "Master Of Gu",
       "folder": "Master Of Gu",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "41b5b5e2-73cc-4ea5-9707-362b1cb4240e",
-      "cover": "https://cdn.shinigami.gg/assets/cover/b31ca54913bd.jpeg",
+      "cover": "api/komik/Master Of Gu/Kode/cover.jpg",
       "total_chapters": 94,
       "base": "komik",
       "bucket": "komik",
@@ -34628,14 +34628,20 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "psychological",
-        "wuxia"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Psychological",
+        "Wuxia"
       ],
-      "latest_chapter": 96
+      "latest_chapter": 96,
+      "slug": "master-of-gu",
+      "source_url": "https://s1.shinigami.mx/series/41b5b5e2-73cc-4ea5-9707-362b1cb4240e",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:22:05Z",
+      "cover_url": "api/komik/Master Of Gu/Kode/cover.jpg",
+      "description": "Cerita seorang penjahat Fang Yuan yang datang ke dunia lain dan 500 tahun sesudah dia tinggal di dunia barunya Dia menggunakan ChunQiu Cicada untuk kembali ke 500 tahun lalu Dengan kebijaksanaan pengalaman bertarung dan pengalaman hidup 500"
     },
     {
       "title": "Game Online Unrivaled In The World",
@@ -34754,9 +34760,9 @@
     {
       "title": "Song Baek",
       "folder": "Song Baek",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "8c7673ee-97b2-4f3f-99e2-7a6adf3f03e3",
-      "cover": "https://cdn.shinigami.gg/assets/cover/3a8677e9b96f.jpeg",
+      "cover": "api/Komik1/Song Baek/Kode/cover.jpg",
       "total_chapters": 94,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -34765,21 +34771,27 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "martial arts",
-        "drama",
-        "shounen",
-        "historical"
+        "Action",
+        "Adventure",
+        "Martial Arts",
+        "Drama",
+        "Shounen",
+        "Historical"
       ],
-      "latest_chapter": 94
+      "latest_chapter": 94,
+      "slug": "song-baek",
+      "source_url": "https://s1.shinigami.mx/series/8c7673ee-97b2-4f3f-99e2-7a6adf3f03e3",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:22:36Z",
+      "cover_url": "api/Komik1/Song Baek/Kode/cover.jpg",
+      "description": "Ayah dan ibunya kehilangan nyawa di depan matanya akibat invasi oleh orangorang bertopeng Song Baek tokoh utama dalam cerita ini ditarik oleh kakaknya Song Young yang berhasil melarikan diri dari medan pertempuran dan nyaris mati Namun seja"
     },
     {
-      "title": "Unparalleled Rank Hidden Equipment",
+      "title": "Unparalleled  Rank Hidden Equipment",
       "folder": "Unparalleled  Rank Hidden Equipment",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "bc88bb85-79bc-405d-98cb-32b4504770e0",
-      "cover": "https://cdn.shinigami.gg/assets/image/f92c3a73-fffb-424b-a2a7-eec3383970b8.jpg",
+      "cover": "api/komik/Unparalleled  Rank Hidden Equipment/Label/cover.jpg",
       "total_chapters": 94,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -34788,19 +34800,26 @@
       "rating": "7.5",
       "kind": "Manga",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "shounen",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen",
+        "Isekai"
+      ],
+      "slug": "unparalleled-rank-hidden-equipment",
+      "source_url": "https://s1.shinigami.mx/series/bc88bb85-79bc-405d-98cb-32b4504770e0",
+      "status": "Ongoing",
+      "latest_chapter": 94,
+      "updated_at": "2026-12-26T14:22:59Z",
+      "cover_url": "api/komik/Unparalleled  Rank Hidden Equipment/Label/cover.jpg",
+      "description": "Seorang pemuda bernama Jinfrey, memutuskan untuk menjadi seorang petualang untuk menghasilkan banyak uang dan membuat keluarganya bahagia. Namun, saat ia mencoba menjadi seorang petualang, Jinfrey mengingat kenangan dari kehidupan sebelumny"
     },
     {
       "title": "What A Bountiful Harvest, Demon Lord!",
       "folder": "What A Bountiful Harvest, Demon Lord!",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ac2a7b76-a5bb-4bf1-a816-02e948857e7c",
-      "cover": "https://cdn.shinigami.gg/assets/image/2d96d55a-701f-4245-9a4e-836164e3396f.jpg",
+      "cover": "api/komik/What A Bountiful Harvest, Demon Lord!/Label/cover.jpg",
       "total_chapters": 94,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -34809,12 +34828,19 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "isekai"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai"
+      ],
+      "slug": "what-a-bountiful-harvest-demon-lord",
+      "source_url": "https://s1.shinigami.mx/series/ac2a7b76-a5bb-4bf1-a816-02e948857e7c",
+      "status": "Ongoing",
+      "latest_chapter": 94,
+      "updated_at": "2026-12-26T14:23:15Z",
+      "cover_url": "api/komik/What A Bountiful Harvest, Demon Lord!/Label/cover.jpg",
+      "description": "[Oleh Author dan Studio yang membawakan <The Greatest Estate Developer>!] Aku telah menjadi sang Demon Lord, final boss dalam game, tapi... Jika aku menginvasi dunia manusia? Aku akan dibunuh oleh protagonis level max yang aku besarkan. Jik"
     },
     {
       "manga_id": "4fe4914c-2984-4b26-a343-fc26022a5855",
@@ -34838,7 +34864,7 @@
     {
       "title": "Idle Player Returns as a God",
       "folder": "Idle Player Returns as a God",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "6584c47f-e599-49e2-8593-f2e3489ce857",
       "cover": "api/komik/Idle Player Returns as a God/Label/cover.jpg",
       "total_chapters": 93,
@@ -34849,16 +34875,23 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "supernatural"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "slug": "idle-player-returns-as-a-god",
+      "source_url": "https://s1.shinigami.mx/series/6584c47f-e599-49e2-8593-f2e3489ce857",
+      "status": "Ongoing",
+      "latest_chapter": 91,
+      "updated_at": "2026-12-26T14:23:31Z",
+      "cover_url": "api/komik/Idle Player Returns as a God/Label/cover.jpg",
+      "description": "Dunia alternatif telah tiba Monster yang tak terhitung jumlahnya telah melewati celah mendatangkan malapetaka di kotakota manusia dan menjerumuskan umat manusia ke dalam krisis kiamat Sejak saat itu sebuah era baru muncul di mana setiap man"
     },
     {
       "title": "My Younger Sister Was a Genius",
       "folder": "My Younger Sister Was a Genius",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "1dde6f17-6fc5-46c7-9b19-bcd1e47ad44d",
       "cover": "api/komik/My Younger Sister Was a Genius/Label/cover.jpg",
       "total_chapters": 93,
@@ -34869,18 +34902,25 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "slice of life",
-        "drama",
-        "school life",
-        "shoujo"
-      ]
+        "Slice Of Life",
+        "Drama",
+        "School Life",
+        "Shoujo"
+      ],
+      "slug": "my-younger-sister-was-a-genius",
+      "source_url": "https://s1.shinigami.mx/series/1dde6f17-6fc5-46c7-9b19-bcd1e47ad44d",
+      "status": "Ongoing",
+      "latest_chapter": 93,
+      "updated_at": "2026-12-26T14:23:46Z",
+      "cover_url": "api/komik/My Younger Sister Was a Genius/Label/cover.jpg",
+      "description": "Yoon Hajoon yang berjuang untuk mengejar karir musiknya meskipun bakatnya rapuh dan akhirnya mengorbankan keluarganya sendiri Kalau saja aku bisa memutar kembali waktu Suatu hari setelah hidup dengan penyesalan dan alkohol untuk sementara w"
     },
     {
       "title": "SSS-Class Gacha Hunter",
       "folder": "SSS-Class Gacha Hunter",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "f1855bf6-6e5c-4029-a988-3fc4971b3128",
-      "cover": "https://cdn.shinigami.gg/assets/cover/c0e614f6bcca.jpeg",
+      "cover": "api/komik/SSS-Class Gacha Hunter/Label/cover.jpg",
       "total_chapters": 93,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -34889,20 +34929,27 @@
       "rating": "8.9",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "supernatural"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "sss-class-gacha-hunter",
+      "source_url": "https://s1.shinigami.mx/series/f1855bf6-6e5c-4029-a988-3fc4971b3128",
+      "status": "Ongoing",
+      "latest_chapter": 100,
+      "updated_at": "2026-12-26T14:24:03Z",
+      "cover_url": "api/komik/SSS-Class Gacha Hunter/Label/cover.jpg",
+      "description": "Pada hari tersial dalam hidup aku mendapat keajaiban gacha dari kehidupan nyata"
     },
     {
       "title": "The Corporate Underdog Who Does Everything Right",
       "folder": "The Corporate Underdog Who Does Everything Right",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "b70d0c22-4fa0-457c-bea6-0216cf07689c",
-      "cover": "https://cdn.shinigami.gg/assets/image/325602f1-3e5d-4bf8-a280-8417bebcf314.jpg",
+      "cover": "api/komik/The Corporate Underdog Who Does Everything Right/Label/cover.jpg",
       "total_chapters": 93,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -34911,10 +34958,17 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "slice of life",
-        "drama",
-        "seinen"
-      ]
+        "Slice Of Life",
+        "Drama",
+        "Seinen"
+      ],
+      "slug": "the-corporate-underdog-who-does-everything-right",
+      "source_url": "https://s1.shinigami.mx/series/b70d0c22-4fa0-457c-bea6-0216cf07689c",
+      "status": "Ongoing",
+      "latest_chapter": 93,
+      "updated_at": "2026-12-26T14:24:19Z",
+      "cover_url": "api/komik/The Corporate Underdog Who Does Everything Right/Label/cover.jpg",
+      "description": "Chae Gyeong-jun, yang menyerah pada kuliah dan mimpinya karena krisis IMF, sekali lagi menghadapi keputusasaan karena biaya rawat inap neneknya yang tiba-tiba. Namun kemudian, seorang “Dermawan Misterius” turun tangan untuk menanggung biaya"
     },
     {
       "manga_id": "7d8b15ae-2a31-460f-9931-c9040b852e52",
@@ -34938,9 +34992,9 @@
     {
       "title": "The End Has Come",
       "folder": "The End Has Come",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "baa5ae7c-2722-4a0d-ab9b-3e9f248c3a8c",
-      "cover": "https://cdn.shinigami.gg/assets/image/cfd4679b-c264-4418-8371-c6284f1c0543.jpg",
+      "cover": "api/Komik1/The End Has Come/kode/cover.jpg",
       "total_chapters": 93,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -34948,7 +35002,22 @@
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "7.5",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-end-has-come",
+      "source_url": "https://s1.shinigami.mx/series/baa5ae7c-2722-4a0d-ab9b-3e9f248c3a8c",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Horror",
+        "Supernatural",
+        "Psychological"
+      ],
+      "updated_at": "2026-12-26T14:24:34Z",
+      "cover_url": "api/Komik1/The End Has Come/kode/cover.jpg",
+      "description": "Kisah bertahan hidup dari zombie antara Jung Minjun si anak miskin yang dikucilkan, dan Han Yena si cewek populer anak orang kaya"
     },
     {
       "title": "Divine Beast Kindergarten",
@@ -35014,9 +35083,9 @@
     {
       "title": "The Evil Ring",
       "folder": "The Evil Ring",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "a7cf3d31-2adf-4d05-95b5-306ba426566e",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1778066681310_szh267.webp",
+      "cover": "api/Komik1/The Evil Ring/Kode/cover.jpg",
       "total_chapters": 92,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -35025,14 +35094,20 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "tragedy",
-        "shounen"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Tragedy",
+        "Shounen"
       ],
-      "latest_chapter": 91
+      "latest_chapter": 91,
+      "slug": "the-evil-ring",
+      "source_url": "https://s1.shinigami.mx/series/a7cf3d31-2adf-4d05-95b5-306ba426566e",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:24:53Z",
+      "cover_url": "api/Komik1/The Evil Ring/Kode/cover.jpg",
+      "description": "18 tahun yang lalu, sebuah ramalan muncul bahwa seorang anak laki-laki dengan cincin hitam, yang dianggap lebih rendah, akan menulis ulang aturan kelangsungan hidup di dunia orang-orang berbakat. Satu-satunya keturunan yang tersisa dengan s"
     },
     {
       "manga_id": "56c552be-3ba1-41b8-975e-d77fd4e1bc2c",
@@ -53062,5 +53137,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T14:21:52Z"
+  "updated_at": "2026-12-26T14:25:05Z"
 }
