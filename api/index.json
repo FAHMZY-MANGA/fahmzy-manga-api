@@ -1569,14 +1569,19 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 64,
-      "source": "shinigami",
+      "total_chapters": 65,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manga",
+      "kind": "Comic",
       "latest_chapter": 64,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T08:21:39Z",
+      "slug": "im-a-contract-stepmother-but-the-tyrant-is-way-too-overprotective",
+      "source_url": "https://luacomic.org/series/im-a-contract-stepmother-but-the-tyrant-is-way-too-overprotective",
+      "status": "Ongoing",
+      "cover_url": "https://cdn.shinigami.gg/assets/cover/banner_1785860545719_1j2eld.jpg",
+      "is_new": true
     },
     {
       "title": "I Regressed, but the World didn’t End",
@@ -4153,18 +4158,24 @@
     {
       "title": "I May Be a Sickly Mom, but I’ll Raise My Fallen Son!",
       "folder": "I May Be a Sickly Mom, but I’ll Raise My Fallen Son!",
-      "source": "shinigami",
+      "source": "luacomic",
       "manga_id": "8da1db7b-aeb3-43e9-a04c-d5f63e1c55bc",
       "cover": "https://cdn.shinigami.gg/assets/cover/banner_1784710794817_j94p5h.avif",
-      "total_chapters": 53,
+      "total_chapters": 54,
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 54,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T08:21:49Z",
       "kode_dir": "kode",
       "country_id": "JP",
       "rating": "7",
-      "kind": "Manga"
+      "kind": "Comic",
+      "slug": "i-may-be-a-sickly-mom-but-ill-raise-my-fallen-son",
+      "source_url": "https://luacomic.org/series/i-may-be-a-sickly-mom-but-ill-raise-my-fallen-son",
+      "status": "Ongoing",
+      "genres": [],
+      "cover_url": "https://cdn.shinigami.gg/assets/cover/banner_1784710794817_j94p5h.avif",
+      "is_new": true
     },
     {
       "folder": "Ryoushin no Shakkin wo Katagawari Shite Morau Jouken wa Nihon’ichi Kawaii Joshikousei to Issho ni Kurasu Koto Deshita",
@@ -11471,12 +11482,18 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 137,
-      "source": "komik",
+      "total_chapters": 139,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "lord-baby-runs-a-romance-fantasy-with-cash",
+      "source_url": "https://luacomic.org/series/lord-baby-runs-a-romance-fantasy-with-cash",
+      "status": "Hiatus",
+      "cover_url": "api/komik/Lord Baby Runs A Romance Fantasy With Cash/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:22:08Z"
     },
     {
       "title": "Magic Level 99990000 All-Attribute Great Sage",
@@ -19516,19 +19533,25 @@
       "manga_id": "c09e113a-bbf8-423a-b1eb-71613049dcd4",
       "title": "The Terminally Ill Baby Healer Doesn’t Hide Her Genius",
       "folder": "The Terminally Ill Baby Healer Doesn’t Hide Her Genius",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1769506451571_94lstl.jpg",
+      "cover": "api/komik/The Terminally Ill Baby Healer Doesn’t Hide Her Genius/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
         "thriller",
         "romance"
       ],
       "rating": "8.8",
-      "total_chapters": 67,
-      "source": "Komik1",
+      "total_chapters": 68,
+      "source": "luacomic",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "the-terminally-ill-baby-healer-doesnt-hide-her-genius",
+      "source_url": "https://luacomic.org/series/the-terminally-ill-baby-healer-doesnt-hide-her-genius",
+      "status": "Ongoing",
+      "cover_url": "api/komik/The Terminally Ill Baby Healer Doesn’t Hide Her Genius/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:21:58Z"
     },
     {
       "manga_id": "438cbe03-fded-48f2-9905-aeb3ba40ce99",
@@ -28416,19 +28439,25 @@
       "manga_id": "aa401d0d-53c7-4ba4-8fa2-cd816ee3f93e",
       "title": "The Calamity Prince Desires the Fake Princess",
       "folder": "The Calamity Prince Desires the Fake Princess",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787070412717_596aex.webp",
+      "cover": "api/komik/The Calamity Prince Desires the Fake Princess/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
         "thriller",
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 31,
-      "source": "Komik1",
+      "total_chapters": 33,
+      "source": "luacomic",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Comic",
+      "slug": "the-calamity-prince-desires-the-fake-princess",
+      "source_url": "https://luacomic.org/series/the-calamity-prince-desires-the-fake-princess",
+      "status": "Ongoing",
+      "cover_url": "api/komik/The Calamity Prince Desires the Fake Princess/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:21:33Z"
     },
     {
       "title": "A Spy’s Survival In The Demonic Cult",
@@ -35471,6 +35500,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T08:21:27Z",
+  "updated_at": "2026-12-26T08:22:20Z",
   "home_new_highlight": true
 }
