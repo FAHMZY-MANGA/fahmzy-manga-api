@@ -23751,21 +23751,27 @@
       "manga_id": "1f6df19c-98c6-4dd6-8cd6-c358d33ddae6",
       "title": "The Male Lead I Raised Is Obsessed With Me",
       "folder": "The Male Lead I Raised Is Obsessed With Me",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795492417407_itcqez.jpg",
+      "cover": "api/Komik1/The Male Lead I Raised Is Obsessed With Me/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Shoujo"
       ],
       "rating": "7.5",
       "total_chapters": 13,
-      "source": "Komik1",
-      "updated_at": "2026-12-19T09:13:22Z",
+      "source": "shinigami",
+      "updated_at": "2026-12-26T15:33:46Z",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "latest_chapter": 13
+      "latest_chapter": 13,
+      "slug": "the-male-lead-i-raised-is-obsessed-with-me",
+      "source_url": "https://s1.shinigami.mx/series/1f6df19c-98c6-4dd6-8cd6-c358d33ddae6",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Male Lead I Raised Is Obsessed With Me/kode/cover.jpg",
+      "description": "Saat masih muda, aku merasuki tubuh seorang karakter penjahat tambahan dan menikah dengan pemeran utama pria, yang pada akhirnya membunuhku. Demi menghindari takdir kematian itu, aku berusaha untuk tidak terlibat dengannya. “Hei, kenapa di "
     },
     {
       "title": "1 Million Times Attack Speed",
@@ -53111,10 +53117,10 @@
     {
       "title": "Starting with ×10 You Really Exploited the Bug!",
       "folder": "Starting with ×10 You Really Exploited the Bug!",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "857e71e6-d919-44a6-8882-b9f26d10c613",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1790090550437_yfzbzf.png",
-      "total_chapters": 14,
+      "cover": "api/komik/Starting with ×10 You Really Exploited the Bug!/Label/cover.jpg",
+      "total_chapters": 15,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -53122,17 +53128,24 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "starting-with-10-you-really-exploited-the-bug",
+      "source_url": "https://s1.shinigami.mx/series/857e71e6-d919-44a6-8882-b9f26d10c613",
+      "status": "Ongoing",
+      "latest_chapter": 15,
+      "updated_at": "2026-12-26T15:34:02Z",
+      "cover_url": "api/komik/Starting with ×10 You Really Exploited the Bug!/Label/cover.jpg",
+      "description": "Jiang Fu hidup di dunia modern yang dipenuhi energi spiritual yang bangkit kembali dan seni bela diri tingkat tinggi. Dengan sisa hidup hanya sepuluh hari, ia tiba-tiba terikat pada “Sistem ×10”, yang memberinya satu kesempatan untuk melipa"
     },
     {
       "title": "The School Life of the Earth Leader",
       "folder": "The School Life of the Earth Leader",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "2723cd6e-438c-4769-9e48-6d72c8c04c5b",
-      "cover": "https://cdn.shinigami.gg/assets/image/2982c521-5f5a-4467-954d-af2648105130.jpg",
+      "cover": "api/komik/The School Life of the Earth Leader/Label/cover.jpg",
       "total_chapters": 14,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -53141,20 +53154,27 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "drama",
-        "school life"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "School Life"
+      ],
+      "slug": "the-school-life-of-the-earth-leader",
+      "source_url": "https://s1.shinigami.mx/series/2723cd6e-438c-4769-9e48-6d72c8c04c5b",
+      "status": "Ongoing",
+      "latest_chapter": 14,
+      "updated_at": "2026-12-26T15:34:18Z",
+      "cover_url": "api/komik/The School Life of the Earth Leader/Label/cover.jpg",
+      "description": "Makhluk terkuat di Bumi, Dia selalu merindukan pertempuran yang dapat membuatnya bersemangat. Akhirnya, terobsesi dengan pertarungan, dia merasuki tubuh seorang siswa SMA untuk merasakan kembali kegembiraan bertarung. Sementara itu, Panglim"
     },
     {
       "title": "Till Death do us Part",
       "folder": "Till Death do us Part",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "12b34b02-58ce-4e45-90ed-71e043a4c114",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795325869264_v35tem.jpg",
-      "total_chapters": 14,
+      "cover": "api/komik/Till Death do us Part/Label/cover.jpg",
+      "total_chapters": 15,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -53162,10 +53182,17 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "supernatural",
-        "sci-fi"
-      ]
+        "Action",
+        "Supernatural",
+        "Sci-Fi"
+      ],
+      "slug": "till-death-do-us-part",
+      "source_url": "https://s1.shinigami.mx/series/12b34b02-58ce-4e45-90ed-71e043a4c114",
+      "status": "Ongoing",
+      "latest_chapter": 14,
+      "updated_at": "2026-12-26T15:33:04Z",
+      "cover_url": "api/komik/Till Death do us Part/Label/cover.jpg",
+      "description": "Dari Author yang mengerjakan “The Twilight Poem” dan masih banyak lagi. Tiga puluh dua esper dengan bom yang tertanam di kepala mereka. Terbagi ke dalam dua tim, mereka dipaksa memainkan permainan catur manusia yang mempertaruhkan nyawa. Ji"
     },
     {
       "title": "UPSET",
@@ -53190,9 +53217,9 @@
     {
       "title": "The illegitimate son became a monster summoner",
       "folder": "The illegitimate son became a monster summoner",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "61b5374b-10ef-4e76-ab4a-138e74082402",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795780171622_pyyvpi.webp",
+      "cover": "api/Komik1/The illegitimate son became a monster summoner/Kode/cover.jpg",
       "total_chapters": 14,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -53201,11 +53228,17 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "drama"
+        "Action",
+        "Fantasy",
+        "Drama"
       ],
-      "latest_chapter": 14
+      "latest_chapter": 14,
+      "slug": "the-illegitimate-son-became-a-monster-summoner",
+      "source_url": "https://s1.shinigami.mx/series/61b5374b-10ef-4e76-ab4a-138e74082402",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:34:09Z",
+      "cover_url": "api/Komik1/The illegitimate son became a monster summoner/Kode/cover.jpg",
+      "description": "Kain, seorang anak haram yang dianggap sebagai sampah oleh keluarganya, dibuang ke dalam jurang maut oleh saudara-saudara kandungnya sendiri. Saat berada di ambang kematian, ia mendengar gema kegelapan yang berasal dari dasar jurang. Dalam "
     },
     {
       "title": "Dan-chan Wa Gohan o Toritai",
@@ -53270,9 +53303,9 @@
     {
       "title": "Ryota Killed His Brother",
       "folder": "Ryota Killed His Brother",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "095c9865-34be-47a7-81ef-0f78503a89fd",
-      "cover": "https://cdn.shinigami.gg/assets/image/6acfa719-43bf-409a-9275-e941a8571021.jpg",
+      "cover": "api/komik/Ryota Killed His Brother/Label/cover.jpg",
       "total_chapters": 13,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -53281,17 +53314,24 @@
       "rating": "7.5",
       "kind": "Manga",
       "genres": [
-        "drama",
-        "horror",
-        "psychological"
-      ]
+        "Drama",
+        "Horror",
+        "Psychological"
+      ],
+      "slug": "ryota-killed-his-brother",
+      "source_url": "https://s1.shinigami.mx/series/095c9865-34be-47a7-81ef-0f78503a89fd",
+      "status": "Ongoing",
+      "latest_chapter": 13,
+      "updated_at": "2026-12-26T15:33:12Z",
+      "cover_url": "api/komik/Ryota Killed His Brother/Label/cover.jpg",
+      "description": "Ketika ibu mereka meninggal, siswa SMP Ryota mengurus adiknya yang masih balita, Chika, dan rumah mereka. Kewalahan dengan semua pekerjaan itu, ia mulai mengabaikan dirinya sendiri. Tanpa waktu untuk dirinya sendiri, Ryota mulai membenci ad"
     },
     {
       "title": "The Delinquent of the Dan Clan Is Too Strong",
       "folder": "The Delinquent of the Dan Clan Is Too Strong",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "261d788f-26f5-4a05-8e00-5cd11eb79b50",
-      "cover": "https://cdn.shinigami.gg/assets/image/6c7b24d4-11d1-4efb-a7b9-d23c57e9adda.jpg",
+      "cover": "api/Komik1/The Delinquent of the Dan Clan Is Too Strong/Kode/cover.jpg",
       "total_chapters": 13,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -53300,12 +53340,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama"
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama"
       ],
-      "latest_chapter": 13
+      "latest_chapter": 13,
+      "slug": "the-delinquent-of-the-dan-clan-is-too-strong",
+      "source_url": "https://s1.shinigami.mx/series/261d788f-26f5-4a05-8e00-5cd11eb79b50",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:33:19Z",
+      "cover_url": "api/Komik1/The Delinquent of the Dan Clan Is Too Strong/Kode/cover.jpg",
+      "description": "**Ju Hongmun**, seorang pendekar rendahan yang diam-diam mempelajari ilmu rahasia keluarga besar **klan Dan**, namun ia runtuh tak berdaya di hadapan serangan mendadak **Sekte Api Hitam**, dan akhirnya meninggal sambil meratapi statusnya ya"
     },
     {
       "title": "The Genius Knight Of A Fallen Race",
@@ -53337,9 +53383,9 @@
     {
       "title": "The Hero Is Beating Up the Bullies",
       "folder": "The Hero Is Beating Up the Bullies",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "86d2c59a-d722-4d09-9a19-b8478586281c",
-      "cover": "https://cdn.shinigami.gg/assets/cover/3bc9df8c7e5d.webp",
+      "cover": "api/komik/The Hero Is Beating Up the Bullies/Label/cover.jpg",
       "total_chapters": 13,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -53348,20 +53394,27 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "drama",
-        "school life",
-        "shounen"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Shounen"
+      ],
+      "slug": "the-hero-is-beating-up-the-bullies",
+      "source_url": "https://s1.shinigami.mx/series/86d2c59a-d722-4d09-9a19-b8478586281c",
+      "status": "Ongoing",
+      "latest_chapter": 13,
+      "updated_at": "2026-12-26T15:33:28Z",
+      "cover_url": "api/komik/The Hero Is Beating Up the Bullies/Label/cover.jpg",
+      "description": "Pahlawan yang mengalahkan Raja Iblis dan menyelamatkan dunia dipanggil ke sekolah nakal yang menyebalkan Pahlawan dunia lain yang dipanggil ke sarang yang dipenuhi para pengganggu terburuk yang pernah ada SMA Suseong Selatan Meskipun Pahlaw"
     },
     {
       "title": "Zero Degrees",
       "folder": "Zero Degrees",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "941fbe0e-1407-4e94-b136-3346546471aa",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1782467973152_q70yh5.jpg",
+      "cover": "api/komik/Zero Degrees/Label/cover.jpg",
       "total_chapters": 13,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -53370,20 +53423,27 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "romance",
-        "school life",
-        "supernatural",
-        "mystery",
-        "josei"
-      ]
+        "Romance",
+        "School Life",
+        "Supernatural",
+        "Mystery",
+        "Josei"
+      ],
+      "slug": "zero-degrees",
+      "source_url": "https://s1.shinigami.mx/series/941fbe0e-1407-4e94-b136-3346546471aa",
+      "status": "Ongoing",
+      "latest_chapter": 13,
+      "updated_at": "2026-12-26T15:33:55Z",
+      "cover_url": "api/komik/Zero Degrees/Label/cover.jpg",
+      "description": "Min Kyung-hee jatuh cinta pada sesosok roh bernama “Zero”, entitas misterius yang selalu mengikutinya sejak tahun pertama mereka di SMA. Begitu menginjak usia dewasa, Kyung-hee nekat menggelar “pernikahan roh” dengan Zero. Ia pun menyusun s"
     },
     {
       "title": "The Locked Classroom",
       "folder": "The Locked Classroom",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ed0218b0-026a-48a2-a750-930fe3f3eccc",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795492209131_sgt4u1.webp",
-      "total_chapters": 13,
+      "cover": "api/komik/The Locked Classroom/Label/cover.jpg",
+      "total_chapters": 14,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -53391,13 +53451,20 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "drama",
-        "seinen",
-        "school life",
-        "tragedy",
-        "psychological",
-        "mystery"
-      ]
+        "Drama",
+        "Seinen",
+        "School Life",
+        "Tragedy",
+        "Psychological",
+        "Mystery"
+      ],
+      "slug": "the-locked-classroom",
+      "source_url": "https://s1.shinigami.mx/series/ed0218b0-026a-48a2-a750-930fe3f3eccc",
+      "status": "Ongoing",
+      "latest_chapter": 14,
+      "updated_at": "2026-12-26T15:33:37Z",
+      "cover_url": "api/komik/The Locked Classroom/Label/cover.jpg",
+      "description": "Pemenang dari Naver All Category Challenge Challenger Competition Earth Greatest Webtoon on pada November 2025. Satu-satunya saudara kandungku meninggal dunia akibat kekerasan di sekolah. Saat aku menghadapi risiko kehilangan ibuku juga aki"
     },
     {
       "title": "Martial Emperor Beyond Transcendence",
@@ -55931,5 +55998,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:32:57Z"
+  "updated_at": "2026-12-26T15:34:27Z"
 }
