@@ -5769,11 +5769,25 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/world-trigger/",
-      "cover": "https://i0.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-28513-1798212688.jpg",
-      "total_chapters": 264,
+      "cover": "api/Komik1/World Trigger/Kode/cover.jpg",
+      "total_chapters": 273,
       "latest_chapter": 265,
-      "updated_at": "2026-12-25T21:08:09Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T09:23:22Z",
+      "kode_dir": "Kode",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "School Life",
+        "Sci-Fi",
+        "Shounen",
+        "Sports",
+        "Supernatural"
+      ],
+      "cover_url": "api/Komik1/World Trigger/Kode/cover.jpg",
+      "description": "Di sebuah dunia di mana portal misterius bernama ‘Gateway’ membuka jalan bagi makhluk asing yang dikenal sebagai ‘Neighbor’, tim bertahan dari organisasi perlindungan Border berjuang untuk melindungi umat manusia. Yuma Kuga, seorang pemuda "
     },
     {
       "title": "SSS-Level Paladin Who Breaks All Logic",
@@ -6633,11 +6647,22 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/tokyo%e5%8d%8drevengers/",
-      "cover": "https://i3.wp.com/komiknesia.web.id/wp-content/uploads/2026/11/1795910004-9938-8989221-tokyorevengers-c27028v3129-p0005Bcover5D5Bdig5D5Bkodanshacomics5D5Bdanke-empire5D7Bhq7D.jpg",
-      "total_chapters": 277,
+      "cover": "api/komik/Tokyo卍Revengers/Kode/cover.jpg",
+      "total_chapters": 285,
       "latest_chapter": 278,
-      "updated_at": "2026-12-25T15:29:31Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T09:23:51Z",
+      "kode_dir": "Kode",
+      "kind": "Manga",
+      "status": "Completed",
+      "genres": [
+        "Action",
+        "Drama",
+        "Romance",
+        "School Life",
+        "Shounen"
+      ],
+      "cover_url": "api/komik/Tokyo卍Revengers/Kode/cover.jpg",
+      "description": "Tokyo Pembalasan mengisahkan Takemichi Hanagaki, seorang pria berusia dua puluh enam tahun yang menjalani hidup yang biasa saja hingga suatu hari ia mengetahui bahwa mantan pacarnya, Hinata Tachibana, telah meninggal dunia akibat kekerasan "
     },
     {
       "title": "Tougen Anki",
@@ -8297,14 +8322,27 @@
       "source": "komiknesia",
       "total_chapter": 48,
       "latest_chapter": 219,
-      "cover": "https://i3.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-49-1797505236.jpg",
-      "total_chapters": 216,
-      "updated_at": "2026-12-19T02:41:19Z",
+      "cover": "api/Komik1/Batsu Harem/kode/cover.jpg",
+      "total_chapters": 217,
+      "updated_at": "2026-12-26T09:22:48Z",
       "base": "Komik1",
       "bucket": "Komik1",
       "manga_id": "",
       "source_url": "https://komiknesia.web.id/manga/batsu-hare/",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Adult",
+        "Comedy",
+        "Drama",
+        "Ecchi",
+        "Harem",
+        "Romance",
+        "Seinen"
+      ],
+      "cover_url": "api/Komik1/Batsu Harem/kode/cover.jpg",
+      "description": "Batsu Harem mengikuti kisah seorang pria muda yang secara tak terduga terlibat dalam situasi di mana ia dikelilingi oleh banyak wanita dengan kepribadian yang berbeda-beda. Konflik dan dinamika sosial muncul saat ia mencoba memahami perasaa"
     },
     {
       "title": "1 Million Times Attack Speed",
@@ -8886,13 +8924,25 @@
     {
       "title": "Mato Seihei no Slave",
       "folder": "Mato Seihei no Slave",
-      "cover": "https://img.mangaku.top/upload5/mato-seihei-no-slave/189/2026-12-13/1.webp",
-      "total_chapters": 189,
-      "source": "komiknesia.web.id",
-      "updated_at": "2026-12-17T17:35:29Z",
+      "cover": "api/komik/Mato Seihei no Slave/kode/cover.jpg",
+      "total_chapters": 194,
+      "source": "komiknesia",
+      "updated_at": "2026-12-26T09:22:19Z",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/mato-seihei-no-slave/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Ecchi",
+        "Romance"
+      ],
+      "cover_url": "api/komik/Mato Seihei no Slave/kode/cover.jpg",
+      "description": "Mato Seihei no Slave berkisah tentang dunia di mana manusia hidup berdampingan dengan makhluk misterius bernama Raidou yang muncul dari dimensi paralel. Untuk melindungi umat manusia dari ancaman Raidou, muncul organisasi yang melatih para "
     },
     {
       "title": "Kichiku Eiyuu",
@@ -39738,6 +39788,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T09:22:16Z",
+  "updated_at": "2026-12-26T09:24:04Z",
   "home_new_highlight": true
 }
