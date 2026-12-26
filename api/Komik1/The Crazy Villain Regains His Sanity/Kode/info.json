@@ -1,19 +1,7 @@
 {
-  "manga_id": "db0d7504-5e1f-4159-8966-84dfa07fb08f",
   "title": "The Crazy Villain Regains His Sanity",
   "folder": "The Crazy Villain Regains His Sanity",
-  "cover": "api/komik/The Crazy Villain Regains His Sanity/Label/cover.jpg",
-  "country_id": "KR",
-  "genres": [
-    "comedy",
-    "action",
-    "fantasy",
-    "drama",
-    "psychological"
-  ],
-  "rating": "7",
-  "description": "Kembalinya seorang villain penghancur dunia yang akhirnya sadar dari kegilaannya.",
-  "total_chapters": 29,
+  "manga_id": "db0d7504-5e1f-4159-8966-84dfa07fb08f",
   "chapters": [
     {
       "chapter_id": "9c2a4198-be71-4d04-8c6c-e05918d81531",
@@ -217,6 +205,23 @@
       "label": "Chapter 29",
       "folder": "cp29",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "29f31d83-3d1e-4b12-86b0-b3014f1685b8",
+      "chapter_number": 30,
+      "label": "Chapter 30",
+      "folder": "cp30",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "268237a3-3f8f-4506-9036-3dd525e56fd6",
+      "chapter_number": 31,
+      "label": "Chapter 31",
+      "folder": "cp31",
+      "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 31,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
