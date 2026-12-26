@@ -2,7 +2,7 @@
   "manga_id": "c6082f01-2ce9-4595-bbe1-b4be67843f16",
   "title": "The Demon Slayer’s Restaurant",
   "folder": "The Demon Slayer’s Restaurant",
-  "cover": "api/komik/The Demon Slayer’s Restaurant/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/06b96afd-7680-43d2-a966-b07579792ab2.jpg",
   "country_id": "KR",
   "genres": [
     "slice of life",
@@ -13,7 +13,7 @@
   ],
   "rating": "7.5",
   "description": "Pria terkuat Kang Chulho yang pernah mengalahkan raja iblis di dunia lain kembali ke Bumi setelah 30 tahun Namun Bumi kini telah berubah drastis Chulho yang merasa lelah dengan pertarungan terusmenerus memutuskan untuk meninggalkan kehidupan sebagai pejuang dan membuka restoran Ia berharap dapat menjalani hidup yang tenang dan damai berinteraksi dengan pelanggan dan menikmati ceritacerita kehidupan seharihari",
-  "total_chapters": 86,
+  "total_chapters": 87,
   "chapters": [
     {
       "chapter_id": "89f2b97f-956b-4f9c-a591-e779ffdefaee",
@@ -616,6 +616,15 @@
       "label": "Chapter 86",
       "folder": "cp86",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "95f78c77-43ea-4d2c-8428-6dec4dd96796",
+      "chapter_number": 87,
+      "label": "Chapter 87",
+      "folder": "cp87",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T06:08:48Z"
 }
