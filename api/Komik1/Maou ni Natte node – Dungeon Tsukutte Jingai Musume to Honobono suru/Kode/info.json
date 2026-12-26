@@ -3,16 +3,21 @@
   "manga_id": "",
   "source": "komiknesia",
   "source_url": "https://komiknesia.web.id/manga/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru/",
-  "cover": "https://i3.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-28756-1798220232.jpg",
+  "cover": "api/Komik1/Maou ni Natte node – Dungeon Tsukutte Jingai Musume to Honobono suru/Kode/cover.jpg",
   "chapters": [
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-1-5/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-1-5/",
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "source": "komiknesia",
-      "total_pages": 19
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-1/",
+      "date": "Desember 30, 2019"
+    },
+    {
+      "chapter_number": 1.5,
+      "label": "Chapter 1.5",
+      "folder": "cp1_5",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-1-5/",
+      "date": "Januari 2, 2020"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-2-2/",
@@ -22,6 +27,20 @@
       "folder": "cp2",
       "source": "komiknesia",
       "total_pages": 12
+    },
+    {
+      "chapter_number": 2.1,
+      "label": "Chapter 2.1",
+      "folder": "cp2_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-2-1/",
+      "date": "Desember 15, 2019"
+    },
+    {
+      "chapter_number": 2.2,
+      "label": "Chapter 2.2",
+      "folder": "cp2_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-2-2/",
+      "date": "Desember 4, 2019"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-3/",
@@ -42,6 +61,20 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 4.1,
+      "label": "Chapter 4.1",
+      "folder": "cp4_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-4-1/",
+      "date": "Juli 5, 2019"
+    },
+    {
+      "chapter_number": 4.2,
+      "label": "Chapter 4.2",
+      "folder": "cp4_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-4-2/",
+      "date": "September 8, 2019"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-5-2/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-5-2/",
       "chapter_number": 5,
@@ -49,6 +82,20 @@
       "folder": "cp5",
       "source": "komiknesia",
       "total_pages": 0
+    },
+    {
+      "chapter_number": 5.1,
+      "label": "Chapter 5.1",
+      "folder": "cp5_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-5-1/",
+      "date": "September 13, 2019"
+    },
+    {
+      "chapter_number": 5.2,
+      "label": "Chapter 5.2",
+      "folder": "cp5_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-5-2/",
+      "date": "Agustus 22, 2019"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-6-2/",
@@ -60,6 +107,20 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 6.1,
+      "label": "Chapter 6.1",
+      "folder": "cp6_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-6-1/",
+      "date": "Januari 27, 2020"
+    },
+    {
+      "chapter_number": 6.2,
+      "label": "Chapter 6.2",
+      "folder": "cp6_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-6-2/",
+      "date": "September 7, 2019"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-7-2/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-7-2/",
       "chapter_number": 7,
@@ -67,6 +128,20 @@
       "folder": "cp7",
       "source": "komiknesia",
       "total_pages": 0
+    },
+    {
+      "chapter_number": 7.1,
+      "label": "Chapter 7.1",
+      "folder": "cp7_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-7-1/",
+      "date": "Juni 4, 2019"
+    },
+    {
+      "chapter_number": 7.2,
+      "label": "Chapter 7.2",
+      "folder": "cp7_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-7-2/",
+      "date": "April 20, 2019"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-8-1/",
@@ -78,130 +153,116 @@
       "total_pages": 0
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-9/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-9/",
+      "chapter_number": 8.1,
+      "label": "Chapter 8.1",
+      "folder": "cp8_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-8-1/",
+      "date": "Juli 30, 2019"
+    },
+    {
+      "chapter_number": 8.2,
+      "label": "Chapter 8.2",
+      "folder": "cp8_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-8-2/",
+      "date": "November 5, 2019"
+    },
+    {
       "chapter_number": 9,
       "label": "Chapter 9",
       "folder": "cp9",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-9/",
+      "date": "Februari 16, 2019"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-10/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-10/",
       "chapter_number": 10,
       "label": "Chapter 10",
       "folder": "cp10",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-10/",
+      "date": "Januari 24, 2020"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-11/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-11/",
       "chapter_number": 11,
       "label": "Chapter 11",
       "folder": "cp11",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-11/",
+      "date": "Oktober 10, 2019"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-12/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-12/",
       "chapter_number": 12,
       "label": "Chapter 12",
       "folder": "cp12",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-12/",
+      "date": "April 5, 2019"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-13/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-13/",
       "chapter_number": 13,
       "label": "Chapter 13",
       "folder": "cp13",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-13/",
+      "date": "Desember 27, 2019"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-14/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-14/",
       "chapter_number": 14,
       "label": "Chapter 14",
       "folder": "cp14",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-14/",
+      "date": "Juli 13, 2019"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-15/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-15/",
       "chapter_number": 15,
       "label": "Chapter 15",
       "folder": "cp15",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-15/",
+      "date": "Januari 19, 2020"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-16/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-16/",
       "chapter_number": 16,
       "label": "Chapter 16",
       "folder": "cp16",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-16/",
+      "date": "Februari 13, 2019"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-17/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-17/",
       "chapter_number": 17,
       "label": "Chapter 17",
       "folder": "cp17",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-17/",
+      "date": "Februari 24, 2019"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-18/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-18/",
       "chapter_number": 18,
       "label": "Chapter 18",
       "folder": "cp18",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-18/",
+      "date": "Desember 23, 2019"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-19/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-19/",
       "chapter_number": 19,
       "label": "Chapter 19",
       "folder": "cp19",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-19/",
+      "date": "Maret 26, 2019"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-20/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-20/",
       "chapter_number": 20,
       "label": "Chapter 20",
       "folder": "cp20",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-20/",
+      "date": "Februari 15, 2019"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-21/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-21/",
       "chapter_number": 21,
       "label": "Chapter 21",
       "folder": "cp21",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-21/",
+      "date": "Februari 13, 2020"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-22/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-22/",
       "chapter_number": 22,
       "label": "Chapter 22",
       "folder": "cp22",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-22/",
+      "date": "April 9, 2020"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-23-2/",
@@ -213,76 +274,74 @@
       "total_pages": 0
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-24/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-24/",
+      "chapter_number": 23.1,
+      "label": "Chapter 23.1",
+      "folder": "cp23_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-23-1/",
+      "date": "Juni 15, 2020"
+    },
+    {
+      "chapter_number": 23.2,
+      "label": "Chapter 23.2",
+      "folder": "cp23_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-23-2/",
+      "date": "Juni 22, 2020"
+    },
+    {
       "chapter_number": 24,
       "label": "Chapter 24",
       "folder": "cp24",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-24/",
+      "date": "Juli 16, 2020"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-25/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-25/",
       "chapter_number": 25,
       "label": "Chapter 25",
       "folder": "cp25",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-25/",
+      "date": "Juli 22, 2020"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-26/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-26/",
       "chapter_number": 26,
       "label": "Chapter 26",
       "folder": "cp26",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-26/",
+      "date": "Agustus 2, 2020"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-27/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-27/",
       "chapter_number": 27,
       "label": "Chapter 27",
       "folder": "cp27",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-27/",
+      "date": "Oktober 25, 2020"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-28/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-28/",
       "chapter_number": 28,
       "label": "Chapter 28",
       "folder": "cp28",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-28/",
+      "date": "Oktober 25, 2020"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-29/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-29/",
       "chapter_number": 29,
       "label": "Chapter 29",
       "folder": "cp29",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-29/",
+      "date": "November 15, 2020"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-30/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-30/",
       "chapter_number": 30,
       "label": "Chapter 30",
       "folder": "cp30",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-30/",
+      "date": "November 23, 2020"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-31/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-31/",
       "chapter_number": 31,
       "label": "Chapter 31",
       "folder": "cp31",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-31/",
+      "date": "November 24, 2020"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-32-2/",
@@ -294,76 +353,74 @@
       "total_pages": 0
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-33/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-33/",
+      "chapter_number": 32.1,
+      "label": "Chapter 32.1",
+      "folder": "cp32_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-32-1/",
+      "date": "Februari 10, 2021"
+    },
+    {
+      "chapter_number": 32.2,
+      "label": "Chapter 32.2",
+      "folder": "cp32_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-32-2/",
+      "date": "Februari 12, 2021"
+    },
+    {
       "chapter_number": 33,
       "label": "Chapter 33",
       "folder": "cp33",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-33/",
+      "date": "April 18, 2021"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-34/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-34/",
       "chapter_number": 34,
       "label": "Chapter 34",
       "folder": "cp34",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-34/",
+      "date": "Juni 6, 2021"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-35/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-35/",
       "chapter_number": 35,
       "label": "Chapter 35",
       "folder": "cp35",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-35/",
+      "date": "Juni 9, 2021"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-36/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-36/",
       "chapter_number": 36,
       "label": "Chapter 36",
       "folder": "cp36",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-36/",
+      "date": "Agustus 24, 2021"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-37/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-37/",
       "chapter_number": 37,
       "label": "Chapter 37",
       "folder": "cp37",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-37/",
+      "date": "September 7, 2021"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-38/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-38/",
       "chapter_number": 38,
       "label": "Chapter 38",
       "folder": "cp38",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-38/",
+      "date": "Oktober 6, 2021"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-39/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-39/",
       "chapter_number": 39,
       "label": "Chapter 39",
       "folder": "cp39",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-39/",
+      "date": "November 6, 2021"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-40/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-40/",
       "chapter_number": 40,
       "label": "Chapter 40",
       "folder": "cp40",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-40/",
+      "date": "Desember 12, 2021"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-41-2/",
@@ -375,6 +432,20 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 41.1,
+      "label": "Chapter 41.1",
+      "folder": "cp41_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-41-1/",
+      "date": "Februari 6, 2022"
+    },
+    {
+      "chapter_number": 41.2,
+      "label": "Chapter 41.2",
+      "folder": "cp41_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-41-2/",
+      "date": "Februari 11, 2022"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-42-1/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-42-1/",
       "chapter_number": 42,
@@ -382,6 +453,20 @@
       "folder": "cp42",
       "source": "komiknesia",
       "total_pages": 0
+    },
+    {
+      "chapter_number": 42.1,
+      "label": "Chapter 42.1",
+      "folder": "cp42_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-42-1/",
+      "date": "Februari 17, 2022"
+    },
+    {
+      "chapter_number": 42.2,
+      "label": "Chapter 42.2",
+      "folder": "cp42_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-42-2/",
+      "date": "Februari 22, 2022"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-43-2/",
@@ -393,67 +478,74 @@
       "total_pages": 0
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-44/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-44/",
+      "chapter_number": 43.1,
+      "label": "Chapter 43.1",
+      "folder": "cp43_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-43-1/",
+      "date": "Maret 1, 2022"
+    },
+    {
+      "chapter_number": 43.2,
+      "label": "Chapter 43.2",
+      "folder": "cp43_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-43-2/",
+      "date": "April 29, 2022"
+    },
+    {
       "chapter_number": 44,
       "label": "Chapter 44",
       "folder": "cp44",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-44/",
+      "date": "Mei 10, 2022"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-45/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-45/",
       "chapter_number": 45,
       "label": "Chapter 45",
       "folder": "cp45",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-45/",
+      "date": "Mei 13, 2022"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-46/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-46/",
       "chapter_number": 46,
       "label": "Chapter 46",
       "folder": "cp46",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-46/",
+      "date": "Mei 14, 2022"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-47/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-47/",
       "chapter_number": 47,
       "label": "Chapter 47",
       "folder": "cp47",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-47/",
+      "date": "Mei 16, 2022"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-48/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-48/",
       "chapter_number": 48,
       "label": "Chapter 48",
       "folder": "cp48",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-48/",
+      "date": "Agustus 28, 2022"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-49/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-49/",
       "chapter_number": 49,
       "label": "Chapter 49",
       "folder": "cp49",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-49/",
+      "date": "September 19, 2022"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-50/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-50/",
       "chapter_number": 50,
       "label": "Chapter 50",
       "folder": "cp50",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-50/",
+      "date": "Oktober 26, 2022"
+    },
+    {
+      "chapter_number": 50.2,
+      "label": "Chapter 50.2",
+      "folder": "cp50_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-50-2/",
+      "date": "Oktober 26, 2022"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-51-2/",
@@ -465,6 +557,20 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 51.1,
+      "label": "Chapter 51.1",
+      "folder": "cp51_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-51-1/",
+      "date": "Oktober 30, 2022"
+    },
+    {
+      "chapter_number": 51.2,
+      "label": "Chapter 51.2",
+      "folder": "cp51_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-51-2/",
+      "date": "November 1, 2022"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-52-1/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-52-1/",
       "chapter_number": 52,
@@ -472,6 +578,20 @@
       "folder": "cp52",
       "source": "komiknesia",
       "total_pages": 0
+    },
+    {
+      "chapter_number": 52.1,
+      "label": "Chapter 52.1",
+      "folder": "cp52_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-52-1/",
+      "date": "November 4, 2022"
+    },
+    {
+      "chapter_number": 52.2,
+      "label": "Chapter 52.2",
+      "folder": "cp52_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-52-2/",
+      "date": "November 4, 2022"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-53-1/",
@@ -483,6 +603,20 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 53.1,
+      "label": "Chapter 53.1",
+      "folder": "cp53_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-53-1/",
+      "date": "November 8, 2022"
+    },
+    {
+      "chapter_number": 53.2,
+      "label": "Chapter 53.2",
+      "folder": "cp53_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-53-2/",
+      "date": "November 23, 2022"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-54-2/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-54-2/",
       "chapter_number": 54,
@@ -490,6 +624,20 @@
       "folder": "cp54",
       "source": "komiknesia",
       "total_pages": 0
+    },
+    {
+      "chapter_number": 54.1,
+      "label": "Chapter 54.1",
+      "folder": "cp54_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-54-1/",
+      "date": "November 28, 2022"
+    },
+    {
+      "chapter_number": 54.2,
+      "label": "Chapter 54.2",
+      "folder": "cp54_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-54-2/",
+      "date": "Desember 25, 2022"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-55-2/",
@@ -501,6 +649,20 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 55.1,
+      "label": "Chapter 55.1",
+      "folder": "cp55_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-55-1/",
+      "date": "Desember 29, 2022"
+    },
+    {
+      "chapter_number": 55.2,
+      "label": "Chapter 55.2",
+      "folder": "cp55_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-55-2/",
+      "date": "Januari 30, 2023"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-56-1/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-56-1/",
       "chapter_number": 56,
@@ -508,6 +670,20 @@
       "folder": "cp56",
       "source": "komiknesia",
       "total_pages": 0
+    },
+    {
+      "chapter_number": 56.1,
+      "label": "Chapter 56.1",
+      "folder": "cp56_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-56-1/",
+      "date": "Februari 8, 2023"
+    },
+    {
+      "chapter_number": 56.2,
+      "label": "Chapter 56.2",
+      "folder": "cp56_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-56-2/",
+      "date": "Maret 8, 2023"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-57-1/",
@@ -519,6 +695,20 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 57.1,
+      "label": "Chapter 57.1",
+      "folder": "cp57_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-57-1/",
+      "date": "Maret 10, 2023"
+    },
+    {
+      "chapter_number": 57.2,
+      "label": "Chapter 57.2",
+      "folder": "cp57_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-57-2/",
+      "date": "April 13, 2023"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-58-2/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-58-2/",
       "chapter_number": 58,
@@ -526,6 +716,20 @@
       "folder": "cp58",
       "source": "komiknesia",
       "total_pages": 0
+    },
+    {
+      "chapter_number": 58.1,
+      "label": "Chapter 58.1",
+      "folder": "cp58_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-58-1/",
+      "date": "April 14, 2023"
+    },
+    {
+      "chapter_number": 58.2,
+      "label": "Chapter 58.2",
+      "folder": "cp58_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-58-2/",
+      "date": "April 19, 2023"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-59-2/",
@@ -537,6 +741,20 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 59.1,
+      "label": "Chapter 59.1",
+      "folder": "cp59_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-59-1/",
+      "date": "Mei 3, 2023"
+    },
+    {
+      "chapter_number": 59.2,
+      "label": "Chapter 59.2",
+      "folder": "cp59_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-59-2/",
+      "date": "Mei 19, 2023"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-60-1/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-60-1/",
       "chapter_number": 60,
@@ -544,6 +762,20 @@
       "folder": "cp60",
       "source": "komiknesia",
       "total_pages": 0
+    },
+    {
+      "chapter_number": 60.1,
+      "label": "Chapter 60.1",
+      "folder": "cp60_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-60-1/",
+      "date": "Juni 10, 2023"
+    },
+    {
+      "chapter_number": 60.2,
+      "label": "Chapter 60.2",
+      "folder": "cp60_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-60-2/",
+      "date": "Juli 1, 2023"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-61-1/",
@@ -555,6 +787,20 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 61.1,
+      "label": "Chapter 61.1",
+      "folder": "cp61_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-61-1/",
+      "date": "Juli 10, 2023"
+    },
+    {
+      "chapter_number": 61.2,
+      "label": "Chapter 61.2",
+      "folder": "cp61_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-61-2/",
+      "date": "Juli 11, 2023"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-62-2/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-62-2/",
       "chapter_number": 62,
@@ -562,6 +808,20 @@
       "folder": "cp62",
       "source": "komiknesia",
       "total_pages": 0
+    },
+    {
+      "chapter_number": 62.1,
+      "label": "Chapter 62.1",
+      "folder": "cp62_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-62-1/",
+      "date": "Juli 28, 2023"
+    },
+    {
+      "chapter_number": 62.2,
+      "label": "Chapter 62.2",
+      "folder": "cp62_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-62-2/",
+      "date": "Agustus 20, 2023"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-63-2/",
@@ -573,6 +833,20 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 63.1,
+      "label": "Chapter 63.1",
+      "folder": "cp63_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-63-1/",
+      "date": "September 7, 2023"
+    },
+    {
+      "chapter_number": 63.2,
+      "label": "Chapter 63.2",
+      "folder": "cp63_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-63-2/",
+      "date": "September 7, 2023"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-64-2/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-64-2/",
       "chapter_number": 64,
@@ -580,6 +854,20 @@
       "folder": "cp64",
       "source": "komiknesia",
       "total_pages": 0
+    },
+    {
+      "chapter_number": 64.1,
+      "label": "Chapter 64.1",
+      "folder": "cp64_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-64-1/",
+      "date": "Oktober 26, 2023"
+    },
+    {
+      "chapter_number": 64.2,
+      "label": "Chapter 64.2",
+      "folder": "cp64_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-64-2/",
+      "date": "Desember 2, 2023"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-65-2/",
@@ -591,6 +879,20 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 65.1,
+      "label": "Chapter 65.1",
+      "folder": "cp65_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-65-1/",
+      "date": "Desember 9, 2023"
+    },
+    {
+      "chapter_number": 65.2,
+      "label": "Chapter 65.2",
+      "folder": "cp65_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-65-2/",
+      "date": "Desember 15, 2023"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-66-2/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-66-2/",
       "chapter_number": 66,
@@ -598,6 +900,20 @@
       "folder": "cp66",
       "source": "komiknesia",
       "total_pages": 0
+    },
+    {
+      "chapter_number": 66.1,
+      "label": "Chapter 66.1",
+      "folder": "cp66_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-66-1/",
+      "date": "Maret 11, 2024"
+    },
+    {
+      "chapter_number": 66.2,
+      "label": "Chapter 66.2",
+      "folder": "cp66_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-66-2/",
+      "date": "Maret 25, 2024"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-67-2/",
@@ -609,6 +925,13 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 67.2,
+      "label": "Chapter 67.2",
+      "folder": "cp67_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-67-2/",
+      "date": "Maret 31, 2024"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-68-2/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-68-2/",
       "chapter_number": 68,
@@ -616,6 +939,20 @@
       "folder": "cp68",
       "source": "komiknesia",
       "total_pages": 0
+    },
+    {
+      "chapter_number": 68.1,
+      "label": "Chapter 68.1",
+      "folder": "cp68_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-68-1/",
+      "date": "April 1, 2024"
+    },
+    {
+      "chapter_number": 68.2,
+      "label": "Chapter 68.2",
+      "folder": "cp68_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-68-2/",
+      "date": "April 2, 2024"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-69-1/",
@@ -627,6 +964,20 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 69.1,
+      "label": "Chapter 69.1",
+      "folder": "cp69_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-69-1/",
+      "date": "April 24, 2024"
+    },
+    {
+      "chapter_number": 69.2,
+      "label": "Chapter 69.2",
+      "folder": "cp69_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-69-2/",
+      "date": "Mei 21, 2024"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-70-2/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-70-2/",
       "chapter_number": 70,
@@ -634,6 +985,20 @@
       "folder": "cp70",
       "source": "komiknesia",
       "total_pages": 0
+    },
+    {
+      "chapter_number": 70.1,
+      "label": "Chapter 70.1",
+      "folder": "cp70_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-70-1/",
+      "date": "Mei 26, 2024"
+    },
+    {
+      "chapter_number": 70.2,
+      "label": "Chapter 70.2",
+      "folder": "cp70_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-70-2/",
+      "date": "Juni 6, 2024"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-71-1/",
@@ -645,6 +1010,20 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 71.1,
+      "label": "Chapter 71.1",
+      "folder": "cp71_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-71-1/",
+      "date": "Juli 4, 2024"
+    },
+    {
+      "chapter_number": 71.2,
+      "label": "Chapter 71.2",
+      "folder": "cp71_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-71-2/",
+      "date": "Agustus 2, 2024"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-72-2/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-72-2/",
       "chapter_number": 72,
@@ -652,6 +1031,20 @@
       "folder": "cp72",
       "source": "komiknesia",
       "total_pages": 0
+    },
+    {
+      "chapter_number": 72.1,
+      "label": "Chapter 72.1",
+      "folder": "cp72_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-72-1/",
+      "date": "Agustus 6, 2024"
+    },
+    {
+      "chapter_number": 72.2,
+      "label": "Chapter 72.2",
+      "folder": "cp72_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-72-2/",
+      "date": "Agustus 14, 2024"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-73-1/",
@@ -663,6 +1056,20 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 73.1,
+      "label": "Chapter 73.1",
+      "folder": "cp73_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-73-1/",
+      "date": "Agustus 29, 2024"
+    },
+    {
+      "chapter_number": 73.2,
+      "label": "Chapter 73.2",
+      "folder": "cp73_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-73-2/",
+      "date": "September 28, 2024"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-74-2/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-74-2/",
       "chapter_number": 74,
@@ -670,6 +1077,20 @@
       "folder": "cp74",
       "source": "komiknesia",
       "total_pages": 0
+    },
+    {
+      "chapter_number": 74.1,
+      "label": "Chapter 74.1",
+      "folder": "cp74_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-74-1/",
+      "date": "Oktober 24, 2024"
+    },
+    {
+      "chapter_number": 74.2,
+      "label": "Chapter 74.2",
+      "folder": "cp74_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-74-2/",
+      "date": "Oktober 25, 2024"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-75-2/",
@@ -681,6 +1102,20 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 75.1,
+      "label": "Chapter 75.1",
+      "folder": "cp75_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-75-1/",
+      "date": "November 9, 2024"
+    },
+    {
+      "chapter_number": 75.2,
+      "label": "Chapter 75.2",
+      "folder": "cp75_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-75-2/",
+      "date": "November 12, 2024"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-76-1/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-76-1/",
       "chapter_number": 76,
@@ -690,22 +1125,32 @@
       "total_pages": 0
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-77/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-77/",
+      "chapter_number": 76.1,
+      "label": "Chapter 76.1",
+      "folder": "cp76_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-76-1/",
+      "date": "Desember 31, 2024"
+    },
+    {
+      "chapter_number": 76.2,
+      "label": "Chapter 76.2",
+      "folder": "cp76_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-76-2/",
+      "date": "Januari 2, 2025"
+    },
+    {
       "chapter_number": 77,
       "label": "Chapter 77",
       "folder": "cp77",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-77/",
+      "date": "Februari 7, 2025"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-78/",
-      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-78/",
       "chapter_number": 78,
       "label": "Chapter 78",
       "folder": "cp78",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-78/",
+      "date": "Mei 15, 2025"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-79-2/",
@@ -717,6 +1162,20 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 79.1,
+      "label": "Chapter 79.1",
+      "folder": "cp79_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-79-1/",
+      "date": "Mei 17, 2025"
+    },
+    {
+      "chapter_number": 79.2,
+      "label": "Chapter 79.2",
+      "folder": "cp79_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-79-2/",
+      "date": "Mei 17, 2025"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-80-1/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-80-1/",
       "chapter_number": 80,
@@ -724,6 +1183,20 @@
       "folder": "cp80",
       "source": "komiknesia",
       "total_pages": 0
+    },
+    {
+      "chapter_number": 80.1,
+      "label": "Chapter 80.1",
+      "folder": "cp80_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-80-1/",
+      "date": "Mei 30, 2025"
+    },
+    {
+      "chapter_number": 80.2,
+      "label": "Chapter 80.2",
+      "folder": "cp80_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-80-2/",
+      "date": "Mei 31, 2025"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-81-1/",
@@ -735,6 +1208,20 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 81.1,
+      "label": "Chapter 81.1",
+      "folder": "cp81_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-81-1/",
+      "date": "Juni 22, 2025"
+    },
+    {
+      "chapter_number": 81.2,
+      "label": "Chapter 81.2",
+      "folder": "cp81_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-81-2/",
+      "date": "Juni 29, 2025"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-82-2/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-82-2/",
       "chapter_number": 82,
@@ -742,6 +1229,20 @@
       "folder": "cp82",
       "source": "komiknesia",
       "total_pages": 0
+    },
+    {
+      "chapter_number": 82.1,
+      "label": "Chapter 82.1",
+      "folder": "cp82_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-82-1/",
+      "date": "Juli 25, 2025"
+    },
+    {
+      "chapter_number": 82.2,
+      "label": "Chapter 82.2",
+      "folder": "cp82_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-82-2/",
+      "date": "Juli 27, 2025"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-83-2/",
@@ -753,6 +1254,20 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 83.1,
+      "label": "Chapter 83.1",
+      "folder": "cp83_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-83-1/",
+      "date": "September 12, 2025"
+    },
+    {
+      "chapter_number": 83.2,
+      "label": "Chapter 83.2",
+      "folder": "cp83_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-83-2/",
+      "date": "September 28, 2025"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-84-1/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-84-1/",
       "chapter_number": 84,
@@ -760,6 +1275,20 @@
       "folder": "cp84",
       "source": "komiknesia",
       "total_pages": 0
+    },
+    {
+      "chapter_number": 84.1,
+      "label": "Chapter 84.1",
+      "folder": "cp84_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-84-1/",
+      "date": "Oktober 11, 2025"
+    },
+    {
+      "chapter_number": 84.2,
+      "label": "Chapter 84.2",
+      "folder": "cp84_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-84-2/",
+      "date": "November 1, 2025"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-85-1/",
@@ -771,6 +1300,20 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 85.1,
+      "label": "Chapter 85.1",
+      "folder": "cp85_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-85-1/",
+      "date": "Desember 14, 2025"
+    },
+    {
+      "chapter_number": 85.2,
+      "label": "Chapter 85.2",
+      "folder": "cp85_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-85-2/",
+      "date": "Januari 1, 2026"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-86-2/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-86-2/",
       "chapter_number": 86,
@@ -778,6 +1321,20 @@
       "folder": "cp86",
       "source": "komiknesia",
       "total_pages": 0
+    },
+    {
+      "chapter_number": 86.1,
+      "label": "Chapter 86.1",
+      "folder": "cp86_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-86-1/",
+      "date": "Januari 25, 2026"
+    },
+    {
+      "chapter_number": 86.2,
+      "label": "Chapter 86.2",
+      "folder": "cp86_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-86-2/",
+      "date": "Februari 8, 2026"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-87-1/",
@@ -789,6 +1346,20 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 87.1,
+      "label": "Chapter 87.1",
+      "folder": "cp87_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-87-1/",
+      "date": "Februari 16, 2026"
+    },
+    {
+      "chapter_number": 87.2,
+      "label": "Chapter 87.2",
+      "folder": "cp87_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-87-2/",
+      "date": "Maret 14, 2026"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-88-2/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-88-2/",
       "chapter_number": 88,
@@ -796,6 +1367,20 @@
       "folder": "cp88",
       "source": "komiknesia",
       "total_pages": 0
+    },
+    {
+      "chapter_number": 88.1,
+      "label": "Chapter 88.1",
+      "folder": "cp88_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-88-1/",
+      "date": "Maret 14, 2026"
+    },
+    {
+      "chapter_number": 88.2,
+      "label": "Chapter 88.2",
+      "folder": "cp88_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-88-2/",
+      "date": "Maret 27, 2026"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-89-1/",
@@ -807,6 +1392,20 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 89.1,
+      "label": "Chapter 89.1",
+      "folder": "cp89_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-89-1/",
+      "date": "April 17, 2026"
+    },
+    {
+      "chapter_number": 89.2,
+      "label": "Chapter 89.2",
+      "folder": "cp89_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-89-2/",
+      "date": "April 27, 2026"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-90-2/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-90-2/",
       "chapter_number": 90,
@@ -814,6 +1413,20 @@
       "folder": "cp90",
       "source": "komiknesia",
       "total_pages": 0
+    },
+    {
+      "chapter_number": 90.1,
+      "label": "Chapter 90.1",
+      "folder": "cp90_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-90-1/",
+      "date": "Juni 23, 2026"
+    },
+    {
+      "chapter_number": 90.2,
+      "label": "Chapter 90.2",
+      "folder": "cp90_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-90-2/",
+      "date": "Juni 27, 2026"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-91-1/",
@@ -825,6 +1438,20 @@
       "total_pages": 0
     },
     {
+      "chapter_number": 91.1,
+      "label": "Chapter 91.1",
+      "folder": "cp91_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-91-1/",
+      "date": "Juli 11, 2026"
+    },
+    {
+      "chapter_number": 91.2,
+      "label": "Chapter 91.2",
+      "folder": "cp91_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-91-2/",
+      "date": "Juli 23, 2026"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-92-2/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-92-2/",
       "chapter_number": 92,
@@ -832,6 +1459,20 @@
       "folder": "cp92",
       "source": "komiknesia",
       "total_pages": 12
+    },
+    {
+      "chapter_number": 92.1,
+      "label": "Chapter 92.1",
+      "folder": "cp92_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-92-1/",
+      "date": "Agustus 16, 2026"
+    },
+    {
+      "chapter_number": 92.2,
+      "label": "Chapter 92.2",
+      "folder": "cp92_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-92-2/",
+      "date": "September 7, 2026"
     },
     {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-93-1/",
@@ -843,6 +1484,20 @@
       "total_pages": 14
     },
     {
+      "chapter_number": 93.1,
+      "label": "Chapter 93.1",
+      "folder": "cp93_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-93-1/",
+      "date": "November 16, 2026"
+    },
+    {
+      "chapter_number": 93.2,
+      "label": "Chapter 93.2",
+      "folder": "cp93_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-93-2/",
+      "date": "November 28, 2026"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-94-1/",
       "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-94-1/",
       "chapter_number": 94,
@@ -850,9 +1505,41 @@
       "folder": "cp94",
       "source": "komiknesia",
       "total_pages": 12
+    },
+    {
+      "chapter_number": 94.1,
+      "label": "Chapter 94.1",
+      "folder": "cp94_1",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-94-1/",
+      "date": "Desember 12, 2026"
+    },
+    {
+      "chapter_number": 94.2,
+      "label": "Chapter 94.2",
+      "folder": "cp94_2",
+      "chapter_url": "https://komiknesia.web.id/maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru-chapter-94-2/",
+      "date": "Desember 25, 2026"
     }
   ],
-  "total_chapters": 94,
-  "updated_at": "2026-12-25T21:08:09Z",
-  "folder": "Maou ni Natte node – Dungeon Tsukutte Jingai Musume to Honobono suru"
+  "total_chapters": 201,
+  "updated_at": "2026-12-26T09:19:23Z",
+  "folder": "Maou ni Natte node – Dungeon Tsukutte Jingai Musume to Honobono suru",
+  "slug": "maou-ni-natte-node-dungeon-tsukutte-jingai-musume-to-honobono-suru",
+  "bucket": "Komik1",
+  "base": "Komik1",
+  "kode_dir": "Kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Harem",
+    "Isekai",
+    "Romance",
+    "Slice Of Life"
+  ],
+  "description": "Setelah bereinkarnasi sebagai Raja Iblis, protagonis memutuskan untuk menciptakan dungeon yang aman dan ramah. Di dalam dungeon tersebut, ia tinggal bersama para gadis non-manusia yang menjadi pengawalnya sekaligus teman sehari-hari, menciptakan suasana damai dan penuh kehangatan di tengah dunia yang keras.",
+  "synopsis": "Setelah bereinkarnasi sebagai Raja Iblis, protagonis memutuskan untuk menciptakan dungeon yang aman dan ramah. Di dalam dungeon tersebut, ia tinggal bersama para gadis non-manusia yang menjadi pengawalnya sekaligus teman sehari-hari, menciptakan suasana damai dan penuh kehangatan di tengah dunia yang keras.",
+  "cover_url": "api/Komik1/Maou ni Natte node – Dungeon Tsukutte Jingai Musume to Honobono suru/Kode/cover.jpg"
 }
