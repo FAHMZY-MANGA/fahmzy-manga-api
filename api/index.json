@@ -20430,7 +20430,7 @@
       "folder": "Limit-Breaking Genius Mage",
       "source": "shinigami",
       "manga_id": "d8efab60-cada-4d99-be3a-e813f75ba72f",
-      "cover": "https://cdn.shinigami.gg/assets/image/7c8859c2-dbb0-4642-ac3a-11db77ee4e39.jpg",
+      "cover": "api/komik/Limit-Breaking Genius Mage/Kode/cover.jpg",
       "total_chapters": 64,
       "base": "komik",
       "bucket": "komik",
@@ -20439,12 +20439,17 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama"
+        "Action",
+        "Fantasy",
+        "Drama"
       ],
       "latest_chapter": 64,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T14:50:53Z",
+      "slug": "limit-breaking-genius-mage",
+      "source_url": "https://s1.shinigami.mx/series/d8efab60-cada-4d99-be3a-e813f75ba72f",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Limit-Breaking Genius Mage/Kode/cover.jpg",
+      "description": "Dari studio yang mengerjakan <The S-Classes That I Raised>  Batas Pertumbuhan, Rank 1.  Verdan, seorang peneliti yang tidak memiliki bakat sebagai penyihir, bercita-cita untuk mencapai puncak Magic Tower melalui kecerdasannya yang jenius.  "
     },
     {
       "title": "I Regressed, but the World didn’t End",
@@ -21699,11 +21704,17 @@
       "manga_id": "ca940720-93ac-4c05-97c4-93efce095fc9",
       "title": "The Butcher Blade That Pierces All Realms",
       "folder": "The Butcher Blade That Pierces All Realms",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1769442841318_u0xzfr.jpg",
+      "cover": "api/Komik1/The Butcher Blade That Pierces All Realms/kode/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Mature",
+        "Psychological",
+        "Thriller"
       ],
       "rating": "7.5",
       "total_chapters": 66,
@@ -21711,9 +21722,14 @@
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 66,
-      "updated_at": "2026-12-25T21:08:09Z",
+      "updated_at": "2026-12-26T14:49:36Z",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "the-butcher-blade-that-pierces-all-realms",
+      "source_url": "https://s1.shinigami.mx/series/ca940720-93ac-4c05-97c4-93efce095fc9",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Butcher Blade That Pierces All Realms/kode/cover.jpg",
+      "description": "Ye Chuan—seorang pasien gangguan jiwa—melihat semua makhluk hidup di dunia sebagai babi. Pada hari ia berganti profesi, ia menemukan pekerjaan yang sangat bergengsi: Butcher. Guru-guru dan teman sekelasnya sangat kecewa, dan bahkan kekasih "
     },
     {
       "manga_id": "3dd24a33-14bb-426b-a820-d5bed1b7d63f",
@@ -22744,11 +22760,16 @@
       "manga_id": "44b1c34e-1d54-4a00-8541-d2cc68f0aec5",
       "title": "Unrivaled Spear Demon",
       "folder": "Unrivaled Spear Demon",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795912673312_caiepb.jpg",
+      "cover": "api/Komik1/Unrivaled Spear Demon/kode/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Historical"
       ],
       "rating": "8.6",
       "total_chapters": 66,
@@ -22756,9 +22777,14 @@
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 66,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T14:49:47Z",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "unrivaled-spear-demon",
+      "source_url": "https://s1.shinigami.mx/series/44b1c34e-1d54-4a00-8541-d2cc68f0aec5",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Unrivaled Spear Demon/kode/cover.jpg",
+      "description": "Shuji, seorang prajurit yang berkali-kali menari bersama maut di medan perang, dirasuki oleh dendam dan kebencian dari mereka yang telah ia bunuh. Ia pun akhirnya tewas, namun entah bagaimana ia terbangun dalam versi dirinya yang lebih muda"
     },
     {
       "manga_id": "0556c4f5-f85d-448a-8a6a-c7505dfc684c",
@@ -39229,19 +39255,32 @@
       "manga_id": "8aa2c632-78c1-4ab0-a9ec-f58bb3a201a3",
       "title": "Student Jo-Eun",
       "folder": "Student Jo-Eun",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789374406721_m53nfa.jpg",
+      "cover": "api/komik/Student Jo-Eun/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Drama",
+        "School Life",
+        "Shounen",
+        "Psychological"
       ],
       "rating": "7",
       "total_chapters": 66,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "student-jo-eun",
+      "source_url": "https://s1.shinigami.mx/series/8aa2c632-78c1-4ab0-a9ec-f58bb3a201a3",
+      "status": "Ongoing",
+      "latest_chapter": 66,
+      "updated_at": "2026-12-26T14:49:10Z",
+      "cover_url": "api/komik/Student Jo-Eun/Label/cover.jpg",
+      "description": "Jo-Eun, siswi teladan di SMA Hanbit, hidupnya berubah saat ia difitnah mencontek setelah meraih nilai sempurna di ujian percobaan. Reputasi yang ia jaga rapi runtuh di grup chat sekolah, sementara beasiswanya terancam. Menolak pasrah, Jo-Eu"
     },
     {
       "manga_id": "397b201a-9155-4eb8-9c3e-c5438d004446",
@@ -39426,9 +39465,9 @@
     {
       "title": "The Apocalypse's Ultimate Veteran",
       "folder": "The Apocalypse's Ultimate Veteran",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "bd6f6102-ecfc-4418-b877-a3d4d1ef3917",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1770957630225_6fvvw2.jpg",
+      "cover": "api/komik/The Apocalypse's Ultimate Veteran/Label/cover.jpg",
       "total_chapters": 66,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -39437,12 +39476,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "seinen",
-        "shounen",
-        "sci-fi"
-      ]
+        "Action",
+        "Fantasy",
+        "Seinen",
+        "Shounen",
+        "Sci-Fi"
+      ],
+      "slug": "the-apocalypses-ultimate-veteran",
+      "source_url": "https://s1.shinigami.mx/series/bd6f6102-ecfc-4418-b877-a3d4d1ef3917",
+      "status": "Ongoing",
+      "latest_chapter": 66,
+      "updated_at": "2026-12-26T14:49:22Z",
+      "cover_url": "api/komik/The Apocalypse's Ultimate Veteran/Label/cover.jpg",
+      "description": "Dia hanyalah pria biasa yang menjalankan restoran kecil. Namun di balik kehidupan yang tenang itu… dia sebenarnya adalah seorang veteran legendaris yang menghabiskan ribuan jam dalam game VR bertahan hidup zombie yang ekstrem. Kemudian suat"
     },
     {
       "manga_id": "aa362ff7-fb0c-445e-8685-7f227a4966ad",
@@ -39674,9 +39720,9 @@
     {
       "title": "Surviving the Heat Apocalypse with My God-Tier Safehouse",
       "folder": "Surviving the Heat Apocalypse with My God-Tier Safehouse",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "5be69bce-b054-41c0-922d-d37b73d6e403",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771064115640_q95ta9.png",
+      "cover": "api/komik/Surviving the Heat Apocalypse with My God-Tier Safehouse/Label/cover.jpg",
       "total_chapters": 65,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -39685,20 +39731,27 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen",
-        "crime"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen",
+        "Crime"
+      ],
+      "slug": "surviving-the-heat-apocalypse-with-my-god-tier-safehouse",
+      "source_url": "https://s1.shinigami.mx/series/5be69bce-b054-41c0-922d-d37b73d6e403",
+      "status": "Ongoing",
+      "latest_chapter": 65,
+      "updated_at": "2026-12-26T14:50:26Z",
+      "cover_url": "api/komik/Surviving the Heat Apocalypse with My God-Tier Safehouse/Label/cover.jpg",
+      "description": "Saat musibah datang, saksikan aku terlahir kembali dengan persediaan miliaran! Aku akan membalas dendam pada wanita penipu itu, membuat para dewi menyerbuku, dan menjadi raja kiamat!"
     },
     {
       "title": "The Hero Became The Duke’s Eldest Son",
       "folder": "The Hero Became The Duke’s Eldest Son",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d2dd3712-ea60-4f37-b3ea-3cfaeafbc1c7",
-      "cover": "https://cdn.shinigami.gg/assets/cover/b9ec2c8a3c9b.jpeg",
+      "cover": "api/Komik1/The Hero Became The Duke’s Eldest Son/Kode/cover.jpg",
       "total_chapters": 65,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -39707,13 +39760,19 @@
       "rating": "8",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
       ],
-      "latest_chapter": 65
+      "latest_chapter": 65,
+      "slug": "the-hero-became-the-dukes-eldest-son",
+      "source_url": "https://s1.shinigami.mx/series/d2dd3712-ea60-4f37-b3ea-3cfaeafbc1c7",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:50:38Z",
+      "cover_url": "api/Komik1/The Hero Became The Duke’s Eldest Son/Kode/cover.jpg",
+      "description": "Aden Albireo dijuluki Dragon Slayer pahlawan yang membunuh Berserker dan Raja Iblis Yang pada akhirnya menyelamatkan dunia Tapi dia dikhianati oleh orangorang yang dekatnya Aku tidak pernah berpikir akan hidup kembali 15 tahun sebelum keban"
     },
     {
       "manga_id": "42374317-60e5-487f-a72c-bae79576d49c",
@@ -39722,16 +39781,24 @@
       "cover": "api/komik/My Office Noona’s Story/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Slice Of Life",
+        "Drama"
       ],
       "rating": "8.8",
       "total_chapters": 65,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "my-office-noonas-story",
+      "source_url": "https://s1.shinigami.mx/series/42374317-60e5-487f-a72c-bae79576d49c",
+      "status": "Ongoing",
+      "latest_chapter": 64,
+      "updated_at": "2026-12-26T14:50:03Z",
+      "cover_url": "api/komik/My Office Noona’s Story/Label/cover.jpg",
+      "description": "Ahn adalah wanita yang dewasa dan menarik yang kutemui di perusahaanku bagian Task Force Bijaksana dan perhatian itulah yang membuatku terpikat olehnya Namun dia juga merupakan seorang wanita dengan satu anak"
     },
     {
       "manga_id": "183d6205-6532-4395-b379-b2d236bd2512",
@@ -39740,16 +39807,27 @@
       "cover": "api/komik/My Wife Is The Demonic Cult Leader/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Isekai"
       ],
       "rating": "7.6",
       "total_chapters": 65,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "my-wife-is-the-demonic-cult-leader",
+      "source_url": "https://s1.shinigami.mx/series/183d6205-6532-4395-b379-b2d236bd2512",
+      "status": "Ongoing",
+      "latest_chapter": 65,
+      "updated_at": "2026-12-26T14:50:14Z",
+      "cover_url": "api/komik/My Wife Is The Demonic Cult Leader/Label/cover.jpg",
+      "description": "Aku menjadi putra pertama klan Demonic Heaven—salah satu dari Enam Klan Besar Kultus Heavenly Demonic—Jin Yeomyung. Aku siap menikmati hidup manisku yang serba ada, tetapi gara-gara Aliansi Murim yang terkutuk itu, Kultus Heavenly Demonic h"
     },
     {
       "manga_id": "bf82dd69-459b-4eb4-be07-708e270d5d0b",
@@ -39792,9 +39870,9 @@
     {
       "title": "Myriad Tribes Invasion Rearguard’s Resolute Unity",
       "folder": "Myriad Tribes Invasion Rearguard’s Resolute Unity",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "350571f7-8669-4fd0-8a51-2ddf6d89ff7e",
-      "cover": "https://cdn.shinigami.gg/assets/image/441ef847-1a50-4364-94fe-a996999ba4b8.jpg",
+      "cover": "api/komik/Myriad Tribes Invasion Rearguard’s Resolute Unity/Kode/cover.jpg",
       "total_chapters": 64,
       "base": "komik",
       "bucket": "komik",
@@ -39803,12 +39881,18 @@
       "rating": "7.5",
       "kind": "Manga",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "shounen"
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Shounen"
       ],
-      "latest_chapter": 64
+      "latest_chapter": 64,
+      "slug": "myriad-tribes-invasion-rearguards-resolute-unity",
+      "source_url": "https://s1.shinigami.mx/series/350571f7-8669-4fd0-8a51-2ddf6d89ff7e",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:51:08Z",
+      "cover_url": "api/komik/Myriad Tribes Invasion Rearguard’s Resolute Unity/Kode/cover.jpg",
+      "description": "Sepuluh ribu ras menginvasi, Semua orang mendapatkan kemampuan spesial, dan era super terlahir! Di era ini, semuanya bergabung dengan militer untuk menghadapi ras alien dan mempertahankan hak ras mereka. Nan Ziying, seorang pemuda berumur 2"
     },
     {
       "title": "Tang Clan Legend",
@@ -53790,5 +53874,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T14:48:59Z"
+  "updated_at": "2026-12-26T14:51:21Z"
 }
