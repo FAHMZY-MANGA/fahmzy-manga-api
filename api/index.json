@@ -19032,7 +19032,7 @@
       "folder": "I Will Raise This Family!",
       "source": "shinigami",
       "manga_id": "b343baab-6814-417f-a27d-1338b8d77e60",
-      "cover": "https://assets.shngm.id/thumbnail/image/f044d1eb-7ada-49ee-8063-a8e7d241e93c.jpg",
+      "cover": "api/komik/I Will Raise This Family!/Kode/cover.jpg",
       "total_chapters": 96,
       "base": "komik",
       "bucket": "komik",
@@ -19042,12 +19042,17 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "fantasy",
-        "drama",
-        "shounen"
+        "Comedy",
+        "Fantasy",
+        "Drama",
+        "Shounen"
       ],
-      "updated_at": "2026-12-26T06:08:48Z"
+      "updated_at": "2026-12-26T14:20:02Z",
+      "slug": "i-will-raise-this-family",
+      "source_url": "https://s1.shinigami.mx/series/b343baab-6814-417f-a27d-1338b8d77e60",
+      "status": "Ongoing",
+      "cover_url": "api/komik/I Will Raise This Family!/Kode/cover.jpg",
+      "description": "Aku, Jun Seongguk, dulunya adalah raja dari Samjeon Group—perusahaan global raksasa. Tapi di puncak kejayaan, aku meninggal karena serangan jantung… dan terlahir kembali sebagai bayi dalam keluarga miskin?! Dari seorang konglomerat dengan s"
     },
     {
       "title": "High-Martial World One Hand to Overwhelm Three Thousand Emperors!",
@@ -34131,7 +34136,7 @@
     {
       "title": "Monster Eater Adventurer",
       "folder": "Monster Eater Adventurer",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "41e6d805-af1c-43de-9b44-18173694db58",
       "cover": "api/komik/Monster Eater Adventurer/Label/cover.jpg",
       "total_chapters": 100,
@@ -34142,18 +34147,25 @@
       "rating": "7.5",
       "kind": "Manga",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "monster-eater-adventurer",
+      "source_url": "https://s1.shinigami.mx/series/41e6d805-af1c-43de-9b44-18173694db58",
+      "status": "Ongoing",
+      "latest_chapter": 99,
+      "updated_at": "2026-12-26T14:18:05Z",
+      "cover_url": "api/komik/Monster Eater Adventurer/Label/cover.jpg",
+      "description": "“Aku akan menjadi lebih kuat dengan memakan monster!” Rude adalah petualang peringkat E yang hanya memiliki satu keterampilan: Debuff Immunity. Sedihnya, mengumpulkan tumbuhan di dungeon yang dipenuhi racun adalah satu-satunya keahliannya. "
     },
     {
       "title": "The Crazy Genius Composer Returns",
       "folder": "The Crazy Genius Composer Returns",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "4eab69a9-81aa-4afc-ac1f-06b6b3975082",
-      "cover": "https://cdn.shinigami.gg/assets/cover/fecef682b144.jpeg",
+      "cover": "api/Komik1/The Crazy Genius Composer Returns/Kode/cover.jpg",
       "total_chapters": 100,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -34163,17 +34175,23 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "the-crazy-genius-composer-returns",
+      "source_url": "https://s1.shinigami.mx/series/4eab69a9-81aa-4afc-ac1f-06b6b3975082",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:18:23Z",
+      "cover_url": "api/Komik1/The Crazy Genius Composer Returns/Kode/cover.jpg",
+      "description": "Sukses kehormatan keluarga Min Hyunseung bla bla bla alah kelamaan baca ae lahpokoknya regresi"
     },
     {
       "title": "The Heavenly Demon Lord Who Doesn’t Want to Level Up",
       "folder": "The Heavenly Demon Lord Who Doesn’t Want to Level Up",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "5c832762-fc3c-4c31-a77e-79205bc95e1b",
-      "cover": "https://cdn.shinigami.gg/assets/cover/e1d6ba52054a.jpeg",
+      "cover": "api/Komik1/The Heavenly Demon Lord Who Doesn’t Want to Level Up/Kode/cover.jpg",
       "total_chapters": 100,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -34182,20 +34200,26 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "action",
-        "fantasy",
-        "shounen"
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Fantasy",
+        "Shounen"
       ],
-      "latest_chapter": 100
+      "latest_chapter": 100,
+      "slug": "the-heavenly-demon-lord-who-doesnt-want-to-level-up",
+      "source_url": "https://s1.shinigami.mx/series/5c832762-fc3c-4c31-a77e-79205bc95e1b",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:18:40Z",
+      "cover_url": "api/Komik1/The Heavenly Demon Lord Who Doesn’t Want to Level Up/Kode/cover.jpg",
+      "description": "Jin Yuseong penguasa mutlak Kerajaan Tengah menganggap hidup ini terlalu membosankan Aku pasti sudah gila Hanya menyatukan dunia persilatan Seharusnya aku menjadi petani saja Tidak kuharap aku belum dilahirkan sama sekali Dalam Raja Iblis S"
     },
     {
       "title": "The Return of the Mythical Archmage",
       "folder": "The Return of the Mythical Archmage",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "0fb05c06-9b7a-4225-a9fa-6f178d84db91",
-      "cover": "https://cdn.shinigami.gg/assets/image/8df23624-5801-4457-acf7-2d254fe66831.jpg",
+      "cover": "api/komik/The Return of the Mythical Archmage/Label/cover.jpg",
       "total_chapters": 100,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -34204,12 +34228,19 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "the-return-of-the-mythical-archmage",
+      "source_url": "https://s1.shinigami.mx/series/0fb05c06-9b7a-4225-a9fa-6f178d84db91",
+      "status": "Ongoing",
+      "latest_chapter": 100,
+      "updated_at": "2026-12-26T14:18:58Z",
+      "cover_url": "api/komik/The Return of the Mythical Archmage/Label/cover.jpg",
+      "description": "“Jadi, aku orang yang tidak cocok dengan AI? Puncak dari teknologi sihir modern, orang yang tidak cocok yang tidak dapat mengintegrasikan kecerdasan buatan. Shin Hayul, mage jenius yang telah disingkirkan. Di hadapannya muncul sebuah buku.’"
     },
     {
       "title": "A.I. Doctor",
@@ -34404,7 +34435,7 @@
     {
       "title": "Perfect Surgeon",
       "folder": "Perfect Surgeon",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "bda1bf35-e8bd-4cd0-8ecd-040f19ef7182",
       "cover": "api/komik/Perfect Surgeon/Label/cover.jpg",
       "total_chapters": 97,
@@ -34415,13 +34446,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "slice of life",
-        "fantasy",
-        "drama",
-        "medical",
-        "shounen",
-        "sci-fi"
-      ]
+        "Slice Of Life",
+        "Fantasy",
+        "Drama",
+        "Medical",
+        "Shounen",
+        "Sci-Fi"
+      ],
+      "slug": "perfect-surgeon",
+      "source_url": "https://s1.shinigami.mx/series/bda1bf35-e8bd-4cd0-8ecd-040f19ef7182",
+      "status": "Ongoing",
+      "latest_chapter": 98,
+      "updated_at": "2026-12-26T14:19:14Z",
+      "cover_url": "api/komik/Perfect Surgeon/Label/cover.jpg",
+      "description": "Saat dia masih kecil ayahnya dikabarkan meninggal akibat kecelakaan mobil Tapi sebenarnya yang menjadi penyebab kematiannya adalah kelalaian medis Semenjak itu mimpinya adalah untuk menjadi seorang dokter sempurna yang tidak akan menolak da"
     },
     {
       "title": "Supreme Cursemancer",
@@ -34456,9 +34494,9 @@
     {
       "title": "The Breaker Eternal Force",
       "folder": "The Breaker Eternal Force",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "0d3a9b2e-e13c-49c7-8564-61f5cd084b74",
-      "cover": "https://cdn.shinigami.gg/assets/cover/9f17ad3f79a4.jpeg",
+      "cover": "api/komik/The Breaker Eternal Force/Label/cover.jpg",
       "total_chapters": 97,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -34467,31 +34505,47 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "wuxia"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Wuxia"
+      ],
+      "slug": "the-breaker-eternal-force",
+      "source_url": "https://s1.shinigami.mx/series/0d3a9b2e-e13c-49c7-8564-61f5cd084b74",
+      "status": "Ongoing",
+      "latest_chapter": 100,
+      "updated_at": "2026-12-26T14:19:34Z",
+      "cover_url": "api/komik/The Breaker Eternal Force/Label/cover.jpg",
+      "description": "Kang Haje seorang siswa sma yang berusaha bunuh diri karena ditindas teman sekelasnya bertemu Yi Shiwoon sosok yang sudah menjadi Penghuni Dunia Murim orang yang dulunya juga sama seperti dirinya Setelah melihat keyakinan pada diri Kang Haj"
     },
     {
       "manga_id": "bbc375cf-0de8-42f6-a889-833d9e872e39",
       "title": "Unveiling the Emperor’s Secret",
       "folder": "Unveiling the Emperor’s Secret",
-      "cover": "https://cdn.shinigami.gg/assets/image/7213d5c2-112c-4d10-a61b-9613e9aa30d5.jpg",
+      "cover": "api/Komik1/Unveiling the Emperor’s Secret/kode/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Fantasy",
+        "Drama",
+        "Historical"
       ],
       "rating": "7.5",
       "total_chapters": 96,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 96,
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "unveiling-the-emperors-secret",
+      "source_url": "https://s1.shinigami.mx/series/bbc375cf-0de8-42f6-a889-833d9e872e39",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:20:54Z",
+      "cover_url": "api/Komik1/Unveiling the Emperor’s Secret/kode/cover.jpg",
+      "description": "After transmigrating to another world as a wealthy young master, Su Changqing only wanted to live a low-profile life as a rich second-generation heir and enjoy his days in comfort. However, his plans are suddenly disrupted when his family f"
     },
     {
       "title": "Emperor Of Solo Play",
@@ -34606,9 +34660,9 @@
     {
       "title": "Rookie but One-In-A-Million Actor",
       "folder": "Rookie but One-In-A-Million Actor",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "fb0e2ba9-abe1-4053-b95c-e80caf6df0ce",
-      "cover": "https://cdn.shinigami.gg/assets/image/abbafd12-966e-4e1f-b3af-4a897b8cdc5b.jpg",
+      "cover": "api/komik/Rookie but One-In-A-Million Actor/Label/cover.jpg",
       "total_chapters": 95,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -34617,11 +34671,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "fantasy",
-        "drama",
-        "supernatural",
-        "shounen"
-      ]
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Shounen"
+      ],
+      "slug": "rookie-but-one-in-a-million-actor",
+      "source_url": "https://s1.shinigami.mx/series/fb0e2ba9-abe1-4053-b95c-e80caf6df0ce",
+      "status": "Ongoing",
+      "latest_chapter": 95,
+      "updated_at": "2026-12-26T14:21:40Z",
+      "cover_url": "api/komik/Rookie but One-In-A-Million Actor/Label/cover.jpg",
+      "description": "Mooyoung menghabiskan masa kecilnya di bawah tekanan ayah tirinya yang keras, sebuah kehidupan yang terasa seperti hidup di neraka. Sebuah suara misterius di neraka menunjukkan kepadanya cara untuk bertahan hidup. “Jalani hidup orang lain, "
     },
     {
       "manga_id": "76608376-06ca-44d1-8ed9-204cb8f6de38",
@@ -34667,16 +34728,28 @@
       "cover": "api/komik/My Daddy Hid His Power/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Isekai",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 95,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "my-daddy-hid-his-power",
+      "source_url": "https://s1.shinigami.mx/series/ce614364-aa9f-49db-8521-63e9bf2d0913",
+      "status": "Ongoing",
+      "latest_chapter": 96,
+      "updated_at": "2026-12-26T14:21:22Z",
+      "cover_url": "api/komik/My Daddy Hid His Power/Label/cover.jpg",
+      "description": "Q. Jelaskan bagaimana perasaanmu ketika Ayah kepercayaanmu bukan seorang figuran. A. W, apa… Kembalikan peranku sebagai ‘Passing Imperial Citizen 1’ Selama perang 365 hari setahun! Pandangan dunia yang gila di mana tidak ada hari tanpa kekh"
     },
     {
       "title": "Song Baek",
@@ -52989,5 +53062,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T14:17:49Z"
+  "updated_at": "2026-12-26T14:21:52Z"
 }
