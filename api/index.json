@@ -4314,15 +4314,28 @@
       "title": "Nakama wo Mamotte Shindara 20-nengo no Onaji Sekai ni Umarekawatta Ken…… demo Ore, Tensei 2-kaime Nanda kedo",
       "folder": "Nakama wo Mamotte Shindara 20-nengo no Onaji Sekai ni Umarekawatta Ken…… demo Ore, Tensei 2-kaime Nanda kedo",
       "source": "komiknesia",
-      "cover": "https://i0.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-15444-1797168573-720x1024.jpg",
-      "total_chapters": 15,
-      "updated_at": "2026-12-26T05:07:12Z",
+      "cover": "api/komik/Nakama wo Mamotte Shindara 20-nengo no Onaji Sekai ni Umarekawatta Ken…… demo Ore, Tensei 2-kaime Nanda kedo/kode/cover.jpg",
+      "total_chapters": 21,
+      "updated_at": "2026-12-26T09:05:11Z",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "manga_id": "",
       "source_url": "https://komiknesia.web.id/manga/nakama-wo-mamotte-shindara-20-nengo-no-onaji-sekai-ni-umarekawatta-ken-demo-ore-tensei-2-kaime-nanda-kedo/",
-      "latest_chapter": 15
+      "latest_chapter": 15,
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Harem",
+        "Romance",
+        "Seinen"
+      ],
+      "cover_url": "api/komik/Nakama wo Mamotte Shindara 20-nengo no Onaji Sekai ni Umarekawatta Ken…… demo Ore, Tensei 2-kaime Nanda kedo/kode/cover.jpg",
+      "description": "Seorang petualang gugur setelah mempertaruhkan nyawanya demi menyelamatkan teman-temannya. Dua puluh tahun kemudian, ia terlahir kembali di dunia yang sama dengan ingatan dari kehidupan sebelumnya. Namun, situasinya tidak sesederhana yang d"
     },
     {
       "title": "Howling",
@@ -6597,15 +6610,28 @@
     {
       "title": "“Bijin de Okane Mochi no Kanojo ga Hoshii” to Ittara, Wake Ari Joshi ga Yattekita Ken",
       "folder": "“Bijin de Okane Mochi no Kanojo ga Hoshii” to Ittara, Wake Ari Joshi ga Yattekita Ken",
-      "cover": "https://img.mangaku.top/upload5/bijin-de-okane-mochi-no-kanojo-ga-h/14/2026-12-11/1.webp",
+      "cover": "api/Komik1/“Bijin de Okane Mochi no Kanojo ga Hoshii” to Ittara, Wake Ari Joshi ga Yattekita Ken/kode/cover.jpg",
       "total_chapters": 15,
       "source": "komiknesia",
-      "updated_at": "2026-12-25T07:28:58Z",
+      "updated_at": "2026-12-26T09:05:21Z",
       "base": "Komik1",
       "bucket": "Komik1",
       "manga_id": "",
       "latest_chapter": 15,
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/bijin-de-okane-mochi-no-kanojo-ga-hoshii-to-ittara-wake-ari-joshi-ga-yattekita-ken/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Ecchi",
+        "Mature",
+        "Seinen",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/Komik1/“Bijin de Okane Mochi no Kanojo ga Hoshii” to Ittara, Wake Ari Joshi ga Yattekita Ken/kode/cover.jpg",
+      "description": "Cerita ini mengikuti kehidupan seorang pria biasa yang tiba-tiba kedatangan seorang wanita cantik dan kaya dengan alasan yang tidak biasa. Wanita ini menuntut perhatian dan kehadirannya dalam hidup pria tersebut, membawa perubahan besar dal"
     },
     {
       "title": "Watashi no Otto wa Reitouko ni Nemutte Iru",
@@ -7309,9 +7335,9 @@
       "source": "komiknesia",
       "total_chapter": 16,
       "latest_chapter": 16,
-      "cover": "api/komik/Mannen Kusamushiri to Sagesumarete iru E-Rank Boukensha, Jitsuwa Sekai Saikyiu no “Shokubutsu Majutsu” de Musou suru/Label/cover.jpg",
+      "cover": "api/komik/Mannen Kusamushiri to Sagesumarete iru E-Rank Boukensha, Jitsuwa Sekai Saikyiu no “Shokubutsu Majutsu” de Musou suru/kode/cover.jpg",
       "total_chapters": 16,
-      "updated_at": "2026-12-19T02:41:19Z",
+      "updated_at": "2026-12-26T09:05:30Z",
       "base": "komik",
       "bucket": "komik",
       "manga_id": "mannen-kusamushiri-to-sagesumarete-iru-e-rank-boukensha-jitsuwa-sekai-saikyiu-no-shokubutsu-majutsu-de-musou-suru",
@@ -7319,7 +7345,16 @@
       "country_id": "JP",
       "rating": "8.5",
       "status": "Ongoing",
-      "kind": "Manga"
+      "kind": "Manga",
+      "source_url": "https://komiknesia.web.id/manga/mannen-kusamushiri-to-sagesumarete-iru-e-rank-boukensha-jitsuwa-sekai-saikyiu-no-shokubutsu-majutsu-de-musou-suru/",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen"
+      ],
+      "cover_url": "api/komik/Mannen Kusamushiri to Sagesumarete iru E-Rank Boukensha, Jitsuwa Sekai Saikyiu no “Shokubutsu Majutsu” de Musou suru/kode/cover.jpg",
+      "description": "Seorang petualang peringkat E hanya dikenal sebagai pemotong rumput karena kemampuan sihirnya dianggap tidak berguna. Ia terus diremehkan oleh orang-orang di sekitarnya, padahal dirinya menyimpan potensi luar biasa dalam sihir tumbuhan, kek"
     },
     {
       "title": "The E-Rank Adventurer Mocked as the Eternal Herb Picker Is Actually the Strongest Plant Mage",
@@ -7327,9 +7362,9 @@
       "source": "komiknesia",
       "total_chapter": 16,
       "latest_chapter": 16,
-      "cover": "https://i2.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-10736-1797504028.jpg",
+      "cover": "api/komik/The E-Rank Adventurer Mocked as the Eternal Herb Picker Is Actually the Strongest Plant Mage/kode/cover.jpg",
       "total_chapters": 16,
-      "updated_at": "2026-12-19T02:41:19Z",
+      "updated_at": "2026-12-26T09:05:37Z",
       "base": "komik",
       "bucket": "komik",
       "manga_id": "the-e-rank-adventurer-mocked-as-the-eternal-herb-picker-is-actually-the-strongest-plant-mage",
@@ -7338,7 +7373,16 @@
       "rating": "8.5",
       "status": "Ongoing",
       "kind": "Manga",
-      "source_url": "https://komiknesia.web.id/manga/the-e-rank-adventurer-mocked-as-the-eternal-herb-picker-is-actually-the-strongest-plant-mage/"
+      "source_url": "https://komiknesia.web.id/manga/the-e-rank-adventurer-mocked-as-the-eternal-herb-picker-is-actually-the-strongest-plant-mage/",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Shounen"
+      ],
+      "cover_url": "api/komik/The E-Rank Adventurer Mocked as the Eternal Herb Picker Is Actually the Strongest Plant Mage/kode/cover.jpg",
+      "description": "Seorang petualang peringkat E terus diremehkan karena hanya ditugaskan memetik herbal. Bagi orang lain, pekerjaannya terlihat membosankan dan tidak menjanjikan, apalagi ia seolah tidak pernah naik tingkat. Namun, di balik rutinitas tersebut"
     },
     {
       "title": "Netorare Tsuihousareta Saikyou Kishi Danchou No Ossan, Katainaka De Eiyuu Ni Matsuriagerareru",
@@ -7443,9 +7487,9 @@
       "source": "komiknesia",
       "total_chapter": 15,
       "latest_chapter": 8.2,
-      "cover": "api/komik/Musume Ni Danzai Sareru Akuyaku Koushaku Ni Tensei Shitemashita ~Akuyaku Muubu o Yameta no ni Nazeka Musume ga Koori No Reijou Ka Suru Ken~/Label/cover.jpg",
+      "cover": "api/komik/Musume Ni Danzai Sareru Akuyaku Koushaku Ni Tensei Shitemashita ~Akuyaku Muubu o Yameta no ni Nazeka Musume ga Koori No Reijou Ka Suru Ken~/kode/cover.jpg",
       "total_chapters": 15,
-      "updated_at": "2026-12-19T02:41:19Z",
+      "updated_at": "2026-12-26T09:05:03Z",
       "base": "komik",
       "bucket": "komik",
       "manga_id": "musume-ni-danzai-sareru-akuyaku-koushaku-ni-tensei-shitemashita-akuyaku-muubu-o-yameta-no-ni-nazeka-musume-ga-koori-no-reijou-ka-suru-ken",
@@ -7453,7 +7497,20 @@
       "country_id": "JP",
       "rating": "8.5",
       "status": "Ongoing",
-      "kind": "Manga"
+      "kind": "Manga",
+      "source_url": "https://komiknesia.web.id/manga/musume-ni-danzai-sareru-akuyaku-koushaku-ni-tensei-shitemashita-akuyaku-muubu-o-yameta-no-ni-nazeka-musume-ga-koori-no-reijou-ka-suru-ken/",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Harem",
+        "Isekai",
+        "Magic",
+        "Monster Girls",
+        "Reincarnation",
+        "Shounen"
+      ],
+      "cover_url": "api/komik/Musume Ni Danzai Sareru Akuyaku Koushaku Ni Tensei Shitemashita ~Akuyaku Muubu o Yameta no ni Nazeka Musume ga Koori No Reijou Ka Suru Ken~/kode/cover.jpg",
+      "description": "Seorang pria modern tiba-tiba bereinkarnasi sebagai adipati penjahat yang di masa depan akan diadili dan dijatuhi hukuman oleh putrinya sendiri. Berbekal ingatan akan akhir tragis itu, ia memutuskan berhenti total dari aksi jahat, merombak "
     },
     {
       "title": "Sore wa, Furitsumoru Yuki no You na.",
@@ -38260,6 +38317,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T09:04:56Z",
+  "updated_at": "2026-12-26T09:06:01Z",
   "home_new_highlight": true
 }
