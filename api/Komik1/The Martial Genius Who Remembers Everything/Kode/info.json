@@ -1,18 +1,7 @@
 {
-  "manga_id": "6a76b7b6-43e6-4a2c-b62a-b8871f27e3d0",
   "title": "The Martial Genius Who Remembers Everything",
   "folder": "The Martial Genius Who Remembers Everything",
-  "cover": "api/komik/The Martial Genius Who Remembers Everything/Label/cover.jpg",
-  "country_id": "KR",
-  "genres": [
-    "action",
-    "fantasy",
-    "martial arts",
-    "shounen"
-  ],
-  "rating": "8.5",
-  "description": "\\[Oleh Redice Studio yang mengerjakan \\<Legend Of Heavenly Chaos Demon> dan \\<Nano Machine>, \\<Reaper of the Drifting Moon>, dan banyak lagi!] Jin Sowoon, seorang pendekar kelas tiga yang mengingat segalanya, kembali ke masa tiga puluh tahun sebelum kembalinya Sekte Demonic. “Fakta bahwa aku kembali ke masa lalu tidak terasa seperti pertanda yang mengatakan kepadaku untuk menyelamatkan dunia.” “Jika memang begitu, bukankah seharusnya mereka setidaknya memberiku kemampuan khusus, atau memberiku jiwa Zhang Sanfeng atau semacamnya?” Bagiannya adalah sekolah kelas tiga yang tidak ada harapan. Bakatnya dalam seni bela diri sangat rendah. Sulit baginya untuk merayakan kepulangannya ketika nasib yang dihadapinya begitu lemah. “Aku tamat.” Dan begitulah dimulainya perjuangan putus asa Jin Sowoon untuk mengubah masa depan yang sudah ditakdirkan untuk putus asa.",
-  "total_chapters": 39,
+  "manga_id": "6a76b7b6-43e6-4a2c-b62a-b8871f27e3d0",
   "chapters": [
     {
       "chapter_id": "54341a48-08b4-466b-a4e7-e674df1b8f11",
@@ -286,6 +275,16 @@
       "label": "Chapter 39",
       "folder": "cp39",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "eb0d708d-c704-424e-a7b3-5d79fd9a18c4",
+      "chapter_number": 40,
+      "label": "Chapter 40",
+      "folder": "cp40",
+      "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 40,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
