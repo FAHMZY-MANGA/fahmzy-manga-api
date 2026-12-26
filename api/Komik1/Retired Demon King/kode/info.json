@@ -5,8 +5,10 @@
   "cover": "api/komik/Retired Demon King/Label/cover.jpg",
   "country_id": "KR",
   "genres": [
-    "thriller",
-    "romance"
+    "Romance",
+    "Comedy",
+    "Fantasy",
+    "Shounen"
   ],
   "rating": "8.8",
   "description": "Raja Iblis ditantang seorang pahlawan untuk menemukan cinta akhirnya raja iblis pun menyusup ke sekolah petualang milik manusia di mana biasanya cinta itu tumbuh Namun ternyata sekolah tersebut berada di bawah naungan gereja suci yang tujuan utamanya membunuh sang Raja Iblis",
@@ -17,189 +19,254 @@
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/6e963af8-771c-4aff-9772-e0b1b7f1919f",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "763d73dd-dfbd-4248-8dc4-a180ab6a8c6d",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/763d73dd-dfbd-4248-8dc4-a180ab6a8c6d",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "79a45353-3a61-4895-a2fa-bf8b8e2d6c43",
       "chapter_number": 3,
       "label": "Chapter 3",
       "folder": "cp3",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/79a45353-3a61-4895-a2fa-bf8b8e2d6c43",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "e39949c6-af74-483c-9c66-d6c017078123",
       "chapter_number": 4,
       "label": "Chapter 4",
       "folder": "cp4",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/e39949c6-af74-483c-9c66-d6c017078123",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "7f1911ef-8132-46ed-a32f-09b6e1192db4",
       "chapter_number": 5,
       "label": "Chapter 5",
       "folder": "cp5",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/7f1911ef-8132-46ed-a32f-09b6e1192db4",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "fe549ee8-6bc6-4639-aa1b-bac7fcd230a4",
       "chapter_number": 6,
       "label": "Chapter 6",
       "folder": "cp6",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/fe549ee8-6bc6-4639-aa1b-bac7fcd230a4",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "6806a202-013e-4659-914a-3f63b96c74a2",
       "chapter_number": 7,
       "label": "Chapter 7",
       "folder": "cp7",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/6806a202-013e-4659-914a-3f63b96c74a2",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "b2b385ca-bdf8-46a8-96bc-14b6387a6c0d",
       "chapter_number": 8,
       "label": "Chapter 8",
       "folder": "cp8",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/b2b385ca-bdf8-46a8-96bc-14b6387a6c0d",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "cbfc2bbd-7220-40ac-a97a-65832fe8dc08",
       "chapter_number": 9,
       "label": "Chapter 9",
       "folder": "cp9",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/cbfc2bbd-7220-40ac-a97a-65832fe8dc08",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "fa85fe8a-2592-42dd-b000-3b457765dfba",
       "chapter_number": 10,
       "label": "Chapter 10",
       "folder": "cp10",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/fa85fe8a-2592-42dd-b000-3b457765dfba",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "c1723c5a-bc54-4747-92e4-894f7abff752",
       "chapter_number": 11,
       "label": "Chapter 11",
       "folder": "cp11",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/c1723c5a-bc54-4747-92e4-894f7abff752",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "18029941-51e6-4d00-b89c-ccccc60b1876",
       "chapter_number": 12,
       "label": "Chapter 12",
       "folder": "cp12",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/18029941-51e6-4d00-b89c-ccccc60b1876",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "900a067b-855c-4fff-ae12-011d3aad5c85",
       "chapter_number": 13,
       "label": "Chapter 13",
       "folder": "cp13",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/900a067b-855c-4fff-ae12-011d3aad5c85",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "c17eed21-93aa-4621-b2bd-6abc09aa43ff",
       "chapter_number": 14,
       "label": "Chapter 14",
       "folder": "cp14",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/c17eed21-93aa-4621-b2bd-6abc09aa43ff",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "8917849c-da4d-4769-9c19-00c38930db0d",
       "chapter_number": 15,
       "label": "Chapter 15",
       "folder": "cp15",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/8917849c-da4d-4769-9c19-00c38930db0d",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "3dbd3e4f-8936-4dcc-8884-77798957df50",
       "chapter_number": 16,
       "label": "Chapter 16",
       "folder": "cp16",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/3dbd3e4f-8936-4dcc-8884-77798957df50",
+      "date": "2024-12-02"
     },
     {
       "chapter_id": "4a3372d2-7724-4036-bb3c-ad71b62bc653",
       "chapter_number": 17,
       "label": "Chapter 17",
       "folder": "cp17",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/4a3372d2-7724-4036-bb3c-ad71b62bc653",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "f878aefb-88fb-43d3-bd89-e1a0943fad96",
       "chapter_number": 18,
       "label": "Chapter 18",
       "folder": "cp18",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/f878aefb-88fb-43d3-bd89-e1a0943fad96",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "3dd85878-2f95-4d7e-8b22-ced938647779",
       "chapter_number": 19,
       "label": "Chapter 19",
       "folder": "cp19",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/3dd85878-2f95-4d7e-8b22-ced938647779",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "3d63cd7c-84ee-4bcc-b128-6f33b93a8918",
       "chapter_number": 20,
       "label": "Chapter 20",
       "folder": "cp20",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/3d63cd7c-84ee-4bcc-b128-6f33b93a8918",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "25b1b333-2fc8-4622-a7b6-7e74bc0cdd4b",
       "chapter_number": 21,
       "label": "Chapter 21",
       "folder": "cp21",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/25b1b333-2fc8-4622-a7b6-7e74bc0cdd4b",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "53360691-64ef-41d6-84b4-20c1285c56ce",
       "chapter_number": 22,
       "label": "Chapter 22",
       "folder": "cp22",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/53360691-64ef-41d6-84b4-20c1285c56ce",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "36a397b9-4e8a-4364-8749-17f7c4cc042e",
       "chapter_number": 23,
       "label": "Chapter 23",
       "folder": "cp23",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/36a397b9-4e8a-4364-8749-17f7c4cc042e",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "8f1cde82-5f2c-42ef-94db-b09efc638196",
       "chapter_number": 24,
       "label": "Chapter 24",
       "folder": "cp24",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/8f1cde82-5f2c-42ef-94db-b09efc638196",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "61321644-b56a-459e-a708-33c745eab489",
       "chapter_number": 25,
       "label": "Chapter 25",
       "folder": "cp25",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/61321644-b56a-459e-a708-33c745eab489",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "5f93204e-f2f0-4d8b-8a34-da9c8b3a2e2f",
       "chapter_number": 26,
       "label": "Chapter 26",
       "folder": "cp26",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/5f93204e-f2f0-4d8b-8a34-da9c8b3a2e2f",
+      "date": "2024-11-23"
     },
     {
       "chapter_id": "49b70838-9983-4b36-9c7a-05186ccdd324",
       "chapter_number": 27,
       "label": "Chapter 27",
       "folder": "cp27",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/49b70838-9983-4b36-9c7a-05186ccdd324",
+      "date": "2024-11-23"
     }
-  ]
+  ],
+  "slug": "retired-demon-king",
+  "source": "shinigami",
+  "source_url": "https://s1.shinigami.mx/series/35ff8bca-6322-4abf-b43c-9e293d7edca8",
+  "bucket": "Komik1",
+  "base": "Komik1",
+  "kode_dir": "kode",
+  "kind": "Manhwa",
+  "status": "Ongoing",
+  "synopsis": "Raja Iblis ditantang seorang pahlawan untuk menemukan cinta akhirnya raja iblis pun menyusup ke sekolah petualang milik manusia di mana biasanya cinta itu tumbuh Namun ternyata sekolah tersebut berada di bawah naungan gereja suci yang tujuan utamanya membunuh sang Raja Iblis",
+  "updated_at": "2026-12-26T15:45:45Z",
+  "cover_url": "api/komik/Retired Demon King/Label/cover.jpg"
 }
