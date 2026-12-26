@@ -29924,19 +29924,25 @@
       "manga_id": "d198669a-02a4-4308-9af1-a1b2ed4e2058",
       "title": "Return of the Namgung Clan’s Granddaughter",
       "folder": "Return of the Namgung Clan’s Granddaughter",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1786720709759_aimqam.png",
+      "cover": "api/komik/Return of the Namgung Clan’s Granddaughter/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
         "thriller",
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 26,
-      "source": "Komik1",
+      "total_chapters": 66,
+      "source": "luacomic",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "return-of-the-namgung-clans-granddaughter",
+      "source_url": "https://luacomic.org/series/return-of-the-namgung-clans-granddaughter",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Return of the Namgung Clan’s Granddaughter/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:15:10Z"
     },
     {
       "title": "Return of Max Level Doctor",
@@ -31647,20 +31653,26 @@
       "manga_id": "119b16dc-3600-4902-94c3-835a81a2bf25",
       "title": "Became a Family with the Four Duke Brothers",
       "folder": "Became a Family with the Four Duke Brothers",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1782980186381_m234r2.jpg",
+      "cover": "api/komik/Became a Family with the Four Duke Brothers/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
         "thriller",
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 20,
-      "source": "komik",
+      "total_chapters": 53,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 20,
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Comic",
+      "slug": "became-a-family-with-the-four-duke-brothers",
+      "source_url": "https://luacomic.org/series/became-a-family-with-the-four-duke-brothers",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Became a Family with the Four Duke Brothers/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:15:20Z"
     },
     {
       "manga_id": "7978c2a4-1fd3-4f37-aa18-bd6dcf203159",
@@ -33261,12 +33273,18 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 12,
-      "source": "komik",
+      "total_chapters": 66,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "can-i-cry-now",
+      "source_url": "https://luacomic.org/series/can-i-cry-now",
+      "status": "Hiatus",
+      "cover_url": "api/komik/Can I Cry Now/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:14:51Z"
     },
     {
       "manga_id": "6802c249-6490-4bc1-8924-d4e22dc15d70",
@@ -33369,12 +33387,18 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 12,
-      "source": "komik",
+      "total_chapters": 50,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "a-villain-consumed-by-desire",
+      "source_url": "https://luacomic.org/series/a-villain-consumed-by-desire",
+      "status": "Ongoing",
+      "cover_url": "api/komik/A Villain Consumed by Desire/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:15:30Z"
     },
     {
       "manga_id": "87b61bbe-6e93-4588-80b6-cb7a81ddee12",
@@ -34725,21 +34749,27 @@
     {
       "title": "Dark Moon Two Moons",
       "folder": "Dark Moon Two Moons",
-      "source": "komik",
+      "source": "luacomic",
       "manga_id": "5c357a6a-9bf1-4b70-a2aa-f0afe97d0219",
       "cover": "api/komik/Dark Moon Two Moons/Label/cover.jpg",
-      "total_chapters": 5,
+      "total_chapters": 58,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "7",
-      "kind": "Manhwa",
+      "kind": "Comic",
       "genres": [
         "romance",
         "supernatural",
         "shoujo"
-      ]
+      ],
+      "slug": "dark-moon-two-moons",
+      "source_url": "https://luacomic.org/series/dark-moon-two-moons",
+      "status": "Completed",
+      "cover_url": "api/komik/Dark Moon Two Moons/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:15:00Z"
     },
     {
       "title": "Human Table",
@@ -35232,6 +35262,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T08:14:45Z",
+  "updated_at": "2026-12-26T08:15:39Z",
   "home_new_highlight": true
 }
