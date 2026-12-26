@@ -28031,10 +28031,10 @@
     {
       "title": "The Heavenly Demon Wants A Quiet Life",
       "folder": "The Heavenly Demon Wants A Quiet Life",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "1e83a04f-8cad-4f1d-afaa-720d58e5df5b",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795925359193_5mnewy.jpg",
-      "total_chapters": 109,
+      "cover": "api/komik/The Heavenly Demon Wants A Quiet Life/Label/cover.jpg",
+      "total_chapters": 111,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -28042,14 +28042,21 @@
       "rating": "8.7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "supernatural",
-        "historical"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Historical"
+      ],
+      "slug": "the-heavenly-demon-wants-a-quiet-life",
+      "source_url": "https://s1.shinigami.mx/series/1e83a04f-8cad-4f1d-afaa-720d58e5df5b",
+      "status": "Ongoing",
+      "latest_chapter": 111,
+      "updated_at": "2026-12-26T10:58:15Z",
+      "cover_url": "api/komik/The Heavenly Demon Wants A Quiet Life/Label/cover.jpg",
+      "description": "Dari Studio yang membawakan The Return Of the Crazy Demon Absolute Regression dan masih banyak lagi Di kehidupanku yang selanjutnya aku ingin menyusuri jalan yang benarbenar berdeda dari ini Sang Heavenly Demon yang semasa hidupnya ditakuti"
     },
     {
       "title": "The Ultimate Shut-In",
@@ -29477,10 +29484,10 @@
     {
       "title": "Supreme Cursemancer",
       "folder": "Supreme Cursemancer",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d34e72ee-0ccb-4e78-8b2c-c8500124b9aa",
-      "cover": "https://cdn.shinigami.gg/assets/image/a357ba68-5fee-4544-a62a-0b8c29934887.jpg",
-      "total_chapters": 97,
+      "cover": "api/komik/Supreme Cursemancer/Label/cover.jpg",
+      "total_chapters": 99,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -29488,14 +29495,21 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "supernatural",
-        "isekai"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Supernatural",
+        "Isekai"
+      ],
+      "slug": "supreme-cursemancer",
+      "source_url": "https://s1.shinigami.mx/series/d34e72ee-0ccb-4e78-8b2c-c8500124b9aa",
+      "status": "Ongoing",
+      "latest_chapter": 99,
+      "updated_at": "2026-12-26T10:58:32Z",
+      "cover_url": "api/komik/Supreme Cursemancer/Label/cover.jpg",
+      "description": "Ye Lin transmigrated into a world overrun by demons and monsters. On the day of his class transfer, he became an SSS-rank Forbidden Spellcaster—and was immediately met with ridicule. Why? Because casting forbidden spells costs lifespan, and"
     },
     {
       "title": "The Breaker Eternal Force",
@@ -31893,12 +31907,12 @@
       ]
     },
     {
-      "title": "Solo Leveling Ragnarok",
+      "title": "Solo Leveling  Ragnarok",
       "folder": "Solo Leveling  Ragnarok",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "935b0a6e-1fcb-4ea4-b9ae-dcf6540a9f10",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795919511070_0y32r6.jpg",
-      "total_chapters": 77,
+      "cover": "api/komik/Solo Leveling  Ragnarok/Label/cover.jpg",
+      "total_chapters": 79,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -31906,12 +31920,19 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "solo-leveling-ragnarok",
+      "source_url": "https://s1.shinigami.mx/series/935b0a6e-1fcb-4ea4-b9ae-dcf6540a9f10",
+      "status": "Ongoing",
+      "latest_chapter": 78,
+      "updated_at": "2026-12-26T10:58:45Z",
+      "cover_url": "api/komik/Solo Leveling  Ragnarok/Label/cover.jpg",
+      "description": "Keberadaan Bumi sekali lagi mendapatkan ancaman ketika Itarim gods dari universe lain ingin mengisi kekosongan yang ditinggalkan oleh Absolute Being. ﻿ Sung Jinwoo tidak memiliki pilihan selain mengirimkan Beru sang Shadow Ant King untuk me"
     },
     {
       "title": "The Great Heavenly Demon Sovereign",
@@ -32535,10 +32556,10 @@
     {
       "title": "Kim Ohjin’s Adventures With Strange Animals",
       "folder": "Kim Ohjin’s Adventures With Strange Animals",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "cc17b3a0-66dc-4cd5-854c-376d8c546c15",
       "cover": "api/komik/Kim Ohjin’s Adventures With Strange Animals/Label/cover.jpg",
-      "total_chapters": 73,
+      "total_chapters": 75,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -32546,12 +32567,19 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "adventure",
-        "fantasy",
-        "isekai"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Adventure",
+        "Fantasy",
+        "Isekai"
+      ],
+      "slug": "kim-ohjins-adventures-with-strange-animals",
+      "source_url": "https://s1.shinigami.mx/series/cc17b3a0-66dc-4cd5-854c-376d8c546c15",
+      "status": "Ongoing",
+      "latest_chapter": 76,
+      "updated_at": "2026-12-26T10:58:59Z",
+      "cover_url": "api/komik/Kim Ohjin’s Adventures With Strange Animals/Label/cover.jpg",
+      "description": "Dokter hewan Kim Ohjin tiba-tiba dipanggil oleh seekor naga. Setelah berhasil merawat hewan peliharaan naga itu, ia kembali ke rumah… tetapi mendapati dirinya berada di dunia lain."
     },
     {
       "title": "My Path to Killing God in Otherworld",
@@ -32766,16 +32794,31 @@
     {
       "title": "The Genius Who Sees Through the World",
       "folder": "The Genius Who Sees Through the World",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "846aad8a-6101-4ad7-8589-05b46afa9066",
-      "cover": "https://cdn.shinigami.gg/assets/image/8690c05e-e5b2-41d4-9a0c-b592a58c6d94.jpg",
-      "total_chapters": 71,
+      "cover": "api/komik/The Genius Who Sees Through the World/Label/cover.jpg",
+      "total_chapters": 73,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "7.5",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-genius-who-sees-through-the-world",
+      "source_url": "https://s1.shinigami.mx/series/846aad8a-6101-4ad7-8589-05b46afa9066",
+      "status": "Ongoing",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Seinen",
+        "Tragedy",
+        "Psychological",
+        "Mystery"
+      ],
+      "latest_chapter": 73,
+      "updated_at": "2026-12-26T10:59:12Z",
+      "cover_url": "api/komik/The Genius Who Sees Through the World/Label/cover.jpg",
+      "description": "Shin Woo-jin, yang diculik saat masih kecil, dikurung di gudang dan diperbudak, secara dramatis diselamatkan dan dibawa keluar ke dunia… Shin Woo-jin mengamati ekspresi wajah dan bahasa non-verbal orang untuk menembus pikiran dan pikiran me"
     },
     {
       "title": "War of Corpses",
@@ -47730,5 +47773,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T10:59:26Z"
+  "updated_at": "2026-12-26T10:59:45Z"
 }
