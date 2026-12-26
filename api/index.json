@@ -35060,7 +35060,9 @@
       "kode_dir": "kode",
       "country_id": "KR",
       "kind": "Manhwa",
-      "total_chapters": 12
+      "total_chapters": 12,
+      "cover": "api/komik/Dreaming Freedom/kode/cover.jpg",
+      "cover_url": "api/komik/Dreaming Freedom/kode/cover.jpg"
     }
   ],
   "total": 1782,
