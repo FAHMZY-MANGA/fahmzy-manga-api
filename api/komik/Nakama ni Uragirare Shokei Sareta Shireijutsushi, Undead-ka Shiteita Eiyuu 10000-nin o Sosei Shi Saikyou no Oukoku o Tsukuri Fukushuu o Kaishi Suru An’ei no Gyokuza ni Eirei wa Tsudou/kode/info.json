@@ -1,20 +1,25 @@
 {
   "manga_id": "nakama-ni-uragirare-shokei-sareta-shireijutsushi-undead-ka-shiteita-eiyuu-10000-nin-o-sosei-shi-saikyou-no-oukoku-o-tsukuri-fukushuu-o-kaishi-suru-an-ei-no-gyokuza-ni-eirei-wa-tsudou",
-  "title": "Nakama ni Uragirare Shokei Sareta Shireijutsushi, Undead-ka Shiteita Eiyuu 10000-nin o Sosei Shi Saikyou no Oukoku o Tsukuri Fukushuu o Kaishi Suru: An’ei no Gyokuza ni Eirei wa Tsudou",
+  "title": "Nakama ni Uragirare Shokei Sareta Shireijutsushi, Undead-ka Shiteita Eiyuu 10000-nin o Sosei Shi Saikyou no Oukoku o Tsukuri Fukushuu o Kaishi Suru An’ei no Gyokuza ni Eirei wa Tsudou",
   "folder": "Nakama ni Uragirare Shokei Sareta Shireijutsushi, Undead-ka Shiteita Eiyuu 10000-nin o Sosei Shi Saikyou no Oukoku o Tsukuri Fukushuu o Kaishi Suru An’ei no Gyokuza ni Eirei wa Tsudou",
-  "cover": "api/komik/Nakama ni Uragirare Shokei Sareta Shireijutsushi, Undead-ka Shiteita Eiyuu 10000-nin o Sosei Shi Saikyou no Oukoku o Tsukuri Fukushuu o Kaishi Suru An’ei no Gyokuza ni Eirei wa Tsudou/Label/cover.jpg",
+  "cover": "api/komik/Nakama ni Uragirare Shokei Sareta Shireijutsushi, Undead-ka Shiteita Eiyuu 10000-nin o Sosei Shi Saikyou no Oukoku o Tsukuri Fukushuu o Kaishi Suru An’ei no Gyokuza ni Eirei wa Tsudou/kode/cover.jpg",
   "country_id": "JP",
-  "genres": [],
+  "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Seinen"
+  ],
   "rating": "8.5",
-  "description": "Baca Nakama ni Uragirare Shokei Sareta Shireijutsushi, Undead-ka Shiteita Eiyuu 10000-nin o Sosei Shi Saikyou no Oukoku o Tsukuri Fukushuu o Kaishi Suru: An’ei no Gyokuza ni Eirei wa Tsudou bahasa Indonesia di FAHMZY.",
-  "total_chapters": 48,
+  "description": "Seorang ahli sihir roh dikhianati oleh rekan-rekannya sendiri dan dijatuhi hukuman mati. Namun, kematiannya bukanlah akhir. Setelah kembali sebagai sosok undead, ia menemukan cara untuk membangkitkan 10.000 pahlawan legendaris yang telah lama gugur dan menjadikan mereka sekutunya.",
+  "total_chapters": 55,
   "chapters": [
     {
-      "chapter_id": "https://komiknesia.web.id/oaite-wa-ippan-no-kata-desu-chapter-1/",
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "total_pages": 63
+      "chapter_url": "https://komiknesia.web.id/nakama-ni-uragirare-shokei-sareta-shireijutsushi-undead-ka-shiteita-eiyuu-10000-nin-o-sosei-shi-saikyou-no-oukoku-o-tsukuri-fukushuu-o-kaishi-suru-anei-no-gyokuza-ni-eirei-wa-tsudou-chapter-1/",
+      "date": "Oktober 16, 2026"
     },
     {
       "chapter_id": "https://komiknesia.web.id/oaite-wa-ippan-no-kata-desu-chapter-2/",
@@ -22,6 +27,48 @@
       "label": "Chapter 2",
       "folder": "cp2",
       "total_pages": 25
+    },
+    {
+      "chapter_number": 2.1,
+      "label": "Chapter 2.1",
+      "folder": "cp2_1",
+      "chapter_url": "https://komiknesia.web.id/nakama-ni-uragirare-shokei-sareta-shireijutsushi-undead-ka-shiteita-eiyuu-10000-nin-o-sosei-shi-saikyou-no-oukoku-o-tsukuri-fukushuu-o-kaishi-suru-anei-no-gyokuza-ni-eirei-wa-tsudou-chapter-2-1/",
+      "date": "Oktober 28, 2026"
+    },
+    {
+      "chapter_number": 2.2,
+      "label": "Chapter 2.2",
+      "folder": "cp2_2",
+      "chapter_url": "https://komiknesia.web.id/nakama-ni-uragirare-shokei-sareta-shireijutsushi-undead-ka-shiteita-eiyuu-10000-nin-o-sosei-shi-saikyou-no-oukoku-o-tsukuri-fukushuu-o-kaishi-suru-anei-no-gyokuza-ni-eirei-wa-tsudou-chapter-2-2/",
+      "date": "Oktober 28, 2026"
+    },
+    {
+      "chapter_number": 2.3,
+      "label": "Chapter 2.3",
+      "folder": "cp2_3",
+      "chapter_url": "https://komiknesia.web.id/nakama-ni-uragirare-shokei-sareta-shireijutsushi-undead-ka-shiteita-eiyuu-10000-nin-o-sosei-shi-saikyou-no-oukoku-o-tsukuri-fukushuu-o-kaishi-suru-anei-no-gyokuza-ni-eirei-wa-tsudou-chapter-2-3/",
+      "date": "November 4, 2026"
+    },
+    {
+      "chapter_number": 3.1,
+      "label": "Chapter 3.1",
+      "folder": "cp3_1",
+      "chapter_url": "https://komiknesia.web.id/nakama-ni-uragirare-shokei-sareta-shireijutsushi-undead-ka-shiteita-eiyuu-10000-nin-o-sosei-shi-saikyou-no-oukoku-o-tsukuri-fukushuu-o-kaishi-suru-anei-no-gyokuza-ni-eirei-wa-tsudou-chapter-3-1/",
+      "date": "November 10, 2026"
+    },
+    {
+      "chapter_number": 3.2,
+      "label": "Chapter 3.2",
+      "folder": "cp3_2",
+      "chapter_url": "https://komiknesia.web.id/nakama-ni-uragirare-shokei-sareta-shireijutsushi-undead-ka-shiteita-eiyuu-10000-nin-o-sosei-shi-saikyou-no-oukoku-o-tsukuri-fukushuu-o-kaishi-suru-anei-no-gyokuza-ni-eirei-wa-tsudou-chapter-3-2/",
+      "date": "November 18, 2026"
+    },
+    {
+      "chapter_number": 3.3,
+      "label": "Chapter 3.3",
+      "folder": "cp3_3",
+      "chapter_url": "https://komiknesia.web.id/nakama-ni-uragirare-shokei-sareta-shireijutsushi-undead-ka-shiteita-eiyuu-10000-nin-o-sosei-shi-saikyou-no-oukoku-o-tsukuri-fukushuu-o-kaishi-suru-anei-no-gyokuza-ni-eirei-wa-tsudou-chapter-3-3/",
+      "date": "November 26, 2026"
     },
     {
       "chapter_id": "https://komiknesia.web.id/nakama-ni-uragirare-shokei-sareta-shireijutsushi-undead-ka-shiteita-eiyuu-10000-nin-o-sosei-shi-saikyou-no-oukoku-o-tsukuri-fukushuu-o-kaishi-suru-anei-no-gyokuza-ni-eirei-wa-tsudou-chapter-4-1/",
@@ -50,6 +97,13 @@
       "label": "Chapter 5",
       "folder": "cp5",
       "total_pages": 72
+    },
+    {
+      "chapter_number": 5.1,
+      "label": "Chapter 5.1",
+      "folder": "cp5_1",
+      "chapter_url": "https://komiknesia.web.id/nakama-ni-uragirare-shokei-sareta-shireijutsushi-undead-ka-shiteita-eiyuu-10000-nin-o-sosei-shi-saikyou-no-oukoku-o-tsukuri-fukushuu-o-kaishi-suru-anei-no-gyokuza-ni-eirei-wa-tsudou-chapter-5-1/",
+      "date": "Desember 23, 2026"
     },
     {
       "chapter_id": "https://komiknesia.web.id/majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru-chapter-6/",
@@ -348,5 +402,15 @@
   ],
   "sinopsis": "Baca Nakama ni Uragirare Shokei Sareta Shireijutsushi, Undead-ka Shiteita Eiyuu 10000-nin o Sosei Shi Saikyou no Oukoku o Tsukuri Fukushuu o Kaishi Suru: An’ei no Gyokuza ni Eirei wa Tsudou bahasa Indonesia di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manga"
+  "type": "Manga",
+  "slug": "nakama-ni-uragirare-shokei-sareta-shireijutsushi-undead-ka-shiteita-eiyuu-10000-nin-o-sosei-shi-saikyou-no-oukoku-o-tsukuri-fukushuu-o-kaishi-suru-anei-no-gyokuza-ni-eirei-wa-tsudou",
+  "source": "komiknesia",
+  "source_url": "https://komiknesia.web.id/manga/nakama-ni-uragirare-shokei-sareta-shireijutsushi-undead-ka-shiteita-eiyuu-10000-nin-o-sosei-shi-saikyou-no-oukoku-o-tsukuri-fukushuu-o-kaishi-suru-anei-no-gyokuza-ni-eirei-wa-tsudou/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "synopsis": "Seorang ahli sihir roh dikhianati oleh rekan-rekannya sendiri dan dijatuhi hukuman mati. Namun, kematiannya bukanlah akhir. Setelah kembali sebagai sosok undead, ia menemukan cara untuk membangkitkan 10.000 pahlawan legendaris yang telah lama gugur dan menjadikan mereka sekutunya.",
+  "updated_at": "2026-12-26T09:13:29Z",
+  "cover_url": "api/komik/Nakama ni Uragirare Shokei Sareta Shireijutsushi, Undead-ka Shiteita Eiyuu 10000-nin o Sosei Shi Saikyou no Oukoku o Tsukuri Fukushuu o Kaishi Suru An’ei no Gyokuza ni Eirei wa Tsudou/kode/cover.jpg"
 }
