@@ -21851,11 +21851,12 @@
       "manga_id": "a97b5ec1-a9ce-4ea2-aca4-b880b784fd54",
       "title": "The Oracle of the Villainous Baby",
       "folder": "The Oracle of the Villainous Baby",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1798042806572_928ch4.jpg",
+      "cover": "api/Komik1/The Oracle of the Villainous Baby/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 41,
@@ -21863,9 +21864,14 @@
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 41,
-      "updated_at": "2026-12-25T21:08:09Z",
+      "updated_at": "2026-12-26T16:07:37Z",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-oracle-of-the-villainous-baby",
+      "source_url": "https://s1.shinigami.mx/series/a97b5ec1-a9ce-4ea2-aca4-b880b784fd54",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Oracle of the Villainous Baby/kode/cover.jpg",
+      "description": "Bunny, 4 tahun, tinggal di panti asuhan. Kelihatannya sih anak biasa… tapi aslinya dia anak campuran antara Raja Iblis dan manusia, sekaligus “pewaris Raja Iblis” yang sah. Saat lagi berada di dunia manusia demi jadi Raja Iblis, dia dengar "
     },
     {
       "title": "Third-Rate Martial Family Becomes the Best Under Heaven",
@@ -46041,16 +46047,29 @@
     {
       "title": "The Chairman Who Just Wants to Slack Off",
       "folder": "The Chairman Who Just Wants to Slack Off",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "a40ebf11-4a48-4efb-9583-77b57f9d375a",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795694775339_utv09i.jpg",
-      "total_chapters": 41,
+      "cover": "api/komik/The Chairman Who Just Wants to Slack Off/Label/cover.jpg",
+      "total_chapters": 42,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "7.5",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-chairman-who-just-wants-to-slack-off",
+      "source_url": "https://s1.shinigami.mx/series/a40ebf11-4a48-4efb-9583-77b57f9d375a",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Slice Of Life",
+        "Drama",
+        "Seinen"
+      ],
+      "latest_chapter": 42,
+      "updated_at": "2026-12-26T16:07:26Z",
+      "cover_url": "api/komik/The Chairman Who Just Wants to Slack Off/Label/cover.jpg",
+      "description": "Hyun Sangyoon, pewaris chaebol generasi ketiga, bermimpi menjalani kehidupan pengangguran yang bebas sambil menikmati penghasilan dari gedung-gedungnya di Gangnam. Untuk mewujudkan mimpi itu, pertama-tama ia harus menghindari pandangan ketu"
     },
     {
       "title": "The Iron-Blooded Necromancer Has Returned",
@@ -46136,39 +46155,56 @@
       "manga_id": "3f44620b-53ed-41ca-adf7-10b500ffb5e7",
       "title": "The Scandal Maker Has Returned",
       "folder": "The Scandal Maker Has Returned",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780919205865_vz9x0p.webp",
+      "cover": "api/komik/The Scandal Maker Has Returned/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Drama",
+        "Josei"
       ],
       "rating": "7",
-      "total_chapters": 41,
-      "source": "Komik1",
+      "total_chapters": 42,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Manhwa",
       "titleNo": 10191,
-      "source_url": "https://www.webtoons.com/id/romantic-fantasy/the-scandal-maker-has-returned/list?title_no=10191&sort=NEWEST"
+      "source_url": "https://s1.shinigami.mx/series/3f44620b-53ed-41ca-adf7-10b500ffb5e7",
+      "slug": "the-scandal-maker-has-returned",
+      "status": "Ongoing",
+      "latest_chapter": 42,
+      "updated_at": "2026-12-26T16:08:00Z",
+      "cover_url": "api/komik/The Scandal Maker Has Returned/Label/cover.jpg",
+      "description": "“Anda tahu itu, Paman. Bahwa aku bukanlah sang ‘Pembuat Skandal.’” Dijebak atas kejahatan sepupunya, Bella, dicap sebagai “Pembuat Skandal” dan dituduh sebagai “pencuri” yang menginginkan barang milik seorang duke — yang tersisa bagi Harrie"
     },
     {
       "manga_id": "086aa590-f301-4b7a-acee-57392e85f498",
       "title": "The Perfect Senior’s Secret!",
       "folder": "The Perfect Senior’s Secret!",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780387890775_uyvurz.jpg",
+      "cover": "api/komik/The Perfect Senior’s Secret!/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Drama",
+        "Shoujo"
       ],
       "rating": "7",
-      "total_chapters": 41,
-      "source": "Komik1",
+      "total_chapters": 42,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-perfect-seniors-secret",
+      "source_url": "https://s1.shinigami.mx/series/086aa590-f301-4b7a-acee-57392e85f498",
+      "status": "Ongoing",
+      "latest_chapter": 42,
+      "updated_at": "2026-12-26T16:07:50Z",
+      "cover_url": "api/komik/The Perfect Senior’s Secret!/Label/cover.jpg",
+      "description": "Moeum Lee, seorang mahasiswi ambisius yang selalu berusaha melampaui rivalnya, Taehyuk Um, secara tidak sengaja memergoki rahasia memalukan sang senior “sempurna” tersebut terkait resleting celananya yang rusak di ruang kelas, yang kemudian"
     },
     {
       "manga_id": "2d66ca3d-37a8-44f3-b785-64ba38401440",
@@ -46231,38 +46267,57 @@
       "manga_id": "be341b42-3a9b-4ea5-9b45-d6bea06c38ec",
       "title": "When My Pet Became the Villain",
       "folder": "When My Pet Became the Villain",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785512841031_w5d5mf.jpg",
+      "cover": "api/komik/When My Pet Became the Villain/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Fantasy",
+        "Isekai",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 40,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "when-my-pet-became-the-villain",
+      "source_url": "https://s1.shinigami.mx/series/be341b42-3a9b-4ea5-9b45-d6bea06c38ec",
+      "status": "Ongoing",
+      "latest_chapter": 40,
+      "updated_at": "2026-12-26T16:07:04Z",
+      "cover_url": "api/komik/When My Pet Became the Villain/Label/cover.jpg",
+      "description": "“Jika pintu ini terbuka, aku akan segera mati.” Liliana, dijual ke keluarga Eberhardt yang terkenal kejam setelah menderita penganiayaan dari keluarganya sendiri. Di tempat ia melarikan diri untuk menghindari kematian, ia menemukan seekor a"
     },
     {
       "manga_id": "a0a7e271-1743-4d2c-a001-a97b78252b5f",
       "title": "The Search for the Duchess’s Husband",
       "folder": "The Search for the Duchess’s Husband",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785513527155_miwjiu.jpg",
+      "cover": "api/Komik1/The Search for the Duchess’s Husband/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Drama",
+        "Isekai",
+        "Josei"
       ],
       "rating": "7",
       "total_chapters": 40,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "latest_chapter": 40
+      "latest_chapter": 40,
+      "slug": "the-search-for-the-duchesss-husband",
+      "source_url": "https://s1.shinigami.mx/series/a0a7e271-1743-4d2c-a001-a97b78252b5f",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T16:06:20Z",
+      "cover_url": "api/Komik1/The Search for the Duchess’s Husband/kode/cover.jpg",
+      "description": "“Berhentilah menangis, itu menyebalkan.” Perubahan mendadak dan pengkhianatan suaminya, yang telah menikahi anggota keluarganya. Perlahan-lahan merana di rumah besar bangsawan tanpa seorang pun di sisinya, Artia menceburkan diri ke danau. T"
     },
     {
       "manga_id": "ae7ed314-6d33-432e-8712-b3702eb3e590",
@@ -46622,9 +46677,9 @@
     {
       "title": "The Smiling Boxer",
       "folder": "The Smiling Boxer",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ba1d7d7e-dc73-4385-8746-4445dceed9c5",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1775915442137_13bnie.jpg",
+      "cover": "api/Komik1/The Smiling Boxer/Kode/cover.jpg",
       "total_chapters": 40,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -46634,19 +46689,25 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "sports",
-        "action",
-        "drama",
-        "seinen"
-      ]
+        "Sports",
+        "Action",
+        "Drama",
+        "Seinen"
+      ],
+      "slug": "the-smiling-boxer",
+      "source_url": "https://s1.shinigami.mx/series/ba1d7d7e-dc73-4385-8746-4445dceed9c5",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T16:06:32Z",
+      "cover_url": "api/Komik1/The Smiling Boxer/Kode/cover.jpg",
+      "description": "Gang Chan, seorang pemuda dari desa terpencil, bercita-cita menjadi juara tinju. Untuk membalas budi orang tua yang telah membesarkannya, ia berlatih tanpa henti setiap hari. Namun suatu hari, sekelompok pria berpakaian hitam menyerbu desa,"
     },
     {
       "title": "The Ultimate Romanticist",
       "folder": "The Ultimate Romanticist",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "a37523f0-0e2d-4e7e-ac7b-e1112c0ff98b",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795326024895_3t8w68.jpg",
-      "total_chapters": 40,
+      "cover": "api/komik/The Ultimate Romanticist/Label/cover.jpg",
+      "total_chapters": 42,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -46654,18 +46715,25 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "school life",
-        "shounen"
-      ]
+        "Comedy",
+        "Action",
+        "School Life",
+        "Shounen"
+      ],
+      "slug": "the-ultimate-romanticist",
+      "source_url": "https://s1.shinigami.mx/series/a37523f0-0e2d-4e7e-ac7b-e1112c0ff98b",
+      "status": "Ongoing",
+      "latest_chapter": 42,
+      "updated_at": "2026-12-26T16:06:43Z",
+      "cover_url": "api/komik/The Ultimate Romanticist/Label/cover.jpg",
+      "description": "Ryu Woo-jin, petarung terbaik tak terkalahkan di SMA Dupal — SMA terburuk di negara itu. Tak seorang pun bisa mengalahkannya dalam pertarungan, tetapi sebenarnya dia adalah penggemar berat kisah romantis dan calon kreator webtoon. Bertekad "
     },
     {
       "title": "Thought It Was ‘The End’, Only to Return to a Changed Genre",
       "folder": "Thought It Was ‘The End’, Only to Return to a Changed Genre",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "fed711e8-f2ba-4963-b6c1-361e6ecf7dfb",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785510838989_h3091f.jpg",
+      "cover": "api/komik/Thought It Was ‘The End’, Only to Return to a Changed Genre/Label/cover.jpg",
       "total_chapters": 40,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -46674,18 +46742,25 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "romance",
-        "fantasy",
-        "isekai",
-        "shoujo"
-      ]
+        "Romance",
+        "Fantasy",
+        "Isekai",
+        "Shoujo"
+      ],
+      "slug": "thought-it-was-the-end-only-to-return-to-a-changed-genre",
+      "source_url": "https://s1.shinigami.mx/series/fed711e8-f2ba-4963-b6c1-361e6ecf7dfb",
+      "status": "Ongoing",
+      "latest_chapter": 40,
+      "updated_at": "2026-12-26T16:06:53Z",
+      "cover_url": "api/komik/Thought It Was ‘The End’, Only to Return to a Changed Genre/Label/cover.jpg",
+      "description": "Aku adalah tokoh antagonis dalam novel, tapi aku berhasil menghindari setiap tanda kematian, mengatur kematianku sendiri, dan melarikan diri. Aku menyelamatkan anak malang yang seharusnya mati, mengorbankan diriku agar para tokoh utama bisa"
     },
     {
       "title": "Y13",
       "folder": "Y13",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "2191d029-0591-4df1-89d4-b8e232a834c7",
-      "cover": "https://cdn.shinigami.gg/assets/cover/1f120d2286d1.jpeg",
+      "cover": "api/komik/Y13/Label/cover.jpg",
       "total_chapters": 40,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -46694,11 +46769,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "sports",
-        "action",
-        "drama",
-        "shounen"
-      ]
+        "Sports",
+        "Action",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "y13",
+      "source_url": "https://s1.shinigami.mx/series/2191d029-0591-4df1-89d4-b8e232a834c7",
+      "status": "Ongoing",
+      "latest_chapter": 40,
+      "updated_at": "2026-12-26T16:07:15Z",
+      "cover_url": "api/komik/Y13/Label/cover.jpg",
+      "description": "Mantan bintang NBA Yoon Youngjae yang absen musim ini karena kecelakaan tak terduga Kesempatan tak terduga membawanya kembali ke masa laluaku bermimpi mengambil lompatan maju sekali lagi di NBA di mana pun berada bintang top"
     },
     {
       "manga_id": "e7fc1b71-01ec-4c4f-a2e6-b2a8a971c8b6",
@@ -87893,5 +87975,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T16:06:11Z"
+  "updated_at": "2026-12-26T16:08:11Z"
 }
