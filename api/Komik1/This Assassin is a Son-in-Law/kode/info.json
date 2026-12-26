@@ -6,7 +6,7 @@
   "country_id": "CN",
   "rating": "7",
   "description": "Di dunia gelap, dia adalah Assassin King — pemimpin dari organisasi wolf, dikenal sebagai “Wolf King.” karena gagal dalam sebuah misi, dia terluka parah dan kembali ke Huaxia. Demi mengungkap kebenaran di balik masa lalu orang tuanya serta memenuhi wasiat terakhir ayahnya, dia jadi menantu di keluarga Feng. Sejak saat itu, dia bukan lagi Wolf King, melainkan Jiang Hao. Setahun yang lalu, dunia bawah mengumumkan bahwa “Wolf King” telah gugur dalam misi yang gagal. Kini, dengan identitas Jiang Hao, ia menyembunyikan taringnya di dalam kota, dan memulai balas dendam serta pembantaian gila di tengah kota.",
-  "total_chapters": 37,
+  "total_chapters": 38,
   "chapters": [
     {
       "chapter_id": "4ba685be-1e34-45c0-84f2-d64e3c5045c7",
@@ -266,6 +266,15 @@
       "label": "Chapter 37",
       "folder": "cp37",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "3bf02533-a8ce-48c7-b0d0-6b97df89e04a",
+      "chapter_number": 38,
+      "label": "Chapter 38",
+      "folder": "cp38",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
