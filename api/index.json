@@ -22953,11 +22953,16 @@
       "manga_id": "c8077427-0ad6-4358-9497-98fd338f6425",
       "title": "My Dad Is The Strongest Under Heaven",
       "folder": "My Dad Is The Strongest Under Heaven",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795912959792_samm94.jpg",
+      "cover": "api/komik/My Dad Is The Strongest Under Heaven/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Martial Arts",
+        "Murim",
+        "Drama"
       ],
       "rating": "8.5",
       "total_chapters": 43,
@@ -22965,9 +22970,14 @@
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 43,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T15:14:39Z",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "my-dad-is-the-strongest-under-heaven",
+      "source_url": "https://s1.shinigami.mx/series/c8077427-0ad6-4358-9497-98fd338f6425",
+      "status": "Ongoing",
+      "cover_url": "api/komik/My Dad Is The Strongest Under Heaven/kode/cover.jpg",
+      "description": "Setelah semua orang yang dicintainya direnggut darinya, Yeo Woon-hwi kehilangan kewarasannya dan hidup sebagai \"Iblis Darah\" hingga akhirnya menemui ajalnya. Tepat ketika ia mengira tirai telah jatuh pada kehidupan tragisnya, sebuah suara y"
     },
     {
       "manga_id": "df5cbdc7-5417-4a3f-922b-1be98b91e366",
@@ -44957,9 +44967,9 @@
     {
       "title": "The Bullied One Is Too Good at Fighting",
       "folder": "The Bullied One Is Too Good at Fighting",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "4b51bda9-cf01-409b-8eb7-f6571695300c",
-      "cover": "https://cdn.shinigami.gg/assets/cover/7c95f4b7fbb5.webp",
+      "cover": "api/Komik1/The Bullied One Is Too Good at Fighting/Kode/cover.jpg",
       "total_chapters": 44,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -44968,13 +44978,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "sports",
-        "action",
-        "martial arts",
-        "drama",
-        "school life"
+        "Sports",
+        "Action",
+        "Martial Arts",
+        "Drama",
+        "School Life"
       ],
-      "latest_chapter": 45
+      "latest_chapter": 45,
+      "slug": "the-bullied-one-is-too-good-at-fighting",
+      "source_url": "https://s1.shinigami.mx/series/4b51bda9-cf01-409b-8eb7-f6571695300c",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:14:18Z",
+      "cover_url": "api/Komik1/The Bullied One Is Too Good at Fighting/Kode/cover.jpg",
+      "description": "Petarung seni bela diri campuran Cha Moogyeong jatuh cinta pada ketegaran Jang dan menjadi manusia tanaman saat melakukan seni bela diri tanpa bobot Sejak itu itu telah digunakan sebagai penghargaan untuk citra Ketua Chang Dia akhirnya seka"
     },
     {
       "manga_id": "846123dd-ee31-4cb3-b549-d79b88901418",
@@ -45017,19 +45033,27 @@
       "manga_id": "cf23cfe6-78a4-4ed4-b6ae-abc166af03f0",
       "title": "Rust",
       "folder": "Rust",
-      "cover": "https://cdn.shinigami.gg/assets/image/8a5ce0bf-9d17-4e00-9c0d-8678dfdef695.jpg",
+      "cover": "api/komik/Rust/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Action",
+        "Mature",
+        "Thriller"
       ],
       "rating": "7.5",
       "total_chapters": 44,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "rust",
+      "source_url": "https://s1.shinigami.mx/series/cf23cfe6-78a4-4ed4-b6ae-abc166af03f0",
+      "status": "Ongoing",
+      "latest_chapter": 45,
+      "updated_at": "2026-12-26T15:14:07Z",
+      "cover_url": "api/komik/Rust/Label/cover.jpg",
+      "description": "Ha Maru, seorang penjagal yang bekerja di salah satu perusahaan peternakan, dikirim oleh Manajernya untuk pergi dinas ke Jepang. Akan tetapi, tidak lama setelahnya, dia menemukan fakta bahwa tempat dinasnya adalah sebuah organisasi kriminal"
     },
     {
       "title": "Gray Ash A New Life in the Dungeon City",
@@ -45054,7 +45078,7 @@
     {
       "title": "One Step Divine Fist",
       "folder": "One Step Divine Fist",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "bd07faef-3105-41e0-9a37-c73d954d27e3",
       "cover": "api/komik/One Step Divine Fist/Label/cover.jpg",
       "total_chapters": 44,
@@ -45065,15 +45089,22 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "historical",
-        "mystery"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Historical",
+        "Mystery"
+      ],
+      "slug": "one-step-divine-fist",
+      "source_url": "https://s1.shinigami.mx/series/bd07faef-3105-41e0-9a37-c73d954d27e3",
+      "status": "Ongoing",
+      "latest_chapter": 44,
+      "updated_at": "2026-12-26T15:13:56Z",
+      "cover_url": "api/komik/One Step Divine Fist/Label/cover.jpg",
+      "description": "Terlahir sebagai putra dari keluarga kaya, ‘Jang Geon’ ditakdirkan untuk mengalami kehancuran. Untuk mengubah nasibnya, ia harus menjalani kehidupan sederhana di bawah bimbingan seorang biksu yang berbudi luhur. Diberikan kepada biksu hemat"
     },
     {
       "title": "The Chairman Of Pharmaceutical Company Is A Poison King",
@@ -45172,16 +45203,27 @@
       "cover": "api/komik/Mia Has Returned/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Drama",
+        "School Life",
+        "Mystery"
       ],
       "rating": "8.7",
       "total_chapters": 44,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "mia-has-returned",
+      "source_url": "https://s1.shinigami.mx/series/c1893af2-6179-4a76-9633-38dd1555f556",
+      "status": "Ongoing",
+      "latest_chapter": 44,
+      "updated_at": "2026-12-26T15:13:46Z",
+      "cover_url": "api/komik/Mia Has Returned/Label/cover.jpg",
+      "description": "Cinta pertama yang hilang 5 tahun lalu, Cha Mia. Dia muncul kembali di hadapanku dengan sosok yang benar-benar berbeda. Pertemuan tidak terduga di kantor polisi… Apa dia juga mahasiswa baru di universitas yang sama? Dia menarik garis tegas "
     },
     {
       "manga_id": "9e2e7b93-afb1-4ee9-ba3b-8db29f2e5991",
@@ -45263,7 +45305,7 @@
     {
       "title": "I Turn Skills Into Broken Ones With a Single Word",
       "folder": "I Turn Skills Into Broken Ones With a Single Word",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "1ab9b3e4-bf99-4a9d-92f6-77570035d7e3",
       "cover": "api/komik/I Turn Skills Into Broken Ones With a Single Word/Label/cover.jpg",
       "total_chapters": 43,
@@ -45274,10 +45316,17 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "i-turn-skills-into-broken-ones-with-a-single-word",
+      "source_url": "https://s1.shinigami.mx/series/1ab9b3e4-bf99-4a9d-92f6-77570035d7e3",
+      "status": "Ongoing",
+      "latest_chapter": 43,
+      "updated_at": "2026-12-26T15:14:30Z",
+      "cover_url": "api/komik/I Turn Skills Into Broken Ones With a Single Word/Label/cover.jpg",
+      "description": "Jiang Yan, pemegang keterampilan modifikasi tingkat dewa, dieksploitasi hingga tak tersisa apa pun, hanya untuk tewas dalam serangan makhluk iblis. Dipenuhi rasa dendam, ia terlahir kembali… kembali ke masa sebelum Kebangkitan Kelasnya! Kal"
     },
     {
       "title": "Informer",
@@ -45366,9 +45415,9 @@
     {
       "title": "Ten-Thousandfold Return, Senior Sister, Please Behave",
       "folder": "Ten-Thousandfold Return, Senior Sister, Please Behave",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "a04e38da-4124-4c2c-b086-d676f60ee5f9",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771064338711_679ai3.jpg",
+      "cover": "api/komik/Ten-Thousandfold Return, Senior Sister, Please Behave/Label/cover.jpg",
       "total_chapters": 43,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -45377,13 +45426,20 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "ten-thousandfold-return-senior-sister-please-behave",
+      "source_url": "https://s1.shinigami.mx/series/a04e38da-4124-4c2c-b086-d676f60ee5f9",
+      "status": "Ongoing",
+      "latest_chapter": 43,
+      "updated_at": "2026-12-26T15:14:51Z",
+      "cover_url": "api/komik/Ten-Thousandfold Return, Senior Sister, Please Behave/Label/cover.jpg",
+      "description": "Zhao Mu bertransmigrasi ke dalam tubuh seorang pewaris bangsawan yang akan menikahi seorang putri—hanya untuk diculik oleh kultivator iblis karena Tubuh Yang Murni bawaannya dan dijual ke Sekte Iblis. Ia diselamatkan oleh seorang kakak pere"
     },
     {
       "title": "The Ruler Of Darkness",
@@ -45555,9 +45611,9 @@
     {
       "title": "The Indomitable Wanderer",
       "folder": "The Indomitable Wanderer",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "8277d544-e065-4dcb-9173-24be364571e1",
-      "cover": "https://cdn.shinigami.gg/assets/image/3d0db033-8c19-4d67-b9e1-5b274c681d8a.jpg",
+      "cover": "api/komik/The Indomitable Wanderer/Label/cover.jpg",
       "total_chapters": 42,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -45566,21 +45622,28 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "historical",
-        "wuxia"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Historical",
+        "Wuxia"
+      ],
+      "slug": "the-indomitable-wanderer",
+      "source_url": "https://s1.shinigami.mx/series/8277d544-e065-4dcb-9173-24be364571e1",
+      "status": "Ongoing",
+      "latest_chapter": 41,
+      "updated_at": "2026-12-26T15:15:02Z",
+      "cover_url": "api/komik/The Indomitable Wanderer/Label/cover.jpg",
+      "description": "Saya seorang seniman bela diri pengembara. Saya tidak takut dengan darah, tetapi saya siap untuk pensiun. Haruskah saya mengambil satu pekerjaan terakhir? atau tidak? Selama bertahun-tahun, ia telah mengembara sebagai seniman bela diri peng"
     },
     {
       "title": "The Zenith",
       "folder": "The Zenith",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "54f1fc17-bcaa-4843-920c-e49afa31ddc0",
-      "cover": "https://cdn.shinigami.gg/assets/image/dc743aca-d820-4052-ae09-e0d8166acc53.jpg",
+      "cover": "api/komik/The Zenith/Label/cover.jpg",
       "total_chapters": 42,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -45589,13 +45652,20 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "shounen",
-        "sci-fi"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Shounen",
+        "Sci-Fi"
+      ],
+      "slug": "the-zenith",
+      "source_url": "https://s1.shinigami.mx/series/54f1fc17-bcaa-4843-920c-e49afa31ddc0",
+      "status": "Ongoing",
+      "latest_chapter": 41,
+      "updated_at": "2026-12-26T15:15:14Z",
+      "cover_url": "api/komik/The Zenith/Label/cover.jpg",
+      "description": "“Tanpa kemenangan, kelangsungan hidup tidak mungkin. ” Dalam mengejar menjadi makhluk tertinggi di antara semua makhluk hidup, ahli bela diri gila, Ma Jinwol, pernah mengubah dunia bela diri menjadi lautan darah. Namun, setelah pertempuran "
     },
     {
       "title": "Would You Like to Sign The Contract",
@@ -45889,16 +45959,28 @@
       "cover": "api/komik/I was Thrown into an Unfamiliar Manga/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "School Life",
+        "Shounen",
+        "Isekai"
       ],
       "rating": "7",
       "total_chapters": 41,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "i-was-thrown-into-an-unfamiliar-manga",
+      "source_url": "https://s1.shinigami.mx/series/2d66ca3d-37a8-44f3-b785-64ba38401440",
+      "status": "Ongoing",
+      "latest_chapter": 41,
+      "updated_at": "2026-12-26T15:15:26Z",
+      "cover_url": "api/komik/I was Thrown into an Unfamiliar Manga/Label/cover.jpg",
+      "description": "“‘Scrambled Love’, sebuah manga komedi romantis Jepang yang laris terjual lebih dari 10 juta kopi. Aku merasuki tubuh seorang figuran, Kim Yu-sung, dalam sebuah manga yang bahkan belum pernah kubaca. Tapi ternyata pria ini… adalah seorang o"
     },
     {
       "manga_id": "c2d1f80e-82da-4cbf-837c-a9adf5f9b679",
@@ -55155,5 +55237,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:13:37Z"
+  "updated_at": "2026-12-26T15:15:37Z"
 }
