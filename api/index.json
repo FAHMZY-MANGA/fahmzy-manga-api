@@ -16674,10 +16674,10 @@
     {
       "title": "The Man",
       "folder": "The Man",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ff05bc4d-73b0-42be-b547-325452d01860",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1775576029697_jg86vm.webp",
-      "total_chapters": 293,
+      "cover": "api/komik/The Man/Label/cover.jpg",
+      "total_chapters": 295,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -16685,11 +16685,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "slice of life",
-        "drama",
-        "seinen",
-        "supernatural"
-      ]
+        "Slice Of Life",
+        "Drama",
+        "Seinen",
+        "Supernatural"
+      ],
+      "slug": "the-man",
+      "source_url": "https://s1.shinigami.mx/series/ff05bc4d-73b0-42be-b547-325452d01860",
+      "status": "Ongoing",
+      "latest_chapter": 290,
+      "updated_at": "2026-12-26T10:37:55Z",
+      "cover_url": "api/komik/The Man/Label/cover.jpg",
+      "description": "Han Yoohyun pekerja kantoran terbaik di dunia Setelah kehilangan segalanya ia kembali ke masa lalu dan mengulang kehidupannya lagi Kali ini tidak akan ada penyesalan lagi"
     },
     {
       "manga_id": "2aeb3a71-a6f6-4e4b-b463-12df48db80e3",
@@ -16902,16 +16909,31 @@
     {
       "title": "Ranker's Return (Remake)",
       "folder": "Ranker's Return (Remake)",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "a7c7a576-f2cc-47c7-b915-bb64212f8b56",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795921442979_0gcimx.jpg",
-      "total_chapters": 273,
+      "cover": "api/komik/Ranker's Return (Remake)/Label/cover.jpg",
+      "total_chapters": 275,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "8.7",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "rankers-return-remake",
+      "source_url": "https://s1.shinigami.mx/series/a7c7a576-f2cc-47c7-b915-bb64212f8b56",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Game",
+        "Tragedy"
+      ],
+      "latest_chapter": 275,
+      "updated_at": "2026-12-26T10:38:44Z",
+      "cover_url": "api/komik/Ranker's Return (Remake)/Label/cover.jpg",
+      "description": "Pada Beta testing game VR Arena MeleeGod adalah pemain dengan peringkat terkuat. Dia menghapus karakternya dan tibatiba pergi Untuk memulihkan keluarganya yang bangkrut dia kembali ke Arena."
     },
     {
       "title": "A Returner’s Magic Should be Special",
@@ -16967,15 +16989,29 @@
       "manga_id": "aec5b7bf-63ca-4ed7-a7da-eea78f227036",
       "title": "Villain to Kill",
       "folder": "Villain to Kill",
-      "cover": "https://cdn.shinigami.gg/assets/image/4db670da-427d-47fd-b49f-7f04bba302a0.jpg",
+      "cover": "api/komik/Villain to Kill/Label/cover.jpg",
       "country_id": "KR",
       "rating": "7.7",
-      "total_chapters": 266,
-      "source": "Komik1",
+      "total_chapters": 268,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "villain-to-kill",
+      "source_url": "https://s1.shinigami.mx/series/aec5b7bf-63ca-4ed7-a7da-eea78f227036",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural",
+        "Shounen"
+      ],
+      "latest_chapter": 266,
+      "updated_at": "2026-12-26T10:39:12Z",
+      "cover_url": "api/komik/Villain to Kill/Label/cover.jpg",
+      "description": "Setelah dituduh membunuh seorang rekannya Akhirnya Kematian Datang pada Cassian Lee Saat dia mengira semuanya sudah berakhir jiwanya tibatiba dirasuki oleh tubuh anak lakilaki dan dia terbangun sebagai Villain"
     },
     {
       "manga_id": "687615a2-4367-41fe-b456-a24b305c332c",
@@ -16998,16 +17034,30 @@
     {
       "title": "The World After The Fall",
       "folder": "The World After The Fall",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "daf22638-d5ef-4060-af9a-f7a0b925fcb9",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795922178662_hej09l.jpg",
-      "total_chapters": 263,
+      "cover": "api/komik/The World After The Fall/Label/cover.jpg",
+      "total_chapters": 265,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "8.7",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-world-after-the-fall",
+      "source_url": "https://s1.shinigami.mx/series/daf22638-d5ef-4060-af9a-f7a0b925fcb9",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "latest_chapter": 264,
+      "updated_at": "2026-12-26T10:39:40Z",
+      "cover_url": "api/komik/The World After The Fall/Label/cover.jpg",
+      "description": "Manusia tibatiba dipanggil untuk menjadi Walkers dan mereka perlu menyelesaikan menara untuk menyelamatkan dunia Kemudian Regression Stone ditemukan sekarang Walkers bisa kembali ke masa lalu Dan perlahanlahan semua orang pergi Jika aku per"
     },
     {
       "manga_id": "3b082a43-47a8-4159-91d7-31beb40d7371",
@@ -32912,10 +32962,10 @@
     {
       "title": "The Rebel Of The Tyrant Noble Family",
       "folder": "The Rebel Of The Tyrant Noble Family",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "07cba925-da21-497e-a5e0-b2ca712917df",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1779114031941_12wx50.jpg",
-      "total_chapters": 51,
+      "cover": "api/komik/The Rebel Of The Tyrant Noble Family/Label/cover.jpg",
+      "total_chapters": 54,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -32923,12 +32973,19 @@
       "rating": "7.5",
       "kind": "Manga",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "tragedy"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Tragedy"
+      ],
+      "slug": "the-rebel-of-the-tyrant-noble-family",
+      "source_url": "https://s1.shinigami.mx/series/07cba925-da21-497e-a5e0-b2ca712917df",
+      "status": "Ongoing",
+      "latest_chapter": 54,
+      "updated_at": "2026-12-26T10:37:18Z",
+      "cover_url": "api/komik/The Rebel Of The Tyrant Noble Family/Label/cover.jpg",
+      "description": "Ash mengabdikan seluruh hidupnya kepada ayah angkatnya, bertekad membalas budi karena telah diterima dan dibesarkan sebagai seorang yatim piatu. Namun, kebenaran yang ia ketahui tepat di ambang kematian ternyata sama sekali berbeda. Semua u"
     },
     {
       "title": "The Sword God From A Fallen World",
@@ -46140,6 +46197,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T10:39:37Z",
+  "updated_at": "2026-12-26T10:39:53Z",
   "home_new_highlight": true
 }
