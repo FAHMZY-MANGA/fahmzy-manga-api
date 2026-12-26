@@ -1,168 +1,489 @@
 {
   "title": "Boyish Kanojo ga Kawai-sugiru",
-  "cover": "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/1.webp",
-  "source": "komiknesia.web.id",
+  "cover": "api/komik/Boyish Kanojo ga Kawai-sugiru/kode/cover.jpg",
+  "source": "komiknesia",
   "chapters": [
     {
-      "id": "cp65",
-      "no": 65,
-      "chapter_number": 65,
-      "title": "Chapter 65",
-      "date": "2026-12-15",
-      "thumb": "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/1.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/2.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/3.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/4.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/5.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/6.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/7.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/8.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/9.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/10.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/11.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/12.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/13.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/14.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/15.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/16.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/17.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/18.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/19.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/20.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/21.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/22.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/23.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/24.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/25.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/26.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/27.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/28.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/29.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/30.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/31.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/32.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/33.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/34.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/35.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/36.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/37.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/38.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/39.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/40.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/41.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/42.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/43.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/44.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/45.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/46.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/47.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/1.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/2.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/3.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/4.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/5.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/6.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/7.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/8.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/9.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/10.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/11.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/12.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/13.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/14.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/15.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/16.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/17.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/18.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/19.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/20.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/21.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/22.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/23.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/24.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/25.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/26.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/27.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/28.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/29.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/30.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/31.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/32.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/33.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/34.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/35.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/36.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/37.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/38.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/39.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/40.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/41.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/42.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/43.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/44.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/45.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/46.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/65/2026-12-15/47.webp"
-      ]
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-1/",
+      "date": "Juli 2, 2025"
     },
     {
-      "id": "cp66",
-      "no": 66,
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-2/",
+      "date": "Juli 2, 2025"
+    },
+    {
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-3/",
+      "date": "Juli 2, 2025"
+    },
+    {
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-4/",
+      "date": "Juli 2, 2025"
+    },
+    {
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-5/",
+      "date": "Juli 2, 2025"
+    },
+    {
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-6/",
+      "date": "Juli 2, 2025"
+    },
+    {
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-7/",
+      "date": "Juli 2, 2025"
+    },
+    {
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-8/",
+      "date": "Juli 2, 2025"
+    },
+    {
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-9/",
+      "date": "Juli 3, 2025"
+    },
+    {
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-10/",
+      "date": "Juli 6, 2025"
+    },
+    {
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-11/",
+      "date": "Oktober 22, 2025"
+    },
+    {
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-12/",
+      "date": "Oktober 22, 2025"
+    },
+    {
+      "chapter_number": 13,
+      "label": "Chapter 13",
+      "folder": "cp13",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-13/",
+      "date": "Oktober 22, 2025"
+    },
+    {
+      "chapter_number": 14,
+      "label": "Chapter 14",
+      "folder": "cp14",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-14/",
+      "date": "Oktober 22, 2025"
+    },
+    {
+      "chapter_number": 15,
+      "label": "Chapter 15",
+      "folder": "cp15",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-15/",
+      "date": "Oktober 22, 2025"
+    },
+    {
+      "chapter_number": 16,
+      "label": "Chapter 16",
+      "folder": "cp16",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-16/",
+      "date": "Oktober 22, 2025"
+    },
+    {
+      "chapter_number": 17,
+      "label": "Chapter 17",
+      "folder": "cp17",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-17/",
+      "date": "Oktober 22, 2025"
+    },
+    {
+      "chapter_number": 18,
+      "label": "Chapter 18",
+      "folder": "cp18",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-18/",
+      "date": "Oktober 22, 2025"
+    },
+    {
+      "chapter_number": 19,
+      "label": "Chapter 19",
+      "folder": "cp19",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-19/",
+      "date": "Oktober 22, 2025"
+    },
+    {
+      "chapter_number": 20,
+      "label": "Chapter 20",
+      "folder": "cp20",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-20/",
+      "date": "Oktober 22, 2025"
+    },
+    {
+      "chapter_number": 21,
+      "label": "Chapter 21",
+      "folder": "cp21",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-21/",
+      "date": "Oktober 22, 2025"
+    },
+    {
+      "chapter_number": 22,
+      "label": "Chapter 22",
+      "folder": "cp22",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-22/",
+      "date": "Oktober 22, 2025"
+    },
+    {
+      "chapter_number": 23,
+      "label": "Chapter 23",
+      "folder": "cp23",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-23/",
+      "date": "Oktober 29, 2025"
+    },
+    {
+      "chapter_number": 24,
+      "label": "Chapter 24",
+      "folder": "cp24",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-24/",
+      "date": "Februari 24, 2026"
+    },
+    {
+      "chapter_number": 25,
+      "label": "Chapter 25",
+      "folder": "cp25",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-25/",
+      "date": "Februari 25, 2026"
+    },
+    {
+      "chapter_number": 26,
+      "label": "Chapter 26",
+      "folder": "cp26",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-26/",
+      "date": "Februari 27, 2026"
+    },
+    {
+      "chapter_number": 27,
+      "label": "Chapter 27",
+      "folder": "cp27",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-27/",
+      "date": "Februari 27, 2026"
+    },
+    {
+      "chapter_number": 28,
+      "label": "Chapter 28",
+      "folder": "cp28",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-28/",
+      "date": "Februari 28, 2026"
+    },
+    {
+      "chapter_number": 29,
+      "label": "Chapter 29",
+      "folder": "cp29",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-29/",
+      "date": "Maret 6, 2026"
+    },
+    {
+      "chapter_number": 30,
+      "label": "Chapter 30",
+      "folder": "cp30",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-30/",
+      "date": "Maret 9, 2026"
+    },
+    {
+      "chapter_number": 31,
+      "label": "Chapter 31",
+      "folder": "cp31",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-31/",
+      "date": "Maret 9, 2026"
+    },
+    {
+      "chapter_number": 32,
+      "label": "Chapter 32",
+      "folder": "cp32",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-32/",
+      "date": "Maret 10, 2026"
+    },
+    {
+      "chapter_number": 33,
+      "label": "Chapter 33",
+      "folder": "cp33",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-33/",
+      "date": "Maret 11, 2026"
+    },
+    {
+      "chapter_number": 34,
+      "label": "Chapter 34",
+      "folder": "cp34",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-34/",
+      "date": "Maret 24, 2026"
+    },
+    {
+      "chapter_number": 35,
+      "label": "Chapter 35",
+      "folder": "cp35",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-35/",
+      "date": "Maret 26, 2026"
+    },
+    {
+      "chapter_number": 36,
+      "label": "Chapter 36",
+      "folder": "cp36",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-36/",
+      "date": "April 3, 2026"
+    },
+    {
+      "chapter_number": 37,
+      "label": "Chapter 37",
+      "folder": "cp37",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-37/",
+      "date": "April 6, 2026"
+    },
+    {
+      "chapter_number": 38,
+      "label": "Chapter 38",
+      "folder": "cp38",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-38/",
+      "date": "April 6, 2026"
+    },
+    {
+      "chapter_number": 39,
+      "label": "Chapter 39",
+      "folder": "cp39",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-39/",
+      "date": "April 6, 2026"
+    },
+    {
+      "chapter_number": 40,
+      "label": "Chapter 40",
+      "folder": "cp40",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-40/",
+      "date": "April 25, 2026"
+    },
+    {
+      "chapter_number": 41,
+      "label": "Chapter 41",
+      "folder": "cp41",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-41/",
+      "date": "April 26, 2026"
+    },
+    {
+      "chapter_number": 42,
+      "label": "Chapter 42",
+      "folder": "cp42",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-42/",
+      "date": "April 27, 2026"
+    },
+    {
+      "chapter_number": 43,
+      "label": "Chapter 43",
+      "folder": "cp43",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-43/",
+      "date": "Mei 1, 2026"
+    },
+    {
+      "chapter_number": 44,
+      "label": "Chapter 44",
+      "folder": "cp44",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-44/",
+      "date": "Mei 3, 2026"
+    },
+    {
+      "chapter_number": 45,
+      "label": "Chapter 45",
+      "folder": "cp45",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-45/",
+      "date": "Mei 3, 2026"
+    },
+    {
+      "chapter_number": 46,
+      "label": "Chapter 46",
+      "folder": "cp46",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-46/",
+      "date": "Mei 7, 2026"
+    },
+    {
+      "chapter_number": 47,
+      "label": "Chapter 47",
+      "folder": "cp47",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-47/",
+      "date": "Mei 8, 2026"
+    },
+    {
+      "chapter_number": 48,
+      "label": "Chapter 48",
+      "folder": "cp48",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-48/",
+      "date": "Mei 9, 2026"
+    },
+    {
+      "chapter_number": 49,
+      "label": "Chapter 49",
+      "folder": "cp49",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-49/",
+      "date": "Mei 10, 2026"
+    },
+    {
+      "chapter_number": 50,
+      "label": "Chapter 50",
+      "folder": "cp50",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-50/",
+      "date": "Mei 11, 2026"
+    },
+    {
+      "chapter_number": 51,
+      "label": "Chapter 51",
+      "folder": "cp51",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-51/",
+      "date": "Mei 12, 2026"
+    },
+    {
+      "chapter_number": 52,
+      "label": "Chapter 52",
+      "folder": "cp52",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-52/",
+      "date": "Juli 12, 2026"
+    },
+    {
+      "chapter_number": 53,
+      "label": "Chapter 53",
+      "folder": "cp53",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-53/",
+      "date": "Juli 13, 2026"
+    },
+    {
+      "chapter_number": 54,
+      "label": "Chapter 54",
+      "folder": "cp54",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-54/",
+      "date": "Juli 14, 2026"
+    },
+    {
+      "chapter_number": 55,
+      "label": "Chapter 55",
+      "folder": "cp55",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-55/",
+      "date": "Juli 15, 2026"
+    },
+    {
+      "chapter_number": 56,
+      "label": "Chapter 56",
+      "folder": "cp56",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-56/",
+      "date": "Juli 16, 2026"
+    },
+    {
+      "chapter_number": 57,
+      "label": "Chapter 57",
+      "folder": "cp57",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-57/",
+      "date": "Juli 17, 2026"
+    },
+    {
+      "chapter_number": 58,
+      "label": "Chapter 58",
+      "folder": "cp58",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-58/",
+      "date": "Juli 18, 2026"
+    },
+    {
+      "chapter_number": 59,
+      "label": "Chapter 59",
+      "folder": "cp59",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-59/",
+      "date": "Juli 19, 2026"
+    },
+    {
+      "chapter_number": 60,
+      "label": "Chapter 60",
+      "folder": "cp60",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-60/",
+      "date": "November 7, 2026"
+    },
+    {
+      "chapter_number": 61,
+      "label": "Chapter 61",
+      "folder": "cp61",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-61/",
+      "date": "November 7, 2026"
+    },
+    {
+      "chapter_number": 62,
+      "label": "Chapter 62",
+      "folder": "cp62",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-62/",
+      "date": "November 7, 2026"
+    },
+    {
+      "chapter_number": 63,
+      "label": "Chapter 63",
+      "folder": "cp63",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-63/",
+      "date": "November 7, 2026"
+    },
+    {
+      "chapter_number": 64,
+      "label": "Chapter 64",
+      "folder": "cp64",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-64/",
+      "date": "November 11, 2026"
+    },
+    {
+      "chapter_number": 65,
+      "label": "Chapter 65",
+      "folder": "cp65",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-65/",
+      "date": "Desember 15, 2026"
+    },
+    {
       "chapter_number": 66,
-      "title": "Chapter 66",
-      "date": "2026-12-16",
-      "thumb": "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/1.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/2.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/3.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/4.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/5.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/6.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/7.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/8.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/9.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/10.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/11.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/12.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/13.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/14.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/15.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/16.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/17.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/18.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/19.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/20.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/21.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/1.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/2.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/3.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/4.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/5.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/6.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/7.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/8.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/9.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/10.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/11.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/12.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/13.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/14.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/15.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/16.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/17.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/18.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/19.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/20.webp",
-        "https://img.mangaku.top/upload5/boyish-kanojo-ga-kawai-sugiru/66/2026-12-16/21.webp"
-      ]
+      "label": "Chapter 66",
+      "folder": "cp66",
+      "chapter_url": "https://komiknesia.web.id/boyish-kanojo-ga-kawai-sugiru-chapter-66/",
+      "date": "Desember 16, 2026"
     }
   ],
-  "total_chapters": 2
+  "total_chapters": 66,
+  "folder": "Boyish Kanojo ga Kawai-sugiru",
+  "slug": "boyish-kanojo-ga-kawai-sugiru",
+  "source_url": "https://komiknesia.web.id/manga/boyish-kanojo-ga-kawai-sugiru/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Adult",
+    "Romance",
+    "School Life",
+    "Shounen",
+    "Slice Of Life"
+  ],
+  "description": "Cerita ini mengikuti kehidupan seorang gadis tomboy yang kelihatan biasa saja di luar, tapi sebenarnya menyimpan sisi manis dan menggemaskan yang jarang diketahui orang lain. Saat dia bertemu dengan seseorang yang mampu melihat dan menghargai sisi uniknya, hubungan mereka pun mulai berkembang dan membawa warna baru dalam hidup keduanya.",
+  "synopsis": "Cerita ini mengikuti kehidupan seorang gadis tomboy yang kelihatan biasa saja di luar, tapi sebenarnya menyimpan sisi manis dan menggemaskan yang jarang diketahui orang lain. Saat dia bertemu dengan seseorang yang mampu melihat dan menghargai sisi uniknya, hubungan mereka pun mulai berkembang dan membawa warna baru dalam hidup keduanya.",
+  "updated_at": "2026-12-26T09:16:13Z",
+  "cover_url": "api/komik/Boyish Kanojo ga Kawai-sugiru/kode/cover.jpg"
 }
