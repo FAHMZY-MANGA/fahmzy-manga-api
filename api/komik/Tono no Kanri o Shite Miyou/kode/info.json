@@ -2,11 +2,22 @@
   "manga_id": "tono-no-kanri-o-shite-miyou",
   "title": "Tono no Kanri o Shite Miyou",
   "folder": "Tono no Kanri o Shite Miyou",
-  "cover": "api/komik/Tono no Kanri o Shite Miyou/Label/cover.jpg",
+  "cover": "api/komik/Tono no Kanri o Shite Miyou/kode/cover.jpg",
   "country_id": "JP",
-  "genres": [],
+  "genres": [
+    "Action",
+    "Adult",
+    "Adventure",
+    "Drama",
+    "Ecchi",
+    "Fantasy",
+    "Harem",
+    "Isekai",
+    "Romance",
+    "Shounen"
+  ],
   "rating": "8.5",
-  "description": "Baca Tono no Kanri o Shite Miyou bahasa Indonesia di FAHMZY.",
+  "description": "Komik ini mengisahkan tentang Tono, seorang pria muda yang baru mulai belajar mengatur keuangannya. Di tengah berbagai tantangan finansial sehari-hari, Tono mencoba memahami pentingnya perencanaan anggaran dan mengelola pengeluaran dengan bijak agar tidak terjerat dalam hutang.",
   "total_chapters": 104,
   "chapters": [
     {
@@ -740,5 +751,15 @@
   ],
   "sinopsis": "Baca Tono no Kanri o Shite Miyou bahasa Indonesia di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manga"
+  "type": "Manga",
+  "slug": "tono-no-kanri-o-shite-miyou",
+  "source": "komiknesia",
+  "source_url": "https://komiknesia.web.id/manga/tono-no-kanri-o-shite-miyou/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "synopsis": "Komik ini mengisahkan tentang Tono, seorang pria muda yang baru mulai belajar mengatur keuangannya. Di tengah berbagai tantangan finansial sehari-hari, Tono mencoba memahami pentingnya perencanaan anggaran dan mengelola pengeluaran dengan bijak agar tidak terjerat dalam hutang.",
+  "updated_at": "2026-12-26T09:19:43Z",
+  "cover_url": "api/komik/Tono no Kanri o Shite Miyou/kode/cover.jpg"
 }
