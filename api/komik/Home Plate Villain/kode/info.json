@@ -2,11 +2,11 @@
   "manga_id": "7c1e4fe1-654c-40b5-826a-76cae981fad5",
   "title": "Home Plate Villain",
   "folder": "Home Plate Villain",
-  "cover": "api/komik/Home Plate Villain/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1798041352229_cjmvwc.png",
   "country_id": "KR",
   "rating": "7",
   "description": "Bin Hong, legenda yang memiliki rekor tak terhitung jumlahnya — dimulai dengan rekor 3000 pukulannya — pada usia 40 tahun telah menyelesaikan permainan terakhir dalam kariernya. Setelah akhirnya memenuhi syarat yang ditetapkan oleh “Peri Bisbol”, dia kembali ke masa ketika dia berusia 18 tahun. “Saya ingin mencoba untuk liga utama!” seru Bin Hong yang telah kembali ke masa 22 tahun yang lalu. Kondisi selanjutnya yang ditetapkan sekarang adalah rekor 5000 hit. Bisakah dia mencapainya? Kisah Bin Hong yang kembali ke masa lalu dan bertujuan untuk mencapai liga besar dimulai sekarang!",
-  "total_chapters": 141,
+  "total_chapters": 150,
   "chapters": [
     {
       "chapter_id": "ce3282f2-491f-4fa9-a27d-8965fe23080d",
@@ -994,6 +994,71 @@
       "label": "Chapter 141",
       "folder": "cp141",
       "total_pages": 16
+    },
+    {
+      "chapter_id": "e88789bf-b8f3-4ec9-8510-ff8d48dd6cf0",
+      "chapter_number": 142,
+      "label": "Chapter 142",
+      "folder": "cp142",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "686ebb71-1205-415e-9904-ede1f8a7cbf5",
+      "chapter_number": 143,
+      "label": "Chapter 143",
+      "folder": "cp143",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1595970f-ce03-4634-ae04-438efec83341",
+      "chapter_number": 144,
+      "label": "Chapter 144",
+      "folder": "cp144",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0cdc388a-7a1c-4469-bc16-7bf5a9119e23",
+      "chapter_number": 145,
+      "label": "Chapter 145",
+      "folder": "cp145",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e4a4a4dc-664c-4f42-8f96-de74ea3bf280",
+      "chapter_number": 146,
+      "label": "Chapter 146",
+      "folder": "cp146",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7064bee8-f0bd-4387-98d5-eaa1ac83ad80",
+      "chapter_number": 147,
+      "label": "Chapter 147",
+      "folder": "cp147",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ab732b1f-9113-4cfb-a015-da377a697bf0",
+      "chapter_number": 148,
+      "label": "Chapter 148",
+      "folder": "cp148",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "175683ec-54ad-489e-a2d4-d55cb5020017",
+      "chapter_number": 149,
+      "label": "Chapter 149",
+      "folder": "cp149",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "84e5619c-7761-4ac1-8282-829f7fe4ed9c",
+      "chapter_number": 150,
+      "label": "Chapter 150",
+      "folder": "cp150",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T10:49:49Z"
 }
