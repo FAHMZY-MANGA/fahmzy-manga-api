@@ -20510,11 +20510,13 @@
       "manga_id": "c23f9955-eeb8-4092-adb0-873adb669535",
       "title": "You Like Someone With That Face",
       "folder": "You Like Someone With That Face",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1788102397948_mdwmkb.jpg",
+      "cover": "api/komik/You Like Someone With That Face/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Drama",
+        "Shounen"
       ],
       "rating": "7",
       "total_chapters": 52,
@@ -20524,7 +20526,12 @@
       "kode_dir": "kode",
       "kind": "Manhwa",
       "latest_chapter": 52,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T16:56:54Z",
+      "slug": "you-like-someone-with-that-face",
+      "source_url": "https://s1.shinigami.mx/series/c23f9955-eeb8-4092-adb0-873adb669535",
+      "status": "Ongoing",
+      "cover_url": "api/komik/You Like Someone With That Face/Label/cover.jpg",
+      "description": "Jika terlahir dengan wajah yang buruk rupa, kau harus tahu kapan dan di mana harus menempatkan diri; kau mesti bisa membedakan mana hal yang bisa diabaikan dan mana yang tidak. Noeul merasa beruntung karena terlahir dengan kemampuan untuk m"
     },
     {
       "title": "Even the Absolute Being Is a First-Time Dad",
@@ -20726,11 +20733,15 @@
       "manga_id": "cec80331-7841-43a9-8bc8-7002f3e237ab",
       "title": "Rebirth of a Dark Mage Unveiling a Zombie Planet from the Start",
       "folder": "Rebirth of a Dark Mage Unveiling a Zombie Planet from the Start",
-      "cover": "https://cdn.shinigami.gg/assets/image/795d8df0-91e8-450d-ae2f-e4cb7a4e1a8e.jpg",
+      "cover": "api/Komik1/Rebirth of a Dark Mage Unveiling a Zombie Planet from the Start/kode/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural",
+        "Isekai",
+        "Thriller"
       ],
       "rating": "7.5",
       "total_chapters": 45,
@@ -20740,7 +20751,12 @@
       "latest_chapter": 45,
       "kode_dir": "kode",
       "kind": "Manhua",
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T16:14:09Z",
+      "slug": "rebirth-of-a-dark-mage-unveiling-a-zombie-planet-from-the-start",
+      "source_url": "https://s1.shinigami.mx/series/cec80331-7841-43a9-8bc8-7002f3e237ab",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Rebirth of a Dark Mage Unveiling a Zombie Planet from the Start/kode/cover.jpg",
+      "description": "Chu Xuan melintasi alam semesta Cangxuan yang luas, menjadi seorang murid sederhana dari Sekte Wuji setelah terlahir kembali. Mencari ilmu sebagai seorang pengikut ilmu sihir berarti merebut inti dari langit dan bumi, serta merampas vitalit"
     },
     {
       "title": "A Small World Full Of Fun",
@@ -21804,11 +21820,17 @@
       "manga_id": "9a75fdd5-956d-4cd5-b418-239fb0476e90",
       "title": "Villager A Wants to Save the Villainess no Matter What!",
       "folder": "Villager A Wants to Save the Villainess no Matter What!",
-      "cover": "https://img.mangaku.top/upload5/villager-a-wants-to-save-the-villai/52/2026-12-14/1.webp",
+      "cover": "api/Komik1/Villager A Wants to Save the Villainess no Matter What!/kode/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Isekai"
       ],
       "rating": "8.8",
       "total_chapters": 64,
@@ -21816,8 +21838,14 @@
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 52,
-      "updated_at": "2026-12-25T21:08:09Z",
-      "kode_dir": "kode"
+      "updated_at": "2026-12-26T16:56:29Z",
+      "kode_dir": "kode",
+      "slug": "villager-a-wants-to-save-the-villainess-no-matter-what",
+      "source_url": "https://s1.shinigami.mx/series/9a75fdd5-956d-4cd5-b418-239fb0476e90",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Villager A Wants to Save the Villainess no Matter What!/kode/cover.jpg",
+      "description": "Allen anak lakilaki berusia delapan tahun dari keluarga miskin di ibukota kerajaan hidup miskin tapi bahagia bersama ibunya Namun suatu hari ingatan tentang kehidupan sebelumnya tibatiba kembali kepadanya dan dia ingat bahwa dia berada dala"
     },
     {
       "title": "The Merciless Fairy Shall Become a Cultivation Vessel",
@@ -42844,9 +42872,9 @@
     {
       "title": "Seian",
       "folder": "Seian",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "4d12c019-7b7f-46c7-9862-7dbf6a78307f",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1770614969644_6uox8m.png",
+      "cover": "api/komik/Seian/Label/cover.jpg",
       "total_chapters": 52,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -42855,10 +42883,17 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "fantasy",
-        "drama",
-        "mystery"
-      ]
+        "Fantasy",
+        "Drama",
+        "Mystery"
+      ],
+      "slug": "seian",
+      "source_url": "https://s1.shinigami.mx/series/4d12c019-7b7f-46c7-9862-7dbf6a78307f",
+      "status": "Ongoing",
+      "latest_chapter": 52,
+      "updated_at": "2026-12-26T16:56:42Z",
+      "cover_url": "api/komik/Seian/Label/cover.jpg",
+      "description": "Kai adalah seorang pemetik jiwa yang mengantar arwah orang mati. Setelah mengumpulkan jiwa ke-sepuluh ribu, Dewa Kematian, Shainos, menawarkan untuk mengabulkan satu permohonan baginya. Kai memilih untuk menghilang. Namun, ia terlahir kemba"
     },
     {
       "title": "The Regressed Extra Becomes a Genius",
@@ -42973,19 +43008,29 @@
       "manga_id": "aa01aeec-f55b-4754-9818-6c68ba0015ef",
       "title": "Unbeknownst to Me, I am Secretly Dating the Emperor",
       "folder": "Unbeknownst to Me, I am Secretly Dating the Emperor",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1781006481679_9rvs1j.webp",
+      "cover": "api/komik/Unbeknownst to Me, I am Secretly Dating the Emperor/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Fantasy",
+        "Isekai",
+        "Josei"
       ],
       "rating": "7",
-      "total_chapters": 51,
-      "source": "Komik1",
+      "total_chapters": 53,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "unbeknownst-to-me-i-am-secretly-dating-the-emperor",
+      "source_url": "https://s1.shinigami.mx/series/aa01aeec-f55b-4754-9818-6c68ba0015ef",
+      "status": "Ongoing",
+      "latest_chapter": 53,
+      "updated_at": "2026-12-26T16:56:14Z",
+      "cover_url": "api/komik/Unbeknownst to Me, I am Secretly Dating the Emperor/Label/cover.jpg",
+      "description": "Aku bereinkarnasi ke dalam sebuah novel romance fantasy, tentang kisah kaisar tiran gila perang yang jatuh cinta pada sang saintess. “Kisah tentang kaisar yang menjalin hubungan kontrak dengan tokoh utama wanita lalu jatuh cinta sungguhan i"
     },
     {
       "title": "Demonic Master of Mount Kunlun",
@@ -43697,9 +43742,9 @@
     {
       "title": "The Legend of Black Fox Master of Mount Kunlun’s Sword",
       "folder": "The Legend of Black Fox Master of Mount Kunlun’s Sword",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "e2cc8e09-a2d2-4e73-b84f-85bbd5ba9af5",
-      "cover": "https://cdn.shinigami.gg/assets/image/a46ec989-1af9-4b49-9742-5fd5d7d7a1d8.jpg",
+      "cover": "api/komik/The Legend of Black Fox Master of Mount Kunlun’s Sword/Label/cover.jpg",
       "total_chapters": 50,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -43708,13 +43753,20 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "shounen",
-        "historical"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Shounen",
+        "Historical"
+      ],
+      "slug": "the-legend-of-black-fox-master-of-mount-kunluns-sword",
+      "source_url": "https://s1.shinigami.mx/series/e2cc8e09-a2d2-4e73-b84f-85bbd5ba9af5",
+      "status": "Ongoing",
+      "latest_chapter": 50,
+      "updated_at": "2026-12-26T16:49:32Z",
+      "cover_url": "api/komik/The Legend of Black Fox Master of Mount Kunlun’s Sword/Label/cover.jpg",
+      "description": "Di Dunia Seni Beladiri dan Ilmu Ghaib, keseimbangan tatanan mulai terancam dan kekacauan bisa terjadi kapanpun karena faksi misterius yang berusaha mendatangkan iblis ke dunia. Master Kunlun, Shim Indeuk, menghilang dalam pengejaran kekuata"
     },
     {
       "title": "The Reversal of My Life as a Side Character",
@@ -44095,20 +44147,30 @@
       "manga_id": "e0cdd115-4fba-4cdc-afbb-e2702c2b933a",
       "title": "The Pearl of Albrechtrecht",
       "folder": "The Pearl of Albrechtrecht",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789726083872_gn9nwa.jpg",
+      "cover": "api/Komik1/The Pearl of Albrechtrecht/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Drama",
+        "Tragedy",
+        "Historical",
+        "Josei"
       ],
       "rating": "7",
       "total_chapters": 48,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "latest_chapter": 48
+      "latest_chapter": 48,
+      "slug": "the-pearl-of-albrechtrecht",
+      "source_url": "https://s1.shinigami.mx/series/e0cdd115-4fba-4cdc-afbb-e2702c2b933a",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T16:34:04Z",
+      "cover_url": "api/Komik1/The Pearl of Albrechtrecht/kode/cover.jpg",
+      "description": "Setelah kematian ibunya, Louise hidup dalam kemiskinan, dengan satu-satunya warisan berupa sebuah mutiara misterius. Tanpa menyadari nilai luar biasa mutiara itu sebagai pusaka kekaisaran, Louise berusaha menggadaikannya untuk membiayai pem"
     },
     {
       "manga_id": "1f10a09e-5333-4e76-8244-68c606beb0a2",
@@ -44625,38 +44687,56 @@
       "manga_id": "5587e9b2-4b5e-46b6-ab72-0bc9bddf0cb5",
       "title": "War of the Adults",
       "folder": "War of the Adults",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771578434457_0ylqri.jpg",
+      "cover": "api/Komik1/War of the Adults/kode/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Action",
+        "Drama",
+        "Shounen",
+        "Psychological",
+        "Thriller"
       ],
       "rating": "7",
       "total_chapters": 46,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 46,
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "war-of-the-adults",
+      "source_url": "https://s1.shinigami.mx/series/5587e9b2-4b5e-46b6-ab72-0bc9bddf0cb5",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T16:28:34Z",
+      "cover_url": "api/Komik1/War of the Adults/kode/cover.jpg",
+      "description": "Apa yang membuat seseorang menjadi “orang dewasa yang bertanggung jawab”? Terinspirasi dari perkataan mendiang ayahnya, Yutaro Urashima berjuang untuk menjadi anggota masyarakat yang benar dengan mengembangkan dan mengikuti “pasal-pasal ked"
     },
     {
       "manga_id": "cad2eaa0-4255-47fb-9d2b-9151a1818fee",
       "title": "The Villainess Directs a RoFan",
       "folder": "The Villainess Directs a RoFan",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785513088373_s9g906.jpg",
+      "cover": "api/komik/The Villainess Directs a RoFan/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Isekai",
+        "Josei"
       ],
       "rating": "7",
       "total_chapters": 46,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-villainess-directs-a-rofan",
+      "source_url": "https://s1.shinigami.mx/series/cad2eaa0-4255-47fb-9d2b-9151a1818fee",
+      "status": "Ongoing",
+      "latest_chapter": 45,
+      "updated_at": "2026-12-26T16:13:58Z",
+      "cover_url": "api/komik/The Villainess Directs a RoFan/Label/cover.jpg",
+      "description": "Shin Geurim, anak hasil hubungan di luar nikah dari sebuah perusahaan besar dan seorang sutradara panggung, suatu hari terbangun di dalam sebuah novel web. Ia telah merasuki tubuh Luiza Messena, seorang penjahat wanita yang terobsesi mengol"
     },
     {
       "title": "Debuff Master",
@@ -44842,19 +44922,30 @@
       "manga_id": "1ae79b06-3e72-4883-a43c-901801ee3bf2",
       "title": "The Heavenly Demon Cult’s Strongest Maid",
       "folder": "The Heavenly Demon Cult’s Strongest Maid",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785511021311_vvjswl.jpg",
+      "cover": "api/komik/The Heavenly Demon Cult’s Strongest Maid/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Isekai"
       ],
       "rating": "7",
       "total_chapters": 45,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-heavenly-demon-cults-strongest-maid",
+      "source_url": "https://s1.shinigami.mx/series/1ae79b06-3e72-4883-a43c-901801ee3bf2",
+      "status": "Ongoing",
+      "latest_chapter": 45,
+      "updated_at": "2026-12-26T16:21:07Z",
+      "cover_url": "api/komik/The Heavenly Demon Cult’s Strongest Maid/Label/cover.jpg",
+      "description": "Aku hanyalah seorang pekerja kantoran biasa… sampai aku terbangun sebagai Shin Seol-ha, seorang pelayan rendahan di dalam sebuah novel bela diri. Untuk menghidupi nenek yang membesarkannya, Seol-ha memasuki Sekte Iblis yang ditakuti sebagai"
     },
     {
       "manga_id": "bb7c6a5c-e494-4bd8-b306-52635b515abc",
@@ -88054,5 +88145,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T16:13:46Z"
+  "updated_at": "2026-12-26T16:57:04Z"
 }
