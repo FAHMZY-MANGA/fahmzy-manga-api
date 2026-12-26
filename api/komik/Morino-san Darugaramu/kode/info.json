@@ -2,11 +2,15 @@
   "manga_id": "morino-san-darugaramu",
   "title": "Morino-san Darugaramu",
   "folder": "Morino-san Darugaramu",
-  "cover": "api/komik/Morino-san Darugaramu/Label/cover.jpg",
+  "cover": "api/komik/Morino-san Darugaramu/kode/cover.jpg",
   "country_id": "JP",
-  "genres": [],
+  "genres": [
+    "Comedy",
+    "Romance",
+    "Seinen"
+  ],
   "rating": "8.5",
-  "description": "Baca Morino-san Darugaramu bahasa Indonesia di FAHMZY.",
+  "description": "Belum ada isi. \n Belum ada isi.",
   "total_chapters": 15,
   "chapters": [
     {
@@ -117,5 +121,15 @@
   ],
   "sinopsis": "Baca Morino-san Darugaramu bahasa Indonesia di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manga"
+  "type": "Manga",
+  "slug": "morino-san-darugaramu",
+  "source": "komiknesia",
+  "source_url": "https://komiknesia.web.id/manga/morino-san-darugaramu/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "synopsis": "Belum ada isi. \n Belum ada isi.",
+  "updated_at": "2026-12-26T09:04:37Z",
+  "cover_url": "api/komik/Morino-san Darugaramu/kode/cover.jpg"
 }
