@@ -1,36 +1,21 @@
 {
-  "manga_id": "66f91ac9-3174-4d14-8dab-604a2f516d13",
   "title": "Doomed Character Of A Dark Fantasy World",
   "folder": "Doomed Character Of A Dark Fantasy World",
-  "cover": "api/komik/Doomed Character Of A Dark Fantasy World/Label/cover.jpg",
-  "country_id": "KR",
-  "genres": [
-    "action",
-    "adventure",
-    "fantasy",
-    "horror",
-    "supernatural",
-    "isekai",
-    "psychological",
-    "mystery"
-  ],
-  "rating": "8.2",
-  "description": "Penghapusan Karakter Ditolak Tidak mungkin kenapa ditolak Aku bahakan tidak diberi waktu untuk berpikir Dan ketika aku membuka mataku Aku sudah berada di tengah rawa sebagai seorang karakter sampah aku harus bisa bertahan di tempat ini Dunia yang brutal dan tidak menyenangkan Dunia yang dipenuhi dengan orangorang yang mengagungkan Chaos dan Abyss mengatarkan dunia menuju jurang Dark Age zaman kegelapan Ini adalah kisah perjalanan seorang karakter sampah yang mencoba untuk bertahan hidup di dunia Dark Fantasy Fantasi gelap",
-  "total_chapters": 46,
+  "manga_id": "66f91ac9-3174-4d14-8dab-604a2f516d13",
   "chapters": [
     {
       "chapter_id": "a74f254c-54ab-4a79-a5bf-c6159ed3d51f",
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "total_pages": 25
+      "total_pages": 0
     },
     {
       "chapter_id": "f6e338d0-2190-4879-8068-d18edd953a00",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "total_pages": 18
+      "total_pages": 0
     },
     {
       "chapter_id": "23b9c8c2-a89b-40fb-98dd-172149e3798d",
@@ -340,5 +325,9 @@
       "folder": "cp46",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 46,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/cover/ea46ba8f2168.jpeg"
 }
