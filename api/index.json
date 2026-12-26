@@ -2925,7 +2925,7 @@
       "folder": "Mr. Kim Is Living the Good Life with Auto-Hunting",
       "source": "shinigami",
       "manga_id": "3706d22c-d0f9-4fc7-8dcd-eab3776dbde3",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789541488431_dpdsbz.webp",
+      "cover": "api/komik/Mr. Kim Is Living the Good Life with Auto-Hunting/Kode/cover.jpg",
       "total_chapters": 34,
       "base": "komik",
       "bucket": "komik",
@@ -2934,12 +2934,17 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "fantasy",
-        "shounen"
+        "Comedy",
+        "Fantasy",
+        "Shounen"
       ],
       "latest_chapter": 34,
-      "updated_at": "2026-12-26T10:49:49Z"
+      "updated_at": "2026-12-26T12:15:12Z",
+      "slug": "mr-kim-is-living-the-good-life-with-auto-hunting",
+      "source_url": "https://s1.shinigami.mx/series/3706d22c-d0f9-4fc7-8dcd-eab3776dbde3",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Mr. Kim Is Living the Good Life with Auto-Hunting/Kode/cover.jpg",
+      "description": "Ucapkan selamat tinggal pada kehidupan berbahaya seorang pemburu. Era berburu otomatis telah tiba. Mari kita serukan lagi hari ini: Keselamatan! Hebat! Hebat! Hebat!"
     },
     {
       "title": "Global Class Transition The Magic King’s Skills Have Infinite Affixes",
@@ -3027,13 +3032,28 @@
       "title": "Omniscient First-Person’s Viewpoint",
       "base": "komik",
       "manga_id": "a3c32fda-ad14-4b6a-a3a6-dcb28c207e6a",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1797551080199_4k9ehw.webp",
+      "cover": "api/komik/Omniscient First-Person’s Viewpoint/Kode/cover.jpg",
       "total_chapters": 21,
-      "updated_at": "2026-12-26T10:49:49Z",
+      "updated_at": "2026-12-26T12:16:15Z",
       "bucket": "komik",
       "kode_dir": "Kode",
       "source": "shinigami",
-      "latest_chapter": 21
+      "latest_chapter": 21,
+      "slug": "omniscient-first-persons-viewpoint",
+      "source_url": "https://s1.shinigami.mx/series/a3c32fda-ad14-4b6a-a3a6-dcb28c207e6a",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural",
+        "Magic",
+        "Mystery"
+      ],
+      "cover_url": "api/komik/Omniscient First-Person’s Viewpoint/Kode/cover.jpg",
+      "description": "Dari studio yang mengerjakan \\<Necromancer's Evolutionary Traits>.\n\n\n\nTantalos, Penjara Abyssal, dikelola oleh negara militeristik bernama Militaria. Secara resmi, tempat ini disebut sebagai \"fasilitas rehabilitasi mental\" yang bertujuan un"
     },
     {
       "title": "Agent Reborn",
@@ -33062,27 +33082,33 @@
     {
       "title": "Kage No Jitsuryokusha Ni Naritakute",
       "folder": "Kage No Jitsuryokusha Ni Naritakute",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "db7060cb-9b83-43f2-b58f-93b9c0df746f",
       "cover": "api/komik/Kage No Jitsuryokusha Ni Naritakute/Label/cover.jpg",
-      "total_chapters": 100,
+      "total_chapters": 101,
       "base": "komik",
       "bucket": "komik",
-      "latest_chapter": 86.2,
+      "latest_chapter": 87,
       "kode_dir": "Kode",
       "country_id": "JP",
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "school life",
-        "isekai"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "School Life",
+        "Isekai"
+      ],
+      "slug": "kage-no-jitsuryokusha-ni-naritakute",
+      "source_url": "https://s1.shinigami.mx/series/db7060cb-9b83-43f2-b58f-93b9c0df746f",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T12:16:49Z",
+      "cover_url": "api/komik/Kage No Jitsuryokusha Ni Naritakute/Label/cover.jpg",
+      "description": "Sama seperti bagaimana semua orang mengagumi pahlawan di masa kecil mereka seorang pria muda memuja kekuatan yang tersembunyi dalam bayangbayangSetelah menyembunyikan kekuatannya dan menjalani kehidupan biasabiasa saja dari karakter massa d"
     },
     {
       "title": "Zombie 100 ~Zombie ni Naru Made ni Shitai 100 no Koto~",
@@ -44480,16 +44506,27 @@
       "cover": "api/komik/Kidnapped The Youngest Daughter of The Sichuan Tang Family/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Martial Arts",
+        "Shounen",
+        "Historical"
       ],
       "rating": "7",
-      "total_chapters": 32,
-      "source": "komik",
+      "total_chapters": 33,
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "kidnapped-the-youngest-daughter-of-the-sichuan-tang-family",
+      "source_url": "https://s1.shinigami.mx/series/50877684-359c-4f87-8df6-2c924d540692",
+      "status": "Ongoing",
+      "latest_chapter": 33,
+      "updated_at": "2026-12-26T12:15:24Z",
+      "cover_url": "api/komik/Kidnapped The Youngest Daughter of The Sichuan Tang Family/Label/cover.jpg",
+      "description": "Demi meredakan rasa lapar, Cheon Hwi mengangkat pedang dan tanpa disangka menjelma menjadi Master Murim yang dijuluki Sang Iblis Pedang. Namun, ketika Dunia Murim dihancurkan oleh Heavenly Demon, Cheon Hwi gagal melakukan balas dendam bersa"
     },
     {
       "title": "A Spy’s Survival In The Demonic Cult",
@@ -45099,19 +45136,29 @@
       "manga_id": "f32c876f-ebe6-42fa-8eec-8cb32eecd5b2",
       "title": "The Regressor And The Blind Saintess",
       "folder": "The Regressor And The Blind Saintess",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1791446656231_4k8hf7.webp",
+      "cover": "api/komik/The Regressor And The Blind Saintess/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy"
       ],
       "rating": "7",
-      "total_chapters": 30,
-      "source": "Komik1",
+      "total_chapters": 31,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-regressor-and-the-blind-saintess",
+      "source_url": "https://s1.shinigami.mx/series/f32c876f-ebe6-42fa-8eec-8cb32eecd5b2",
+      "status": "Ongoing",
+      "latest_chapter": 31,
+      "updated_at": "2026-12-26T12:15:35Z",
+      "cover_url": "api/komik/The Regressor And The Blind Saintess/Label/cover.jpg",
+      "description": "Vera, orang yang terlahir sebagai pengemis dan terpaksa bertahan hidup dengan mengandalkan segala cara berakhir tewas gara-gara kutukan setelah Perang Raja Iblis.&#x20; Namun, di masa-masa terakhirnya, hanya Renee, Sang Saintess Buta yang t"
     },
     {
       "manga_id": "61eeff31-5b5a-479a-a4d0-16273313bbc3",
@@ -45511,10 +45558,10 @@
     {
       "title": "The Former Absolute Supreme",
       "folder": "The Former Absolute Supreme",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "09223329-6528-476d-bb37-40905a29bd34",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795918863474_i6d9kn.jpg",
-      "total_chapters": 28,
+      "cover": "api/komik/The Former Absolute Supreme/Label/cover.jpg",
+      "total_chapters": 29,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -45522,12 +45569,19 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "martial arts",
-        "murim",
-        "supernatural",
-        "historical"
-      ]
+        "Action",
+        "Martial Arts",
+        "Murim",
+        "Supernatural",
+        "Historical"
+      ],
+      "slug": "the-former-absolute-supreme",
+      "source_url": "https://s1.shinigami.mx/series/09223329-6528-476d-bb37-40905a29bd34",
+      "status": "Ongoing",
+      "latest_chapter": 29,
+      "updated_at": "2026-12-26T12:15:46Z",
+      "cover_url": "api/komik/The Former Absolute Supreme/Label/cover.jpg",
+      "description": "Dari author Absolute Regression & Absolute Dominion. Dan studio yang mengerjakan Pria Tampan Dari Surga. Baek So-cheon, yang jatuh dari posisi sebagai seniman bela diri terhebat di dunia menjadi sekadar pejabat yang tidak berarti. Ia telah "
     },
     {
       "title": "The Invincible Escort",
@@ -46136,10 +46190,10 @@
     {
       "title": "Logging Out Is Too Hard",
       "folder": "Logging Out Is Too Hard",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "9ace3ce6-6461-4b9f-a463-d82038c257bf",
       "cover": "api/komik/Logging Out Is Too Hard/Label/cover.jpg",
-      "total_chapters": 25,
+      "total_chapters": 26,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -46147,11 +46201,18 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "magic"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Magic"
+      ],
+      "slug": "logging-out-is-too-hard",
+      "source_url": "https://s1.shinigami.mx/series/9ace3ce6-6461-4b9f-a463-d82038c257bf",
+      "status": "Ongoing",
+      "latest_chapter": 26,
+      "updated_at": "2026-12-26T12:15:56Z",
+      "cover_url": "api/komik/Logging Out Is Too Hard/Label/cover.jpg",
+      "description": "Aku keluar dari permainan (log out), namun diriku berada di dunia lain yang telah hancur. Terjebak di dalam gim realitas virtual Evil Tale, Kim Woo-jin berulang kali mencoba melakukan verifikasi identitas— Tetapi tanggapan yang ia terima ha"
     },
     {
       "title": "Player Elimination Plan! When the Mutation Descends Upon the World",
@@ -46177,10 +46238,10 @@
     {
       "title": "The Corruption-Immune Swordsman’s Calamity Sword",
       "folder": "The Corruption-Immune Swordsman’s Calamity Sword",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "4a44df60-6735-4062-8fbb-4b03059f7fd1",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785251706683_jio4x0.jpg",
-      "total_chapters": 25,
+      "cover": "api/komik/The Corruption-Immune Swordsman’s Calamity Sword/Label/cover.jpg",
+      "total_chapters": 26,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -46188,11 +46249,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "slug": "the-corruption-immune-swordsmans-calamity-sword",
+      "source_url": "https://s1.shinigami.mx/series/4a44df60-6735-4062-8fbb-4b03059f7fd1",
+      "status": "Ongoing",
+      "latest_chapter": 26,
+      "updated_at": "2026-12-26T12:16:06Z",
+      "cover_url": "api/komik/The Corruption-Immune Swordsman’s Calamity Sword/Label/cover.jpg",
+      "description": "Karena aku tak mudah terpengaruh oleh energi jahat, aku malah menjadi tempat sampah untuk barang-barang terkutuk."
     },
     {
       "title": "The Former Mercenary’s Life as a Prosecutor",
@@ -47416,10 +47484,10 @@
     {
       "title": "The Hero Cannot Rest",
       "folder": "The Hero Cannot Rest",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d0591c59-b418-409a-98f9-e6193c87baa0",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795912275512_wsud6d.jpg",
-      "total_chapters": 20,
+      "cover": "api/komik/The Hero Cannot Rest/Label/cover.jpg",
+      "total_chapters": 21,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -47427,12 +47495,19 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "isekai"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai"
+      ],
+      "slug": "the-hero-cannot-rest",
+      "source_url": "https://s1.shinigami.mx/series/d0591c59-b418-409a-98f9-e6193c87baa0",
+      "status": "Ongoing",
+      "latest_chapter": 21,
+      "updated_at": "2026-12-26T12:16:25Z",
+      "cover_url": "api/komik/The Hero Cannot Rest/Label/cover.jpg",
+      "description": "Seorang pahlawan bernama Raon berhasil membunuh Raja Iblis, namun tetap tidak bisa kembali ke dunia asalnya. Ini adalah kisah tentang perjalanan kedua seorang pahlawan yang hanya ingin beristirahat... namun harus menyelamatkan dunia lain se"
     },
     {
       "title": "The New Beggars’ Sect",
@@ -48103,19 +48178,32 @@
       "manga_id": "162ab027-3987-4397-b286-51341391de69",
       "title": "Return Of The Dragon Girlfriend",
       "folder": "Return Of The Dragon Girlfriend",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795920937345_7iak90.jpg",
+      "cover": "api/komik/Return Of The Dragon Girlfriend/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
       ],
       "rating": "8.5",
-      "total_chapters": 17,
-      "source": "Komik1",
+      "total_chapters": 18,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "return-of-the-dragon-girlfriend",
+      "source_url": "https://s1.shinigami.mx/series/162ab027-3987-4397-b286-51341391de69",
+      "status": "Ongoing",
+      "latest_chapter": 18,
+      "updated_at": "2026-12-26T12:16:34Z",
+      "cover_url": "api/komik/Return Of The Dragon Girlfriend/Label/cover.jpg",
+      "description": "Dari Studio yang mengerjakan Became The Patron Of Villains dan Return Of The Mount Hua Sect. Sia, kekasih yang dikira Minjun telah tewas dalam peristiwa Gate Break, kembali setelah satu tahun. Namun kini ia telah berubah wujud menjadi seeko"
     },
     {
       "title": "Dragon Rearing Scales Against the Sky",
@@ -50586,5 +50674,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T12:15:03Z"
+  "updated_at": "2026-12-26T12:17:00Z"
 }
