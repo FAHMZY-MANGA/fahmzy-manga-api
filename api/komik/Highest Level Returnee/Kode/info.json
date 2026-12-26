@@ -1,20 +1,7 @@
 {
-  "manga_id": "3c4dd22c-1b32-4f0a-96f0-3d8c2997862c",
   "title": "Highest Level Returnee",
   "folder": "Highest Level Returnee",
-  "cover": "api/komik/Highest Level Returnee/Label/cover.jpg",
-  "country_id": "KR",
-  "genres": [
-    "action",
-    "adventure",
-    "fantasy",
-    "drama",
-    "supernatural",
-    "isekai"
-  ],
-  "rating": "7",
-  "description": "120 juta orang menghilang di seluruh penjuru dunia Quest akhir dengan hadiah penyelesaian return dimulai Yoon SangHyuk menjadi orang pertama yang berhasil menyelesaiakan survival game terparah setelah 22 tahun sekarang orang yang dikenal terkuat di antara yang lain telah kembali Dia mendapatkan hadiah yang orang lain tidak dapatkan kembalinya Masked Monarch sendirian levelku maximum sendirian itemku melimpah sekarang aku sendiri",
-  "total_chapters": 195,
+  "manga_id": "3c4dd22c-1b32-4f0a-96f0-3d8c2997862c",
   "chapters": [
     {
       "chapter_id": "8606e6c9-a54a-477c-b79b-f0ea6fa4ae8f",
@@ -1381,5 +1368,9 @@
       "folder": "cp200",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 195,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/cover/dec8da5ec647.jpeg"
 }
