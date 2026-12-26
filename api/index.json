@@ -18845,7 +18845,7 @@
       "folder": "Regressor Of The Fallen Family",
       "source": "shinigami",
       "manga_id": "224a765b-244a-42ff-8e63-c213f7c092a8",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795909028671_figmky.jpg",
+      "cover": "api/Komik1/Regressor Of The Fallen Family/kode/cover.jpg",
       "total_chapters": 165,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -18854,7 +18854,19 @@
       "rating": "8.4",
       "kind": "Manhwa",
       "latest_chapter": 165,
-      "updated_at": "2026-12-26T06:08:48Z"
+      "updated_at": "2026-12-26T13:20:13Z",
+      "slug": "regressor-of-the-fallen-family",
+      "source_url": "https://s1.shinigami.mx/series/224a765b-244a-42ff-8e63-c213f7c092a8",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "cover_url": "api/Komik1/Regressor Of The Fallen Family/kode/cover.jpg",
+      "description": "Hidup yang penuh penyesalan Setelah dia menyadari kesalahannya dan memutuskan untuk menjalani hidup yang baru semuanya sudah terlambat Keluarga dia sudah tiada Dia menjalani setiap hari murni dengan amarah Akhirnya pada akhir kesengsaraanny"
     },
     {
       "title": "Reaper Of The Drifting Moon",
@@ -19507,11 +19519,19 @@
       "manga_id": "00f58f96-3f87-445d-8516-6131bb25188e",
       "title": "Oshi no Ko",
       "folder": "Oshi no Ko",
-      "cover": "https://cdn.shinigami.gg/assets/cover/af1404a20201.jpeg",
+      "cover": "api/komik/Oshi no Ko/kode/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Drama",
+        "Seinen",
+        "School Life",
+        "Supernatural",
+        "Tragedy",
+        "Psychological",
+        "Mystery"
       ],
       "rating": "8.8",
       "total_chapters": 166,
@@ -19521,7 +19541,12 @@
       "latest_chapter": 166,
       "kode_dir": "kode",
       "kind": "Manga",
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T13:19:04Z",
+      "slug": "oshi-no-ko",
+      "source_url": "https://s1.shinigami.mx/series/00f58f96-3f87-445d-8516-6131bb25188e",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Oshi no Ko/kode/cover.jpg",
+      "description": "Karya dari hasil kolaborasi antara Akasaka Aka Mangaka Kaguyasama dan Yokoyari Mengo Mangaka Kuzu no Honkai Cerita dimulai dengan seorang idol berbakat nan cantik bernama Ai Hoshino 16 tahun dengan senyuman palsu yang sempurna Para fansnya "
     },
     {
       "manga_id": "18bca7dc-f463-40bf-b4fb-75d3d45f315e",
@@ -21131,25 +21156,30 @@
       "folder": "Reincarnator",
       "source": "shinigami",
       "manga_id": "d935454d-982a-48d8-b779-2973061e19ac",
-      "cover": "https://cdn.shinigami.gg/assets/cover/02680f6dbbec.jpeg",
+      "cover": "api/Komik1/Reincarnator/Kode/cover.jpg",
       "total_chapters": 166,
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 164,
-      "updated_at": "2026-12-25T21:08:09Z",
+      "updated_at": "2026-12-26T13:19:26Z",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "isekai",
-        "psychological"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Isekai",
+        "Psychological"
+      ],
+      "slug": "reincarnator",
+      "source_url": "https://s1.shinigami.mx/series/d935454d-982a-48d8-b779-2973061e19ac",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Reincarnator/Kode/cover.jpg",
+      "description": "Dewa menciptakan Abyss untuk menghilangkan kebosanannya Terperangkap di jurang maut yang mengerikan umat manusia berada di jalan menuju kiamat Apakah ini sudah berakhir bagi kita sekarang Di ambang kehancuran umat manusia empat orang terkua"
     },
     {
       "manga_id": "13050c20-70b3-4daa-b430-50919611f87b",
@@ -27540,20 +27570,30 @@
       "manga_id": "1d21befa-09ca-4967-9216-10eaeb94186d",
       "title": "My Daughter Is The Final Boss",
       "folder": "My Daughter Is The Final Boss",
-      "cover": "https://cdn.shinigami.gg/assets/cover/fadb548e8a80.png",
+      "cover": "api/komik/My Daughter Is The Final Boss/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
       ],
       "rating": "8.8",
       "total_chapters": 165,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 165,
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "my-daughter-is-the-final-boss",
+      "source_url": "https://s1.shinigami.mx/series/1d21befa-09ca-4967-9216-10eaeb94186d",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:19:49Z",
+      "cover_url": "api/komik/My Daughter Is The Final Boss/kode/cover.jpg",
+      "description": "Putriku menghancurkan dunia Di ujung persimpangan aku akhirnya mati tak berdaya Namun saat aku terbangun aku melihat putriku yang berusia lima tahun di hadapanku Cegah Lima Kemalangan SeolAh 05 Aku diberi kesempatan lagi Jika aku gagal memb"
     },
     {
       "title": "Fukushuu o Koinegau Saikyou Yuusha wa, Yami no Chikara de Senmetsu Musou Suru",
@@ -27632,15 +27672,29 @@
       "manga_id": "bf8499f7-fa87-43b3-9a57-b278febff898",
       "title": "Regressing With The King’s Power",
       "folder": "Regressing With The King’s Power",
-      "cover": "https://cdn.shinigami.gg/assets/cover/4c39f36d1fb7.jpeg",
+      "cover": "api/komik/Regressing With The King’s Power/Label/cover.jpg",
       "country_id": "KR",
       "rating": "8",
       "total_chapters": 164,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "regressing-with-the-kings-power",
+      "source_url": "https://s1.shinigami.mx/series/bf8499f7-fa87-43b3-9a57-b278febff898",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
+      ],
+      "latest_chapter": 164,
+      "updated_at": "2026-12-26T13:20:56Z",
+      "cover_url": "api/komik/Regressing With The King’s Power/Label/cover.jpg",
+      "description": "Dari studio yang mengerjakan Solo Leveling dan Omniscient Readers Viewpoint Aku akan memakan semua skillmu Persetan dengan Awakening gak jelas ini Aku bukan pecundang Kim Taehyun adalah orang yang level awakeningnya masih belum ditentukan d"
     },
     {
       "manga_id": "e2fd7ee5-0820-4673-bef2-fa69becc7d32",
@@ -27649,21 +27703,32 @@
       "cover": "api/komik/I’m Really Not The Villain/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen",
+        "Thriller"
       ],
       "rating": "7.5",
       "total_chapters": 164,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "im-really-not-the-villain",
+      "source_url": "https://s1.shinigami.mx/series/e2fd7ee5-0820-4673-bef2-fa69becc7d32",
+      "status": "Ongoing",
+      "latest_chapter": 164,
+      "updated_at": "2026-12-26T13:20:36Z",
+      "cover_url": "api/komik/I’m Really Not The Villain/Label/cover.jpg",
+      "description": "Dunia manusia diselimuti ketakutan akan hal yang tidak diketahui. Untuk bertahan hidup, beberapa orang yang terbangun bangkit untuk bertarung. Yilin, seorang pria sial yang tidak bisa menjadi pahlawan tepat waktu, secara tragis dibunuh keti"
     },
     {
       "title": "Mashle Magic And Muscles",
       "folder": "Mashle Magic And Muscles",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "a2590967-0e87-4a32-92c5-9eeab032aeb6",
       "cover": "api/komik/Mashle Magic And Muscles/Label/cover.jpg",
       "total_chapters": 162,
@@ -27674,15 +27739,22 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "comedy",
-        "slice of life",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "school life",
-        "supernatural"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "School Life",
+        "Supernatural"
+      ],
+      "slug": "mashle-magic-and-muscles",
+      "source_url": "https://s1.shinigami.mx/series/a2590967-0e87-4a32-92c5-9eeab032aeb6",
+      "status": "Ongoing",
+      "latest_chapter": 162,
+      "updated_at": "2026-12-26T13:21:17Z",
+      "cover_url": "api/komik/Mashle Magic And Muscles/Label/cover.jpg",
+      "description": "Ini adalah tentang dunia dimana sihir adalah segalanya Tapi jauh di dalam hutan ada seorang pria muda yang menghabiskan waktunya untuk berlatih membesarkan otot Dia tidak bisa menggunakan sihir tetapi dia menikmati kehidupan yang damai deng"
     },
     {
       "title": "Study Group",
@@ -27715,9 +27787,9 @@
     {
       "title": "The Newbie Is Too Strong",
       "folder": "The Newbie Is Too Strong",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ee5385ac-357b-43cf-a857-db9442fed9cd",
-      "cover": "https://cdn.shinigami.gg/assets/cover/6daf28ef8ec2.jpeg",
+      "cover": "api/komik/The Newbie Is Too Strong/Label/cover.jpg",
       "total_chapters": 162,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -27726,10 +27798,17 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "slug": "the-newbie-is-too-strong",
+      "source_url": "https://s1.shinigami.mx/series/ee5385ac-357b-43cf-a857-db9442fed9cd",
+      "status": "Ongoing",
+      "latest_chapter": 162,
+      "updated_at": "2026-12-26T13:21:37Z",
+      "cover_url": "api/komik/The Newbie Is Too Strong/Label/cover.jpg",
+      "description": "JaeJu yang berarti keterampilan dalam bahasa Korea tumbuh tanpa orang tua di panti asuhan dengan terampil seperti namanya Suatu hari dia mendengar bahwa panti asuhan sedang mengalami masa sulit dan harus ditutup dalam 3 tahun Saat mencoba m"
     },
     {
       "title": "Killer Peter",
@@ -27762,9 +27841,9 @@
     {
       "title": "The Count’s Youngest Son Is A Player!",
       "folder": "The Count’s Youngest Son Is A Player!",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "de2a3bb0-83c6-48fa-97df-4d317297fb53",
-      "cover": "https://cdn.shinigami.gg/assets/cover/4c006b8867d3.webp",
+      "cover": "api/komik/The Count’s Youngest Son Is A Player!/Label/cover.jpg",
       "total_chapters": 161,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -27773,12 +27852,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "the-counts-youngest-son-is-a-player",
+      "source_url": "https://s1.shinigami.mx/series/de2a3bb0-83c6-48fa-97df-4d317297fb53",
+      "status": "Ongoing",
+      "latest_chapter": 161,
+      "updated_at": "2026-12-26T13:21:57Z",
+      "cover_url": "api/komik/The Count’s Youngest Son Is A Player!/Label/cover.jpg",
+      "description": "MC main game Virtual dan GG MC Musuhin Guild Besar Guild besar ngamuk Nyamperin MC di Dunia nyata MC di Sep Maksud gw di Tusuk Mati Regresi ke Game yg di mainkan"
     },
     {
       "title": "The New Employee Kim Chul-Soo",
@@ -28096,9 +28182,9 @@
     {
       "title": "Limit Breaker",
       "folder": "Limit Breaker",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "d1ab0cca-52e6-46a0-b29a-72d97251a395",
-      "cover": "https://cdn.shinigami.gg/assets/cover/12b31c70e6d0.jpeg",
+      "cover": "api/komik/Limit Breaker/Kode/cover.jpg",
       "total_chapters": 166,
       "base": "komik",
       "bucket": "komik",
@@ -28108,14 +28194,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "horror",
-        "tragedy",
-        "mystery"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Horror",
+        "Tragedy",
+        "Mystery"
+      ],
+      "slug": "limit-breaker",
+      "source_url": "https://s1.shinigami.mx/series/d1ab0cca-52e6-46a0-b29a-72d97251a395",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:18:41Z",
+      "cover_url": "api/komik/Limit Breaker/Kode/cover.jpg",
+      "description": "Karena kesalahan yang tidak diketahui Kim Kibong terjebak dalam Tes Kebangkitan selama 3000 tahun Di dunia nyata 10 tahun telah berlalu dan itu dikuasai oleh monster dan ruang bawah tanah Pertempuran sekarang dimulai untuk Kim Kibong yang k"
     },
     {
       "title": "Demon Evolution",
@@ -51712,5 +51804,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T13:18:22Z"
+  "updated_at": "2026-12-26T13:22:08Z"
 }
