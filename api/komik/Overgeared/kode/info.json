@@ -2,11 +2,11 @@
   "manga_id": "16778db0-17c0-43c4-aa4a-3a4a0df5ec0b",
   "title": "Overgeared",
   "folder": "Overgeared",
-  "cover": "api/komik/Overgeared/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795913306001_31w1zd.jpg",
   "country_id": "KR",
   "rating": "8.8",
   "description": "Shin Youngwoo punya kehidupan yang bernasib sial Ia terpaksa bekerja kasar di sebuah tempat kontruksi untuk membayar biaya sekolah dan uang game yang ia gunakan Bahkan ia juga kerja kasar di VR Game yang bernama Satisfy Namun hidupnya mulai berubah ketika karakternya sebagai Grid di game menemukan Pagmas Rare Book hingga menjadi legendary class player",
-  "total_chapters": 353,
+  "total_chapters": 354,
   "chapters": [
     {
       "chapter_id": "d7c025b3-2721-46e2-82ba-7332cbccfd85",
@@ -2478,6 +2478,15 @@
       "label": "Chapter 352",
       "folder": "cp352",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "9e30a6ff-6a9a-434a-af33-b77f82c3870f",
+      "chapter_number": 353,
+      "label": "Chapter 353",
+      "folder": "cp353",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T06:08:48Z"
 }
