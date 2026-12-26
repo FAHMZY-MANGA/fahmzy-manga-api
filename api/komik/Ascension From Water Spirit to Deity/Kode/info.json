@@ -2,7 +2,7 @@
   "manga_id": "14371c6c-d6ba-4d6e-a48a-f8feff4bff40",
   "title": "Ascension From Water Spirit to Deity",
   "folder": "Ascension From Water Spirit to Deity",
-  "cover": "api/komik/Ascension From Water Spirit to Deity/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/6f85c0fb-3678-4552-b6ba-f7fdedcf2f8b.jpg",
   "country_id": "CN",
   "genres": [
     "action",
@@ -16,7 +16,7 @@
   ],
   "rating": "7.5",
   "description": "Protagonisnya, Liang Qu, bertransmigrasi ke dunia bernama Da Shun. Ketika dia dijebak dan jatuh ke dalam krisis, dia secara ajaib membangunkan sistem yang disebut “Ze Ding”, dan segalanya berubah! Sang protagonis akan menyatu dengan garis keturunan binatang dewa kuno, mendapatkan kekuatan yang sangat besar, meningkatkan bakatnya, dan bahkan memperoleh keterampilan prajurit yang seperti dewa. Ayo pergi! Menyatu dengan garis keturunan Ze Ling! Sistem: “Membangkitkan garis keturunan Ze Ling—Monyet Air.” Protagonis: “???”",
-  "total_chapters": 89,
+  "total_chapters": 90,
   "chapters": [
     {
       "chapter_id": "b6f072ce-db9b-4136-a0b6-0f9605070577",
@@ -640,9 +640,18 @@
       "label": "Chapter 89",
       "folder": "cp89",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "fe6110ae-fe95-4d95-9983-9a6135c7d2e1",
+      "chapter_number": 90,
+      "label": "Chapter 90",
+      "folder": "cp90",
+      "total_pages": 0
     }
   ],
   "sinopsis": "Baca Ascension From Water Spirit to Deity dengan update chapter terbaru di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manhwa"
+  "type": "Manhwa",
+  "source": "shinigami",
+  "updated_at": "2026-12-26T17:23:36Z"
 }
