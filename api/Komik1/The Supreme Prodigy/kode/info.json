@@ -2,11 +2,17 @@
   "manga_id": "43374cc9-4a60-4daf-999d-2cb17222d8cf",
   "title": "The Supreme Prodigy",
   "folder": "The Supreme Prodigy",
-  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795326216651_3jf2lv.jpg",
+  "cover": "api/Komik1/The Supreme Prodigy/kode/cover.jpg",
   "country_id": "CN",
   "genres": [
-    "thriller",
-    "romance"
+    "Romance",
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Martial Arts",
+    "Supernatural",
+    "Tragedy",
+    "Shounen"
   ],
   "rating": "8.8",
   "description": "Yang Lin memiliki sedikit pengetahuan kultivasi dan beberapa mantra sederhana. Dia sangat kuat, sangat brutal, dan sangat memuaskan! Dia mempermalukan para ahli waris generasi kedua, menginjak-injak harga diri mereka yang kuat, dan secara santai membicarakan kehidupan idealnya. Hal yang lebih mengagumkan lagi adalah fakta bahwa dia merupakan seorang kultivator reinkarnasi! Mari kita saksikan pria reinkarnasi yang sombong dan mencolok ini menjalani kehidupan idealnya dengan cara yang paling memuaskan!",
@@ -17,184 +23,245 @@
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/68a58ed4-ad4d-4e2b-8889-e4c2407a5e84",
+      "date": "2026-11-22"
     },
     {
       "chapter_id": "469385c9-0447-4a46-982a-2c8b94c42127",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/469385c9-0447-4a46-982a-2c8b94c42127",
+      "date": "2026-11-22"
     },
     {
       "chapter_id": "5a884923-956d-4ed4-af3f-534fab7a2e10",
       "chapter_number": 3,
       "label": "Chapter 3",
       "folder": "cp3",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/5a884923-956d-4ed4-af3f-534fab7a2e10",
+      "date": "2026-11-22"
     },
     {
       "chapter_id": "23845744-2904-4c0c-a43d-cb17d76658e2",
       "chapter_number": 4,
       "label": "Chapter 4",
       "folder": "cp4",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/23845744-2904-4c0c-a43d-cb17d76658e2",
+      "date": "2026-11-22"
     },
     {
       "chapter_id": "18afcf9e-4f7b-40e2-9880-7e9b4e7df097",
       "chapter_number": 5,
       "label": "Chapter 5",
       "folder": "cp5",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/18afcf9e-4f7b-40e2-9880-7e9b4e7df097",
+      "date": "2026-11-22"
     },
     {
       "chapter_id": "87913e58-2964-4c27-b968-c44f185e4041",
       "chapter_number": 6,
       "label": "Chapter 6",
       "folder": "cp6",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/87913e58-2964-4c27-b968-c44f185e4041",
+      "date": "2026-11-22"
     },
     {
       "chapter_id": "c63fa3bc-d196-41dd-b2ad-704172fb0c67",
       "chapter_number": 7,
       "label": "Chapter 7",
       "folder": "cp7",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/c63fa3bc-d196-41dd-b2ad-704172fb0c67",
+      "date": "2026-11-22"
     },
     {
       "chapter_id": "08c1f1a4-3afd-40e9-8b05-2513b4fb88b2",
       "chapter_number": 8,
       "label": "Chapter 8",
       "folder": "cp8",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/08c1f1a4-3afd-40e9-8b05-2513b4fb88b2",
+      "date": "2026-11-22"
     },
     {
       "chapter_id": "68ac18f1-68f6-49f6-ba69-f0ccaf0d33ac",
       "chapter_number": 9,
       "label": "Chapter 9",
       "folder": "cp9",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/68ac18f1-68f6-49f6-ba69-f0ccaf0d33ac",
+      "date": "2026-11-22"
     },
     {
       "chapter_id": "a1011797-b89b-4bee-89c6-12608ff50952",
       "chapter_number": 10,
       "label": "Chapter 10",
       "folder": "cp10",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/a1011797-b89b-4bee-89c6-12608ff50952",
+      "date": "2026-11-22"
     },
     {
       "chapter_id": "f133ea2f-a347-4c69-a6de-0975c5c45270",
       "chapter_number": 11,
       "label": "Chapter 11",
       "folder": "cp11",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/f133ea2f-a347-4c69-a6de-0975c5c45270",
+      "date": "2026-11-22"
     },
     {
       "chapter_id": "1c7a9dea-f223-41c2-b795-52df3988f7d7",
       "chapter_number": 12,
       "label": "Chapter 12",
       "folder": "cp12",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/1c7a9dea-f223-41c2-b795-52df3988f7d7",
+      "date": "2026-11-22"
     },
     {
       "chapter_id": "8570e72d-9b8e-4257-a632-fa5732c9f52d",
       "chapter_number": 13,
       "label": "Chapter 13",
       "folder": "cp13",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/8570e72d-9b8e-4257-a632-fa5732c9f52d",
+      "date": "2026-11-22"
     },
     {
       "chapter_id": "519bce60-d058-4861-b140-948430437087",
       "chapter_number": 14,
       "label": "Chapter 14",
       "folder": "cp14",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/519bce60-d058-4861-b140-948430437087",
+      "date": "2026-11-22"
     },
     {
       "chapter_id": "7ba09b04-8b9d-4fc6-95c1-553a558d4183",
       "chapter_number": 15,
       "label": "Chapter 15",
       "folder": "cp15",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/7ba09b04-8b9d-4fc6-95c1-553a558d4183",
+      "date": "2026-11-22"
     },
     {
       "chapter_id": "950e6271-1b3b-4688-a502-f068d5cb6c4e",
       "chapter_number": 16,
       "label": "Chapter 16",
       "folder": "cp16",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/950e6271-1b3b-4688-a502-f068d5cb6c4e",
+      "date": "2026-11-23"
     },
     {
       "chapter_id": "1c22a5d9-5b67-412c-b4ae-c6192a094702",
       "chapter_number": 17,
       "label": "Chapter 17",
       "folder": "cp17",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/1c22a5d9-5b67-412c-b4ae-c6192a094702",
+      "date": "2026-11-23"
     },
     {
       "chapter_id": "299c8727-6c44-4fce-ac4b-13eda3ebb422",
       "chapter_number": 18,
       "label": "Chapter 18",
       "folder": "cp18",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/299c8727-6c44-4fce-ac4b-13eda3ebb422",
+      "date": "2026-11-23"
     },
     {
       "chapter_id": "92f2a982-539e-4dce-9114-7270e0c73a1e",
       "chapter_number": 19,
       "label": "Chapter 19",
       "folder": "cp19",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/92f2a982-539e-4dce-9114-7270e0c73a1e",
+      "date": "2026-11-23"
     },
     {
       "chapter_id": "306f22e7-5901-478c-a378-98f374dac19a",
       "chapter_number": 20,
       "label": "Chapter 20",
       "folder": "cp20",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/306f22e7-5901-478c-a378-98f374dac19a",
+      "date": "2026-11-25"
     },
     {
       "chapter_id": "27631e77-0f74-4e7b-90e4-d58bad5d61f8",
       "chapter_number": 21,
       "label": "Chapter 21",
       "folder": "cp21",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/27631e77-0f74-4e7b-90e4-d58bad5d61f8",
+      "date": "2026-11-26"
     },
     {
       "chapter_id": "7c0be3d3-49b3-4590-8b0e-9ad2d0497a52",
       "chapter_number": 22,
       "label": "Chapter 22",
       "folder": "cp22",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/7c0be3d3-49b3-4590-8b0e-9ad2d0497a52",
+      "date": "2026-11-26"
     },
     {
       "chapter_id": "917ece0f-edb9-4fa9-ab68-7e5ce0fe09d7",
       "chapter_number": 23,
       "label": "Chapter 23",
       "folder": "cp23",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/917ece0f-edb9-4fa9-ab68-7e5ce0fe09d7",
+      "date": "2026-11-28"
     },
     {
       "chapter_id": "7462c18d-4b19-45b2-bff5-414029c1bb67",
       "chapter_number": 24,
       "label": "Chapter 24",
       "folder": "cp24",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/7462c18d-4b19-45b2-bff5-414029c1bb67",
+      "date": "2026-12-05"
     },
     {
       "chapter_id": "bd23174a-d3be-4797-84b9-82b7c9c0a030",
       "chapter_number": 25,
       "label": "Chapter 25",
       "folder": "cp25",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/bd23174a-d3be-4797-84b9-82b7c9c0a030",
+      "date": "2026-12-13"
     },
     {
       "chapter_id": "01a24235-e807-431d-99dd-dcfdbf99fe67",
       "chapter_number": 26,
       "label": "Chapter 26",
       "folder": "cp26",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/01a24235-e807-431d-99dd-dcfdbf99fe67",
+      "date": "2026-12-19"
     }
   ],
   "source": "shinigami",
-  "updated_at": "2026-12-26T10:49:49Z"
+  "updated_at": "2026-12-26T15:44:19Z",
+  "slug": "the-supreme-prodigy",
+  "source_url": "https://s1.shinigami.mx/series/43374cc9-4a60-4daf-999d-2cb17222d8cf",
+  "bucket": "Komik1",
+  "base": "Komik1",
+  "kode_dir": "kode",
+  "kind": "Manhua",
+  "status": "Ongoing",
+  "synopsis": "Yang Lin memiliki sedikit pengetahuan kultivasi dan beberapa mantra sederhana. Dia sangat kuat, sangat brutal, dan sangat memuaskan! Dia mempermalukan para ahli waris generasi kedua, menginjak-injak harga diri mereka yang kuat, dan secara santai membicarakan kehidupan idealnya. Hal yang lebih mengagumkan lagi adalah fakta bahwa dia merupakan seorang kultivator reinkarnasi! Mari kita saksikan pria reinkarnasi yang sombong dan mencolok ini menjalani kehidupan idealnya dengan cara yang paling memuaskan!",
+  "cover_url": "api/Komik1/The Supreme Prodigy/kode/cover.jpg"
 }
