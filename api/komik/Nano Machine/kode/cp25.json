@@ -5,14 +5,25 @@
   "folder_chapter": "cp25",
   "chapter_number": 25,
   "label": "Chapter 25",
+  "chapter_label_image": "",
+  "images": [
+    "https://cdn.shinigami.gg/chapter/manga_d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c/chapter_7dd3914b-4a76-4b8b-88f6-7ba92dc5ce00/1-5403389f2aa2.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c/chapter_7dd3914b-4a76-4b8b-88f6-7ba92dc5ce00/2-b1ac4a45400a.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c/chapter_7dd3914b-4a76-4b8b-88f6-7ba92dc5ce00/3-54deb781a605.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c/chapter_7dd3914b-4a76-4b8b-88f6-7ba92dc5ce00/4-e6635939b84a.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c/chapter_7dd3914b-4a76-4b8b-88f6-7ba92dc5ce00/5-d36ff28b68ba.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c/chapter_7dd3914b-4a76-4b8b-88f6-7ba92dc5ce00/6-1f8f61434d3f.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c/chapter_7dd3914b-4a76-4b8b-88f6-7ba92dc5ce00/7-3699b8c52a4d.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c/chapter_7dd3914b-4a76-4b8b-88f6-7ba92dc5ce00/8-9288b73c4306.jpg"
+  ],
   "pages": [
-    "api/komik/Nano Machine/Chapter/cp25/001.jpg",
-    "api/komik/Nano Machine/Chapter/cp25/002.jpg",
-    "api/komik/Nano Machine/Chapter/cp25/003.jpg",
-    "api/komik/Nano Machine/Chapter/cp25/004.jpg",
-    "api/komik/Nano Machine/Chapter/cp25/005.jpg",
-    "api/komik/Nano Machine/Chapter/cp25/006.jpg",
-    "api/komik/Nano Machine/Chapter/cp25/007.jpg",
-    "api/komik/Nano Machine/Chapter/cp25/008.jpg"
+    "https://cdn.shinigami.gg/chapter/manga_d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c/chapter_7dd3914b-4a76-4b8b-88f6-7ba92dc5ce00/1-5403389f2aa2.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c/chapter_7dd3914b-4a76-4b8b-88f6-7ba92dc5ce00/2-b1ac4a45400a.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c/chapter_7dd3914b-4a76-4b8b-88f6-7ba92dc5ce00/3-54deb781a605.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c/chapter_7dd3914b-4a76-4b8b-88f6-7ba92dc5ce00/4-e6635939b84a.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c/chapter_7dd3914b-4a76-4b8b-88f6-7ba92dc5ce00/5-d36ff28b68ba.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c/chapter_7dd3914b-4a76-4b8b-88f6-7ba92dc5ce00/6-1f8f61434d3f.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c/chapter_7dd3914b-4a76-4b8b-88f6-7ba92dc5ce00/7-3699b8c52a4d.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c/chapter_7dd3914b-4a76-4b8b-88f6-7ba92dc5ce00/8-9288b73c4306.jpg"
   ]
 }
