@@ -20080,7 +20080,7 @@
       "folder": "I Contracted Myself",
       "source": "shinigami",
       "manga_id": "8570a563-da40-412f-89d3-8d5689893350",
-      "cover": "https://cdn.shinigami.gg/assets/cover/6738dda3e1af.webp",
+      "cover": "api/komik/I Contracted Myself/Kode/cover.jpg",
       "total_chapters": 84,
       "base": "komik",
       "bucket": "komik",
@@ -20089,20 +20089,25 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "horror",
-        "supernatural",
-        "tragedy",
-        "shounen",
-        "isekai"
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Horror",
+        "Supernatural",
+        "Tragedy",
+        "Shounen",
+        "Isekai"
       ],
       "latest_chapter": 84,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T14:30:56Z",
+      "slug": "i-contracted-myself",
+      "source_url": "https://s1.shinigami.mx/series/8570a563-da40-412f-89d3-8d5689893350",
+      "status": "Ongoing",
+      "cover_url": "api/komik/I Contracted Myself/Kode/cover.jpg",
+      "description": "Ini adalah dunia di mana para Awakened hidup berdampingan dengan binatang buas Zhang Ping cukup beruntung untuk menjadi seorang Awakened tetapi kemampuannya dinilai tidak berguna Tidak mau menjalani kehidupan yang biasabiasa saja dia menela"
     },
     {
       "title": "Kalli The Champion",
@@ -36064,9 +36069,9 @@
     {
       "title": "Weapon-Eating Bastard",
       "folder": "Weapon-Eating Bastard",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "52db61bf-510f-4d2a-8717-bf64ba52c8c1",
-      "cover": "https://cdn.shinigami.gg/assets/image/7a33b339-9f26-454b-9fb4-914dcdca9f76.jpg",
+      "cover": "api/Komik1/Weapon-Eating Bastard/Kode/cover.jpg",
       "total_chapters": 84,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -36076,12 +36081,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "weapon-eating-bastard",
+      "source_url": "https://s1.shinigami.mx/series/52db61bf-510f-4d2a-8717-bf64ba52c8c1",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:31:12Z",
+      "cover_url": "api/Komik1/Weapon-Eating Bastard/Kode/cover.jpg",
+      "description": "Puncak kekuatan di Korea Selatan adalah Klan Bela Diri Lee yang Terhormat. Dalam klan bela diri tersebut, Lee Cheol dipandang rendah dan diusir karena statusnya sebagai anak haram. Untuk bertahan hidup, dia hidup dalam bayang-bayang, tetapi"
     },
     {
       "title": "Apocalypse Super Farm",
@@ -36176,7 +36187,7 @@
     {
       "title": "I Returned As An FFF-Class Witch Doctor",
       "folder": "I Returned As An FFF-Class Witch Doctor",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "0f770e34-d46c-44e6-a649-a19fb34a4e76",
       "cover": "api/komik/I Returned As An FFF-Class Witch Doctor/Label/cover.jpg",
       "total_chapters": 83,
@@ -36187,16 +36198,23 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "i-returned-as-an-fff-class-witch-doctor",
+      "source_url": "https://s1.shinigami.mx/series/0f770e34-d46c-44e6-a649-a19fb34a4e76",
+      "status": "Ongoing",
+      "latest_chapter": 83,
+      "updated_at": "2026-12-26T14:31:30Z",
+      "cover_url": "api/komik/I Returned As An FFF-Class Witch Doctor/Label/cover.jpg",
+      "description": "Sang protagonis Ma Jinsung sebentar lagi akan menyelesaikan sebuah quest di dalam game Demon King Raid Tapi dia dikhianati dan ditinggalkan oleh rekan setimnya Di saat dia berpikir kalau semuanya sudah berakhir dia ditarik oleh suara aneh d"
     },
     {
       "title": "Juvenile Offender",
       "folder": "Juvenile Offender",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "6e623a27-257b-4a31-a797-c04dd9aceba6",
       "cover": "api/komik/Juvenile Offender/Label/cover.jpg",
       "total_chapters": 83,
@@ -36207,19 +36225,26 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "martial arts",
-        "drama",
-        "seinen",
-        "psychological"
-      ]
+        "Action",
+        "Martial Arts",
+        "Drama",
+        "Seinen",
+        "Psychological"
+      ],
+      "slug": "juvenile-offender",
+      "source_url": "https://s1.shinigami.mx/series/6e623a27-257b-4a31-a797-c04dd9aceba6",
+      "status": "Ongoing",
+      "latest_chapter": 83,
+      "updated_at": "2026-12-26T14:31:45Z",
+      "cover_url": "api/komik/Juvenile Offender/Label/cover.jpg",
+      "description": "Hukum Korea Selatan yang seperti sampah Anak muda yang dipaksa menerima hukuman yang dia tidak lakukanAku akan memulai balas dendam"
     },
     {
       "title": "The Demonic Sect Master’s Secret Apprentice",
       "folder": "The Demonic Sect Master’s Secret Apprentice",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "cc733648-a57e-448f-82e8-5576b2b087f1",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1782468229767_5ra2my.jpg",
+      "cover": "api/Komik1/The Demonic Sect Master’s Secret Apprentice/Kode/cover.jpg",
       "total_chapters": 83,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -36229,20 +36254,26 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "ecchi",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Ecchi",
+        "Shounen"
+      ],
+      "slug": "the-demonic-sect-masters-secret-apprentice",
+      "source_url": "https://s1.shinigami.mx/series/cc733648-a57e-448f-82e8-5576b2b087f1",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:32:00Z",
+      "cover_url": "api/Komik1/The Demonic Sect Master’s Secret Apprentice/Kode/cover.jpg",
+      "description": "He Yun, yang dijual ke Istana Iblis Sembilan Nether saat dia masih muda, menjadi juru masak yang baik karena “kejujuran dan kerja kerasnya”. Dia tumbuh dengan aman dan dipaksa “dibatukkan” oleh pemimpin Istana Iblis Sembilan Nether di siang"
     },
     {
       "title": "The Genius Midfielder’s Pass Is Special",
       "folder": "The Genius Midfielder’s Pass Is Special",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "f3f71d2d-828a-4a82-ae42-0b43f204b57b",
-      "cover": "https://cdn.shinigami.gg/assets/image/e4e1008c-245b-4723-92ef-2b4ce8d7a647.jpg",
+      "cover": "api/komik/The Genius Midfielder’s Pass Is Special/Label/cover.jpg",
       "total_chapters": 83,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -36251,17 +36282,24 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "sports",
-        "action",
-        "fantasy"
-      ]
+        "Sports",
+        "Action",
+        "Fantasy"
+      ],
+      "slug": "the-genius-midfielders-pass-is-special",
+      "source_url": "https://s1.shinigami.mx/series/f3f71d2d-828a-4a82-ae42-0b43f204b57b",
+      "status": "Ongoing",
+      "latest_chapter": 83,
+      "updated_at": "2026-12-26T14:32:14Z",
+      "cover_url": "api/komik/The Genius Midfielder’s Pass Is Special/Label/cover.jpg",
+      "description": "Aku bisa melihatnya. Alur permainan yang tak bisa dilihat orang lain! Song Yujun, yang mencintai sepak bola lebih dari siapa pun, tiba-tiba terserang buta warna dan terpaksa berhenti dari olahraga itu. 15 tahun berlalu—dan ia menemui akhir "
     },
     {
       "title": "To Save Seven Villainesses, I Went Full Harem!",
       "folder": "To Save Seven Villainesses, I Went Full Harem!",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d729b3b3-4ee2-4301-b7b3-f3006db93037",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1768971815808_dhw61f.webp",
+      "cover": "api/komik/To Save Seven Villainesses, I Went Full Harem!/Label/cover.jpg",
       "total_chapters": 83,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -36270,13 +36308,20 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "shounen",
-        "wuxia"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Shounen",
+        "Wuxia"
+      ],
+      "slug": "to-save-seven-villainesses-i-went-full-harem",
+      "source_url": "https://s1.shinigami.mx/series/d729b3b3-4ee2-4301-b7b3-f3006db93037",
+      "status": "Ongoing",
+      "latest_chapter": 83,
+      "updated_at": "2026-12-26T14:32:30Z",
+      "cover_url": "api/komik/To Save Seven Villainesses, I Went Full Harem!/Label/cover.jpg",
+      "description": "Aku dipindahkan ke dalam Dunia Buku “Heavenly Origin Continent: I Alone Am Supreme,” atau lebih dikenal sebagai “Ketujuh Istriku adalah Villainess,” sebagai penjahat yang bakalan mati dalam 3 hari…! Namun, tiba-tiba aku mendapatkan System y"
     },
     {
       "manga_id": "cd277d36-4489-4437-89d9-d6e3e01094c9",
@@ -36318,9 +36363,9 @@
     {
       "title": "The Book Of Lagier",
       "folder": "The Book Of Lagier",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "56c0eb5e-2130-4da6-92be-ca7108bdee15",
-      "cover": "https://cdn.shinigami.gg/assets/cover/82818fcb80cc.jpeg",
+      "cover": "api/Komik1/The Book Of Lagier/Kode/cover.jpg",
       "total_chapters": 82,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -36329,12 +36374,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "supernatural"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural"
       ],
-      "latest_chapter": 83
+      "latest_chapter": 83,
+      "slug": "the-book-of-lagier",
+      "source_url": "https://s1.shinigami.mx/series/56c0eb5e-2130-4da6-92be-ca7108bdee15",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:32:58Z",
+      "cover_url": "api/Komik1/The Book Of Lagier/Kode/cover.jpg",
+      "description": "Suatu hari seorang manusia berani memanggil Raja Iblis Itu adalah serakah dan gemuk Pangeran Lagier Lou Jerlayla Rodwill Namun saat memanggil Raja Iblis dia melakukan kesalahan dalam prosesnya yang menyebabkan kematiannya Tubuh Lagier dibek"
     },
     {
       "title": "Damn Reincarnation",
@@ -36379,9 +36430,9 @@
     {
       "title": "Steel Covenant",
       "folder": "Steel Covenant",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "6a2495d7-01c8-4497-937f-791347e7965e",
-      "cover": "https://cdn.shinigami.gg/assets/image/05753808-654a-4eac-a8fa-e3c4f677f495.jpg",
+      "cover": "api/komik/Steel Covenant/Label/cover.jpg",
       "total_chapters": 82,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -36390,11 +36441,18 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "sci-fi"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "slug": "steel-covenant",
+      "source_url": "https://s1.shinigami.mx/series/6a2495d7-01c8-4497-937f-791347e7965e",
+      "status": "Ongoing",
+      "latest_chapter": 82,
+      "updated_at": "2026-12-26T14:32:44Z",
+      "cover_url": "api/komik/Steel Covenant/Label/cover.jpg",
+      "description": "Dari Author yang sama dengan Komik Legend of Star General Qiao An dari kelas khusus Battle Armor Academy gagal dalam ujian kecocokan Battle Armor dan diturunkan ke kelas logistik di Akademi Luar Tiga ratus tahun setelah kiamat dunia manusia"
     },
     {
       "title": "Summon The Demon, For I Am The Abyss",
@@ -36419,9 +36477,9 @@
     {
       "title": "The Healing Priest Of The Sun",
       "folder": "The Healing Priest Of The Sun",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ed4d93b2-d5bc-4bd0-9d63-aa13e220b560",
-      "cover": "https://cdn.shinigami.gg/assets/cover/dc2ec096af51.jpeg",
+      "cover": "api/Komik1/The Healing Priest Of The Sun/Kode/cover.jpg",
       "total_chapters": 82,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -36430,12 +36488,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
       ],
-      "latest_chapter": 82
+      "latest_chapter": 82,
+      "slug": "the-healing-priest-of-the-sun",
+      "source_url": "https://s1.shinigami.mx/series/ed4d93b2-d5bc-4bd0-9d63-aa13e220b560",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:33:15Z",
+      "cover_url": "api/Komik1/The Healing Priest Of The Sun/Kode/cover.jpg",
+      "description": "Alasan kenapa dia melakukan quest seperti itu bukan karena dia baik tapi karena dia penipu Kai melihat kembali ke orangorang yang berbicara di belakangnya dari kejauhan Aku penipu Apakah benarbenar salah bagiku untuk membantu mereka yang me"
     },
     {
       "manga_id": "bbac53f5-fe33-4e28-a0dd-bebebf98bc41",
@@ -53283,5 +53347,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T14:30:43Z"
+  "updated_at": "2026-12-26T14:33:27Z"
 }
