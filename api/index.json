@@ -21058,7 +21058,7 @@
       "folder": "The Crazy Villain Regains His Sanity",
       "source": "shinigami",
       "manga_id": "db0d7504-5e1f-4159-8966-84dfa07fb08f",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795921775518_gt75tj.jpg",
+      "cover": "api/Komik1/The Crazy Villain Regains His Sanity/Kode/cover.jpg",
       "total_chapters": 31,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -21067,14 +21067,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "drama",
-        "psychological"
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Psychological"
       ],
       "latest_chapter": 31,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T15:22:57Z",
+      "slug": "the-crazy-villain-regains-his-sanity",
+      "source_url": "https://s1.shinigami.mx/series/db0d7504-5e1f-4159-8966-84dfa07fb08f",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Crazy Villain Regains His Sanity/Kode/cover.jpg",
+      "description": "Kembalinya seorang villain penghancur dunia yang akhirnya sadar dari kegilaannya."
     },
     {
       "title": "Criminal Transfer Student",
@@ -22061,22 +22066,27 @@
       "folder": "The Genius Professor Wants To Take It Easy",
       "source": "shinigami",
       "manga_id": "a6dfca2a-2fde-414a-b28e-a8bc7492e69d",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795912341351_q1h4c0.jpg",
+      "cover": "api/Komik1/The Genius Professor Wants To Take It Easy/Kode/cover.jpg",
       "total_chapters": 32,
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 32,
-      "updated_at": "2026-12-25T21:08:09Z",
+      "updated_at": "2026-12-26T15:22:37Z",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "isekai"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Isekai"
+      ],
+      "slug": "the-genius-professor-wants-to-take-it-easy",
+      "source_url": "https://s1.shinigami.mx/series/a6dfca2a-2fde-414a-b28e-a8bc7492e69d",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Genius Professor Wants To Take It Easy/Kode/cover.jpg",
+      "description": "\\[Dari Author \\<Dr. Player>] Lahir dalam kemiskinan, sang protagonis telah melalui berbagai kesulitan hidup hingga menjadi ahli penjualan ulung dan dijuluki \"King Of Groveling\". Impiannya? Pensiun dini dan menikmati hidup yang nyaman. Namun"
     },
     {
       "title": "Rebel of the Doomsday Academy",
@@ -48061,9 +48071,9 @@
     {
       "title": "Sandmancer Of The Scorched Desert",
       "folder": "Sandmancer Of The Scorched Desert",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "f977d47a-5f0b-45e8-a58e-20ced9359f8b",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795925649695_bil6ca.jpg",
+      "cover": "api/komik/Sandmancer Of The Scorched Desert/Label/cover.jpg",
       "total_chapters": 34,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -48072,20 +48082,27 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen",
-        "mystery"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen",
+        "Mystery"
+      ],
+      "slug": "sandmancer-of-the-scorched-desert",
+      "source_url": "https://s1.shinigami.mx/series/f977d47a-5f0b-45e8-a58e-20ced9359f8b",
+      "status": "Ongoing",
+      "latest_chapter": 33,
+      "updated_at": "2026-12-26T15:21:53Z",
+      "cover_url": "api/komik/Sandmancer Of The Scorched Desert/Label/cover.jpg",
+      "description": "\\[Oleh Author yang mengerjakan \\<Legend of the Northern Blade and Reaper of the Drifting Moon>! “Namaku Zeon. Senjataku adalah seluruh gurun.” Bumi telah diubah bentuknya secara paksa. Lautan menguap, dan daratan berubah menjadi pasir. Zeon"
     },
     {
       "title": "The Magic Theory of the Regressed Sword Saint",
       "folder": "The Magic Theory of the Regressed Sword Saint",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "25e56172-a5d0-4bbc-a3cf-a420b52c67d2",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1774597722843_f6nh1e.jpg",
+      "cover": "api/Komik1/The Magic Theory of the Regressed Sword Saint/Kode/cover.jpg",
       "total_chapters": 34,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -48095,12 +48112,18 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "the-magic-theory-of-the-regressed-sword-saint",
+      "source_url": "https://s1.shinigami.mx/series/25e56172-a5d0-4bbc-a3cf-a420b52c67d2",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:22:02Z",
+      "cover_url": "api/Komik1/The Magic Theory of the Regressed Sword Saint/Kode/cover.jpg",
+      "description": "Semua yang melawan monster pada akhirnya dipaksa untuk membuat pilihan. Salah satu jalan adalah jalan penyihir, yang menggunakan sihir yang mampu menciptakan keajaiban supranatural. Yang lainnya adalah jalan pendekar pedang, yang menguasai "
     },
     {
       "title": "The Return of the Scorned Genius",
@@ -48208,10 +48231,10 @@
     {
       "title": "Necromancer Becoming A God Starting With Skeleton Clone",
       "folder": "Necromancer Becoming A God Starting With Skeleton Clone",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "194ad6ff-16ab-4e46-aaad-74b43ca30f93",
       "cover": "api/komik/Necromancer Becoming A God Starting With Skeleton Clone/Label/cover.jpg",
-      "total_chapters": 33,
+      "total_chapters": 36,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -48219,10 +48242,17 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "slug": "necromancer-becoming-a-god-starting-with-skeleton-clone",
+      "source_url": "https://s1.shinigami.mx/series/194ad6ff-16ab-4e46-aaad-74b43ca30f93",
+      "status": "Ongoing",
+      "latest_chapter": 36,
+      "updated_at": "2026-12-26T15:22:13Z",
+      "cover_url": "api/komik/Necromancer Becoming A God Starting With Skeleton Clone/Label/cover.jpg",
+      "description": "Tokoh protagonis pria terbangun dengan profesi yang tampaknya tidak berguna, \"Undead Mage\".&#x20; Tetapi selama kebangkitannya, ia memperoleh klon kerangka dari dunia mayat hidup. Menggunakan klon kerangka tersebut, ia membunuh monster dan "
     },
     {
       "title": "Sicario",
@@ -48282,9 +48312,9 @@
     {
       "title": "The Sword Emperor’s Path To Namgung",
       "folder": "The Sword Emperor’s Path To Namgung",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "2c8603e7-2a86-41d3-8c86-a53d7e8e10a4",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785847581747_akqxu4.jpg",
+      "cover": "api/komik/The Sword Emperor’s Path To Namgung/Label/cover.jpg",
       "total_chapters": 33,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -48293,13 +48323,20 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "martial arts",
-        "murim",
-        "drama",
-        "historical",
-        "wuxia"
-      ]
+        "Action",
+        "Martial Arts",
+        "Murim",
+        "Drama",
+        "Historical",
+        "Wuxia"
+      ],
+      "slug": "the-sword-emperors-path-to-namgung",
+      "source_url": "https://s1.shinigami.mx/series/2c8603e7-2a86-41d3-8c86-a53d7e8e10a4",
+      "status": "Ongoing",
+      "latest_chapter": 33,
+      "updated_at": "2026-12-26T15:22:22Z",
+      "cover_url": "api/komik/The Sword Emperor’s Path To Namgung/Label/cover.jpg",
+      "description": "Dari author yang sama yang mengerjakan \\<Mount Hua Sect’s Genius Phantom Swordsman> dan studio yang mengerjakan \\<The Regressed Mercenary’s Machinations>. “Apa penyesalan adalah hal terakhir yang tersisa di atas pedang?” Nam Young-shin, Swo"
     },
     {
       "title": "Tiki-Taka",
@@ -48483,19 +48520,28 @@
       "manga_id": "3d5b4d4e-0793-41dc-9d41-96e390a57aa7",
       "title": "Teto X Egen",
       "folder": "Teto X Egen",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1781074396764_r8tye8.jpg",
+      "cover": "api/komik/Teto X Egen/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Slice Of Life",
+        "Drama",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 32,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "teto-x-egen",
+      "source_url": "https://s1.shinigami.mx/series/3d5b4d4e-0793-41dc-9d41-96e390a57aa7",
+      "status": "Ongoing",
+      "latest_chapter": 32,
+      "updated_at": "2026-12-26T15:22:31Z",
+      "cover_url": "api/komik/Teto X Egen/Label/cover.jpg",
+      "description": "Haeseon, seorang “gadis Teto” yang bersemangat yang seluruh hidupnya berputar di sekitar karirnya, dan Seonho, seorang “pria Egen” yang pendiam yang tidak menginginkan apa-apa selain tinggal di rumah bersama kucingnya. Hidup di dunia yang s"
     },
     {
       "manga_id": "a6053ad2-808c-4690-b4af-62308bd2bbf8",
@@ -48653,7 +48699,7 @@
     {
       "title": "Murim’s Debt King",
       "folder": "Murim’s Debt King",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "a0ebc4cb-b9c5-4b71-a1c9-41193d2d67be",
       "cover": "api/komik/Murim’s Debt King/Label/cover.jpg",
       "total_chapters": 31,
@@ -48664,12 +48710,19 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama"
+      ],
+      "slug": "murims-debt-king",
+      "source_url": "https://s1.shinigami.mx/series/a0ebc4cb-b9c5-4b71-a1c9-41193d2d67be",
+      "status": "Ongoing",
+      "latest_chapter": 31,
+      "updated_at": "2026-12-26T15:22:48Z",
+      "cover_url": "api/komik/Murim’s Debt King/Label/cover.jpg",
+      "description": "Tempat di mana uang dibutuhkan untuk menempa satu pedang, untuk memberi makan dan pakaian kepada murid-muridmu—tidak, bahkan hanya untuk bernapas. Murim. Apa kau butuh uang? Apa peringkat kreditmu turun? Datanglah ke Bank Kontinental. Pinja"
     },
     {
       "title": "Reborn in a Cyber-Cultivation World I Fight My Way to the Top",
@@ -48734,9 +48787,9 @@
     {
       "title": "The Crimson Dragon Martial Emperor",
       "folder": "The Crimson Dragon Martial Emperor",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "dbc0c89d-060e-47ca-ac80-a2fe32567009",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795920431153_mwck6z.jpg",
+      "cover": "api/komik/The Crimson Dragon Martial Emperor/Label/cover.jpg",
       "total_chapters": 31,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -48745,12 +48798,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "murim"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Murim"
+      ],
+      "slug": "the-crimson-dragon-martial-emperor",
+      "source_url": "https://s1.shinigami.mx/series/dbc0c89d-060e-47ca-ac80-a2fe32567009",
+      "status": "Ongoing",
+      "latest_chapter": 30,
+      "updated_at": "2026-12-26T15:23:09Z",
+      "cover_url": "api/komik/The Crimson Dragon Martial Emperor/Label/cover.jpg",
+      "description": "Lee Hwan, Sang Kaisar Bela Diri Naga Merah (Crimson Dragon Martial Emperor), penguasa mutlak dunia murim. Berbekal kemampuan bela diri yang luar biasa, ia menyatukan seluruh dunia murim di bawah kekuasaannya.&#x20; Dan bahkan menetapkan pri"
     },
     {
       "title": "The Heavenly Demon’s Otherworld Livestream",
@@ -48800,9 +48860,9 @@
     {
       "title": "World's Strongest Punch",
       "folder": "World's Strongest Punch",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "c3a6bc9c-0b04-4d1c-bc90-8170aa0b02a6",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1786790468267_ya4gbc.jpg",
+      "cover": "api/komik/World's Strongest Punch/Label/cover.jpg",
       "total_chapters": 31,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -48811,13 +48871,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "martial arts",
-        "murim",
-        "historical"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Murim",
+        "Historical"
+      ],
+      "slug": "worlds-strongest-punch",
+      "source_url": "https://s1.shinigami.mx/series/c3a6bc9c-0b04-4d1c-bc90-8170aa0b02a6",
+      "status": "Ongoing",
+      "latest_chapter": 31,
+      "updated_at": "2026-12-26T15:23:19Z",
+      "cover_url": "api/komik/World's Strongest Punch/Label/cover.jpg",
+      "description": "Demi membalas dendam ayahnya, Jin Kwon mengasingkan diri untuk berlatih selama 10 tahun. Saat ia turun gunung, hal yang menunggunya adalah sebuah dunia yang bahkan lebih asing daripada musuhnya. Dunia *Murim* telah lenyap, dan dunia telah b"
     },
     {
       "folder": "Dark Summoner to Dekiteiru",
@@ -55445,5 +55512,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:21:44Z"
+  "updated_at": "2026-12-26T15:23:28Z"
 }
