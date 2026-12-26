@@ -2,7 +2,7 @@
   "manga_id": "d9b87c4f-0d94-46cb-8141-bdb15628c084",
   "title": "Who Let Him Cultivate Immortality!",
   "folder": "Who Let Him Cultivate Immortality!",
-  "cover": "api/komik/Who Let Him Cultivate Immortality!/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1781074570759_32bjcu.jpg",
   "country_id": "CN",
   "genres": [
     "comedy",
@@ -14,7 +14,7 @@
   ],
   "rating": "7",
   "description": "“Saya telah berulang kali menekankan bahwa suasana dunia kultivasi sudah bengkok – saya tidak membuatnya seperti itu,” kata Pendekar Pedang Lu Yang dalam sebuah wawancara pers, dengan penuh amarah. “Mereka bilang sejarah ditulis oleh para pemenang, jadi mengapa saya masih dituduh secara salah meskipun saya telah menang?” Sebuah parodi novel Kultivasi, mirip dengan Konosuba tetapi berlatar dunia Xianxia. Benar-benar permata tersembunyi bagi para pembaca, novel ini telah berada di Top 10 di Qidian (situs web tempat sebagian besar novel Tiongkok diunggah) selama 11 bulan berturut-turut, sejak awal tahun.",
-  "total_chapters": 43,
+  "total_chapters": 44,
   "chapters": [
     {
       "chapter_id": "b62fb72a-0d6d-4277-9144-5cc57764e5fc",
@@ -316,6 +316,15 @@
       "label": "Chapter 43",
       "folder": "cp43",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "6c6fce8c-ec8a-49d6-a704-b68f6b6a4a47",
+      "chapter_number": 44,
+      "label": "Chapter 44",
+      "folder": "cp44",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T06:08:48Z"
 }
