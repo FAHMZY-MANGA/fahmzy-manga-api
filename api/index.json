@@ -19417,7 +19417,7 @@
       "folder": "Highest Level Returnee",
       "source": "shinigami",
       "manga_id": "3c4dd22c-1b32-4f0a-96f0-3d8c2997862c",
-      "cover": "https://cdn.shinigami.gg/assets/cover/dec8da5ec647.jpeg",
+      "cover": "api/komik/Highest Level Returnee/Kode/cover.jpg",
       "total_chapters": 195,
       "base": "komik",
       "bucket": "komik",
@@ -19426,22 +19426,27 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "isekai"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Isekai"
       ],
       "latest_chapter": 200,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T13:07:32Z",
+      "slug": "highest-level-returnee",
+      "source_url": "https://s1.shinigami.mx/series/3c4dd22c-1b32-4f0a-96f0-3d8c2997862c",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Highest Level Returnee/Kode/cover.jpg",
+      "description": "120 juta orang menghilang di seluruh penjuru dunia Quest akhir dengan hadiah penyelesaian return dimulai Yoon SangHyuk menjadi orang pertama yang berhasil menyelesaiakan survival game terparah setelah 22 tahun sekarang orang yang dikenal te"
     },
     {
       "title": "I Became The Tyrant Of A Defense Game",
       "folder": "I Became The Tyrant Of A Defense Game",
       "source": "shinigami",
       "manga_id": "dbc2c8b5-11c3-49ce-a04d-b458f1d2c326",
-      "cover": "https://cdn.shinigami.gg/assets/cover/63e697d82f0e.jpeg",
+      "cover": "api/komik/I Became The Tyrant Of A Defense Game/Label/cover.jpg",
       "total_chapters": 195,
       "base": "komik",
       "bucket": "komik",
@@ -19450,7 +19455,19 @@
       "rating": "8.7",
       "kind": "Manhwa",
       "latest_chapter": 195,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T13:07:52Z",
+      "slug": "i-became-the-tyrant-of-a-defense-game",
+      "source_url": "https://s1.shinigami.mx/series/dbc2c8b5-11c3-49ce-a04d-b458f1d2c326",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "cover_url": "api/komik/I Became The Tyrant Of A Defense Game/Label/cover.jpg",
+      "description": "RPG Tower Defense Dungeon Attack! Aku Berhasil Menyelesaikan game yang belum pernah di selesaikan. Aku tiba-tiba pingsan dan terbangun di tempat yang tak dikenal. Ternyata aku telah masuk ke dalam game sampah super sulit ini. Aku akan menye"
     },
     {
       "title": "The Reincarnation of the Forbidden Archmage",
@@ -21075,16 +21092,29 @@
       "folder": "SSS-Level Paladin Who Breaks All Logic",
       "source": "shinigami",
       "manga_id": "b8326bf8-441e-4bd4-aa66-c7d588d8b57a",
-      "cover": "https://cdn.shinigami.gg/assets/cover/d37b80da55bc.jpeg",
+      "cover": "api/Komik1/SSS-Level Paladin Who Breaks All Logic/kode/cover.jpg",
       "total_chapters": 195,
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 195,
-      "updated_at": "2026-12-25T21:08:09Z",
+      "updated_at": "2026-12-26T13:08:14Z",
       "kode_dir": "kode",
       "country_id": "CN",
       "rating": "8.5",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "sss-level-paladin-who-breaks-all-logic",
+      "source_url": "https://s1.shinigami.mx/series/b8326bf8-441e-4bd4-aa66-c7d588d8b57a",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen",
+        "Isekai"
+      ],
+      "cover_url": "api/Komik1/SSS-Level Paladin Who Breaks All Logic/kode/cover.jpg",
+      "description": "Game Menjadi kenyataan monsters Mengamuk dan bencana magic semuanya harus memilih job mengubah job dan level up untuk menjadi yang terkuat tapi Zhou Yi yang tidak menarik perhatian terbangun sebagai S talent yang disebut Holy Angels Protect"
     },
     {
       "title": "Reincarnator",
@@ -21949,24 +21979,29 @@
       "folder": "The S-Classes That I Raised",
       "source": "shinigami",
       "manga_id": "06772959-757f-45e9-945d-d57086179454",
-      "cover": "https://cdn.shinigami.gg/assets/cover/b4fdbb5a21f5.jpeg",
+      "cover": "api/Komik1/The S-Classes That I Raised/Kode/cover.jpg",
       "total_chapters": 196,
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 194,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T13:07:06Z",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "7.4",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "the-s-classes-that-i-raised",
+      "source_url": "https://s1.shinigami.mx/series/06772959-757f-45e9-945d-d57086179454",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The S-Classes That I Raised/Kode/cover.jpg",
+      "description": "Seorang hunter Rank F Dia juga seseorang yang tidak berguna seorang Rank F yang menahan adiknya seorang Rank S yang luar biasa Title yang diberikan kepadaku yang sudah beregresi dari hidupku yang menyedihkan dan penuh penderitaan dan bahkan"
     },
     {
       "title": "Return Of The Mount Hua Sect",
@@ -22004,26 +22039,31 @@
       "folder": "Reincarnated as an Aristocrat with an Appraisal Skill",
       "source": "shinigami",
       "manga_id": "0fa1726b-6c1c-4bb9-954d-4b7551561434",
-      "cover": "https://cdn.shinigami.gg/assets/cover/cc5aec4a54ce.jpeg",
+      "cover": "api/Komik1/Reincarnated as an Aristocrat with an Appraisal Skill/Kode/cover.jpg",
       "total_chapters": 189,
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 187,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T13:09:50Z",
       "kode_dir": "Kode",
       "country_id": "JP",
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "comedy",
-        "slice of life",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen",
-        "isekai"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen",
+        "Isekai"
+      ],
+      "slug": "reincarnated-as-an-aristocrat-with-an-appraisal-skill",
+      "source_url": "https://s1.shinigami.mx/series/0fa1726b-6c1c-4bb9-954d-4b7551561434",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Reincarnated as an Aristocrat with an Appraisal Skill/Kode/cover.jpg",
+      "description": "Setelah bereinkarnasi Ars Louvent seharusnya hidup di dunia yang berbeda sebagai bangsawan lemah Baik kekuatan fisik dan kecerdasannya biasabiasa saja di kedua dunia tetapi di sini ia secara alami memiliki keterampilan yang disebut Penilaia"
     },
     {
       "title": "Kagurabachi",
@@ -26226,9 +26266,9 @@
     {
       "title": "Super God Gene",
       "folder": "Super God Gene",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "e61b2d87-cb31-45a4-8b34-41b067d2a945",
-      "cover": "https://cdn.shinigami.gg/assets/cover/6be158b494d7.jpeg",
+      "cover": "api/Komik1/Super God Gene/Kode/cover.jpg",
       "total_chapters": 192,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -26237,16 +26277,22 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "school life",
-        "sci-fi"
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "School Life",
+        "Sci-Fi"
       ],
-      "latest_chapter": 197
+      "latest_chapter": 197,
+      "slug": "super-god-gene",
+      "source_url": "https://s1.shinigami.mx/series/e61b2d87-cb31-45a4-8b34-41b067d2a945",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:09:02Z",
+      "cover_url": "api/Komik1/Super God Gene/Kode/cover.jpg",
+      "description": "Seperti yang telah diramalkan monster asing yang tak terhitung jumlahnya menyerbu dunia dengan memakannya manusia dapat memperoleh gen mereka Dengan ini umat manusia memulai era baru evolusi gen Hansen pendatang baru di tempat suci dianggap"
     },
     {
       "title": "World’s Strongest Troll (The Game’s Greatest Troll)",
@@ -26352,9 +26398,9 @@
     {
       "title": "The Heavenly Path Is Not Stupid",
       "folder": "The Heavenly Path Is Not Stupid",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "7276358b-caf5-47bb-a186-f1a008897949",
-      "cover": "https://cdn.shinigami.gg/assets/image/fda7bc22-1da2-4ae5-b31f-90e13d3bfc03.jpg",
+      "cover": "api/Komik1/The Heavenly Path Is Not Stupid/Kode/cover.jpg",
       "total_chapters": 194,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -26364,14 +26410,20 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "isekai",
-        "wuxia"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Isekai",
+        "Wuxia"
+      ],
+      "slug": "the-heavenly-path-is-not-stupid",
+      "source_url": "https://s1.shinigami.mx/series/7276358b-caf5-47bb-a186-f1a008897949",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:08:38Z",
+      "cover_url": "api/Komik1/The Heavenly Path Is Not Stupid/Kode/cover.jpg",
+      "description": "Heaven and earth are benevolent towards everything… Bullshit, I don’t agree with this! The former heavenly Dao was the villain, and the same heavenly Dao is full of slaughter and death! Watch me and how I straighten the yin and yang, reshap"
     },
     {
       "manga_id": "42f99962-7aa3-47e1-81d2-2fe2c047b432",
@@ -26380,16 +26432,28 @@
       "cover": "api/komik/Office Worker Who Sees Fate/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Slice Of Life",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Shounen"
       ],
       "rating": "8.8",
       "total_chapters": 191,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "office-worker-who-sees-fate",
+      "source_url": "https://s1.shinigami.mx/series/42f99962-7aa3-47e1-81d2-2fe2c047b432",
+      "status": "Ongoing",
+      "latest_chapter": 188,
+      "updated_at": "2026-12-26T13:09:26Z",
+      "cover_url": "api/komik/Office Worker Who Sees Fate/Label/cover.jpg",
+      "description": "Seorang anak yang lahir untuk menjadi dukun dan mengacaukan dunia Dia mencoba menjadi pekerja kantoran biasa agar tidak melepaskan keserakahannya dan menerima Tuhan Choi Younghoon yang melihat takdir melalui penerawangan dan taji Bisakah ka"
     },
     {
       "title": "Guard Pass",
@@ -26414,9 +26478,9 @@
     {
       "title": "Return of the Legend",
       "folder": "Return of the Legend",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "68b7c1f8-4310-435b-ba26-5198602d11a3",
-      "cover": "https://cdn.shinigami.gg/assets/cover/521fe0fe1cc7.jpeg",
+      "cover": "api/Komik1/Return of the Legend/Kode/cover.jpg",
       "total_chapters": 189,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -26425,16 +26489,22 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "historical"
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Historical"
       ],
-      "latest_chapter": 189
+      "latest_chapter": 189,
+      "slug": "return-of-the-legend",
+      "source_url": "https://s1.shinigami.mx/series/68b7c1f8-4310-435b-ba26-5198602d11a3",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:10:14Z",
+      "cover_url": "api/Komik1/Return of the Legend/Kode/cover.jpg",
+      "description": "Karena situasi seperti IMF kedua perusahaan keamanan tempat Jang Taesan bekerja bangkrut dan dia menjadi seorang pengangguran yang berkeliaran di sekitar Noryangjindong Dia kehilangan nyawanya menyelamatkan seorang siswa sekolah dasar yang "
     },
     {
       "title": "Tsuihou Sareta Tenshou Juu Kishi wa Game Chishiki de Musou Suru",
@@ -26468,9 +26538,9 @@
     {
       "title": "Taming Master",
       "folder": "Taming Master",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "2c6bce65-4c7c-46ba-8527-4d77f7233273",
-      "cover": "https://cdn.shinigami.gg/assets/cover/e269e007365d.webp",
+      "cover": "api/komik/Taming Master/Label/cover.jpg",
       "total_chapters": 188,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -26479,10 +26549,17 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "slug": "taming-master",
+      "source_url": "https://s1.shinigami.mx/series/2c6bce65-4c7c-46ba-8527-4d77f7233273",
+      "status": "Ongoing",
+      "latest_chapter": 188,
+      "updated_at": "2026-12-26T13:10:37Z",
+      "cover_url": "api/komik/Taming Master/Label/cover.jpg",
+      "description": "Game VR paling terkenal di dunia Kaillan Seorang pecandu game bersertifikat yang terkenal di dunia maya Ian Meskipun memiliki karakter Pemanah Level 93 di papan peringkat teratas Kaillan Ian memutuskan untuk menghapusnya meskipun semua oran"
     },
     {
       "title": "Legendary Youngest Son Of The Marquis House",
@@ -51493,5 +51570,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T13:06:46Z"
+  "updated_at": "2026-12-26T13:10:48Z"
 }
