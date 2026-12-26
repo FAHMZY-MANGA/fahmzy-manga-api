@@ -42385,9 +42385,9 @@
     {
       "title": "The Returnee’s Hidden Strategy Stream",
       "folder": "The Returnee’s Hidden Strategy Stream",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "6e8e7085-d16e-4380-acb1-ffb7071e670f",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1773496376993_gy6gap.webp",
+      "cover": "api/Komik1/The Returnee’s Hidden Strategy Stream/Kode/cover.jpg",
       "total_chapters": 52,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -42396,12 +42396,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "shounen"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen"
       ],
-      "latest_chapter": 52
+      "latest_chapter": 52,
+      "slug": "the-returnees-hidden-strategy-stream",
+      "source_url": "https://s1.shinigami.mx/series/6e8e7085-d16e-4380-acb1-ffb7071e670f",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:04:59Z",
+      "cover_url": "api/Komik1/The Returnee’s Hidden Strategy Stream/Kode/cover.jpg",
+      "description": "Sang protagonis, Hanbit diculik oleh seorang Dewi. Demi menemukan petunjuk untuk menyelamatkan dunia bernama 'Erfort', dia harus menjalani 55 kali siklus regresi, possession, dan reinkarnasi di dunia lain. Namun, mengalami 55 kali siklus te"
     },
     {
       "title": "VR Hero",
@@ -42571,7 +42577,7 @@
     {
       "title": "Playing The Perfect Fox-Eyed Villain",
       "folder": "Playing The Perfect Fox-Eyed Villain",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "533c8bc2-e48e-4492-ace0-ffaed04a92a7",
       "cover": "api/komik/Playing The Perfect Fox-Eyed Villain/Label/cover.jpg",
       "total_chapters": 51,
@@ -42582,20 +42588,27 @@
       "rating": "7.4",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "isekai",
-        "historical"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai",
+        "Historical"
+      ],
+      "slug": "playing-the-perfect-fox-eyed-villain",
+      "source_url": "https://s1.shinigami.mx/series/533c8bc2-e48e-4492-ace0-ffaed04a92a7",
+      "status": "Ongoing",
+      "latest_chapter": 51,
+      "updated_at": "2026-12-26T15:05:23Z",
+      "cover_url": "api/komik/Playing The Perfect Fox-Eyed Villain/Label/cover.jpg",
+      "description": "Seorang sosiopat gila, Monster yang memakai kulit manusia, Iblis dari garis depan utara, dan Eksekutor yang menyeringai. Aku harus bersikap layaknya seperti Julian, Karakter bermata-rubah gila yang ditakuti oleh seluruh kekaisaran. [Charact"
     },
     {
       "title": "The Sword God From A Fallen World",
       "folder": "The Sword God From A Fallen World",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d030ba79-95a2-4e1e-998e-af9a92bc340d",
-      "cover": "https://cdn.shinigami.gg/assets/image/2fb7b7c4-135b-402b-b53c-570198e381e1.jpg",
+      "cover": "api/komik/The Sword God From A Fallen World/Label/cover.jpg",
       "total_chapters": 51,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -42604,20 +42617,27 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Isekai"
+      ],
+      "slug": "the-sword-god-from-a-fallen-world",
+      "source_url": "https://s1.shinigami.mx/series/d030ba79-95a2-4e1e-998e-af9a92bc340d",
+      "status": "Completed",
+      "latest_chapter": 51,
+      "updated_at": "2026-12-26T15:05:34Z",
+      "cover_url": "api/komik/The Sword God From A Fallen World/Label/cover.jpg",
+      "description": "Dunia telah berakhir. Sebuah alam yang dilahap oleh kematian dan keputusasaan. Dan pria yang bertarung hingga akhir—Dewa Pedang, Karserian Le Vandein. Namun seolah dituntun oleh takdir, sebuah gerbang menuju dunia lain terbuka. Di baliknya "
     },
     {
       "title": "World-Saving Is A Skill",
       "folder": "World-Saving Is A Skill",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d3df9d07-5f48-4f39-8f02-f257be6623df",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1772287177783_yhu0g4.jpg",
+      "cover": "api/komik/World-Saving Is A Skill/Label/cover.jpg",
       "total_chapters": 51,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -42626,12 +42646,19 @@
       "rating": "7.6",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "world-saving-is-a-skill",
+      "source_url": "https://s1.shinigami.mx/series/d3df9d07-5f48-4f39-8f02-f257be6623df",
+      "status": "Ongoing",
+      "latest_chapter": 49,
+      "updated_at": "2026-12-26T15:05:45Z",
+      "cover_url": "api/komik/World-Saving Is A Skill/Label/cover.jpg",
+      "description": "\\[Dari studio yang mengerjakan The Return of the Crazy Demon, Absolute Regression, Surviving as a Genius on Borrowed Time, dan masih banyak lagi!] Aku telah menyelamatkan dunia lain… namun saat kembali, Bumi justru berada dalam kekacauan ya"
     },
     {
       "folder": "Haimiya-senpai wa Kowakute Kawaii",
@@ -42688,9 +42715,9 @@
     {
       "title": "Only I Have An EX-Grade Summon",
       "folder": "Only I Have An EX-Grade Summon",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "727a1e2e-73e9-4a21-a948-2ad2568243d3",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795918699494_7ya9p3.jpg",
+      "cover": "api/komik/Only I Have An EX-Grade Summon/kode/cover.jpg",
       "total_chapters": 51,
       "base": "komik",
       "bucket": "komik",
@@ -42698,7 +42725,21 @@
       "country_id": "KR",
       "rating": "8.5",
       "kind": "Manhwa",
-      "latest_chapter": 51
+      "latest_chapter": 51,
+      "slug": "only-i-have-an-ex-grade-summon",
+      "source_url": "https://s1.shinigami.mx/series/727a1e2e-73e9-4a21-a948-2ad2568243d3",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Mystery"
+      ],
+      "updated_at": "2026-12-26T15:05:11Z",
+      "cover_url": "api/komik/Only I Have An EX-Grade Summon/kode/cover.jpg",
+      "description": "Makhluk yang dipanggil memiliki peringkat, dari rank F terendah hingga peringkat S tertinggi... tetapi ada yang aneh. “Mengapa makhluk panggilanku EX-Rank?”"
     },
     {
       "title": "What Can I Do Alone",
@@ -42832,7 +42873,7 @@
     {
       "title": "I Robbed The Storehouse Of The God",
       "folder": "I Robbed The Storehouse Of The God",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "41fd297f-0f67-48ac-a1d1-a22c08f43c85",
       "cover": "api/komik/I Robbed The Storehouse Of The God/Label/cover.jpg",
       "total_chapters": 50,
@@ -42843,11 +42884,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "i-robbed-the-storehouse-of-the-god",
+      "source_url": "https://s1.shinigami.mx/series/41fd297f-0f67-48ac-a1d1-a22c08f43c85",
+      "status": "Ongoing",
+      "latest_chapter": 50,
+      "updated_at": "2026-12-26T15:06:02Z",
+      "cover_url": "api/komik/I Robbed The Storehouse Of The God/Label/cover.jpg",
+      "description": "Kedamaian Menara dihancurkan oleh penjajah Luar dan Perang Besar Dewa dan Iblis yang mengarah pada kepunahan umat manusia Di tengah itu semua satusatunya yang selamat Jeong Sewoon memulai misi untuk membatalkan semuanya Dia menemukan Kubah "
     },
     {
       "title": "Invincible Territory",
@@ -42875,7 +42923,7 @@
     {
       "title": "I’ll Be a Villain in This Life",
       "folder": "I’ll Be a Villain in This Life",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "7ec4abda-3819-4b2f-802d-9925240e39aa",
       "cover": "api/komik/I’ll Be a Villain in This Life/Label/cover.jpg",
       "total_chapters": 50,
@@ -42886,16 +42934,23 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "drama",
-        "supernatural",
-        "crime"
-      ]
+        "Action",
+        "Drama",
+        "Supernatural",
+        "Crime"
+      ],
+      "slug": "ill-be-a-villain-in-this-life",
+      "source_url": "https://s1.shinigami.mx/series/7ec4abda-3819-4b2f-802d-9925240e39aa",
+      "status": "Ongoing",
+      "latest_chapter": 50,
+      "updated_at": "2026-12-26T15:06:14Z",
+      "cover_url": "api/komik/I’ll Be a Villain in This Life/Label/cover.jpg",
+      "description": "Lee Joohyuk Seorang detektif menyamar yang sudah menyusup ke dalam perusahaan gangster DG Group selama 15 tahun Dia naik ke puncak organisasi dan berencana menguak kejahatan DG Group kepada dunia guna menghancurkan mereka Selamat tinggal Id"
     },
     {
       "title": "I’m a Max Level Regressor",
       "folder": "I’m a Max Level Regressor",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "e163986d-a3ae-45b8-8e18-898c869d198a",
       "cover": "api/komik/I’m a Max Level Regressor/Label/cover.jpg",
       "total_chapters": 50,
@@ -42906,11 +42961,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "im-a-max-level-regressor",
+      "source_url": "https://s1.shinigami.mx/series/e163986d-a3ae-45b8-8e18-898c869d198a",
+      "status": "Ongoing",
+      "latest_chapter": 50,
+      "updated_at": "2026-12-26T15:06:25Z",
+      "cover_url": "api/komik/I’m a Max Level Regressor/Label/cover.jpg",
+      "description": "Setelah bertahun-tahun menjadi anggota “Sembilan Jalan,” saya telah berkeliling dunia untuk mencegah bencana besar yang bisa menghancurkan dunia. Akhirnya, pensiun yang saya impikan selama ini sudah di depan mata. Di usia 56 tahun, saya sud"
     },
     {
       "title": "Martial Streamer",
@@ -42938,9 +43000,9 @@
     {
       "title": "Monsters",
       "folder": "Monsters",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "2888d194-667c-4177-9ba0-17669f836148",
-      "cover": "https://cdn.shinigami.gg/assets/cover/677b5afecb1d.jpeg",
+      "cover": "api/komik/Monsters/Kode/cover.jpg",
       "total_chapters": 50,
       "base": "komik",
       "bucket": "komik",
@@ -42949,18 +43011,24 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "sci-fi"
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Sci-Fi"
       ],
-      "latest_chapter": 50
+      "latest_chapter": 50,
+      "slug": "monsters",
+      "source_url": "https://s1.shinigami.mx/series/2888d194-667c-4177-9ba0-17669f836148",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:06:36Z",
+      "cover_url": "api/komik/Monsters/Kode/cover.jpg",
+      "description": "Darah Monster di nadinya meledak ketika dia bangun dari kematian Monster yang hanya ada dalam dongeng muncul di tengah kota pada abad ke21 menghancurkan bangunan dan membahayakan manusia Sekelompok manusia dengan kemampuan luar biasa melawa"
     },
     {
       "title": "Office Worker in the Ice Age Apocalypse",
       "folder": "Office Worker in the Ice Age Apocalypse",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "e4192c67-497d-4b10-97c9-aa60e1e4b433",
       "cover": "api/komik/Office Worker in the Ice Age Apocalypse/Label/cover.jpg",
       "total_chapters": 50,
@@ -42971,11 +43039,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "drama",
-        "horror",
-        "supernatural"
-      ]
+        "Action",
+        "Drama",
+        "Horror",
+        "Supernatural"
+      ],
+      "slug": "office-worker-in-the-ice-age-apocalypse",
+      "source_url": "https://s1.shinigami.mx/series/e4192c67-497d-4b10-97c9-aa60e1e4b433",
+      "status": "Ongoing",
+      "latest_chapter": 50,
+      "updated_at": "2026-12-26T15:06:48Z",
+      "cover_url": "api/komik/Office Worker in the Ice Age Apocalypse/Label/cover.jpg",
+      "description": "Hari itu pertengahan musim panas di bulan Juni, aku bekerja seperti biasa, menahan stres akibat ledakan amarah bosku yang sudah jadi kebiasaannya. Tiba-tiba, sebuah jendela status muncul di depanku, dan kata ‘Zombie’ langsung menarik perhat"
     },
     {
       "title": "Overbearing Tyrant",
@@ -54678,12 +54753,12 @@
       "is_new": true
     }
   ],
-  "total": 2459,
+  "total": 2447,
   "total_komik": 2293,
   "buckets": [
     "komik",
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:04:49Z"
+  "updated_at": "2026-12-26T15:06:58Z"
 }
