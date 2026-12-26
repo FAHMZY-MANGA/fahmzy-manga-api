@@ -26250,16 +26250,32 @@
     {
       "title": "Player Who Returned 10,000 Years Later",
       "folder": "Player Who Returned 10,000 Years Later",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "d15c374a-4b0a-496b-81a3-359980acd081",
       "cover": "api/komik/Player Who Returned 10,000 Years Later/Label/cover.jpg",
-      "total_chapters": 171,
+      "total_chapters": 172,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "8.8",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "player-who-returned-10-000-years-later",
+      "source_url": "https://s1.shinigami.mx/series/d15c374a-4b0a-496b-81a3-359980acd081",
+      "status": "Ongoing",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "latest_chapter": 171,
+      "updated_at": "2026-12-26T12:03:45Z",
+      "cover_url": "api/komik/Player Who Returned 10,000 Years Later/Label/cover.jpg",
+      "description": "Dari Studio yang sama Dengan Damn Reincarnation Suatu Hari Ia Mendapati Dirinya Terjebak di dalam Neraka Namun Dia memiliki Tekad yang kuat Dan Kekuatan yang Kuat pula Setelah 9999 tahun Berlalu Ia telah Menyerap Jutaan Demon Dalam Dirinya "
     },
     {
       "title": "Kill The Dragon",
@@ -26520,15 +26536,31 @@
       "manga_id": "978d1c2c-a3ca-41aa-ae32-72cb5ea79a02",
       "title": "The Indomitable Martial King",
       "folder": "The Indomitable Martial King",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795923106124_vb0vq3.jpg",
+      "cover": "api/komik/The Indomitable Martial King/Label/cover.jpg",
       "country_id": "KR",
       "rating": "8.5",
-      "total_chapters": 165,
-      "source": "Komik1",
+      "total_chapters": 166,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-indomitable-martial-king",
+      "source_url": "https://s1.shinigami.mx/series/978d1c2c-a3ca-41aa-ae32-72cb5ea79a02",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural"
+      ],
+      "latest_chapter": 165,
+      "updated_at": "2026-12-26T12:04:06Z",
+      "cover_url": "api/komik/The Indomitable Martial King/Label/cover.jpg",
+      "description": "Dari studio yang membawakanmu Solo Leveling dan Revenge of the IronBlooded Sword Hound dan masih banyak lagi dan Penulis yang Sama yang membawakanm Survival Story of a Sword King in a Fantasy World Di sebuah dunia tempat manusia menjual dan"
     },
     {
       "manga_id": "2117a402-4b65-479b-9e2f-400537016127",
@@ -26607,10 +26639,10 @@
     {
       "title": "Study Group",
       "folder": "Study Group",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "823c3ea0-0290-4e72-ab0f-87ca2f2f917c",
-      "cover": "https://cdn.shinigami.gg/assets/cover/b85cc8b521e7.webp",
-      "total_chapters": 162,
+      "cover": "api/komik/Study Group/Label/cover.jpg",
+      "total_chapters": 163,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -26618,12 +26650,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "martial arts",
-        "drama",
-        "school life"
-      ]
+        "Comedy",
+        "Action",
+        "Martial Arts",
+        "Drama",
+        "School Life"
+      ],
+      "slug": "study-group",
+      "source_url": "https://s1.shinigami.mx/series/823c3ea0-0290-4e72-ab0f-87ca2f2f917c",
+      "status": "Ongoing",
+      "latest_chapter": 352,
+      "updated_at": "2026-12-26T12:04:48Z",
+      "cover_url": "api/komik/Study Group/Label/cover.jpg",
+      "description": "Bercerita tentang Gamin yang berusaha membentuk sebuah Kelompok Belajar namun tidak semudah yang diperkirakannya karena dia harus berhadapan dengan banyak sekali tantangan dan hambatannya Bagaimana kisahnya dalam menghadapi preman di sekola"
     },
     {
       "title": "The Newbie Is Too Strong",
@@ -26647,17 +26686,30 @@
     {
       "title": "Killer Peter",
       "folder": "Killer Peter",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "9397481d-89f0-468b-a60e-01ee5eec1d59",
-      "cover": "https://cdn.shinigami.gg/assets/cover/a1707de1a50a.jpeg",
-      "total_chapters": 163,
+      "cover": "api/komik/Killer Peter/kode/cover.jpg",
+      "total_chapters": 164,
       "base": "komik",
       "bucket": "komik",
-      "latest_chapter": 161,
+      "latest_chapter": 162,
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "7.5",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "killer-peter",
+      "source_url": "https://s1.shinigami.mx/series/9397481d-89f0-468b-a60e-01ee5eec1d59",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Drama",
+        "Supernatural",
+        "Shounen",
+        "Crime"
+      ],
+      "updated_at": "2026-12-26T12:04:27Z",
+      "cover_url": "api/komik/Killer Peter/kode/cover.jpg",
+      "description": "Kolaborasi dari author White Blood Im Lina dan How to Fight Kim Jeonghyun Si Pembunuh Tua yang dikhianati telah kembali Namun tidak ada yang mengenaliku Kalau begitu akulah yang terkuat"
     },
     {
       "title": "The Count’s Youngest Son Is A Player!",
@@ -26783,17 +26835,32 @@
     {
       "title": "Solo Farming In The Tower",
       "folder": "Solo Farming In The Tower",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "977f5c96-a759-454f-9859-ebf63067a100",
-      "cover": "https://cdn.shinigami.gg/assets/cover/855832273468.jpeg",
-      "total_chapters": 160,
+      "cover": "api/Komik1/Solo Farming In The Tower/kode/cover.jpg",
+      "total_chapters": 161,
       "base": "Komik1",
       "bucket": "Komik1",
-      "latest_chapter": 157,
+      "latest_chapter": 158,
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "8.8",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "solo-farming-in-the-tower",
+      "source_url": "https://s1.shinigami.mx/series/977f5c96-a759-454f-9859-ebf63067a100",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "updated_at": "2026-12-26T12:05:10Z",
+      "cover_url": "api/Komik1/Solo Farming In The Tower/kode/cover.jpg",
+      "description": "Suatu hari sebuah menara misterius tibatiba muncul di kota Orangorang memutuskan untuk menyebutnya penjara bawah tanah dan meskipun penuh dengan medan terjal dan monster berbahaya itu juga merupakan tanah peluang tempat harta karun yang tak"
     },
     {
       "title": "God-level Assassin, I’m the Shadow",
@@ -27109,10 +27176,10 @@
     {
       "title": "Reborn as The Heavenly Demon",
       "folder": "Reborn as The Heavenly Demon",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "7eaf3a89-1dd8-4fb6-bb48-5b466d8d442a",
-      "cover": "https://cdn.shinigami.gg/assets/cover/b28fcbfdfec3.jpeg",
-      "total_chapters": 151,
+      "cover": "api/komik/Reborn as The Heavenly Demon/Label/cover.jpg",
+      "total_chapters": 152,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -27120,16 +27187,23 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "supernatural",
-        "psychological",
-        "historical",
-        "wuxia"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Psychological",
+        "Historical",
+        "Wuxia"
+      ],
+      "slug": "reborn-as-the-heavenly-demon",
+      "source_url": "https://s1.shinigami.mx/series/7eaf3a89-1dd8-4fb6-bb48-5b466d8d442a",
+      "status": "Ongoing",
+      "latest_chapter": 152,
+      "updated_at": "2026-12-26T12:05:31Z",
+      "cover_url": "api/komik/Reborn as The Heavenly Demon/Label/cover.jpg",
+      "description": "Tian Hejin orang yang lebih dikenal sebagai IronBlooded Alliance Leader terbangun di dalam tubuh Bi Liduan seorang aib keluarga Hobinya adalah berjudi dan dia sudah dikurung di dalam gudang cukup lama Hanya dalam semalam Tian Hejin yang dia"
     },
     {
       "title": "Reincarnated Escort Warrior",
@@ -27364,10 +27438,10 @@
     {
       "title": "My Exclusive Tower Guide",
       "folder": "My Exclusive Tower Guide",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "144e8335-df1e-4bd2-877c-15e4042d362d",
       "cover": "api/komik/My Exclusive Tower Guide/Label/cover.jpg",
-      "total_chapters": 149,
+      "total_chapters": 150,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -27375,12 +27449,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "supernatural"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Supernatural"
+      ],
+      "slug": "my-exclusive-tower-guide",
+      "source_url": "https://s1.shinigami.mx/series/144e8335-df1e-4bd2-877c-15e4042d362d",
+      "status": "Ongoing",
+      "latest_chapter": 150,
+      "updated_at": "2026-12-26T12:06:14Z",
+      "cover_url": "api/komik/My Exclusive Tower Guide/Label/cover.jpg",
+      "description": "Panduan mana yang akan Anda gunakan Sebuah pesan misterius datang kepadaku pada hari yang sama ketika akhir dunia menimpa kita dan permainan bertahan hidup dimulai Menara yang membuat manusia tidak percaya satu sama lain memicu perkelahian "
     },
     {
       "title": "The Constellations Are My Disciples",
@@ -27452,25 +27533,31 @@
     {
       "title": "Tensei Shitara Slime Datta Ken",
       "folder": "Tensei Shitara Slime Datta Ken",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "fb9be087-b8b4-4a26-b088-58fbc7cfce49",
-      "cover": "https://cdn.shinigami.gg/assets/cover/7fb4091c577c.jpeg",
-      "total_chapters": 150,
+      "cover": "api/Komik1/Tensei Shitara Slime Datta Ken/Kode/cover.jpg",
+      "total_chapters": 151,
       "base": "Komik1",
       "bucket": "Komik1",
-      "latest_chapter": 148,
+      "latest_chapter": 149,
       "kode_dir": "Kode",
       "country_id": "JP",
       "rating": "9",
       "kind": "Manga",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "isekai"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "tensei-shitara-slime-datta-ken",
+      "source_url": "https://s1.shinigami.mx/series/fb9be087-b8b4-4a26-b088-58fbc7cfce49",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T12:05:52Z",
+      "cover_url": "api/Komik1/Tensei Shitara Slime Datta Ken/Kode/cover.jpg",
+      "description": "Pekerja korporat Satoru Mikami meninggal setelah ditikam secara brutal dalam suatu perampokan"
     },
     {
       "manga_id": "59f662a9-6fb2-45ac-9d24-387b128e2d91",
@@ -27957,10 +28044,10 @@
     {
       "title": "Margrave’s Bastard Son Was The Emperor",
       "folder": "Margrave’s Bastard Son Was The Emperor",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "463de08c-44fe-4292-9d0d-d44c9e5e67f0",
       "cover": "api/komik/Margrave’s Bastard Son Was The Emperor/Label/cover.jpg",
-      "total_chapters": 139,
+      "total_chapters": 140,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -27968,12 +28055,19 @@
       "rating": "8.4",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "tragedy",
-        "historical"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Tragedy",
+        "Historical"
+      ],
+      "slug": "margraves-bastard-son-was-the-emperor",
+      "source_url": "https://s1.shinigami.mx/series/463de08c-44fe-4292-9d0d-d44c9e5e67f0",
+      "status": "Ongoing",
+      "latest_chapter": 139,
+      "updated_at": "2026-12-26T12:06:34Z",
+      "cover_url": "api/komik/Margrave’s Bastard Son Was The Emperor/Label/cover.jpg",
+      "description": "Dari studio yang mengerjakan SSSclass Suicide Hunter Seorang kaisar yang tewas secara tidak adil menjadi seorang anak haram yang malang Ian seorang wizard dari kekaisaran Variel menjadi kaisar di usia yang muda namun dia dipenjara akibat pe"
     },
     {
       "title": "Reincarnation Of The Veteran Soldier",
@@ -28382,16 +28476,28 @@
       "cover": "api/komik/Invincible After Shocking My Empress Wife/Label/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Isekai",
+        "Wuxia"
       ],
       "rating": "7.5",
-      "total_chapters": 131,
-      "source": "komik",
+      "total_chapters": 132,
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "invincible-after-shocking-my-empress-wife",
+      "source_url": "https://s1.shinigami.mx/series/93799d56-7611-4de3-be74-05cea259195a",
+      "status": "Ongoing",
+      "latest_chapter": 132,
+      "updated_at": "2026-12-26T12:06:53Z",
+      "cover_url": "api/komik/Invincible After Shocking My Empress Wife/Label/cover.jpg",
+      "description": "Ning Tian datang ke Dunia Tianxuan sebagai orang yang tidak berguna, tetapi entah bagaimana dia berhasil masuk ke kamar Permaisuri dan Permaisuri Luo yang sangat cantik berencana untuk menikah dengannya malam ini?! Terkejut! Sistem diaktifk"
     },
     {
       "manga_id": "acfe5d90-ef3d-4be8-80b1-86f706f82c4b",
@@ -50218,5 +50324,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T12:03:31Z"
+  "updated_at": "2026-12-26T12:07:04Z"
 }
