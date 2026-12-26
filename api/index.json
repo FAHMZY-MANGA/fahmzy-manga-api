@@ -19573,16 +19573,27 @@
       "folder": "Helmut The Forsaken Child",
       "source": "shinigami",
       "manga_id": "4f2f2720-15ed-460e-aa2b-45d6353de3b7",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795912540027_mra90e.jpg",
+      "cover": "api/komik/Helmut The Forsaken Child/kode/cover.jpg",
       "total_chapters": 146,
-      "updated_at": "2026-12-26T05:07:12Z",
+      "updated_at": "2026-12-26T13:31:39Z",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 146,
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "8.5",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "helmut-the-forsaken-child",
+      "source_url": "https://s1.shinigami.mx/series/4f2f2720-15ed-460e-aa2b-45d6353de3b7",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "cover_url": "api/komik/Helmut The Forsaken Child/kode/cover.jpg",
+      "description": "Dari studio Player Who Cant Level Up Helmut adalah seorang anak yang telah ditinggalkan di Hutan Demonic Beast saat lahir Dibesarkan oleh Demonic Beast manusia pertama yang dia temui adalah Sword Saint Darien Helmut Tak menyadari Kalau pert"
     },
     {
       "title": "Overpowered Sword",
@@ -22110,26 +22121,31 @@
       "folder": "Kagurabachi",
       "source": "shinigami",
       "manga_id": "060dc935-1a69-4561-bd83-184578a404b0",
-      "cover": "https://cdn.shinigami.gg/assets/cover/8afa61da1057.jpeg",
+      "cover": "api/komik/Kagurabachi/Kode/cover.jpg",
       "total_chapters": 147,
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 143,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T13:30:20Z",
       "kode_dir": "Kode",
       "country_id": "JP",
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "drama",
-        "supernatural",
-        "tragedy",
-        "mystery",
-        "crime"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Drama",
+        "Supernatural",
+        "Tragedy",
+        "Mystery",
+        "Crime"
+      ],
+      "slug": "kagurabachi",
+      "source_url": "https://s1.shinigami.mx/series/060dc935-1a69-4561-bd83-184578a404b0",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Kagurabachi/Kode/cover.jpg",
+      "description": "Mantan murid penempa pedang menempuh jalan penuh darah untuk melawan gengster penyihir yang telah menguasai kota"
     },
     {
       "title": "The Last All-Knowing Man Collected Trillions of Stuff from Day One",
@@ -28688,9 +28704,9 @@
     {
       "title": "Seoul Station Necromancer",
       "folder": "Seoul Station Necromancer",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "6af85dfd-d377-4292-aa60-6c001c4f7d3e",
-      "cover": "https://cdn.shinigami.gg/assets/cover/a9dfdbee7e9d.jpeg",
+      "cover": "api/Komik1/Seoul Station Necromancer/Kode/cover.jpg",
       "total_chapters": 147,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -28700,11 +28716,17 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "supernatural"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "slug": "seoul-station-necromancer",
+      "source_url": "https://s1.shinigami.mx/series/6af85dfd-d377-4292-aa60-6c001c4f7d3e",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:31:02Z",
+      "cover_url": "api/Komik1/Seoul Station Necromancer/Kode/cover.jpg",
+      "description": "Anda telah memasuki ruang bawah tanah di Pintu Keluar Pertama Stasiun Gwachun Ketika mantan siswa sekolah menengah Kang Woojin menemukan dirinya kembali ke Bumi setelah secara paksa dipanggil ke planet asing selama 20 tahun ia segera menemu"
     },
     {
       "title": "I Can Summon God",
@@ -28783,9 +28805,9 @@
     {
       "title": "The Constellations Are My Disciples",
       "folder": "The Constellations Are My Disciples",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "4a487647-ebb5-40b6-a849-e5b2976df32b",
-      "cover": "https://cdn.shinigami.gg/assets/cover/d4182d1a81c2.jpeg",
+      "cover": "api/komik/The Constellations Are My Disciples/Label/cover.jpg",
       "total_chapters": 149,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -28794,19 +28816,26 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "school life"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "School Life"
+      ],
+      "slug": "the-constellations-are-my-disciples",
+      "source_url": "https://s1.shinigami.mx/series/4a487647-ebb5-40b6-a849-e5b2976df32b",
+      "status": "Ongoing",
+      "latest_chapter": 149,
+      "updated_at": "2026-12-26T13:29:42Z",
+      "cover_url": "api/komik/The Constellations Are My Disciples/Label/cover.jpg",
+      "description": "300 tahun yang lalu Martial God Kim HyunOh mengalahkan Barche bos dari Tower of Desturction Kim HyunOh seharusnya sudah mati bersama dengan hancurnya Tower of Destruction Namun setelah 300 tahun dia kembali hidup sebagai bocah 17 tahun bern"
     },
     {
       "title": "The Mysterious World’s Greatest Martial Artist Little Prince",
       "folder": "The Mysterious World’s Greatest Martial Artist Little Prince",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "cf2c587a-55bf-455c-a5a0-4de75c237e4c",
-      "cover": "https://cdn.shinigami.gg/assets/cover/2e41e259d9d7.webp",
+      "cover": "api/komik/The Mysterious World’s Greatest Martial Artist Little Prince/Label/cover.jpg",
       "total_chapters": 149,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -28815,21 +28844,28 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "shounen",
-        "wuxia"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Shounen",
+        "Wuxia"
+      ],
+      "slug": "the-mysterious-worlds-greatest-martial-artist-little-prince",
+      "source_url": "https://s1.shinigami.mx/series/cf2c587a-55bf-455c-a5a0-4de75c237e4c",
+      "status": "Ongoing",
+      "latest_chapter": 149,
+      "updated_at": "2026-12-26T13:30:00Z",
+      "cover_url": "api/komik/The Mysterious World’s Greatest Martial Artist Little Prince/Label/cover.jpg",
+      "description": "Sekte Madorim yang pernah besar telah jatuh pada masamasa sulit setelah terlibat dalam Perang Besar Surga Pemimpin Tertinggi sekte ini JuRin kini dihadapkan pada kembalinya cucu lakilakinya yang telah lama hilang putra dari putrinya yang te"
     },
     {
       "title": "Medical Return",
       "folder": "Medical Return",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "d8160605-55ec-4b2b-a099-c898b9892584",
-      "cover": "https://cdn.shinigami.gg/assets/cover/192f0d9aaba2.jpeg",
+      "cover": "api/komik/Medical Return/Kode/cover.jpg",
       "total_chapters": 149,
       "base": "komik",
       "bucket": "komik",
@@ -28838,14 +28874,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "fantasy",
-        "drama",
-        "school life",
-        "supernatural",
-        "medical",
-        "psychological"
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Supernatural",
+        "Medical",
+        "Psychological"
       ],
-      "latest_chapter": 148
+      "latest_chapter": 148,
+      "slug": "medical-return",
+      "source_url": "https://s1.shinigami.mx/series/d8160605-55ec-4b2b-a099-c898b9892584",
+      "status": "Completed",
+      "updated_at": "2026-12-26T13:29:21Z",
+      "cover_url": "api/komik/Medical Return/Kode/cover.jpg",
+      "description": "Kim Jihyun yang menjalani hidupnya sebagai ahli bedah yang tidak dapat diandalkan mendapatkan kesempatan kedua untuk menghidupkan kembali hidupnya Dia kemudian kembali ke masa SMPnya dan menjalani hidupnya semaksimal yang tidak seperti sebe"
     },
     {
       "title": "Tensei Shitara Slime Datta Ken",
@@ -28897,9 +28939,9 @@
     {
       "title": "The Strongest Assassin Gets Transferred to Another World With His Whole Class",
       "folder": "The Strongest Assassin Gets Transferred to Another World With His Whole Class",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "02d63ee2-df25-4b49-8893-ae8146b1c923",
-      "cover": "https://cdn.shinigami.gg/assets/cover/c8a6676ff239.jpeg",
+      "cover": "api/Komik1/The Strongest Assassin Gets Transferred to Another World With His Whole Class/Kode/cover.jpg",
       "total_chapters": 147,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -28909,11 +28951,17 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen",
-        "isekai"
-      ]
+        "Action",
+        "Fantasy",
+        "Shounen",
+        "Isekai"
+      ],
+      "slug": "the-strongest-assassin-gets-transferred-to-another-world-with-his-whole-class",
+      "source_url": "https://s1.shinigami.mx/series/02d63ee2-df25-4b49-8893-ae8146b1c923",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:31:22Z",
+      "cover_url": "api/Komik1/The Strongest Assassin Gets Transferred to Another World With His Whole Class/Kode/cover.jpg",
+      "description": "Manga The strongest assassin gets transferred to another world with his whole class Seorang siswa SMA biasa berprofesi sebagai asasin saat malam hari Bocah bermuka dua Aragi Kai Temanteman sekelas membencinya karena sikapnya yang antisosial"
     },
     {
       "manga_id": "991e78d6-943d-4c91-860e-9d52054f3af3",
@@ -28941,16 +28989,30 @@
       "cover": "api/komik/Ouritsu Mahou Gakuen no Saikasei Slum Agari no Saikyou Mahoushi, Kizoku darake no Gakuen de Musou suru/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Seinen",
+        "School Life",
+        "Ecchi",
+        "Mystery"
       ],
       "rating": "7.5",
       "total_chapters": 147,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "ouritsu-mahou-gakuen-no-saikasei-slum-agari-no-saikyou-mahoushi-kizoku-darake-no-gakuen-de-musou-suru",
+      "source_url": "https://s1.shinigami.mx/series/9c3b5f3d-88ca-4736-9721-327f6fb013bd",
+      "status": "Ongoing",
+      "latest_chapter": 148,
+      "updated_at": "2026-12-26T13:30:42Z",
+      "cover_url": "api/komik/Ouritsu Mahou Gakuen no Saikasei Slum Agari no Saikyou Mahoushi, Kizoku darake no Gakuen de Musou suru/Label/cover.jpg",
+      "description": "Sebuah adaptasi Manga dari Light Novel “The Irregular of the Royal Academy of Magic”, berseri di Weekly Young Jump. “Sihir.” Sebuah misteri suci yang hanya dapat digunakan oleh mereka yang terpilih. Suatu hari, seorang anak dari daerah kumu"
     },
     {
       "manga_id": "34fb4347-728f-4463-b68a-3796ca2ef48a",
@@ -28997,9 +29059,9 @@
     {
       "title": "The Story of a Low-Rank Soldier Becoming a Monarch",
       "folder": "The Story of a Low-Rank Soldier Becoming a Monarch",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "0f572c9d-c556-46ea-9f92-d98753ca0c53",
-      "cover": "https://cdn.shinigami.gg/assets/cover/869f7499d536.jpeg",
+      "cover": "api/Komik1/The Story of a Low-Rank Soldier Becoming a Monarch/Kode/cover.jpg",
       "total_chapters": 146,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -29008,14 +29070,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "tragedy"
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Tragedy"
       ],
-      "latest_chapter": 146
+      "latest_chapter": 146,
+      "slug": "the-story-of-a-low-rank-soldier-becoming-a-monarch",
+      "source_url": "https://s1.shinigami.mx/series/0f572c9d-c556-46ea-9f92-d98753ca0c53",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:32:00Z",
+      "cover_url": "api/Komik1/The Story of a Low-Rank Soldier Becoming a Monarch/Kode/cover.jpg",
+      "description": "Ketika saya berumur 15 saya kehilangan tangan kanan saya di medan perang Pada usia 24 saya menguasai keterampilan yang diperlukan yang tidak dapat saya bertahan hidup tanpanya Saya selalu diberitahu katakata yang sama Berhenti saja Aku akan"
     },
     {
       "title": "How To Live As An Illegal Healer",
@@ -29152,9 +29220,9 @@
     {
       "title": "Underworld Restaurant",
       "folder": "Underworld Restaurant",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "0c2d8ca8-5c40-4be7-8750-eda292d3be51",
-      "cover": "https://cdn.shinigami.gg/assets/cover/b32af42f704f.jpeg",
+      "cover": "api/Komik1/Underworld Restaurant/Kode/cover.jpg",
       "total_chapters": 145,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -29163,12 +29231,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "slice of life",
-        "fantasy",
-        "drama",
-        "supernatural"
+        "Slice Of Life",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
       ],
-      "latest_chapter": 143
+      "latest_chapter": 143,
+      "slug": "underworld-restaurant",
+      "source_url": "https://s1.shinigami.mx/series/0c2d8ca8-5c40-4be7-8750-eda292d3be51",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:32:22Z",
+      "cover_url": "api/Komik1/Underworld Restaurant/Kode/cover.jpg",
+      "description": "8 8 8 82 miliar 82 miliar bangunan tibatiba muncul dalam kehidupan sendok bumi Dan restoran Perilaku pelanggan yang datang ke restoran mencurigakan dan mereka hanya mengatakan halhal yang tidak diketahui terjadi di jantung kota Seoul Kisah "
     },
     {
       "title": "I Killed An Academy Player",
@@ -51981,5 +52055,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T13:29:04Z"
+  "updated_at": "2026-12-26T13:32:34Z"
 }
