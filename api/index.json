@@ -4523,12 +4523,24 @@
       "bucket": "komik2",
       "manga_id": "",
       "source": "komiknesia",
-      "cover": "https://i0.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/1796143215-8889-e6567fc2-170e-42cb-96bd-5b774c79ca1a.jpg",
+      "cover": "api/komik2/Tonari no Heya no Dwarf-san/Kode/cover.jpg",
       "total_chapters": 3,
       "latest_chapter": 3,
-      "updated_at": "2026-12-26T05:07:12Z",
+      "updated_at": "2026-12-26T08:57:32Z",
       "kode_dir": "Kode",
-      "source_url": "https://komiknesia.web.id/manga/tonari-no-heya-no-dwarf-san/"
+      "source_url": "https://komiknesia.web.id/manga/tonari-no-heya-no-dwarf-san/",
+      "kind": "Manga",
+      "status": "Completed",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Isekai",
+        "Monster Girls",
+        "Romance",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/komik2/Tonari no Heya no Dwarf-san/Kode/cover.jpg",
+      "description": "Sosuke, seorang karyawan yang kelelahan karena pekerjaannya di perusahaan hitam, mendapat tetangga baru: Alma, seorang kurcaci cantik dari dunia lain! Dia selalu mabuk, tetapi sebenarnya dia berusia lebih dari 100 tahun dan seorang pengraji"
     },
     {
       "folder": "-PIQUANT-",
@@ -7794,13 +7806,24 @@
     {
       "title": "Yuuri-chan no Chuuken-kun",
       "folder": "Yuuri-chan no Chuuken-kun",
-      "cover": "https://img.mangaku.top/upload5/yuuri-chan-no-chuuken-kun/3/2026-12-13/1_part1.webp",
+      "cover": "api/Komik1/Yuuri-chan no Chuuken-kun/kode/cover.jpg",
       "total_chapters": 3,
-      "source": "komiknesia.web.id",
-      "updated_at": "2026-12-17T17:35:29Z",
+      "source": "komiknesia",
+      "updated_at": "2026-12-26T08:57:39Z",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/yuuri-chan-no-chuuken-kun/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "School Life",
+        "Shoujo"
+      ],
+      "cover_url": "api/Komik1/Yuuri-chan no Chuuken-kun/kode/cover.jpg",
+      "description": "Belum ada isi. \n Belum ada isi."
     },
     {
       "title": "Youjo na Majo to Mori no Kuma-san: Isekai de Potion Tsukutte Nonbiri Slow Life ga Shitai no jaga?",
@@ -37174,22 +37197,46 @@
     {
       "title": "Saijaku Maou no Shinimodori Saiseitan",
       "folder": "Saijaku Maou no Shinimodori Saiseitan",
-      "cover": "https://img.mangaku.top/upload5/saijaku-maou-no-shinimodori-saiseit/2.2/2026-12-13/1.webp",
-      "total_chapters": 3,
-      "source": "komiknesia.web.id",
+      "cover": "api/Komik1/Saijaku Maou no Shinimodori Saiseitan/kode/cover.jpg",
+      "total_chapters": 7,
+      "source": "komiknesia",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/saijaku-maou-no-shinimodori-saiseitan/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Demons",
+        "Fantasy",
+        "Seinen",
+        "Time Travel",
+        "Tragedy"
+      ],
+      "updated_at": "2026-12-26T08:57:24Z",
+      "cover_url": "api/Komik1/Saijaku Maou no Shinimodori Saiseitan/kode/cover.jpg",
+      "description": "Setelah menjalani kehidupan sebagai Raja Iblis yang penuh kegagalan, seorang penguasa terlahir kembali dalam tubuh yang jauh lebih lemah. Ia kehilangan kekuatan, pengaruh, bahkan posisi yang dulu membuat semua makhluk tunduk kepadanya. Namu"
     },
     {
       "title": "Isekai ni Kita Mitai dakedo Ikan Sureba Yoi no Darou",
       "folder": "Isekai ni Kita Mitai dakedo Ikan Sureba Yoi no Darou",
-      "cover": "https://img.mangaku.top/upload5/isekai-ni-kita-mitai-dakedo-ikaga-s/36/2026-12-16/1.webp",
-      "total_chapters": 3,
-      "source": "komiknesia.web.id",
+      "cover": "api/komik/Isekai ni Kita Mitai dakedo Ikan Sureba Yoi no Darou/kode/cover.jpg",
+      "total_chapters": 41,
+      "source": "komiknesia",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/isekai-ni-kita-mitai-dakedo-ikan-sureba-yoi-no-darou/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Fantasy",
+        "Isekai"
+      ],
+      "updated_at": "2026-12-26T08:57:04Z",
+      "cover_url": "api/komik/Isekai ni Kita Mitai dakedo Ikan Sureba Yoi no Darou/kode/cover.jpg",
+      "description": "Cerita mengikuti kehidupan seorang pemuda yang tiba-tiba terbangun di dunia isekai yang asing baginya. Awalnya dia mengira ini adalah petualangan biasa, namun kenyataannya dia bereinkarnasi menjadi seekor ikan, menghadapi tantangan dan kehi"
     },
     {
       "title": "Douyara Ore wa Imadoki Gal na Toshiue Osananajimi kara Gekiomo Kanjou wo Mukerareteiru Rashii",
@@ -37216,12 +37263,24 @@
     {
       "title": "Osananananajimi",
       "folder": "Osananananajimi",
-      "cover": "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/1.webp",
-      "total_chapters": 3,
-      "source": "komiknesia.web.id",
+      "cover": "api/komik/Osananananajimi/kode/cover.jpg",
+      "total_chapters": 39,
+      "source": "komiknesia",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/osananananajimi/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Seinen",
+        "Slice Of Life"
+      ],
+      "updated_at": "2026-12-26T08:57:15Z",
+      "cover_url": "api/komik/Osananananajimi/kode/cover.jpg",
+      "description": "Ketika Arata Seno balik ke kampung halamannya dan masuk SMA lokal, ia mengira hidup barunya bakal chill. Ternyata, satu per satu teman masa kecil muncul lagi dalam wujud yang totally berbeda: Kana si atlet yang kompetitif, Miho yang kini ja"
     },
     {
       "title": "Absolute Sword Sense",
@@ -37741,6 +37800,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T08:56:55Z",
+  "updated_at": "2026-12-26T08:57:48Z",
   "home_new_highlight": true
 }
