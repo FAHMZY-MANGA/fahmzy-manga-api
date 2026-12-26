@@ -5,8 +5,9 @@
   "cover": "api/komik/Vote for Your Knight!/Label/cover.jpg",
   "country_id": "KR",
   "genres": [
-    "thriller",
-    "romance"
+    "Romance",
+    "Fantasy",
+    "Shoujo"
   ],
   "rating": "7",
   "description": "Seorang produser ternama acara \\*survival\\* idola bereinkarnasi menjadi putri satu-satunya dari kaisar yang baru saja naik takhta setelah sebuah revolusi menggulingkan seorang tiran. Di tengah hancurnya reputasi keluarga kekaisaran, ia bertekad memulihkan dukungan publik dengan menggelar kompetisi \\*survival\\* berskala nasional, di mana rakyat dapat memberikan suara untuk memilih ksatria terbaik kekaisaran. Berbekal pengalaman dari kehidupan sebelumnya, ia berniat menciptakan drama melalui teknik penyuntingan yang cerdik; namun, ia justru mendapati bahwa para kontestan telah memiliki kisah hidup yang memikat, kepribadian yang menonjol, rivalitas, persahabatan, serta \\*chemistry\\* tak terduga. Upaya putus asa untuk menyelamatkan monarki ini pun berpotensi menjelma menjadi pertunjukan terhebat yang pernah ia produksi.",
@@ -17,175 +18,236 @@
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/92f9fa03-7040-44e7-b803-d92966e6e2fd",
+      "date": "2026-08-25"
     },
     {
       "chapter_id": "60ed6d11-5a3a-49ce-a152-0e353b057b5e",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/60ed6d11-5a3a-49ce-a152-0e353b057b5e",
+      "date": "2026-08-25"
     },
     {
       "chapter_id": "a5698250-833e-42b1-bd00-6518d4e2845c",
       "chapter_number": 3,
       "label": "Chapter 3",
       "folder": "cp3",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/a5698250-833e-42b1-bd00-6518d4e2845c",
+      "date": "2026-08-25"
     },
     {
       "chapter_id": "c70ab888-1c54-4429-99e1-e0be96f9fb20",
       "chapter_number": 4,
       "label": "Chapter 4",
       "folder": "cp4",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/c70ab888-1c54-4429-99e1-e0be96f9fb20",
+      "date": "2026-08-25"
     },
     {
       "chapter_id": "b0b51ec6-dcc7-4c3f-9d79-12ed1aeb5257",
       "chapter_number": 5,
       "label": "Chapter 5",
       "folder": "cp5",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/b0b51ec6-dcc7-4c3f-9d79-12ed1aeb5257",
+      "date": "2026-08-25"
     },
     {
       "chapter_id": "367168cd-e55b-4fa6-9e50-ade2271f3e0f",
       "chapter_number": 6,
       "label": "Chapter 6",
       "folder": "cp6",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/367168cd-e55b-4fa6-9e50-ade2271f3e0f",
+      "date": "2026-08-25"
     },
     {
       "chapter_id": "e47403ff-e4c0-4e0e-b259-cd144152ede5",
       "chapter_number": 7,
       "label": "Chapter 7",
       "folder": "cp7",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/e47403ff-e4c0-4e0e-b259-cd144152ede5",
+      "date": "2026-08-25"
     },
     {
       "chapter_id": "9a0d2736-d279-4268-bbda-0ced89cf7e11",
       "chapter_number": 8,
       "label": "Chapter 8",
       "folder": "cp8",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/9a0d2736-d279-4268-bbda-0ced89cf7e11",
+      "date": "2026-08-25"
     },
     {
       "chapter_id": "c83bc971-8c8e-4643-babe-6a14d6ad06fb",
       "chapter_number": 9,
       "label": "Chapter 9",
       "folder": "cp9",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/c83bc971-8c8e-4643-babe-6a14d6ad06fb",
+      "date": "2026-08-25"
     },
     {
       "chapter_id": "b9c221d6-ca12-4c9c-bcbc-74317ceae0ad",
       "chapter_number": 10,
       "label": "Chapter 10",
       "folder": "cp10",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/b9c221d6-ca12-4c9c-bcbc-74317ceae0ad",
+      "date": "2026-08-25"
     },
     {
       "chapter_id": "0d79ca48-3551-4832-afc0-538f58fbcdfb",
       "chapter_number": 11,
       "label": "Chapter 11",
       "folder": "cp11",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/0d79ca48-3551-4832-afc0-538f58fbcdfb",
+      "date": "2026-08-27"
     },
     {
       "chapter_id": "fcbd140e-c2e4-4fe9-81f2-ca9b61670862",
       "chapter_number": 12,
       "label": "Chapter 12",
       "folder": "cp12",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/fcbd140e-c2e4-4fe9-81f2-ca9b61670862",
+      "date": "2026-08-27"
     },
     {
       "chapter_id": "04ee0e16-2fa3-4a5f-a2da-9179e2f5f64c",
       "chapter_number": 13,
       "label": "Chapter 13",
       "folder": "cp13",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/04ee0e16-2fa3-4a5f-a2da-9179e2f5f64c",
+      "date": "2026-08-27"
     },
     {
       "chapter_id": "32deeb1e-e229-4797-813a-9d6c7ce8c996",
       "chapter_number": 14,
       "label": "Chapter 14",
       "folder": "cp14",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/32deeb1e-e229-4797-813a-9d6c7ce8c996",
+      "date": "2026-08-27"
     },
     {
       "chapter_id": "5f02917b-a0db-470e-8d3e-3cd357e96392",
       "chapter_number": 15,
       "label": "Chapter 15",
       "folder": "cp15",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/5f02917b-a0db-470e-8d3e-3cd357e96392",
+      "date": "2026-08-27"
     },
     {
       "chapter_id": "184a3a95-c2a5-4171-9f79-b9e4ee867a01",
       "chapter_number": 16,
       "label": "Chapter 16",
       "folder": "cp16",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/184a3a95-c2a5-4171-9f79-b9e4ee867a01",
+      "date": "2026-08-27"
     },
     {
       "chapter_id": "b750ed9d-8271-4a4e-b6c7-3231025a697e",
       "chapter_number": 17,
       "label": "Chapter 17",
       "folder": "cp17",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/b750ed9d-8271-4a4e-b6c7-3231025a697e",
+      "date": "2026-08-27"
     },
     {
       "chapter_id": "8dd2b6f7-1321-4cba-96f6-5f7910d5c8bf",
       "chapter_number": 18,
       "label": "Chapter 18",
       "folder": "cp18",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/8dd2b6f7-1321-4cba-96f6-5f7910d5c8bf",
+      "date": "2026-08-27"
     },
     {
       "chapter_id": "055621bb-8434-4618-beec-c89212ea2dd2",
       "chapter_number": 19,
       "label": "Chapter 19",
       "folder": "cp19",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/055621bb-8434-4618-beec-c89212ea2dd2",
+      "date": "2026-08-28"
     },
     {
       "chapter_id": "f5cd834c-5494-4ccc-a32e-1f243359e604",
       "chapter_number": 20,
       "label": "Chapter 20",
       "folder": "cp20",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/f5cd834c-5494-4ccc-a32e-1f243359e604",
+      "date": "2026-08-28"
     },
     {
       "chapter_id": "537d8889-a57d-464d-82bf-b91a642a7a19",
       "chapter_number": 21,
       "label": "Chapter 21",
       "folder": "cp21",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/537d8889-a57d-464d-82bf-b91a642a7a19",
+      "date": "2026-09-06"
     },
     {
       "chapter_id": "f073eb2c-3d97-473f-b9c4-965d8433cd83",
       "chapter_number": 22,
       "label": "Chapter 22",
       "folder": "cp22",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/f073eb2c-3d97-473f-b9c4-965d8433cd83",
+      "date": "2026-09-07"
     },
     {
       "chapter_id": "27d3ec9e-1d36-4423-8890-9e7960ccaca5",
       "chapter_number": 23,
       "label": "Chapter 23",
       "folder": "cp23",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/27d3ec9e-1d36-4423-8890-9e7960ccaca5",
+      "date": "2026-09-19"
     },
     {
       "chapter_id": "bfc5dfd0-c8c8-4b17-a748-e896f4dfb6f3",
       "chapter_number": 24,
       "label": "Chapter 24",
       "folder": "cp24",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/bfc5dfd0-c8c8-4b17-a748-e896f4dfb6f3",
+      "date": "2026-09-19"
     },
     {
       "chapter_id": "2ac55c0e-27b7-4651-9168-2baf71fabdfe",
       "chapter_number": 25,
       "label": "Chapter 25",
       "folder": "cp25",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/2ac55c0e-27b7-4651-9168-2baf71fabdfe",
+      "date": "2026-10-02"
     }
-  ]
+  ],
+  "slug": "vote-for-your-knight",
+  "source": "shinigami",
+  "source_url": "https://s1.shinigami.mx/series/c387d9d1-1724-4573-86e5-e92433ac95b4",
+  "bucket": "Komik1",
+  "base": "Komik1",
+  "kode_dir": "kode",
+  "kind": "Manhwa",
+  "status": "Ongoing",
+  "synopsis": "Seorang produser ternama acara \\*survival\\* idola bereinkarnasi menjadi putri satu-satunya dari kaisar yang baru saja naik takhta setelah sebuah revolusi menggulingkan seorang tiran. Di tengah hancurnya reputasi keluarga kekaisaran, ia bertekad memulihkan dukungan publik dengan menggelar kompetisi \\*survival\\* berskala nasional, di mana rakyat dapat memberikan suara untuk memilih ksatria terbaik kekaisaran. Berbekal pengalaman dari kehidupan sebelumnya, ia berniat menciptakan drama melalui teknik penyuntingan yang cerdik; namun, ia justru mendapati bahwa para kontestan telah memiliki kisah hidup yang memikat, kepribadian yang menonjol, rivalitas, persahabatan, serta \\*chemistry\\* tak terduga. Upaya putus asa untuk menyelamatkan monarki ini pun berpotensi menjelma menjadi pertunjukan terhebat yang pernah ia produksi.",
+  "updated_at": "2026-12-26T15:44:30Z",
+  "cover_url": "api/komik/Vote for Your Knight!/Label/cover.jpg"
 }
