@@ -2,11 +2,11 @@
   "manga_id": "5e1fb5d9-e591-4f32-84db-b6b5b7d45ddc",
   "title": "Return of Max Level Doctor",
   "folder": "Return of Max Level Doctor",
-  "cover": "https://cdn.shinigami.gg/assets/cover/aebeae09031f.jpeg",
+  "cover": "api/Komik1/Return of Max Level Doctor/Kode/cover.jpg",
   "country_id": "KR",
   "genres": [
-    "fantasy",
-    "drama"
+    "Fantasy",
+    "Drama"
   ],
   "rating": "7",
   "description": "Untuk bertahan hidup sebagai seseorang dari latar belakang rendahan Aku sebagai seorang dokter harus meninggalkan harga diriku Jika aku harus menggonggong aku menggonggong jika aku harus mengemis Aku memohon Apakah ini hasil dari orang yang lemah Ketika frustrasi dan kemarahan meluapluap kedua mata Menghadapi kematian dalam kecelakaan lalu lintas Tapi ketika saya membuka mata lagi saya menemukan diri saya kembali sebagai dokter magang Di luar seorang dokter pemula berusia 20an tetapi di dalam seorang ahli bedah toraks papan atas drama balas dendam dan penyembuhan Dokter Level Maks Kim Yoon Chan dimulaiMulai sekarang saya akan mengendalikan setiap situasi",
@@ -17,21 +17,38 @@
       "chapter_number": 16,
       "label": "Chapter 16",
       "folder": "cp16",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/abfd4837-fedc-4d6a-bd50-fa8751017cfe",
+      "date": "2024-11-25"
     },
     {
       "chapter_id": "f553d1f9-ae89-4c35-b711-9920cab6394d",
       "chapter_number": 25,
       "label": "Chapter 25",
       "folder": "cp25",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/f553d1f9-ae89-4c35-b711-9920cab6394d",
+      "date": "2024-11-25"
     },
     {
       "chapter_id": "3e71d5f9-46ea-4bf4-8277-e0d9bf541c81",
       "chapter_number": 26,
       "label": "Chapter 26",
       "folder": "cp26",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/3e71d5f9-46ea-4bf4-8277-e0d9bf541c81",
+      "date": "2024-11-25"
     }
-  ]
+  ],
+  "slug": "return-of-max-level-doctor",
+  "source": "shinigami",
+  "source_url": "https://s1.shinigami.mx/series/5e1fb5d9-e591-4f32-84db-b6b5b7d45ddc",
+  "bucket": "Komik1",
+  "base": "Komik1",
+  "kode_dir": "Kode",
+  "kind": "Manhwa",
+  "status": "Ongoing",
+  "synopsis": "Untuk bertahan hidup sebagai seseorang dari latar belakang rendahan Aku sebagai seorang dokter harus meninggalkan harga diriku Jika aku harus menggonggong aku menggonggong jika aku harus mengemis Aku memohon Apakah ini hasil dari orang yang lemah Ketika frustrasi dan kemarahan meluapluap kedua mata Menghadapi kematian dalam kecelakaan lalu lintas Tapi ketika saya membuka mata lagi saya menemukan diri saya kembali sebagai dokter magang Di luar seorang dokter pemula berusia 20an tetapi di dalam seorang ahli bedah toraks papan atas drama balas dendam dan penyembuhan Dokter Level Maks Kim Yoon Chan dimulaiMulai sekarang saya akan mengendalikan setiap situasi",
+  "updated_at": "2026-12-26T15:45:28Z",
+  "cover_url": "api/Komik1/Return of Max Level Doctor/Kode/cover.jpg"
 }
