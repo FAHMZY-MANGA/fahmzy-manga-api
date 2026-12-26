@@ -41992,9 +41992,9 @@
     {
       "title": "The Turn-Bound Mage",
       "folder": "The Turn-Bound Mage",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d9cdd91a-bfcd-4f32-b7ec-beb81b728872",
-      "cover": "https://cdn.shinigami.gg/assets/image/3adb185f-f321-4c6f-8e3a-3d7d67e74392.jpg",
+      "cover": "api/komik/The Turn-Bound Mage/Label/cover.jpg",
       "total_chapters": 54,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -42003,13 +42003,20 @@
       "rating": "7.4",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "isekai"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "the-turn-bound-mage",
+      "source_url": "https://s1.shinigami.mx/series/d9cdd91a-bfcd-4f32-b7ec-beb81b728872",
+      "status": "Ongoing",
+      "latest_chapter": 53,
+      "updated_at": "2026-12-26T15:01:15Z",
+      "cover_url": "api/komik/The Turn-Bound Mage/Label/cover.jpg",
+      "description": "\"Bajingan kriminal... Apa kau tidak bisa berpikir jernih?!\" Yang kulakukan hanya memulai level tersulit terakhir dari game “Abyss of the Labyrinth”, dan aku malah berakhir menjadi karakter di dalam game \"Otherworld Possessor.\" Yang lebih pa"
     },
     {
       "manga_id": "6e9adc19-82a3-4235-a29e-d7d9889a1599",
@@ -42052,19 +42059,30 @@
       "manga_id": "df2abd61-d69d-4e7c-bfe4-8e446af8cfc3",
       "title": "Return of the Devourer",
       "folder": "Return of the Devourer",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771063218819_luanzl.webp",
+      "cover": "api/komik/Return of the Devourer/Label/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen",
+        "Thriller"
       ],
       "rating": "7.5",
       "total_chapters": 54,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "return-of-the-devourer",
+      "source_url": "https://s1.shinigami.mx/series/df2abd61-d69d-4e7c-bfe4-8e446af8cfc3",
+      "status": "Ongoing",
+      "latest_chapter": 54,
+      "updated_at": "2026-12-26T15:01:05Z",
+      "cover_url": "api/komik/Return of the Devourer/Label/cover.jpg",
+      "description": "Setelah Raja Iblis menghancurkan dunia manusia, Si Chen mengorbankan dirinya untuk mengalahkan si Rakus, \\[Lan Yue]. Dia terbangun sepuluh tahun lebih awal dengan kekuatannya yang sudah aktif dan memutuskan untuk mengubah masa depan, tetapi"
     },
     {
       "manga_id": "e0792825-04da-4ea3-bece-e410488ead8e",
@@ -42216,9 +42234,9 @@
     {
       "title": "The Cop Is Too Strong",
       "folder": "The Cop Is Too Strong",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "87ffa335-3c3c-472c-bf09-ba137b52a04b",
-      "cover": "https://cdn.shinigami.gg/assets/image/4a887197-ca6c-4f87-8039-08abeafc4fe5.jpg",
+      "cover": "api/komik/The Cop Is Too Strong/Label/cover.jpg",
       "total_chapters": 53,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -42227,20 +42245,27 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "drama",
-        "seinen",
-        "supernatural",
-        "mystery",
-        "crime"
-      ]
+        "Action",
+        "Drama",
+        "Seinen",
+        "Supernatural",
+        "Mystery",
+        "Crime"
+      ],
+      "slug": "the-cop-is-too-strong",
+      "source_url": "https://s1.shinigami.mx/series/87ffa335-3c3c-472c-bf09-ba137b52a04b",
+      "status": "Ongoing",
+      "latest_chapter": 53,
+      "updated_at": "2026-12-26T15:01:27Z",
+      "cover_url": "api/komik/The Cop Is Too Strong/Label/cover.jpg",
+      "description": "Shin Haesu, seorang petugas kepolisian yang berspesialisasi di penaklukan kekerasan berlebih tiba-tiba mendapatkan kemampuan yang membuatnya dapat kembali ke 60 menit yang lalu. Dia tahu bahwa kematian Ayahnya adalah pembunuhan yang disamar"
     },
     {
       "title": "The Game’s Addict Reset",
       "folder": "The Game’s Addict Reset",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "0bf9dae8-6db8-4740-98e4-aa118dbfb2b8",
-      "cover": "https://cdn.shinigami.gg/assets/image/b4b256ca-560f-4099-ba33-025111f7cb3f.jpg",
+      "cover": "api/komik/The Game’s Addict Reset/Label/cover.jpg",
       "total_chapters": 53,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -42249,18 +42274,25 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "fantasy",
-        "drama"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "the-games-addict-reset",
+      "source_url": "https://s1.shinigami.mx/series/0bf9dae8-6db8-4740-98e4-aa118dbfb2b8",
+      "status": "Ongoing",
+      "latest_chapter": 53,
+      "updated_at": "2026-12-26T15:01:40Z",
+      "cover_url": "api/komik/The Game’s Addict Reset/Label/cover.jpg",
+      "description": "Setelah 6 tahun bermain tanpa henti, Lee Jin-ho akhirnya menyelesaikan game Reset Life yang terkenal kejam, sebuah simulator neraka yang mengharuskan Anda menyelesaikan 99 akhir cerita yang berbeda untuk menang. Dan sekarang? “… Apa yang ha"
     },
     {
       "title": "The Regressed Life Of A Back Alley Mage",
       "folder": "The Regressed Life Of A Back Alley Mage",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "577d1b74-c93f-45cf-920a-7359413cf97d",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795925885794_xo3lof.jpg",
+      "cover": "api/Komik1/The Regressed Life Of A Back Alley Mage/Kode/cover.jpg",
       "total_chapters": 53,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -42270,13 +42302,19 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "school life",
-        "supernatural"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "School Life",
+        "Supernatural"
+      ],
+      "slug": "the-regressed-life-of-a-back-alley-mage",
+      "source_url": "https://s1.shinigami.mx/series/577d1b74-c93f-45cf-920a-7359413cf97d",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:01:50Z",
+      "cover_url": "api/Komik1/The Regressed Life Of A Back Alley Mage/Kode/cover.jpg",
+      "description": "\\[ Suatu hari, seekor wyvern terbang di langit. Melihatnya, aku memutuskan untuk pension. ] Aster, seorang trouble-shooter dari keluarga penyihir bangsawan Dekulan, yang berasal dari latar belakang gelandangan sialan. Ia melarikan diri demi"
     },
     {
       "title": "The Strongest Unemployed Hero",
@@ -42342,7 +42380,7 @@
     {
       "title": "Initializing the Sect System",
       "folder": "Initializing the Sect System",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "f1a3d43b-a645-4b23-90df-e418a5bc5607",
       "cover": "api/komik/Initializing the Sect System/Label/cover.jpg",
       "total_chapters": 52,
@@ -42353,11 +42391,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Shounen"
+      ],
+      "slug": "initializing-the-sect-system",
+      "source_url": "https://s1.shinigami.mx/series/f1a3d43b-a645-4b23-90df-e418a5bc5607",
+      "status": "Ongoing",
+      "latest_chapter": 52,
+      "updated_at": "2026-12-26T15:02:04Z",
+      "cover_url": "api/komik/Initializing the Sect System/Label/cover.jpg",
+      "description": "Sang protagonis, yang telah bekerja keras di Aliansi Murim, akhirnya pensiun dan kembali ke kampung halamannya untuk mewujudkan mimpinya menjadi pemimpin sekte. Karena tabungannya yang sedikit, dia akhirnya membeli sebuah rumah bangsawan ya"
     },
     {
       "title": "Laws Of The Good Child",
@@ -42386,7 +42431,7 @@
     {
       "title": "Legendary Ranker’s Comeback",
       "folder": "Legendary Ranker’s Comeback",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "f6cb9dfc-e052-4c67-8a41-d7acafea2165",
       "cover": "api/komik/Legendary Ranker’s Comeback/Label/cover.jpg",
       "total_chapters": 52,
@@ -42397,13 +42442,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "horror",
-        "supernatural"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Horror",
+        "Supernatural"
+      ],
+      "slug": "legendary-rankers-comeback",
+      "source_url": "https://s1.shinigami.mx/series/f6cb9dfc-e052-4c67-8a41-d7acafea2165",
+      "status": "Ongoing",
+      "latest_chapter": 52,
+      "updated_at": "2026-12-26T15:04:01Z",
+      "cover_url": "api/komik/Legendary Ranker’s Comeback/Label/cover.jpg",
+      "description": "Suatu hari game kiamat bawah tanah Dream Side berubah menjadi kenyataan Baru saja menyelesaikan Universitas saya terjebak di dalam lift saat mengantarkan paket ketika layar biru muncul di hadapan saya bersama dengan monster Karena saya pern"
     },
     {
       "title": "My Mom is My Constellation",
@@ -42429,9 +42481,9 @@
     {
       "title": "Rebirth of the Thief Who Roamed the World",
       "folder": "Rebirth of the Thief Who Roamed the World",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "fba26d82-b48d-4a8e-b936-5da4167fe92e",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1781420545659_q973xq.jpg",
+      "cover": "api/komik/Rebirth of the Thief Who Roamed the World/Label/cover.jpg",
       "total_chapters": 52,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -42440,18 +42492,25 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "rebirth-of-the-thief-who-roamed-the-world",
+      "source_url": "https://s1.shinigami.mx/series/fba26d82-b48d-4a8e-b936-5da4167fe92e",
+      "status": "Ongoing",
+      "latest_chapter": 53,
+      "updated_at": "2026-12-26T15:04:13Z",
+      "cover_url": "api/komik/Rebirth of the Thief Who Roamed the World/Label/cover.jpg",
+      "description": "Dunia vrmmo terbesar di dunia, Xinyang, hampir seperti dunia kedua bagi umat manusia. permainan ini telah terintegrasi dengan ekonomi dunia nyata, dengan korporasi dan individu sama-sama mencari keberuntungan melalui game. dalam permainan i"
     },
     {
       "title": "Reincarnated as the Strongest Monster Eater Revenge on the Tyrant Dragon",
       "folder": "Reincarnated as the Strongest Monster Eater Revenge on the Tyrant Dragon",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "c1500973-f8c6-4d78-8dd4-ee4004e3c707",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1769268950232_ox7yu1.jpg",
+      "cover": "api/komik/Reincarnated as the Strongest Monster Eater Revenge on the Tyrant Dragon/Label/cover.jpg",
       "total_chapters": 52,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -42460,12 +42519,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "reincarnated-as-the-strongest-monster-eater-revenge-on-the-tyrant-dragon",
+      "source_url": "https://s1.shinigami.mx/series/c1500973-f8c6-4d78-8dd4-ee4004e3c707",
+      "status": "Ongoing",
+      "latest_chapter": 52,
+      "updated_at": "2026-12-26T15:04:24Z",
+      "cover_url": "api/komik/Reincarnated as the Strongest Monster Eater Revenge on the Tyrant Dragon/Label/cover.jpg",
+      "description": "Seorang makhluk terasing yang telah kehilangan segalanya hidup dengan berburu monster di dalam dungeon dan bertahan hidup dari sisa-sisa yang ada. Setelah waktu yang lama, ia kembali ke kampung halamannya—sebagai Maru Grasse, makhluk yang t"
     },
     {
       "title": "Resurrection Boy",
@@ -42517,9 +42583,9 @@
     {
       "title": "The Regressed Extra Becomes a Genius",
       "folder": "The Regressed Extra Becomes a Genius",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "96cd72b8-195d-4381-813b-bf9b75975a37",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1769769911559_3oedfm.jpg",
+      "cover": "api/Komik1/The Regressed Extra Becomes a Genius/Kode/cover.jpg",
       "total_chapters": 52,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -42529,14 +42595,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "school life",
-        "supernatural",
-        "shounen",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "School Life",
+        "Supernatural",
+        "Shounen",
+        "Isekai"
+      ],
+      "slug": "the-regressed-extra-becomes-a-genius",
+      "source_url": "https://s1.shinigami.mx/series/96cd72b8-195d-4381-813b-bf9b75975a37",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:04:37Z",
+      "cover_url": "api/Komik1/The Regressed Extra Becomes a Genius/Kode/cover.jpg",
+      "description": "“Aku hanya ingin hidup sebagai karakter ekstra dalam novel ini. Sampai sang tokoh utama mati. Kini aku mendapat kesempatan kedua — saatnya aku yang bergerak.” Cerita ini menyelami kehidupan Kim Seon-woo, yang terseret masuk ke dalam sebuah "
     },
     {
       "title": "The Returnee’s Hidden Strategy Stream",
@@ -54841,5 +54913,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T14:58:18Z"
+  "updated_at": "2026-12-26T15:04:49Z"
 }
