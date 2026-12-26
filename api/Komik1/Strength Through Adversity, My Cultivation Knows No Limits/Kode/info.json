@@ -1,22 +1,7 @@
 {
-  "manga_id": "baf70243-ef4c-482d-be77-441e5c790a84",
   "title": "Strength Through Adversity, My Cultivation Knows No Limits",
   "folder": "Strength Through Adversity, My Cultivation Knows No Limits",
-  "cover": "api/komik/Strength Through Adversity, My Cultivation Knows No Limits/Label/cover.jpg",
-  "country_id": "CN",
-  "genres": [
-    "comedy",
-    "action",
-    "adventure",
-    "fantasy",
-    "martial arts",
-    "drama",
-    "isekai",
-    "wuxia"
-  ],
-  "rating": "7.5",
-  "description": "Ye Junlin, yang dipersenjatai dengan sistem “Kekuatan Melalui Kesulitan”, mendapati dirinya di ambang kematian, hanya untuk memulai perjalanan kultivasi yang tak tertandingi tanpa batas. Kaisar Abadi? Orang Bijak? Dao Surgawi? Mereka semua harus tunduk padanya! Selain itu, ia telah menerima beberapa murid. Murid tertuanya, pemimpin sekte iblis yang kejam dan licik, selalu menjadi patuh setelah didisiplinkan. Murid keduanya, seorang gadis loli berambut putih dengan fisik surgawi terkuat di bawah langit, meskipun kekuatannya luar biasa, menemukan kegembiraan dalam memasak dan melayani tuannya dengan pengabdian yang luar biasa.",
-  "total_chapters": 131,
+  "manga_id": "baf70243-ef4c-482d-be77-441e5c790a84",
   "chapters": [
     {
       "chapter_id": "29caf090-306f-4ce5-9a10-5fe99676a2b7",
@@ -935,5 +920,8 @@
       "folder": "cp130",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 131,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
