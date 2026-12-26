@@ -21770,16 +21770,29 @@
       "folder": "Tougen Anki",
       "source": "shinigami",
       "manga_id": "8151dfdd-781c-4fb9-9de5-10375da61b01",
-      "cover": "https://cdn.shinigami.gg/assets/image/8020951a-4ab0-4dcc-95be-f3a1a989fefb.jpg",
+      "cover": "api/Komik1/Tougen Anki/kode/cover.jpg",
       "total_chapters": 269,
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 265,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T12:46:11Z",
       "kode_dir": "kode",
       "country_id": "JP",
       "rating": "7.5",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "tougen-anki",
+      "source_url": "https://s1.shinigami.mx/series/8151dfdd-781c-4fb9-9de5-10375da61b01",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Mystery"
+      ],
+      "cover_url": "api/Komik1/Tougen Anki/kode/cover.jpg",
+      "description": "Ichinose Shiki, pewaris darah Oni telah menjalani seluruh masa kecilnya tanpa menyadari fakta ini. Namun, ketika seorang pria tak dikenal datang bergegas ke rumahnya dalam upaya untuk membunuhnya, ayah angkatnya akhirnya mengungkapkan keben"
     },
     {
       "manga_id": "e4c56a73-cba6-4686-bc3c-00e472e7846e",
@@ -24087,7 +24100,7 @@
     {
       "title": "Peerless Dad",
       "folder": "Peerless Dad",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "f5a63e18-6bf0-459a-b3ab-1981cb48718f",
       "cover": "api/komik/Peerless Dad/Label/cover.jpg",
       "total_chapters": 292,
@@ -24098,15 +24111,22 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "wuxia"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Wuxia"
+      ],
+      "slug": "peerless-dad",
+      "source_url": "https://s1.shinigami.mx/series/f5a63e18-6bf0-459a-b3ab-1981cb48718f",
+      "status": "Ongoing",
+      "latest_chapter": 296,
+      "updated_at": "2026-12-26T12:43:50Z",
+      "cover_url": "api/komik/Peerless Dad/Label/cover.jpg",
+      "description": "Ini adalah cerita yang luar biasa tentang satu perjalanan seni bela diri melalui pernikahan peran ayah dan pertempuran"
     },
     {
       "manga_id": "9c415bd1-bc00-4b29-9d18-0d5f2f94aa6f",
@@ -24144,26 +24164,39 @@
       "manga_id": "debeb8f9-9feb-4c01-bdb3-75dad510a076",
       "title": "Sakamoto Days",
       "folder": "Sakamoto Days",
-      "cover": "https://cdn.shinigami.gg/assets/cover/75a2c0da13b7.jpeg",
+      "cover": "api/komik/Sakamoto Days/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Sci-Fi",
+        "Thriller"
       ],
       "rating": "9",
       "total_chapters": 284,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "sakamoto-days",
+      "source_url": "https://s1.shinigami.mx/series/debeb8f9-9feb-4c01-bdb3-75dad510a076",
+      "status": "Ongoing",
+      "latest_chapter": 284,
+      "updated_at": "2026-12-26T12:44:21Z",
+      "cover_url": "api/komik/Sakamoto Days/Label/cover.jpg",
+      "description": "Taro Sakamoto adalah pembunuh utama ditakuti oleh penjahat dan dikagumi oleh pembunuh bayaran Tapi suatu hari dia jatuh cinta Pensiun pernikahan menjadi ayah dan kemudian Sakamoto bertambah gemuk Pria gemuk yang menjalankan toko lingkungan "
     },
     {
       "title": "Mercenary Enrollment",
       "folder": "Mercenary Enrollment",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "b80f7a1a-d572-417b-a5e0-9ac6097bf0be",
-      "cover": "https://cdn.shinigami.gg/assets/image/3699954e-4c83-4465-99b0-863e924cab42.jpg",
+      "cover": "api/komik/Mercenary Enrollment/kode/cover.jpg",
       "total_chapters": 281,
       "base": "komik",
       "bucket": "komik",
@@ -24171,14 +24204,27 @@
       "country_id": "KR",
       "rating": "8.8",
       "kind": "Manhwa",
-      "latest_chapter": 280
+      "latest_chapter": 280,
+      "slug": "mercenary-enrollment",
+      "source_url": "https://s1.shinigami.mx/series/b80f7a1a-d572-417b-a5e0-9ac6097bf0be",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "School Life",
+        "Crime"
+      ],
+      "updated_at": "2026-12-26T12:44:46Z",
+      "cover_url": "api/komik/Mercenary Enrollment/kode/cover.jpg",
+      "description": "Yu Ijin adalah satusatunya yang selamat dari kecelakaan pesawat saat dia masih kecil Setelah menjadi tentara bayaran untuk bertahan hidup selama 10 tahun ia kembali ke keluarganya di kampung halamannya."
     },
     {
       "title": "Volcanic Age",
       "folder": "Volcanic Age",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "e1777ccc-086f-44fd-8a8d-940c47d2487b",
-      "cover": "https://cdn.shinigami.gg/assets/cover/f4147fca75d5.png",
+      "cover": "api/komik/Volcanic Age/Label/cover.jpg",
       "total_chapters": 279,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -24187,20 +24233,27 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "wuxia"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Wuxia"
+      ],
+      "slug": "volcanic-age",
+      "source_url": "https://s1.shinigami.mx/series/e1777ccc-086f-44fd-8a8d-940c47d2487b",
+      "status": "Ongoing",
+      "latest_chapter": 279,
+      "updated_at": "2026-12-26T12:45:44Z",
+      "cover_url": "api/komik/Volcanic Age/Label/cover.jpg",
+      "description": "Joo SeoCheon salah satu lakilaki yang selamat dalam jaman perang dan menjadi tetua pada zaman itu hanya menjalani hidup penuh penyesalan yaitu hidup tanpa merasakan cinta di akhir hidupnya tibatiba dia kembali ke masa lalu dan"
     },
     {
       "title": "True Education",
       "folder": "True Education",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "a17716c9-4fc0-4d93-aab5-d5f812e88f75",
-      "cover": "https://cdn.shinigami.gg/assets/cover/00de5ed5bb5e.jpeg",
+      "cover": "api/Komik1/True Education/Kode/cover.jpg",
       "total_chapters": 281,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -24210,11 +24263,17 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "drama",
-        "seinen",
-        "school life"
-      ]
+        "Action",
+        "Drama",
+        "Seinen",
+        "School Life"
+      ],
+      "slug": "true-education",
+      "source_url": "https://s1.shinigami.mx/series/a17716c9-4fc0-4d93-aab5-d5f812e88f75",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T12:45:16Z",
+      "cover_url": "api/Komik1/True Education/Kode/cover.jpg",
+      "description": "True Education Manhwa Teknik pendidikan Na Hwajin lumayan keras untuk seseorang yang bekerja di Kementerian Edukasi Meski demikian ketika hukuman tidak kelihatan mempan pada para tukang bully sekolah yang terburuk tidak ada pria yang lebih "
     },
     {
       "title": "A Returner’s Magic Should be Special",
@@ -24306,15 +24365,34 @@
       "manga_id": "caf1c938-7512-4850-9b60-9c15f9dca173",
       "title": "The Beginning After The End",
       "folder": "The Beginning After The End",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1773370038223_ovk7rx.jpg",
+      "cover": "api/komik/The Beginning After The End/Label/cover.jpg",
       "country_id": "KR",
       "rating": "7.5",
       "total_chapters": 258,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-beginning-after-the-end",
+      "source_url": "https://s1.shinigami.mx/series/caf1c938-7512-4850-9b60-9c15f9dca173",
+      "status": "Ongoing",
+      "genres": [
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Supernatural",
+        "Tragedy",
+        "Shounen",
+        "Isekai"
+      ],
+      "latest_chapter": 258,
+      "updated_at": "2026-12-26T12:46:37Z",
+      "cover_url": "api/komik/The Beginning After The End/Label/cover.jpg",
+      "description": "Raja Gray memiliki kekuatan kekayaan dan prestise yang tak tertandingi di dunia yang diatur oleh kemampuan bela diri Namun kesendirian tetap ada di belakang mereka yang memiliki kekuatan besar Di bawah eksterior glamor seorang raja yang kua"
     },
     {
       "title": "Murim Login",
@@ -24381,9 +24459,9 @@
     {
       "title": "Memoir Of The King Of War",
       "folder": "Memoir Of The King Of War",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "2fb1d2f3-d1b5-4234-b454-dfa2a6983a90",
-      "cover": "https://cdn.shinigami.gg/assets/cover/1fc4d1a35ed0.jpeg",
+      "cover": "api/komik/Memoir Of The King Of War/Kode/cover.jpg",
       "total_chapters": 255,
       "base": "komik",
       "bucket": "komik",
@@ -24392,15 +24470,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "tragedy",
-        "historical"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Tragedy",
+        "Historical"
       ],
-      "latest_chapter": 255
+      "latest_chapter": 255,
+      "slug": "memoir-of-the-king-of-war",
+      "source_url": "https://s1.shinigami.mx/series/2fb1d2f3-d1b5-4234-b454-dfa2a6983a90",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T12:47:04Z",
+      "cover_url": "api/komik/Memoir Of The King Of War/Kode/cover.jpg",
+      "description": "Bernapas tidak menjamin semua orang hidup Dan Sa Yu keturunan Goryeo menegur Distrik Pusat demi temannya yang paling dia hargai Dia memerintah setiap pertempuran Tidak ada yang bisa menghentikannya Angkatan Bersenjata Cheonpo Seni bela diri"
     },
     {
       "title": "Chronicles Of Heavenly Demon",
@@ -24454,7 +24538,7 @@
     {
       "title": "Player Who Cant Level UP",
       "folder": "Player Who Cant Level UP",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "7701ba39-f6b3-46ab-873f-cbc1fe93fb10",
       "cover": "api/komik/Player Who Cant Level UP/Label/cover.jpg",
       "total_chapters": 252,
@@ -24465,12 +24549,19 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "supernatural",
-        "mystery"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural",
+        "Mystery"
+      ],
+      "slug": "player-who-cant-level-up",
+      "source_url": "https://s1.shinigami.mx/series/7701ba39-f6b3-46ab-873f-cbc1fe93fb10",
+      "status": "Ongoing",
+      "latest_chapter": 252,
+      "updated_at": "2026-12-26T12:47:33Z",
+      "cover_url": "api/komik/Player Who Cant Level UP/Label/cover.jpg",
+      "description": "Malangnya nasibku levelku turu Kim Gigyu Awakening sebagai player pada usia 18 tahun Dia mengira hidupnya berada di jalur menuju kesuksesan Climbing The Tower dan menutup gates namun setelah menyelesaikan tutorial dia masih level 1 Dia memb"
     },
     {
       "title": "I Reincarnated as a Legendary Surgeon",
@@ -24499,7 +24590,7 @@
     {
       "title": "Infinite Level Up in Murim",
       "folder": "Infinite Level Up in Murim",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "e8ed1c7f-ecd5-427f-9a4b-9e2f604244ab",
       "cover": "api/komik/Infinite Level Up in Murim/Label/cover.jpg",
       "total_chapters": 251,
@@ -24510,13 +24601,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "historical"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Historical"
+      ],
+      "slug": "infinite-level-up-in-murim",
+      "source_url": "https://s1.shinigami.mx/series/e8ed1c7f-ecd5-427f-9a4b-9e2f604244ab",
+      "status": "Ongoing",
+      "latest_chapter": 251,
+      "updated_at": "2026-12-26T12:48:00Z",
+      "cover_url": "api/komik/Infinite Level Up in Murim/Label/cover.jpg",
+      "description": "Tang Yoo Sung seorang prajurit junior tanpa bakat atau pelatihan tingkat rendah meninggal di medan perang Tapi ketika dia membuka matanya dan memikirkan dunia bawah tanah macam apa itu Dia kembali ke masa kecilnya untuk mengubah masa depan"
     },
     {
       "title": "Hallym Gymnasium",
@@ -50985,5 +51083,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T12:43:24Z"
+  "updated_at": "2026-12-26T12:48:11Z"
 }
