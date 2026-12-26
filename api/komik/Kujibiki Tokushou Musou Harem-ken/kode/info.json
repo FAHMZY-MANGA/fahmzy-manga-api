@@ -1,262 +1,778 @@
 {
-  "title": "Kujibiki Tokushou: Musou Harem-ken",
-  "cover": "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/1.webp",
-  "source": "komiknesia.web.id",
+  "title": "Kujibiki Tokushou Musou Harem-ken",
+  "cover": "api/komik/Kujibiki Tokushou Musou Harem-ken/kode/cover.jpg",
+  "source": "komiknesia",
   "chapters": [
     {
-      "id": "cp57",
-      "no": 57,
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-1/",
+      "date": "November 10, 2019"
+    },
+    {
+      "chapter_number": 1.2,
+      "label": "Chapter 1.2",
+      "folder": "cp1_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-1-2/",
+      "date": "April 9, 2019"
+    },
+    {
+      "chapter_number": 1.3,
+      "label": "Chapter 1.3",
+      "folder": "cp1_3",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-1-3/",
+      "date": "Mei 5, 2019"
+    },
+    {
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-2/",
+      "date": "November 9, 2019"
+    },
+    {
+      "chapter_number": 2.2,
+      "label": "Chapter 2.2",
+      "folder": "cp2_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-2-2/",
+      "date": "November 17, 2019"
+    },
+    {
+      "chapter_number": 3.1,
+      "label": "Chapter 3.1",
+      "folder": "cp3_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-3-1/",
+      "date": "Februari 16, 2019"
+    },
+    {
+      "chapter_number": 3.2,
+      "label": "Chapter 3.2",
+      "folder": "cp3_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-3-2/",
+      "date": "Januari 25, 2019"
+    },
+    {
+      "chapter_number": 4.1,
+      "label": "Chapter 4.1",
+      "folder": "cp4_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-4-1/",
+      "date": "Agustus 31, 2019"
+    },
+    {
+      "chapter_number": 4.2,
+      "label": "Chapter 4.2",
+      "folder": "cp4_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-4-2/",
+      "date": "Maret 12, 2019"
+    },
+    {
+      "chapter_number": 5.1,
+      "label": "Chapter 5.1",
+      "folder": "cp5_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-5-1/",
+      "date": "Mei 28, 2019"
+    },
+    {
+      "chapter_number": 5.2,
+      "label": "Chapter 5.2",
+      "folder": "cp5_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-5-2/",
+      "date": "Juni 2, 2019"
+    },
+    {
+      "chapter_number": 5.5,
+      "label": "Chapter 5.5",
+      "folder": "cp5_5",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-5-5/",
+      "date": "Agustus 19, 2019"
+    },
+    {
+      "chapter_number": 6.1,
+      "label": "Chapter 6.1",
+      "folder": "cp6_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-6-1/",
+      "date": "Maret 2, 2019"
+    },
+    {
+      "chapter_number": 6.2,
+      "label": "Chapter 6.2",
+      "folder": "cp6_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-6-2/",
+      "date": "April 20, 2019"
+    },
+    {
+      "chapter_number": 7.1,
+      "label": "Chapter 7.1",
+      "folder": "cp7_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-7-1/",
+      "date": "Agustus 5, 2019"
+    },
+    {
+      "chapter_number": 7.2,
+      "label": "Chapter 7.2",
+      "folder": "cp7_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-7-2/",
+      "date": "Desember 18, 2019"
+    },
+    {
+      "chapter_number": 8.1,
+      "label": "Chapter 8.1",
+      "folder": "cp8_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-8-1/",
+      "date": "September 26, 2019"
+    },
+    {
+      "chapter_number": 8.2,
+      "label": "Chapter 8.2",
+      "folder": "cp8_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-8-2/",
+      "date": "Januari 10, 2019"
+    },
+    {
+      "chapter_number": 9.1,
+      "label": "Chapter 9.1",
+      "folder": "cp9_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-9-1/",
+      "date": "September 27, 2019"
+    },
+    {
+      "chapter_number": 9.2,
+      "label": "Chapter 9.2",
+      "folder": "cp9_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-9-2/",
+      "date": "Oktober 7, 2019"
+    },
+    {
+      "chapter_number": 10.1,
+      "label": "Chapter 10.1",
+      "folder": "cp10_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-10-1/",
+      "date": "November 30, 2019"
+    },
+    {
+      "chapter_number": 10.2,
+      "label": "Chapter 10.2",
+      "folder": "cp10_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-10-2/",
+      "date": "November 13, 2019"
+    },
+    {
+      "chapter_number": 11.1,
+      "label": "Chapter 11.1",
+      "folder": "cp11_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-11-1/",
+      "date": "Oktober 1, 2019"
+    },
+    {
+      "chapter_number": 11.5,
+      "label": "Chapter 11.5",
+      "folder": "cp11_5",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-11-5/",
+      "date": "Desember 29, 2019"
+    },
+    {
+      "chapter_number": 11.6,
+      "label": "Chapter 11.6",
+      "folder": "cp11_6",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-11-6/",
+      "date": "September 21, 2019"
+    },
+    {
+      "chapter_number": 12.1,
+      "label": "Chapter 12.1",
+      "folder": "cp12_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-12-1/",
+      "date": "Juni 22, 2019"
+    },
+    {
+      "chapter_number": 12.2,
+      "label": "Chapter 12.2",
+      "folder": "cp12_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-12-2/",
+      "date": "Mei 4, 2019"
+    },
+    {
+      "chapter_number": 13.1,
+      "label": "Chapter 13.1",
+      "folder": "cp13_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-13-1/",
+      "date": "Januari 25, 2019"
+    },
+    {
+      "chapter_number": 13.2,
+      "label": "Chapter 13.2",
+      "folder": "cp13_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-13-2/",
+      "date": "Januari 19, 2020"
+    },
+    {
+      "chapter_number": 14.1,
+      "label": "Chapter 14.1",
+      "folder": "cp14_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-14-1/",
+      "date": "September 11, 2019"
+    },
+    {
+      "chapter_number": 14.2,
+      "label": "Chapter 14.2",
+      "folder": "cp14_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-14-2/",
+      "date": "Februari 13, 2020"
+    },
+    {
+      "chapter_number": 15.1,
+      "label": "Chapter 15.1",
+      "folder": "cp15_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-15-1/",
+      "date": "Februari 20, 2020"
+    },
+    {
+      "chapter_number": 15.2,
+      "label": "Chapter 15.2",
+      "folder": "cp15_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-15-2/",
+      "date": "Maret 7, 2020"
+    },
+    {
+      "chapter_number": 16.1,
+      "label": "Chapter 16.1",
+      "folder": "cp16_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-16-1/",
+      "date": "Maret 14, 2020"
+    },
+    {
+      "chapter_number": 16.2,
+      "label": "Chapter 16.2",
+      "folder": "cp16_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-16-2/",
+      "date": "Maret 29, 2020"
+    },
+    {
+      "chapter_number": 16.3,
+      "label": "Chapter 16.3",
+      "folder": "cp16_3",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-16-3/",
+      "date": "April 11, 2020"
+    },
+    {
+      "chapter_number": 17.2,
+      "label": "Chapter 17.2",
+      "folder": "cp17_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-17-2/",
+      "date": "September 17, 2020"
+    },
+    {
+      "chapter_number": 18.1,
+      "label": "Chapter 18.1",
+      "folder": "cp18_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-18-1/",
+      "date": "Oktober 1, 2020"
+    },
+    {
+      "chapter_number": 18.2,
+      "label": "Chapter 18.2",
+      "folder": "cp18_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-18-2/",
+      "date": "November 6, 2020"
+    },
+    {
+      "chapter_number": 19.1,
+      "label": "Chapter 19.1",
+      "folder": "cp19_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-19-1/",
+      "date": "November 12, 2020"
+    },
+    {
+      "chapter_number": 19.2,
+      "label": "Chapter 19.2",
+      "folder": "cp19_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-19-2/",
+      "date": "November 14, 2020"
+    },
+    {
+      "chapter_number": 20.1,
+      "label": "Chapter 20.1",
+      "folder": "cp20_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-20-1/",
+      "date": "November 16, 2020"
+    },
+    {
+      "chapter_number": 20.2,
+      "label": "Chapter 20.2",
+      "folder": "cp20_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-20-2/",
+      "date": "November 28, 2020"
+    },
+    {
+      "chapter_number": 21.1,
+      "label": "Chapter 21.1",
+      "folder": "cp21_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-21-1/",
+      "date": "Desember 24, 2020"
+    },
+    {
+      "chapter_number": 21.5,
+      "label": "Chapter 21.5",
+      "folder": "cp21_5",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-21-5/",
+      "date": "Januari 13, 2021"
+    },
+    {
+      "chapter_number": 22.1,
+      "label": "Chapter 22.1",
+      "folder": "cp22_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-22-1/",
+      "date": "Februari 12, 2021"
+    },
+    {
+      "chapter_number": 22.2,
+      "label": "Chapter 22.2",
+      "folder": "cp22_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-22-2/",
+      "date": "Maret 10, 2021"
+    },
+    {
+      "chapter_number": 23.1,
+      "label": "Chapter 23.1",
+      "folder": "cp23_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-23-1/",
+      "date": "Maret 10, 2021"
+    },
+    {
+      "chapter_number": 23.2,
+      "label": "Chapter 23.2",
+      "folder": "cp23_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-23-2/",
+      "date": "Maret 27, 2021"
+    },
+    {
+      "chapter_number": 24.1,
+      "label": "Chapter 24.1",
+      "folder": "cp24_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-24-1/",
+      "date": "April 8, 2021"
+    },
+    {
+      "chapter_number": 24.2,
+      "label": "Chapter 24.2",
+      "folder": "cp24_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-24-2/",
+      "date": "April 28, 2021"
+    },
+    {
+      "chapter_number": 25.1,
+      "label": "Chapter 25.1",
+      "folder": "cp25_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-25-1/",
+      "date": "Mei 27, 2021"
+    },
+    {
+      "chapter_number": 25.2,
+      "label": "Chapter 25.2",
+      "folder": "cp25_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-25-2/",
+      "date": "Juni 10, 2021"
+    },
+    {
+      "chapter_number": 26.1,
+      "label": "Chapter 26.1",
+      "folder": "cp26_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-26-1/",
+      "date": "Juli 3, 2021"
+    },
+    {
+      "chapter_number": 26.2,
+      "label": "Chapter 26.2",
+      "folder": "cp26_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-26-2/",
+      "date": "Juli 7, 2021"
+    },
+    {
+      "chapter_number": 27.1,
+      "label": "Chapter 27.1",
+      "folder": "cp27_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-27-1/",
+      "date": "Juli 24, 2021"
+    },
+    {
+      "chapter_number": 27.2,
+      "label": "Chapter 27.2",
+      "folder": "cp27_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-27-2/",
+      "date": "Agustus 18, 2021"
+    },
+    {
+      "chapter_number": 28.1,
+      "label": "Chapter 28.1",
+      "folder": "cp28_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-28-1/",
+      "date": "Agustus 31, 2021"
+    },
+    {
+      "chapter_number": 28.2,
+      "label": "Chapter 28.2",
+      "folder": "cp28_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-28-2/",
+      "date": "September 16, 2021"
+    },
+    {
+      "chapter_number": 29.1,
+      "label": "Chapter 29.1",
+      "folder": "cp29_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-29-1/",
+      "date": "November 18, 2021"
+    },
+    {
+      "chapter_number": 29.2,
+      "label": "Chapter 29.2",
+      "folder": "cp29_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-29-2/",
+      "date": "Desember 22, 2021"
+    },
+    {
+      "chapter_number": 30.1,
+      "label": "Chapter 30.1",
+      "folder": "cp30_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-30-1/",
+      "date": "Januari 17, 2022"
+    },
+    {
+      "chapter_number": 30.2,
+      "label": "Chapter 30.2",
+      "folder": "cp30_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-30-2/",
+      "date": "Februari 3, 2022"
+    },
+    {
+      "chapter_number": 31.1,
+      "label": "Chapter 31.1",
+      "folder": "cp31_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-31-1/",
+      "date": "Maret 11, 2022"
+    },
+    {
+      "chapter_number": 31.2,
+      "label": "Chapter 31.2",
+      "folder": "cp31_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-31-2/",
+      "date": "April 15, 2022"
+    },
+    {
+      "chapter_number": 32.1,
+      "label": "Chapter 32.1",
+      "folder": "cp32_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-32-1/",
+      "date": "Mei 17, 2022"
+    },
+    {
+      "chapter_number": 32.2,
+      "label": "Chapter 32.2",
+      "folder": "cp32_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-32-2/",
+      "date": "Juni 2, 2022"
+    },
+    {
+      "chapter_number": 33.1,
+      "label": "Chapter 33.1",
+      "folder": "cp33_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-33-1/",
+      "date": "Juni 22, 2022"
+    },
+    {
+      "chapter_number": 33.2,
+      "label": "Chapter 33.2",
+      "folder": "cp33_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-33-2/",
+      "date": "Juli 7, 2022"
+    },
+    {
+      "chapter_number": 34.1,
+      "label": "Chapter 34.1",
+      "folder": "cp34_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-34-1/",
+      "date": "Juli 20, 2022"
+    },
+    {
+      "chapter_number": 34.2,
+      "label": "Chapter 34.2",
+      "folder": "cp34_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-34-2/",
+      "date": "Juli 22, 2022"
+    },
+    {
+      "chapter_number": 35.1,
+      "label": "Chapter 35.1",
+      "folder": "cp35_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-35-1/",
+      "date": "Agustus 10, 2022"
+    },
+    {
+      "chapter_number": 35.2,
+      "label": "Chapter 35.2",
+      "folder": "cp35_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-35-2/",
+      "date": "Agustus 24, 2022"
+    },
+    {
+      "chapter_number": 35.5,
+      "label": "Chapter 35.5",
+      "folder": "cp35_5",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-35-5/",
+      "date": "September 6, 2022"
+    },
+    {
+      "chapter_number": 36.1,
+      "label": "Chapter 36.1",
+      "folder": "cp36_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-36-1/",
+      "date": "September 7, 2022"
+    },
+    {
+      "chapter_number": 36.2,
+      "label": "Chapter 36.2",
+      "folder": "cp36_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-36-2/",
+      "date": "September 10, 2022"
+    },
+    {
+      "chapter_number": 37.1,
+      "label": "Chapter 37.1",
+      "folder": "cp37_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-37-1/",
+      "date": "Oktober 16, 2022"
+    },
+    {
+      "chapter_number": 37.2,
+      "label": "Chapter 37.2",
+      "folder": "cp37_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-37-2/",
+      "date": "November 19, 2022"
+    },
+    {
+      "chapter_number": 38.1,
+      "label": "Chapter 38.1",
+      "folder": "cp38_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-38-1/",
+      "date": "November 20, 2022"
+    },
+    {
+      "chapter_number": 38.2,
+      "label": "Chapter 38.2",
+      "folder": "cp38_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-38-2/",
+      "date": "November 24, 2022"
+    },
+    {
+      "chapter_number": 39.1,
+      "label": "Chapter 39.1",
+      "folder": "cp39_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-39-1/",
+      "date": "Desember 18, 2022"
+    },
+    {
+      "chapter_number": 39.2,
+      "label": "Chapter 39.2",
+      "folder": "cp39_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-39-2/",
+      "date": "Maret 10, 2023"
+    },
+    {
+      "chapter_number": 40.1,
+      "label": "Chapter 40.1",
+      "folder": "cp40_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-40-1/",
+      "date": "Juni 18, 2023"
+    },
+    {
+      "chapter_number": 40.2,
+      "label": "Chapter 40.2",
+      "folder": "cp40_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-40-2/",
+      "date": "Agustus 16, 2023"
+    },
+    {
+      "chapter_number": 41.1,
+      "label": "Chapter 41.1",
+      "folder": "cp41_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-41-1/",
+      "date": "Agustus 19, 2023"
+    },
+    {
+      "chapter_number": 41.2,
+      "label": "Chapter 41.2",
+      "folder": "cp41_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-41-2/",
+      "date": "November 12, 2023"
+    },
+    {
+      "chapter_number": 42.1,
+      "label": "Chapter 42.1",
+      "folder": "cp42_1",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-42-1/",
+      "date": "Mei 18, 2024"
+    },
+    {
+      "chapter_number": 42.2,
+      "label": "Chapter 42.2",
+      "folder": "cp42_2",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-42-2/",
+      "date": "Agustus 25, 2024"
+    },
+    {
+      "chapter_number": 43,
+      "label": "Chapter 43",
+      "folder": "cp43",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-43/",
+      "date": "Agustus 25, 2024"
+    },
+    {
+      "chapter_number": 44,
+      "label": "Chapter 44",
+      "folder": "cp44",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-44/",
+      "date": "November 8, 2024"
+    },
+    {
+      "chapter_number": 45,
+      "label": "Chapter 45",
+      "folder": "cp45",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-45/",
+      "date": "November 8, 2024"
+    },
+    {
+      "chapter_number": 46,
+      "label": "Chapter 46",
+      "folder": "cp46",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-46/",
+      "date": "November 14, 2024"
+    },
+    {
+      "chapter_number": 47,
+      "label": "Chapter 47",
+      "folder": "cp47",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-47/",
+      "date": "Mei 15, 2025"
+    },
+    {
+      "chapter_number": 48,
+      "label": "Chapter 48",
+      "folder": "cp48",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-48/",
+      "date": "Mei 15, 2025"
+    },
+    {
+      "chapter_number": 49,
+      "label": "Chapter 49",
+      "folder": "cp49",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-49/",
+      "date": "Mei 15, 2025"
+    },
+    {
+      "chapter_number": 50,
+      "label": "Chapter 50",
+      "folder": "cp50",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-50/",
+      "date": "Mei 20, 2025"
+    },
+    {
+      "chapter_number": 51,
+      "label": "Chapter 51",
+      "folder": "cp51",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-51/",
+      "date": "Mei 20, 2025"
+    },
+    {
+      "chapter_number": 52,
+      "label": "Chapter 52",
+      "folder": "cp52",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-52/",
+      "date": "Juni 9, 2025"
+    },
+    {
+      "chapter_number": 53,
+      "label": "Chapter 53",
+      "folder": "cp53",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-53/",
+      "date": "Agustus 19, 2025"
+    },
+    {
+      "chapter_number": 54,
+      "label": "Chapter 54",
+      "folder": "cp54",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-54/",
+      "date": "September 24, 2025"
+    },
+    {
+      "chapter_number": 54.5,
+      "label": "Chapter 54.5",
+      "folder": "cp54_5",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-54-5/",
+      "date": "Oktober 26, 2025"
+    },
+    {
+      "chapter_number": 55,
+      "label": "Chapter 55",
+      "folder": "cp55",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-55/",
+      "date": "Februari 21, 2026"
+    },
+    {
+      "chapter_number": 56,
+      "label": "Chapter 56",
+      "folder": "cp56",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-56/",
+      "date": "Februari 22, 2026"
+    },
+    {
       "chapter_number": 57,
-      "title": "Chapter 57",
-      "date": "2026-12-11",
-      "thumb": "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/1.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/2.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/3.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/4.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/5.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/6.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/7.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/8.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/9.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/10.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/11.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/12.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/13.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/14.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/15.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/16.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/17.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/18.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/19.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/20.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/21.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/22.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/23.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/24.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/25.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/26.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/27.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/28.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/29.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/30.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/31.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/32.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/33.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/34.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/35.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/36.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/1.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/2.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/3.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/4.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/5.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/6.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/7.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/8.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/9.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/10.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/11.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/12.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/13.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/14.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/15.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/16.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/17.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/18.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/19.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/20.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/21.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/22.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/23.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/24.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/25.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/26.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/27.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/28.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/29.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/30.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/31.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/32.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/33.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/34.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/35.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/57/2026-12-11/36.webp"
-      ]
+      "label": "Chapter 57",
+      "folder": "cp57",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-57/",
+      "date": "Desember 11, 2026"
     },
     {
-      "id": "cp58",
-      "no": 58,
       "chapter_number": 58,
-      "title": "Chapter 58",
-      "date": "2026-12-14",
-      "thumb": "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/13.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/14.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/15.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/16.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/17.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/18.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/19.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/20.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/21.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/22.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/23.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/24.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/25.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/26.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/27.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/28.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/29.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/30.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/31.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/32.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/33.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/34.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/35.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/36.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/37.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/38.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/39.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/13.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/14.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/15.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/16.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/17.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/18.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/19.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/20.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/21.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/22.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/23.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/24.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/25.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/26.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/27.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/28.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/29.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/30.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/31.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/32.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/33.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/34.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/35.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/36.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/37.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/38.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/58/2026-12-14/39.webp"
-      ]
+      "label": "Chapter 58",
+      "folder": "cp58",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-58/",
+      "date": "Desember 14, 2026"
     },
     {
-      "id": "cp59",
-      "no": 59,
       "chapter_number": 59,
-      "title": "Chapter 59",
-      "date": "2026-12-16",
-      "thumb": "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/1.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/2.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/3.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/4.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/5.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/6.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/7.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/8.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/9.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/10.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/11.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/12.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/13.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/14.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/15.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/16.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/17.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/18.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/19.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/20.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/21.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/22.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/23.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/24.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/25.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/26.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/27.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/28.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/29.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/30.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/31.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/32.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/33.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/34.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/1.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/2.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/3.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/4.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/5.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/6.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/7.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/8.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/9.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/10.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/11.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/12.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/13.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/14.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/15.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/16.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/17.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/18.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/19.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/20.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/21.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/22.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/23.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/24.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/25.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/26.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/27.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/28.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/29.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/30.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/31.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/32.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/33.webp",
-        "https://img.mangaku.top/upload5/kujibiki-tokushou-musou-harem-ken/59/2026-12-16/34.webp"
-      ]
+      "label": "Chapter 59",
+      "folder": "cp59",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-59/",
+      "date": "Desember 16, 2026"
+    },
+    {
+      "chapter_number": 60,
+      "label": "Chapter 60",
+      "folder": "cp60",
+      "chapter_url": "https://komiknesia.web.id/kujibiki-tokushou-musou-harem-ken-chapter-60/",
+      "date": "Desember 21, 2026"
     }
   ],
-  "total_chapters": 3
+  "total_chapters": 107,
+  "folder": "Kujibiki Tokushou Musou Harem-ken",
+  "slug": "kujibiki-tokushou-musou-harem-ken",
+  "source_url": "https://komiknesia.web.id/manga/kujibiki-tokushou-musou-harem-ken/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Ecchi",
+    "Fantasy",
+    "Harem",
+    "Isekai"
+  ],
+  "description": "Komik Kujibiki Tokushou: Musou Harem-ken mengikuti kisah seorang pemuda yang secara tidak sengaja mendapatkan kekuatan luar biasa setelah mengikuti sebuah undian misterius. Dengan kekuatan barunya, ia memulai perjalanan penuh tantangan dalam menghadapi berbagai musuh sambil berusaha menjaga keseimbangan dunia di sekitarnya.",
+  "synopsis": "Komik Kujibiki Tokushou: Musou Harem-ken mengikuti kisah seorang pemuda yang secara tidak sengaja mendapatkan kekuatan luar biasa setelah mengikuti sebuah undian misterius. Dengan kekuatan barunya, ia memulai perjalanan penuh tantangan dalam menghadapi berbagai musuh sambil berusaha menjaga keseimbangan dunia di sekitarnya.",
+  "updated_at": "2026-12-26T09:14:45Z",
+  "cover_url": "api/komik/Kujibiki Tokushou Musou Harem-ken/kode/cover.jpg"
 }
