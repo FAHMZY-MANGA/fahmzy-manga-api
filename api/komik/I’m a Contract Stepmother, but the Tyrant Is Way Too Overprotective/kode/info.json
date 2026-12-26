@@ -2,7 +2,7 @@
   "manga_id": "8ffc9e44-5211-4057-b92c-9d7040633a2e",
   "title": "I’m a Contract Stepmother, but the Tyrant Is Way Too Overprotective",
   "folder": "I’m a Contract Stepmother, but the Tyrant Is Way Too Overprotective",
-  "cover": "api/komik/I’m a Contract Stepmother, but the Tyrant Is Way Too Overprotective/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785860545719_1j2eld.jpg",
   "country_id": "JP",
   "genres": [
     "thriller",
@@ -10,7 +10,7 @@
   ],
   "rating": "7",
   "description": "Saya membuka mata saya dan menemukan diri saya di tubuh pengantin massa, karakter sampingan tanpa nama yang ditakdirkan untuk mati pada malam pernikahannya di tangan tiran kejam Kekaisaran, Kaisar Nathan. Untuk menghindari nasib tragis itu, saya memutuskan untuk menghindari masalah dan hidup dengan tenang sebagai figuran latar belakang. Tetapi untuk beberapa alasan, Nathan tiba-tiba tertarik pada saya, dan sebelum saya menyadarinya, kami sudah menikah! Saya pikir semuanya sudah berakhir untuk saya … sampai aku menemukan rahasia terbesar Kaisar, yang menjamin keselamatanku alih-alih kematianku. Sekarang setelah saya aman, saya akhirnya bisa melakukan apa yang benar-benar saya sukai: menghujani putri tiri saya yang menggemaskan (dan karakter favorit mutlak) dengan semua cinta yang pantas dia dapatkan! Itulah rencananya. Kecuali… entah bagaimana, yang disebut tiran yang malah memanjakanku?! Fantasi yang berdebar tentang keluarga, fandom, dan cinta tak terduga dimulai!",
-  "total_chapters": 63,
+  "total_chapters": 64,
   "chapters": [
     {
       "chapter_id": "ef5caa04-6f19-4674-972b-5eae69b08ab1",
@@ -452,6 +452,15 @@
       "label": "Chapter 63",
       "folder": "cp63",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "43789242-b4ba-4e6a-88cd-af2826ed6774",
+      "chapter_number": 64,
+      "label": "Chapter 64",
+      "folder": "cp64",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
