@@ -2,7 +2,7 @@
   "manga_id": "e1d19a82-31f2-47c3-8937-0de79bc1bec3",
   "title": "Though I’m a Homebody, I Found Myself in a Dark Captive Genre",
   "folder": "Though I’m a Homebody, I Found Myself in a Dark Captive Genre",
-  "cover": "api/komik/Though I’m a Homebody, I Found Myself in a Dark Captive Genre/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1786287516772_mxqq8r.png",
   "country_id": "KR",
   "genres": [
     "thriller",
@@ -10,7 +10,7 @@
   ],
   "rating": "7",
   "description": "Setelah meninggal karena kerja berlebihan, dia membuka mata dan mendapati dirinya bereinkarnasi ke dunia fantasi hanya untuk berakhir sebagai wakil putri kerajaan yang terlalu banyak bekerja! Tidak makan, tidak tidur, hanya tugas tanpa henti sampai dia jatuh mati lagi… Atau setidaknya begitu yang dia pikirkan. Suatu malam, dia tiba-tiba “diculik” tapi tunggu, penculikan ini terasa anehnya nyaman?! Mereka memberinya makan, membiarkannya tidur, bahkan membayarnya! Begitulah dimulainya kehidupannya yang aneh namun penuh kebahagiaan dalam “penahanan.” Apakah dia akhirnya bisa lepas dari nasib kerja berlebihan dan menikmati kemewahan tak terduga ini?",
-  "total_chapters": 66,
+  "total_chapters": 69,
   "chapters": [
     {
       "chapter_id": "4ddfac3d-9e25-4053-915e-c2ce3100096b",
@@ -473,6 +473,29 @@
       "label": "Chapter 66",
       "folder": "cp66",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "e014a47e-492e-42ac-bedd-cb43becae332",
+      "chapter_number": 67,
+      "label": "Chapter 67",
+      "folder": "cp67",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0678b083-621e-47b0-80b0-d59cae52df13",
+      "chapter_number": 68,
+      "label": "Chapter 68",
+      "folder": "cp68",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0e7717ad-cc0c-4ef9-b1c2-05bac8fbdbc3",
+      "chapter_number": 69,
+      "label": "Chapter 69",
+      "folder": "cp69",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T10:49:49Z"
 }
