@@ -2,7 +2,7 @@
   "manga_id": "2f7d8e13-c8f7-4a5f-a86f-186fbfa8a861",
   "title": "Sword God's Livestream",
   "folder": "Sword God's Livestream",
-  "cover": "api/komik/Sword God's Livestream/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795920235075_z7lnba.jpg",
   "country_id": "KR",
   "genres": [
     "action",
@@ -12,7 +12,7 @@
   ],
   "rating": "8.2",
   "description": "“Apa gunanya menjadi Sword God di kehidupan masa laluku?”&#x20; Entah kenapa, saat kecil aku jadi teringat kehidupan masa laluku. Apa mungkin itu alasan kenapa aku sangat menikmati game VR yang kumainkan? Namun, kelainan bawaan yang kuidap akhirnya mencegahku mengakses VR, dan butuh tujuh tahun sampai solusinya muncul.&#x20; “Capsule itu harganya seratus juta won.”&#x20; Mahal sekali.&#x20; “Oh iya, pernah dengar soal LEOS?”&#x20; League of Streaming? Turnamen streamer? Kenapa kau membahas itu?&#x20; “Hadiah utamanya Capsule ini. Bagaimana menurutmu? Mau coba?”",
-  "total_chapters": 49,
+  "total_chapters": 50,
   "chapters": [
     {
       "chapter_id": "979f6a5f-7e85-440b-bb1d-e73ccde40cee",
@@ -356,6 +356,15 @@
       "label": "Chapter 49",
       "folder": "cp49",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "39d874e3-6182-42cb-9c56-fbfbf8547904",
+      "chapter_number": 50,
+      "label": "Chapter 50",
+      "folder": "cp50",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T06:08:48Z"
 }
