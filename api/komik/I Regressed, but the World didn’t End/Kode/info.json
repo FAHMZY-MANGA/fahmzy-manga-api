@@ -1,19 +1,7 @@
 {
-  "manga_id": "eaf2fda4-8130-4597-891e-0ebc9570e01a",
   "title": "I Regressed, but the World didn’t End",
   "folder": "I Regressed, but the World didn’t End",
-  "cover": "api/komik/I Regressed, but the World didn’t End/Label/cover.jpg",
-  "country_id": "KR",
-  "genres": [
-    "comedy",
-    "action",
-    "adventure",
-    "fantasy",
-    "drama"
-  ],
-  "rating": "7.5",
-  "description": "Lee Do-hyeok kembali ke masa lalu untuk menyelamatkan dunia. Ia disuruh mempersiapkan diri sebaik mungkin. Namun… dunia tidak kiamat. Kini yang tersisa bagi Do-hyeok hanyalah segunung utang. “Aku akan membayarmu gaji, jadi bantu aku dengan streaming game-ku!” … Maka, ia pun mulai melakukan streaming game. Namun, entah mengapa, itu terlalu mudah? Saksikan debut mantan pahlawan sebagai streamer game!",
-  "total_chapters": 63,
+  "manga_id": "eaf2fda4-8130-4597-891e-0ebc9570e01a",
   "chapters": [
     {
       "chapter_id": "3142ff02-a8c2-4655-bcf5-c4ab6fe0e450",
@@ -456,5 +444,9 @@
       "folder": "cp63",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 63,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/image/98c0d150-d642-4d5f-a3c5-3be777dea273.jpg"
 }
