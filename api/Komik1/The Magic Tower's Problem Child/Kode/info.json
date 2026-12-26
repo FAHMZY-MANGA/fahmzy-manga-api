@@ -1,18 +1,7 @@
 {
-  "manga_id": "a08f8407-1156-4248-8995-93462a1aa01a",
   "title": "The Magic Tower's Problem Child",
   "folder": "The Magic Tower's Problem Child",
-  "cover": "https://assets.shngm.id/thumbnail/image/85aa4f27-2790-4a10-a43d-8d137dc09684.jpg",
-  "country_id": "KR",
-  "genres": [
-    "action",
-    "fantasy",
-    "drama",
-    "supernatural"
-  ],
-  "rating": "8.5",
-  "description": "[Oleh Author yang membawakan <Return Of Frozen Player>! dan oleh Studio yang membawakan <Academy’s Undercover Professor, Lazy Prince Becomes A Genius, dan masih banyak lagi>!] Master dari White Magic Tower, Oscar Sage, dan para mage harus mengorbankan segalanya, termasuk juga dengan nyawa mereka demi masa depan umat manusia. 20 telah berlalu dan Oscar Sage membuka matanya lalu melihat ke arah cermin, Dia melihat sosok Mage Level 1 yang hanya bisa menggunakan spell-spell dasar, Dan White Magic Tower saat ini sedang terancam dikeluarkan dari League of the Four Tower. Bersumpah ingin mengembalikan White Magic Tower ke masa jayanya. Master menara, Oscar, telah kembali dan memulai kehidupan keduanya.",
-  "total_chapters": 74,
+  "manga_id": "a08f8407-1156-4248-8995-93462a1aa01a",
   "chapters": [
     {
       "chapter_id": "7bd3a516-67ea-46a8-9131-ec15dd8de052",
@@ -532,5 +521,8 @@
       "folder": "cp74",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 74,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
