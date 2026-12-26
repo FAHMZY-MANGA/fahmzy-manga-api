@@ -18628,13 +18628,19 @@
         "romance"
       ],
       "rating": "8.8",
-      "total_chapters": 73,
-      "source": "komik",
+      "total_chapters": 91,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa",
-      "latest_chapter": 73
+      "kind": "Comic",
+      "latest_chapter": 73,
+      "slug": "perhaps-invincible",
+      "source_url": "https://luacomic.org/series/perhaps-invincible",
+      "status": "Ongoing",
+      "cover_url": "https://cdn.shinigami.gg/assets/cover/banner_1770006635928_rsncqp.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:16:56Z"
     },
     {
       "title": "My Daughter Is A Dragon!",
@@ -18750,13 +18756,19 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 71,
-      "source": "Komik1",
+      "total_chapters": 95,
+      "source": "luacomic",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manga",
-      "latest_chapter": 72
+      "kind": "Comic",
+      "latest_chapter": 72,
+      "slug": "the-beloved-incompetent-stepmom",
+      "source_url": "https://luacomic.org/series/the-beloved-incompetent-stepmom",
+      "status": "Ongoing",
+      "cover_url": "https://cdn.shinigami.gg/assets/cover/banner_1782556378358_qwbe03.webp",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:16:35Z"
     },
     {
       "title": "Regressor’s Life After Retirement",
@@ -19703,21 +19715,27 @@
     {
       "title": "Mightiest Melee Magician",
       "folder": "Mightiest Melee Magician",
-      "source": "komik",
+      "source": "luacomic",
       "manga_id": "e7d7cfe9-6527-40d3-968e-efcb7a36634c",
       "cover": "api/komik/Mightiest Melee Magician/Label/cover.jpg",
-      "total_chapters": 66,
+      "total_chapters": 81,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "7",
-      "kind": "Manhwa",
+      "kind": "Comic",
       "genres": [
         "action",
         "adventure",
         "fantasy"
-      ]
+      ],
+      "slug": "mightiest-melee-magician",
+      "source_url": "https://luacomic.org/series/mightiest-melee-magician",
+      "status": "Completed",
+      "cover_url": "api/komik/Mightiest Melee Magician/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:17:07Z"
     },
     {
       "title": "Not Over",
@@ -22759,23 +22777,29 @@
     {
       "title": "The Top Ranker’s Aspiring Writer Life Manual",
       "folder": "The Top Ranker’s Aspiring Writer Life Manual",
-      "source": "Komik1",
+      "source": "luacomic",
       "manga_id": "9a94a98e-599f-4519-b683-771434252c2f",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771066707757_4xsfjb.jpg",
-      "total_chapters": 51,
+      "cover": "api/komik/The Top Ranker’s Aspiring Writer Life Manual/Label/cover.jpg",
+      "total_chapters": 67,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "7",
-      "kind": "Manhwa",
+      "kind": "Comic",
       "genres": [
         "comedy",
         "action",
         "adventure",
         "fantasy",
         "shounen"
-      ]
+      ],
+      "slug": "the-top-rankers-aspiring-writer-life-manual",
+      "source_url": "https://luacomic.org/series/the-top-rankers-aspiring-writer-life-manual",
+      "status": "Hiatus",
+      "cover_url": "api/komik/The Top Ranker’s Aspiring Writer Life Manual/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:17:17Z"
     },
     {
       "title": "World-Saving Is A Skill",
@@ -28625,12 +28649,18 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 31,
-      "source": "komik",
+      "total_chapters": 50,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Comic",
+      "slug": "obsessive-love-kills-the-saintess-twice",
+      "source_url": "https://luacomic.org/series/obsessive-love-kills-the-saintess-twice",
+      "status": "Completed",
+      "cover_url": "api/komik/Obsessive Love Kills the Saintess Twice/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:16:46Z"
     },
     {
       "manga_id": "6e6a4ae9-0f77-4e53-be4d-ff091a9967fa",
@@ -35292,6 +35322,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T08:16:30Z",
+  "updated_at": "2026-12-26T08:17:26Z",
   "home_new_highlight": true
 }
