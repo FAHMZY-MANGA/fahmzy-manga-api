@@ -28774,10 +28774,10 @@
     {
       "title": "Warrior Grandpa and Supreme Granddaughter",
       "folder": "Warrior Grandpa and Supreme Granddaughter",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "5f3f8af2-7db8-4fac-88b7-9725e05dff1e",
-      "cover": "https://cdn.shinigami.gg/assets/cover/97c5622c168d.jpeg",
-      "total_chapters": 130,
+      "cover": "api/komik/Warrior Grandpa and Supreme Granddaughter/Label/cover.jpg",
+      "total_chapters": 131,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -28785,15 +28785,22 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "tragedy",
-        "historical",
-        "wuxia"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Tragedy",
+        "Historical",
+        "Wuxia"
+      ],
+      "slug": "warrior-grandpa-and-supreme-granddaughter",
+      "source_url": "https://s1.shinigami.mx/series/5f3f8af2-7db8-4fac-88b7-9725e05dff1e",
+      "status": "Ongoing",
+      "latest_chapter": 131,
+      "updated_at": "2026-12-26T12:07:21Z",
+      "cover_url": "api/komik/Warrior Grandpa and Supreme Granddaughter/Label/cover.jpg",
+      "description": "Tepat ketika Liu Jinshan mengira dia bisa mati tanpa penyesalan keluarganya dimusnahkan Akibatnya ia bertekad untuk hidup hanya agar ia dapat melihat satusatunya cucunya yang masih hidup Liu Seol mencapai usia dewasa Saat dia berjuang untuk"
     },
     {
       "title": "8Kaijuu",
@@ -28824,10 +28831,10 @@
     {
       "title": "Juvenile Prison",
       "folder": "Juvenile Prison",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "6915ddaf-380a-47d8-aa8a-c48ba8778db5",
       "cover": "api/komik/Juvenile Prison/Label/cover.jpg",
-      "total_chapters": 129,
+      "total_chapters": 130,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -28835,12 +28842,19 @@
       "rating": "8.1",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "martial arts",
-        "drama",
-        "school life"
-      ]
+        "Action",
+        "Adventure",
+        "Martial Arts",
+        "Drama",
+        "School Life"
+      ],
+      "slug": "juvenile-prison",
+      "source_url": "https://s1.shinigami.mx/series/6915ddaf-380a-47d8-aa8a-c48ba8778db5",
+      "status": "Ongoing",
+      "latest_chapter": 130,
+      "updated_at": "2026-12-26T12:07:40Z",
+      "cover_url": "api/komik/Juvenile Prison/Label/cover.jpg",
+      "description": "Cha Jooyoung dipenjara di sebuah pusat tahanan remaja karena dia menyebabkan ayahnya yang seorang gangster koma Selang beberapa saat ayahnya yang diduga tidak akan pernah membuka mata datang untuk mengunjungi dan memberitahunya Nak aku memb"
     },
     {
       "manga_id": "42071267-f78d-4877-b929-68e484921f19",
@@ -28987,10 +29001,10 @@
     {
       "title": "Urban Dragon Revealed",
       "folder": "Urban Dragon Revealed",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "503813b2-9c5a-4819-9251-4efcd0887055",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771066950772_1mw75k.webp",
-      "total_chapters": 126,
+      "cover": "api/komik/Urban Dragon Revealed/Label/cover.jpg",
+      "total_chapters": 127,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -28998,14 +29012,21 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "seinen",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Seinen",
+        "Shounen"
+      ],
+      "slug": "urban-dragon-revealed",
+      "source_url": "https://s1.shinigami.mx/series/503813b2-9c5a-4819-9251-4efcd0887055",
+      "status": "Ongoing",
+      "latest_chapter": 127,
+      "updated_at": "2026-12-26T12:08:01Z",
+      "cover_url": "api/komik/Urban Dragon Revealed/Label/cover.jpg",
+      "description": "Wang Han, yang memicu gejolak internasional, hidup menyendiri di kota dan mulai mengantar makanan. Setelah mabuk berat, ia menghamili putri keluarga Su, dan kehidupannya yang damai kembali terganggu. Ketika arus deras melanda, naga tersembu"
     },
     {
       "title": "Versatile Sword Cultivator",
@@ -29117,16 +29138,28 @@
       "cover": "api/komik/I Was Immediately Mistaken for a Monster Genius Actor/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Seinen",
+        "Supernatural"
       ],
       "rating": "7.5",
-      "total_chapters": 124,
-      "source": "komik",
+      "total_chapters": 125,
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "i-was-immediately-mistaken-for-a-monster-genius-actor",
+      "source_url": "https://s1.shinigami.mx/series/82386d24-1244-44b1-9426-b1c04baa4acb",
+      "status": "Ongoing",
+      "latest_chapter": 124,
+      "updated_at": "2026-12-26T12:08:16Z",
+      "cover_url": "api/komik/I Was Immediately Mistaken for a Monster Genius Actor/Label/cover.jpg",
+      "description": "Suatu hari, seorang warga biasa bernama Kang Woo-jin tiba-tiba mendapatkan kemampuan untuk masuk ke dalam ruang kosong jika melihat naskah atau skenario, dan melalui ruang kosong tersebut, dia bisa menjadi peran itu sendiri. Ketika dia meng"
     },
     {
       "title": "Genius Of The Unique Lineage",
@@ -29176,16 +29209,29 @@
     {
       "title": "Regressing As The Reincarnated Bastard Of The Sword Clan",
       "folder": "Regressing As The Reincarnated Bastard Of The Sword Clan",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "906b7e73-e438-44b7-9f77-ba6bb0188d88",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795921497141_czy4nu.jpg",
-      "total_chapters": 124,
+      "cover": "api/komik/Regressing As The Reincarnated Bastard Of The Sword Clan/Label/cover.jpg",
+      "total_chapters": 125,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "9.4",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan",
+      "source_url": "https://s1.shinigami.mx/series/906b7e73-e438-44b7-9f77-ba6bb0188d88",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "latest_chapter": 125,
+      "updated_at": "2026-12-26T12:08:35Z",
+      "cover_url": "api/komik/Regressing As The Reincarnated Bastard Of The Sword Clan/Label/cover.jpg",
+      "description": "The Great Northern Wall The Dragon Knights The Lords of the Winter Mountains The Descendants of the Primordial Dragon Itu adalah berbagai julukan yang dimiliki oleh Grand Ducal Clan Ragnar yang membanggakan sejarah ribuan tahun Theo Ragnar "
     },
     {
       "manga_id": "39479e87-e041-4ba8-91db-6f6a9ec82aa4",
@@ -29611,10 +29657,10 @@
     {
       "title": "The Investor Who Sees The Future",
       "folder": "The Investor Who Sees The Future",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "e99b59e1-1ba4-4172-af2e-9186afb474f3",
-      "cover": "https://cdn.shinigami.gg/assets/image/462c8379-c881-4ad5-b1be-d232a18b7e91.jpg",
-      "total_chapters": 118,
+      "cover": "api/komik/The Investor Who Sees The Future/Label/cover.jpg",
+      "total_chapters": 119,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -29622,13 +29668,20 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Shounen"
+      ],
+      "slug": "the-investor-who-sees-the-future",
+      "source_url": "https://s1.shinigami.mx/series/e99b59e1-1ba4-4172-af2e-9186afb474f3",
+      "status": "Ongoing",
+      "latest_chapter": 119,
+      "updated_at": "2026-12-26T12:08:54Z",
+      "cover_url": "api/komik/The Investor Who Sees The Future/Label/cover.jpg",
+      "description": "Setelah mengalami kecelakaan di militer, tokoh utama Kang Jinhu mendapatkan kemampuan untuk meramalkan masa depan. Dia memutuskan untuk menggunakan kemampuan ini untuk berinvestasi di berbagai perusahaan dan menghasilkan uang, dengan tujuan"
     },
     {
       "title": "The Omni Guardian",
@@ -30193,19 +30246,30 @@
       "manga_id": "db64192e-f547-42cf-b302-b40060870ab1",
       "title": "What’s Wrong With Being the Villainess",
       "folder": "What’s Wrong With Being the Villainess",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780567759866_sv31fl.jpg",
+      "cover": "api/komik/What’s Wrong With Being the Villainess/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Fantasy",
+        "Drama",
+        "Isekai",
+        "Josei"
       ],
       "rating": "7",
-      "total_chapters": 114,
-      "source": "Komik1",
+      "total_chapters": 115,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "whats-wrong-with-being-the-villainess",
+      "source_url": "https://s1.shinigami.mx/series/db64192e-f547-42cf-b302-b40060870ab1",
+      "status": "Ongoing",
+      "latest_chapter": 115,
+      "updated_at": "2026-12-26T12:09:11Z",
+      "cover_url": "api/komik/What’s Wrong With Being the Villainess/Label/cover.jpg",
+      "description": "“Jadi memang kenapa kalau aku penjahatnya? Gaya hidup yang menyenangkan dan nyaman.” Yoon Dohee bertransmigrasi ke dalam tubuh penjahat yang lahir dengan sendok perak di mulutnya dan berhasil mengubah hidupnya sepenuhnya. Dengan tampang gal"
     },
     {
       "manga_id": "5cf1dc6c-cf7f-43a0-a4e2-b3d7a3bb5d1f",
@@ -30395,10 +30459,10 @@
     {
       "title": "The Delusional Hunter in Another World",
       "folder": "The Delusional Hunter in Another World",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "768d83ee-94ed-4807-8df6-6082ed5dbee5",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771065654889_xw38z6.webp",
-      "total_chapters": 110,
+      "cover": "api/komik/The Delusional Hunter in Another World/Label/cover.jpg",
+      "total_chapters": 111,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -30406,13 +30470,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "shounen",
-        "sci-fi"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen",
+        "Sci-Fi"
+      ],
+      "slug": "the-delusional-hunter-in-another-world",
+      "source_url": "https://s1.shinigami.mx/series/768d83ee-94ed-4807-8df6-6082ed5dbee5",
+      "status": "Ongoing",
+      "latest_chapter": 111,
+      "updated_at": "2026-12-26T12:09:29Z",
+      "cover_url": "api/komik/The Delusional Hunter in Another World/Label/cover.jpg",
+      "description": "Aku punya rahasia: kampung halamanku adalah planet asing yang jauh. Aku bekerja tanpa lelah tanpa dibayar dan bertahan begadang tanpa henti. Untuk melarikan diri dari pekerjaanku yang menyedihkan, aku melarikan diri ke planet yang jauh bern"
     },
     {
       "title": "All My Alter Egos Are Tycoons",
@@ -30540,10 +30611,10 @@
     {
       "title": "The Ultimate Shut-In",
       "folder": "The Ultimate Shut-In",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "a66c62ff-7507-45f8-9708-34cd7b1597c8",
-      "cover": "https://cdn.shinigami.gg/assets/image/419acb3d-b57d-48c6-a025-41cc3c5f06cc.jpg",
-      "total_chapters": 109,
+      "cover": "api/komik/The Ultimate Shut-In/Label/cover.jpg",
+      "total_chapters": 110,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -30551,10 +30622,17 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "fantasy",
-        "drama",
-        "supernatural"
-      ]
+        "Fantasy",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "the-ultimate-shut-in",
+      "source_url": "https://s1.shinigami.mx/series/a66c62ff-7507-45f8-9708-34cd7b1597c8",
+      "status": "Ongoing",
+      "latest_chapter": 110,
+      "updated_at": "2026-12-26T12:09:46Z",
+      "cover_url": "api/komik/The Ultimate Shut-In/Label/cover.jpg",
+      "description": "Suatu hari akhir dunia tibatiba datang Yang Mutlak yang berada di pojok rumah tidak bisa keluar dari pojok rumah Kamu harus bertahan hidup untuk menyelamatkan keluargamu"
     },
     {
       "title": "990k Ex-Life Hunter",
@@ -30649,10 +30727,10 @@
     {
       "title": "The Regressed Genius Player’s Legendary Weapon Creation",
       "folder": "The Regressed Genius Player’s Legendary Weapon Creation",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d3a4fd1e-ac2f-4870-b327-3f469029a37e",
-      "cover": "https://cdn.shinigami.gg/assets/image/4db656b9-8e4e-4232-8858-4f6556bd5d54.jpg",
-      "total_chapters": 107,
+      "cover": "api/komik/The Regressed Genius Player’s Legendary Weapon Creation/Label/cover.jpg",
+      "total_chapters": 108,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -30660,11 +30738,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "fantasy",
-        "drama",
-        "supernatural",
-        "shounen"
-      ]
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Shounen"
+      ],
+      "slug": "the-regressed-genius-players-legendary-weapon-creation",
+      "source_url": "https://s1.shinigami.mx/series/d3a4fd1e-ac2f-4870-b327-3f469029a37e",
+      "status": "Ongoing",
+      "latest_chapter": 108,
+      "updated_at": "2026-12-26T12:10:03Z",
+      "cover_url": "api/komik/The Regressed Genius Player’s Legendary Weapon Creation/Label/cover.jpg",
+      "description": "Kisah The Regressed Genius Player’s Mythical Weapon Creation memperkenalkan Kim Si-moon, seorang alkemis Level 1 yang dikutuk dengan ketidakmampuan sihir. Pada hari Bumi berada di ambang kehancuran, Si-moon berhasil menciptakan Batu Bertuah"
     },
     {
       "manga_id": "4f9bfa2f-ab32-475d-be7c-83c804ae4bea",
@@ -50324,5 +50409,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T12:07:04Z"
+  "updated_at": "2026-12-26T12:10:17Z"
 }
