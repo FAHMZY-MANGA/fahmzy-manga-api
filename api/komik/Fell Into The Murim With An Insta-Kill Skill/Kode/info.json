@@ -1,19 +1,7 @@
 {
-  "manga_id": "b99d0037-0dae-4022-a1c6-dee6327598f5",
   "title": "Fell Into The Murim With An Insta-Kill Skill",
   "folder": "Fell Into The Murim With An Insta-Kill Skill",
-  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1797034724964_x9zwjk.jpg",
-  "country_id": "KR",
-  "genres": [
-    "comedy",
-    "action",
-    "adventure",
-    "fantasy",
-    "martial arts"
-  ],
-  "rating": "8.5",
-  "description": "Yeon Sowol, seorang siswi tingkat akhir SMA asal Korea Selatan, sangat percaya diri dalam satu hal: belajar. Pada hari pelaksanaan ujian masuk universitas (CSAT) yang telah lama dinanti, bus yang membawa Sowol menuju lokasi ujian terperosok keluar dari jalan raya, membuat segalanya berakhir secara tiba-tiba dan sia-sia… …atau setidaknya, itulah yang dipikirkan Sowol. \"Sepertinya aku terdampar di dunia murim.\"",
-  "total_chapters": 9,
+  "manga_id": "b99d0037-0dae-4022-a1c6-dee6327598f5",
   "chapters": [
     {
       "chapter_id": "6e620b5b-34cd-45f6-9f3b-2e73c82c9e84",
@@ -79,5 +67,7 @@
       "total_pages": 0
     }
   ],
-  "updated_at": "2026-12-18T19:21:01Z"
+  "total_chapters": 9,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
