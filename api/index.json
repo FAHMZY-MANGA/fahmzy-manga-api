@@ -7624,20 +7624,22 @@
       "title": "As the Heart Leads",
       "folder": "As the Heart Leads",
       "slug": "as-the-heart-leads",
-      "source": "luacomic",
-      "source_url": "https://luacomic.org/series/as-the-heart-leads",
+      "source": "komiku",
+      "source_url": "https://komiku.org/manga/as-the-heart-leads/",
       "bucket": "komik2",
       "base": "komik2",
       "kode_dir": "kode",
       "kind": "Comic",
       "status": "Ongoing",
       "genres": [],
-      "total_chapters": 68,
+      "total_chapters": 67,
       "cover": "api/komik2/As the Heart Leads/kode/cover.jpg",
       "cover_url": "api/komik2/As the Heart Leads/kode/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T10:08:44Z",
-      "added_at": "2026-12-26T10:08:44Z"
+      "updated_at": "2026-12-26T13:58:09Z",
+      "added_at": "2026-12-26T10:08:44Z",
+      "lang": "id",
+      "latest_chapter": 67
     },
     {
       "title": "This Is How Revenge Is Done",
@@ -8654,20 +8656,22 @@
       "title": "Do Your Best and Regret",
       "folder": "Do Your Best and Regret",
       "slug": "do-your-best-and-regret",
-      "source": "luacomic",
-      "source_url": "https://luacomic.org/series/do-your-best-and-regret",
+      "source": "komiku",
+      "source_url": "https://komiku.org/manga/do-your-best-and-regret/",
       "bucket": "komik2",
       "base": "komik2",
       "kode_dir": "kode",
       "kind": "Comic",
       "status": "Ongoing",
       "genres": [],
-      "total_chapters": 51,
+      "total_chapters": 50,
       "cover": "api/komik2/Do Your Best and Regret/kode/cover.jpg",
       "cover_url": "api/komik2/Do Your Best and Regret/kode/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T09:57:22Z",
-      "added_at": "2026-12-26T09:57:22Z"
+      "updated_at": "2026-12-26T13:58:52Z",
+      "added_at": "2026-12-26T09:57:22Z",
+      "lang": "id",
+      "latest_chapter": 52
     },
     {
       "title": "The Archduke's Magical Business Partner",
@@ -17637,19 +17641,20 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 65,
-      "source": "luacomic",
+      "total_chapters": 64,
+      "source": "komiku",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "kind": "Comic",
-      "latest_chapter": 64,
-      "updated_at": "2026-12-26T08:21:39Z",
+      "latest_chapter": 65,
+      "updated_at": "2026-12-26T13:58:41Z",
       "slug": "im-a-contract-stepmother-but-the-tyrant-is-way-too-overprotective",
-      "source_url": "https://luacomic.org/series/im-a-contract-stepmother-but-the-tyrant-is-way-too-overprotective",
+      "source_url": "https://komiku.org/manga/im-a-contract-stepmother-but-the-tyrant-is-way-too-overprotective/",
       "status": "Ongoing",
       "cover_url": "https://cdn.shinigami.gg/assets/cover/banner_1785860545719_1j2eld.jpg",
-      "is_new": true
+      "is_new": true,
+      "lang": "id"
     },
     {
       "manga_id": "aa401d0d-53c7-4ba4-8fa2-cd816ee3f93e",
@@ -17688,19 +17693,20 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 66,
-      "source": "luacomic",
+      "total_chapters": 65,
+      "source": "komiku",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "kind": "Comic",
       "slug": "how-to-dial-down-a-gangster-male-lead",
-      "source_url": "https://luacomic.org/series/how-to-dial-down-a-gangster-male-lead",
+      "source_url": "https://komiku.org/manga/how-to-dial-down-a-gangster-male-lead/",
       "status": "Completed",
       "cover_url": "api/komik/How to Dial Down a Gangster Male Lead/Label/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T08:21:18Z",
-      "latest_chapter": 66
+      "updated_at": "2026-12-26T13:58:28Z",
+      "latest_chapter": 65,
+      "lang": "id"
     },
     {
       "manga_id": "a038e647-00f8-43bd-8558-4cd562cbde62",
@@ -17862,18 +17868,20 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 50,
-      "source": "luacomic",
+      "total_chapters": 49,
+      "source": "komiku",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Comic",
       "slug": "the-obsessive-maniac-is-trying-to-confine-me",
-      "source_url": "https://luacomic.org/series/the-obsessive-maniac-is-trying-to-confine-me",
+      "source_url": "https://komiku.org/manga/the-obsessive-maniac-is-trying-to-confine-me/",
       "status": "Ongoing",
       "cover_url": "api/komik/The Obsessive Maniac Is Trying to Confine Me/Label/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T08:20:05Z"
+      "updated_at": "2026-12-26T13:59:04Z",
+      "lang": "id",
+      "latest_chapter": 49
     },
     {
       "title": "I Stole the Trash Crown Prince’s First Night",
@@ -52686,5 +52694,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T13:58:09Z"
+  "updated_at": "2026-12-26T13:59:14Z"
 }
