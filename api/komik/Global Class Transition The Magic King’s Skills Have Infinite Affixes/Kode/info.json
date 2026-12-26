@@ -2,7 +2,7 @@
   "manga_id": "949b4e50-96cb-4311-b4ca-42b8719f86b3",
   "title": "Global Class Transition The Magic King’s Skills Have Infinite Affixes",
   "folder": "Global Class Transition The Magic King’s Skills Have Infinite Affixes",
-  "cover": "api/komik/Global Class Transition The Magic King’s Skills Have Infinite Affixes/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1783754323418_d8jdjs.jpg",
   "country_id": "CN",
   "genres": [
     "action",
@@ -11,7 +11,7 @@
   ],
   "rating": "7",
   "description": "Melintasi ke dunia alternatif di mana setiap orang menjalani transisi kelas, An Bai diuji dan ditemukan memiliki bakat sihir. Namun, semua orang menyarankan dia untuk menyerah—setelah semua, sebagai yatim piatu, ia tidak mampu Mage, kelas yang menguras uang, waktu, dan sumber daya. Namun, An Bai membangkitkan Skill Affix System! Afiks yang berbeda dapat dilampirkan pada skill, memungkinkan bahkan mantra Fireball yang paling dasar untuk memiliki kekuatan yang dekat dengan ledakan nuklir di tangannya! Secara bertahap, nama An Bai mulai bergema di seluruh dunia ini.",
-  "total_chapters": 31,
+  "total_chapters": 33,
   "chapters": [
     {
       "chapter_id": "4da8445a-f9fe-4cb5-bf8f-b2d558b69b1b",
@@ -229,6 +229,22 @@
       "label": "Chapter 31",
       "folder": "cp31",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "1296f375-1eca-4850-b12f-22a12a0cfab9",
+      "chapter_number": 32,
+      "label": "Chapter 32",
+      "folder": "cp32",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b2a92be6-fe95-46ad-9a45-2201d75b95e6",
+      "chapter_number": 33,
+      "label": "Chapter 33",
+      "folder": "cp33",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T10:49:49Z"
 }
