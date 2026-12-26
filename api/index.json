@@ -4293,12 +4293,22 @@
       "bucket": "komik2",
       "manga_id": "",
       "source": "komiknesia",
-      "cover": "https://i2.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-27642-1798182535.jpg",
+      "cover": "api/komik2/Gyaru mo Yasai mo Kuwazugirai/Kode/cover.jpg",
       "total_chapters": 14,
       "latest_chapter": 15,
-      "updated_at": "2026-12-26T05:07:12Z",
+      "updated_at": "2026-12-26T09:04:13Z",
       "kode_dir": "Kode",
-      "source_url": "https://komiknesia.web.id/manga/gyaru-mo-yasai-mo-kuwazugirai/"
+      "source_url": "https://komiknesia.web.id/manga/gyaru-mo-yasai-mo-kuwazugirai/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Gyaru",
+        "Romance",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/komik2/Gyaru mo Yasai mo Kuwazugirai/Kode/cover.jpg",
+      "description": "Seorang pemuda yang terbiasa menilai orang dari penampilan merasa tidak cocok dengan seorang gyaru di kelasnya. Baginya, gyaru sama seperti sayuran: sama-sama sesuatu yang tidak ingin ia dekati atau coba. Namun, sikap ceria dan perhatian ga"
     },
     {
       "title": "Nakama wo Mamotte Shindara 20-nengo no Onaji Sekai ni Umarekawatta Ken…… demo Ore, Tensei 2-kaime Nanda kedo",
@@ -7354,9 +7364,9 @@
       "source": "komiknesia",
       "total_chapter": 15,
       "latest_chapter": 15,
-      "cover": "api/komik/Morino-san Darugaramu/Label/cover.jpg",
+      "cover": "api/komik/Morino-san Darugaramu/kode/cover.jpg",
       "total_chapters": 15,
-      "updated_at": "2026-12-19T02:41:19Z",
+      "updated_at": "2026-12-26T09:04:37Z",
       "base": "komik",
       "bucket": "komik",
       "manga_id": "morino-san-darugaramu",
@@ -7364,7 +7374,15 @@
       "country_id": "JP",
       "rating": "8.5",
       "status": "Ongoing",
-      "kind": "Manga"
+      "kind": "Manga",
+      "source_url": "https://komiknesia.web.id/manga/morino-san-darugaramu/",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Seinen"
+      ],
+      "cover_url": "api/komik/Morino-san Darugaramu/kode/cover.jpg",
+      "description": "Belum ada isi. \n Belum ada isi."
     },
     {
       "title": "Kimi no Kami ga Ki ni Naru nda",
@@ -7398,9 +7416,9 @@
       "source": "komiknesia",
       "total_chapter": 14,
       "latest_chapter": 8.7,
-      "cover": "api/komik/Kareinaru Akujo ni Naritai wa! Aisare Tensei Shoujo wa, Tanoshii Nidome no Jinsei o Okurimasu/Label/cover.jpg",
+      "cover": "api/komik/Kareinaru Akujo ni Naritai wa! Aisare Tensei Shoujo wa, Tanoshii Nidome no Jinsei o Okurimasu/kode/cover.jpg",
       "total_chapters": 14,
-      "updated_at": "2026-12-19T02:41:19Z",
+      "updated_at": "2026-12-26T09:04:20Z",
       "base": "komik",
       "bucket": "komik",
       "manga_id": "kareinaru-akujo-ni-naritai-wa-aisare-tensei-shoujo-wa-tanoshii-nidome-no-jinsei-o-okurimasu",
@@ -7408,7 +7426,16 @@
       "country_id": "JP",
       "rating": "8.5",
       "status": "Ongoing",
-      "kind": "Manga"
+      "kind": "Manga",
+      "source_url": "https://komiknesia.web.id/manga/kareinaru-akujo-ni-naritai-wa-aisare-tensei-shoujo-wa-tanoshii-nidome-no-jinsei-o-okurimasu/",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Shoujo"
+      ],
+      "cover_url": "api/komik/Kareinaru Akujo ni Naritai wa! Aisare Tensei Shoujo wa, Tanoshii Nidome no Jinsei o Okurimasu/kode/cover.jpg",
+      "description": "Cerita ini mengikuti kehidupan seorang gadis yang bereinkarnasi ke dunia baru dengan memori masa lalunya. Setelah bereinkarnasi sebagai wanita yang dikenal dengan sikapnya yang jahat namun anggun, ia bertekad menjalani hidup kedua dengan ca"
     },
     {
       "title": "Musume Ni Danzai Sareru Akuyaku Koushaku Ni Tensei Shitemashita ~Akuyaku Muubu o Yameta no ni Nazeka Musume ga Koori No Reijou Ka Suru Ken~",
@@ -7875,24 +7902,45 @@
     {
       "title": "Mob Shisai Dakedo, Kono Sekai ga Otome Game dato Kizuita node Heroine wo Ikusei Shimasu",
       "folder": "Mob Shisai Dakedo, Kono Sekai ga Otome Game dato Kizuita node Heroine wo Ikusei Shimasu",
-      "source": "komik",
-      "cover": "https://images.komiknesia.biz.id/komiku/upload5/mob-shisai-dakedo-kono-sekai-ga-oto/15/2026-12-07/1.webp",
+      "source": "komiknesia",
+      "cover": "api/komik/Mob Shisai Dakedo, Kono Sekai ga Otome Game dato Kizuita node Heroine wo Ikusei Shimasu/kode/cover.jpg",
       "total_chapters": 15,
-      "updated_at": "2026-12-17T17:35:29Z",
+      "updated_at": "2026-12-26T09:04:29Z",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/mob-shisai-dakedo-kono-sekai-ga-otome-game-dato-kizuita-node-heroine-wo-ikusei-shimasu/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Isekai",
+        "Romance"
+      ],
+      "cover_url": "api/komik/Mob Shisai Dakedo, Kono Sekai ga Otome Game dato Kizuita node Heroine wo Ikusei Shimasu/kode/cover.jpg",
+      "description": "Cerita ini mengikuti seorang pria yang bereinkarnasi ke dalam dunia otome game yang ia kenal sebagai dunia yang penuh dengan pilihan dan strategi romantis. Menyadari dirinya terlahir kembali sebagai pembunuh bayaran yang berbahaya, ia memut"
     },
     {
       "title": "Watashi Kumo na Monster wo Tame Shitanode",
       "folder": "Watashi Kumo na Monster wo Tame Shitanode",
-      "cover": "https://img.mangaku.top/upload5/watashi-kumo-na-monster-wo-tame-shi/13/2026-12-10/1_part1.webp",
+      "cover": "api/Komik1/Watashi Kumo na Monster wo Tame Shitanode/kode/cover.jpg",
       "total_chapters": 13,
-      "source": "komiknesia.web.id",
-      "updated_at": "2026-12-17T17:35:29Z",
+      "source": "komiknesia",
+      "updated_at": "2026-12-26T09:04:05Z",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/watashi-kumo-na-monster-wo-tame-shitanode/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Fantasy",
+        "Isekai",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/Komik1/Watashi Kumo na Monster wo Tame Shitanode/kode/cover.jpg",
+      "description": "Cerita ini mengikuti seorang protagonis yang secara tidak sengaja bertemu dengan monster unik yang memiliki bentuk seperti awan. Meski awalnya takut, dia perlahan mulai memahami dan melatih makhluk tersebut, membangun ikatan yang kuat di an"
     },
     {
       "title": "Koi to Yobu ni wa Sasayaka desu ga",
@@ -38212,6 +38260,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T09:03:57Z",
+  "updated_at": "2026-12-26T09:04:56Z",
   "home_new_highlight": true
 }
