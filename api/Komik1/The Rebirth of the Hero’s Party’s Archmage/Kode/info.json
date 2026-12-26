@@ -2,7 +2,7 @@
   "manga_id": "60371b6a-0993-4f09-a201-42a0fe490697",
   "title": "The Rebirth of the Hero’s Party’s Archmage",
   "folder": "The Rebirth of the Hero’s Party’s Archmage",
-  "cover": "api/komik/The Rebirth of the Hero’s Party’s Archmage/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/84d2fa56-3c80-40b3-ae22-8c589e7528b9.jpg",
   "country_id": "KR",
   "genres": [
     "action",
@@ -11,7 +11,7 @@
   ],
   "rating": "7.5",
   "description": "Pertempuran dengan archnemesis dilanjutkan setelah 300 tahun. Si jenius penyihir, Lynn, memulai perjalanan besar, pada usia 13 tahun. Bersama dengan rombongan hero yang dipimpin oleh Esther, mereka bertujuan untuk mengalahkan kejahatan besar “Abyss” yang bermaksud mengacaukan dunia. Namun, pertempuran menjadi semakin sengit dan pada saat terakhir, Lynn tunduk pada racun gelap “Abyss”. Meninggalkan kata-kata “Aku akan kembali”, jiwa Lynn jatuh tertidur selama 300 tahun, sebelum dibangkitkan kembali ke dalam tubuh seorang anak laki-laki kelahiran bangsawan. Dengan demikian dimulai kehidupan keduanya di dunia yang damai. Tetapi dalam waktu yang bersamaan, kekuatan gelap sedang mengerumuni sekali lagi, mengancam untuk kembali menjatuhkan dunia ke dalam kekacauan.",
-  "total_chapters": 170,
+  "total_chapters": 172,
   "chapters": [
     {
       "chapter_id": "93e3bf20-c03f-45f5-aa4a-65cf1224cce7",
@@ -1202,6 +1202,22 @@
       "label": "Chapter 166",
       "folder": "cp166",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "8266ea50-aafd-44bd-ac48-abe5af618c9f",
+      "chapter_number": 167,
+      "label": "Chapter 167",
+      "folder": "cp167",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "66f27d58-c552-4b3d-8379-ec9975ef339f",
+      "chapter_number": 168,
+      "label": "Chapter 168",
+      "folder": "cp168",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T06:08:48Z"
 }
