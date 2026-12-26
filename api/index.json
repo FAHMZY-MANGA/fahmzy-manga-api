@@ -33026,9 +33026,9 @@
     {
       "title": "The Miraculous Physical Therapist",
       "folder": "The Miraculous Physical Therapist",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "9962ba90-83ae-4279-ad51-92f1438c72b5",
-      "cover": "https://cdn.shinigami.gg/assets/cover/2ff7dd892007.jpeg",
+      "cover": "api/Komik1/The Miraculous Physical Therapist/Kode/cover.jpg",
       "total_chapters": 104,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -33038,11 +33038,17 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "fantasy",
-        "drama",
-        "medical",
-        "shounen"
-      ]
+        "Fantasy",
+        "Drama",
+        "Medical",
+        "Shounen"
+      ],
+      "slug": "the-miraculous-physical-therapist",
+      "source_url": "https://s1.shinigami.mx/series/9962ba90-83ae-4279-ad51-92f1438c72b5",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:12:53Z",
+      "cover_url": "api/Komik1/The Miraculous Physical Therapist/Kode/cover.jpg",
+      "description": "Terapis fisik Lee Gikik Karirnya hancur dan dicampakkan pacarnya Pada hari ketika tidak ada yang berhasil jendela status mulai muncul setelah terkena bintang jatuh Kisah pertumbuhan egois sebagai terapis fisik terbaik"
     },
     {
       "title": "Akari the Final Boss Girl",
@@ -33166,9 +33172,9 @@
     {
       "title": "The Reincarnated Assassin Is A Genius Swordsman",
       "folder": "The Reincarnated Assassin Is A Genius Swordsman",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "bbd15c15-36b4-49f3-a14b-daa2439c03f5",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1772725501924_sfr4c3.jpg",
+      "cover": "api/Komik1/The Reincarnated Assassin Is A Genius Swordsman/Kode/cover.jpg",
       "total_chapters": 105,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -33177,12 +33183,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
       ],
-      "latest_chapter": 104
+      "latest_chapter": 104,
+      "slug": "the-reincarnated-assassin-is-a-genius-swordsman",
+      "source_url": "https://s1.shinigami.mx/series/bbd15c15-36b4-49f3-a14b-daa2439c03f5",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:12:04Z",
+      "cover_url": "api/Komik1/The Reincarnated Assassin Is A Genius Swordsman/Kode/cover.jpg",
+      "description": "Aku adalah anjing yang dirantai di kehidupan sebelumnya Aku tidak ingat siapa orang tuaku dan menjalani hidup tanpa perasaan seperti sebuah alatHidupku diakhiri oleh masterku yang membunuhku secara kejam Kukira itu adalah akhir kehidupanku "
     },
     {
       "manga_id": "bf5595d9-0628-45ff-addd-3987c2349ddd",
@@ -33205,9 +33217,9 @@
     {
       "title": "Subscribing to the Transcendent’s Channel",
       "folder": "Subscribing to the Transcendent’s Channel",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ede9d414-e190-4dd8-8549-115ee2873347",
-      "cover": "https://cdn.shinigami.gg/assets/cover/706276fa3856.webp",
+      "cover": "api/komik/Subscribing to the Transcendent’s Channel/Label/cover.jpg",
       "total_chapters": 104,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -33216,28 +33228,49 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "shounen"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "subscribing-to-the-transcendents-channel",
+      "source_url": "https://s1.shinigami.mx/series/ede9d414-e190-4dd8-8549-115ee2873347",
+      "status": "Ongoing",
+      "latest_chapter": 104,
+      "updated_at": "2026-12-26T14:12:22Z",
+      "cover_url": "api/komik/Subscribing to the Transcendent’s Channel/Label/cover.jpg",
+      "description": "Hidup dengan menjual informasi tentang monster Maeng Siwoo dianggap sama sekali tidak berguna di industri pemburu tanpa kualitas menonjol Namun dia berjuang keras untuk memenuhi kebutuhan adik yang sakit Suatu hari yang menentukan dia diber"
     },
     {
       "manga_id": "7dbb2002-2bc7-4d75-bb48-584f1a8f278d",
       "title": "Surviving As A Genius On Borrowed Time",
       "folder": "Surviving As A Genius On Borrowed Time",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795921970024_khtrat.jpg",
+      "cover": "api/komik/Surviving As A Genius On Borrowed Time/Label/cover.jpg",
       "country_id": "KR",
       "rating": "8.7",
       "total_chapters": 104,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "surviving-as-a-genius-on-borrowed-time",
+      "source_url": "https://s1.shinigami.mx/series/7dbb2002-2bc7-4d75-bb48-584f1a8f278d",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama"
+      ],
+      "latest_chapter": 104,
+      "updated_at": "2026-12-26T14:12:37Z",
+      "cover_url": "api/komik/Surviving As A Genius On Borrowed Time/Label/cover.jpg",
+      "description": "Jung Yeonshin terlahir dengan takdir yang singkat Tidak dapat hidup lebih dari usia 20 tahun Meskipun semua orang di keluarga meremehkan dirinya Namun kemampuannya cukup luar biasa sampai bisa menciptakan seni bela dirinya sendiri Suatu har"
     },
     {
       "title": "I Created an Urban Legend!",
@@ -33267,7 +33300,7 @@
     {
       "title": "Maxed Out Leveling",
       "folder": "Maxed Out Leveling",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "c2436794-09be-412e-8e67-95bcb061e1d6",
       "cover": "api/komik/Maxed Out Leveling/Label/cover.jpg",
       "total_chapters": 103,
@@ -33278,19 +33311,26 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "tragedy",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Tragedy",
+        "Isekai"
+      ],
+      "slug": "maxed-out-leveling",
+      "source_url": "https://s1.shinigami.mx/series/c2436794-09be-412e-8e67-95bcb061e1d6",
+      "status": "Ongoing",
+      "latest_chapter": 103,
+      "updated_at": "2026-12-26T14:13:09Z",
+      "cover_url": "api/komik/Maxed Out Leveling/Label/cover.jpg",
+      "description": "External Art telah mencapai level 50 Max Internal Art telah mencapai level 50 Max Supreme Sword Emperor orang terkenal dan terkuat di dunia murim Cha ShinHyeon Aku kembali ke bumi setelah mencapai puncak Martial Arts tapi kenapa bumi telah "
     },
     {
       "title": "My Lucky Encounter From the Game Turned Into Reality",
       "folder": "My Lucky Encounter From the Game Turned Into Reality",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "78a410db-8249-409c-964c-bb9ab77d7ed1",
       "cover": "api/komik/My Lucky Encounter From the Game Turned Into Reality/Label/cover.jpg",
       "total_chapters": 103,
@@ -33301,13 +33341,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "isekai",
-        "sci-fi"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Isekai",
+        "Sci-Fi"
+      ],
+      "slug": "my-lucky-encounter-from-the-game-turned-into-reality",
+      "source_url": "https://s1.shinigami.mx/series/78a410db-8249-409c-964c-bb9ab77d7ed1",
+      "status": "Ongoing",
+      "latest_chapter": 103,
+      "updated_at": "2026-12-26T14:13:24Z",
+      "cover_url": "api/komik/My Lucky Encounter From the Game Turned Into Reality/Label/cover.jpg",
+      "description": "Kata siapa balas dendam itu tak berguna Justru itu sangat menyenangkan Di dunia di mana sihir sangatlah maju dengan peradaban yang tak jauh beda dari fiksi ilmiah ia telah bereinkarnasi menjadi bangsawan di kekaisaran Rondel yang mulia Namu"
     },
     {
       "title": "Tensei Shitara Ken Deshita",
@@ -33336,9 +33383,9 @@
     {
       "title": "The Invincible Man",
       "folder": "The Invincible Man",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "df129652-5352-4788-8d86-227bd1973dd9",
-      "cover": "https://cdn.shinigami.gg/assets/image/786ca5e1-9e31-4f24-972d-9f93eb8b6477.jpg",
+      "cover": "api/komik/The Invincible Man/Label/cover.jpg",
       "total_chapters": 103,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -33347,33 +33394,51 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "martial arts",
-        "drama",
-        "seinen",
-        "supernatural",
-        "tragedy",
-        "psychological"
-      ]
+        "Action",
+        "Martial Arts",
+        "Drama",
+        "Seinen",
+        "Supernatural",
+        "Tragedy",
+        "Psychological"
+      ],
+      "slug": "the-invincible-man",
+      "source_url": "https://s1.shinigami.mx/series/df129652-5352-4788-8d86-227bd1973dd9",
+      "status": "Ongoing",
+      "latest_chapter": 103,
+      "updated_at": "2026-12-26T14:14:02Z",
+      "cover_url": "api/komik/The Invincible Man/Label/cover.jpg",
+      "description": "Saya Hwapyung. Seorang pria yang ingin hidup normal seperti namanya. Semua yang dia miliki dalam kehidupan duniawinya hancur. [Cintamu telah menjadi kebencianku.] Seharusnya kau tidak main-main denganku sejak awal. Anda seharusnya membiarka"
     },
     {
       "manga_id": "f3431956-bd45-46f4-bf33-76af61e819f4",
       "title": "Rebirth in the Apocalypse I Reach the Top by Opening Boxes",
       "folder": "Rebirth in the Apocalypse I Reach the Top by Opening Boxes",
-      "cover": "https://cdn.shinigami.gg/assets/image/4fd01a1c-76c3-4440-b887-06c54e13fb4f.jpg",
+      "cover": "api/Komik1/Rebirth in the Apocalypse I Reach the Top by Opening Boxes/kode/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Tragedy",
+        "Thriller"
       ],
       "rating": "7.5",
       "total_chapters": 103,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 103,
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "rebirth-in-the-apocalypse-i-reach-the-top-by-opening-boxes",
+      "source_url": "https://s1.shinigami.mx/series/f3431956-bd45-46f4-bf33-76af61e819f4",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:13:41Z",
+      "cover_url": "api/Komik1/Rebirth in the Apocalypse I Reach the Top by Opening Boxes/kode/cover.jpg",
+      "description": "Jiang Xiaoyong, yang dibunuh akibat pengkhianatan seorang wanita licik di dunia yang penuh kekacauan, tiba-tiba terlahir kembali setahun sebelum bencana besar. Dengan hadiah dari sistem kotak misterius Doomsday, ia melangkah lebih jauh dari"
     },
     {
       "title": "After Ten Years of Chopping Wood, Immortals Begged To Become My Disciples",
@@ -33455,7 +33520,7 @@
     {
       "title": "Is this Hero for Real",
       "folder": "Is this Hero for Real",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "e997e4bc-3251-4c30-aa90-b432aaa37aa4",
       "cover": "api/komik/Is this Hero for Real/Label/cover.jpg",
       "total_chapters": 102,
@@ -33466,21 +33531,28 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "isekai"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Isekai"
+      ],
+      "slug": "is-this-hero-for-real",
+      "source_url": "https://s1.shinigami.mx/series/e997e4bc-3251-4c30-aa90-b432aaa37aa4",
+      "status": "Ongoing",
+      "latest_chapter": 101,
+      "updated_at": "2026-12-26T14:14:20Z",
+      "cover_url": "api/komik/Is this Hero for Real/Label/cover.jpg",
+      "description": "Dari author FFFClass Trashero Belum Pernah ada Hero yang seperti dia Apakah dia adalah Hero atau seorang Demon Kang Hansoo dipanggil ke sebuah dunia misterius bersama temanteman sekelasnya Temantemannya kagum dengan dunia tersebut namun cum"
     },
     {
       "title": "Tower Of God",
       "folder": "Tower Of God",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "911071c9-4c37-444d-bcda-dc605c6f67a8",
-      "cover": "https://cdn.shinigami.gg/assets/cover/5c4da8f0047f.webp",
+      "cover": "api/komik/Tower Of God/Label/cover.jpg",
       "total_chapters": 102,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -33489,15 +33561,22 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "psychological",
-        "mystery"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Psychological",
+        "Mystery"
+      ],
+      "slug": "tower-of-god",
+      "source_url": "https://s1.shinigami.mx/series/911071c9-4c37-444d-bcda-dc605c6f67a8",
+      "status": "Ongoing",
+      "latest_chapter": 651,
+      "updated_at": "2026-12-26T14:14:37Z",
+      "cover_url": "api/komik/Tower Of God/Label/cover.jpg",
+      "description": "Apa yang kau inginkan Uang dan Kekayaan Kehormatan dan Harga Diri Otoritas dan Kekuatan Balas Dendam atau sesuatu yang melebihi semua itu Apa pun yang kau inginkan tersebutSemuanya ada di sini"
     },
     {
       "title": "Youngest Son of the NamGung Clan",
@@ -52817,5 +52896,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T14:11:51Z"
+  "updated_at": "2026-12-26T14:14:48Z"
 }
