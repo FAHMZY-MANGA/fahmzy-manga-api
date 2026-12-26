@@ -17159,18 +17159,20 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 44,
-      "source": "luacomic",
+      "total_chapters": 45,
+      "source": "komiku",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Comic",
       "slug": "the-forgotten-field",
-      "source_url": "https://luacomic.org/series/the-forgotten-field",
+      "source_url": "https://komiku.org/manga/the-forgotten-field/",
       "status": "Ongoing",
       "cover_url": "api/komik/The Forgotten Field/Label/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T08:25:00Z"
+      "updated_at": "2026-12-26T13:41:01Z",
+      "lang": "id",
+      "latest_chapter": 45
     },
     {
       "manga_id": "8380dc08-f2dc-442d-8a57-d5e2e11edd0f",
@@ -52243,5 +52245,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T13:40:49Z"
+  "updated_at": "2026-12-26T13:42:08Z"
 }
