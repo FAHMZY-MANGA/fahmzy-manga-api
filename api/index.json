@@ -21273,11 +21273,15 @@
       "manga_id": "6d775395-205a-46f1-8fea-64d9da51faa1",
       "title": "Love Rips Zombie Apart",
       "folder": "Love Rips Zombie Apart",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1788598949877_wxywjb.png",
+      "cover": "api/komik/Love Rips Zombie Apart/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Action",
+        "Adventure",
+        "Seinen",
+        "Horror",
+        "Sci-Fi"
       ],
       "rating": "7",
       "total_chapters": 17,
@@ -21287,14 +21291,19 @@
       "kode_dir": "kode",
       "kind": "Manhwa",
       "latest_chapter": 17,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T15:35:25Z",
+      "slug": "love-rips-zombie-apart",
+      "source_url": "https://s1.shinigami.mx/series/6d775395-205a-46f1-8fea-64d9da51faa1",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Love Rips Zombie Apart/Label/cover.jpg",
+      "description": "Korea Selatan telah hancur akibat wabah zombie. ‘The Suitor’ hanya memiliki satu tujuan: menemukan cinta yang ditakdirkan untuknya! Dalam perjalanan mencari pengantin wanita yang entah berada di mana, yang ia temui bukan hanya gerombolan zo"
     },
     {
       "title": "Howling",
       "folder": "Howling",
       "source": "shinigami",
       "manga_id": "9c9a8ee0-84d2-472f-aa60-ba7b2c88dfb1",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795571888190_9fc93t.webp",
+      "cover": "api/komik/Howling/Kode/cover.jpg",
       "total_chapters": 15,
       "base": "komik",
       "bucket": "komik",
@@ -21303,33 +21312,43 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen"
+        "Action",
+        "Fantasy",
+        "Shounen"
       ],
       "latest_chapter": 15,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T15:35:16Z",
+      "slug": "howling",
+      "source_url": "https://s1.shinigami.mx/series/9c9a8ee0-84d2-472f-aa60-ba7b2c88dfb1",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Howling/Kode/cover.jpg",
+      "description": "Seoul porak-poranda akibat “Wabah Binatang”—sebuah bencana yang mengubah manusia menjadi monster.\n\nLir, seorang pemuda dengan naluri tajam, berjuang untuk bertahan hidup sembari merawat adiknya yang sakit.\n\n\n\nSuatu hari, sebuah peristiwa mi"
     },
     {
       "title": "The Vengeful Villain Slayer",
       "folder": "The Vengeful Villain Slayer",
       "source": "shinigami",
       "manga_id": "0f7ae369-da11-4edd-9d29-02fecb41959a",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1788102514321_z5t5fw.jpg",
+      "cover": "api/Komik1/The Vengeful Villain Slayer/Kode/cover.jpg",
       "total_chapters": 14,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
       "country_id": "JP",
       "rating": "7",
-      "kind": "Manga",
+      "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen"
+        "Action",
+        "Fantasy",
+        "Shounen"
       ],
       "latest_chapter": 14,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T15:34:34Z",
+      "slug": "the-vengeful-villain-slayer",
+      "source_url": "https://s1.shinigami.mx/series/0f7ae369-da11-4edd-9d29-02fecb41959a",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Vengeful Villain Slayer/Kode/cover.jpg",
+      "description": "“Penghakiman ini tidak akan membiarkan satu jiwa pun lolos.” Orang tua asuh Kazuki dibunuh oleh para penjahat tepat di depan matanya. Tanpa daya untuk melawan, bocah itu hanya bisa merasakan ketidakberdayaan yang mutlak. “Tokyo Demon Realm”"
     },
     {
       "title": "A Former Pastor In Another World",
@@ -52777,9 +52796,9 @@
     {
       "title": "Talker",
       "folder": "Talker",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "4b704ce2-4fab-4991-ab15-8bc9aa00e3c4",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1792593678138_8fi28z.jpg",
+      "cover": "api/komik/Talker/Label/cover.jpg",
       "total_chapters": 16,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -52788,17 +52807,24 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "slug": "talker",
+      "source_url": "https://s1.shinigami.mx/series/4b704ce2-4fab-4991-ab15-8bc9aa00e3c4",
+      "status": "Ongoing",
+      "latest_chapter": 15,
+      "updated_at": "2026-12-26T15:35:00Z",
+      "cover_url": "api/komik/Talker/Label/cover.jpg",
+      "description": "\"Talker\" adalah individu yang memiliki kemampuan linguistik untuk berbicara dengan subjek tertentu dan secara bebas memanfaatkan kekuatan yang terkandung di dalamnya. Lawan mereka adalah \"Rumors\" pengguna bahasa yang mampu mewujudkan konstr"
     },
     {
       "title": "The Divine-Eyed Grimoire Mage Jewel Saga",
       "folder": "The Divine-Eyed Grimoire Mage Jewel Saga",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "92b09460-8109-41d7-972c-cac2565e412f",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1778137251083_lps4tk.jpg",
+      "cover": "api/Komik1/The Divine-Eyed Grimoire Mage Jewel Saga/Kode/cover.jpg",
       "total_chapters": 16,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -52807,10 +52833,16 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "adventure",
-        "fantasy"
+        "Adventure",
+        "Fantasy"
       ],
-      "latest_chapter": 15
+      "latest_chapter": 15,
+      "slug": "the-divine-eyed-grimoire-mage-jewel-saga",
+      "source_url": "https://s1.shinigami.mx/series/92b09460-8109-41d7-972c-cac2565e412f",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:35:08Z",
+      "cover_url": "api/Komik1/The Divine-Eyed Grimoire Mage Jewel Saga/Kode/cover.jpg",
+      "description": "Terlahir sebagai budak, hidup Alan hanyalah penderitaan—hingga satu sentuhan mengubah segalanya. Saat ia menyentuh sebuah grimoire misterius, ia terbangkit sebagai seorang pandai grimoire—kekuatan yang hanya dimiliki oleh kaum bangsawan. De"
     },
     {
       "title": "Sotsugyou Album no Kanojotachi",
@@ -52931,9 +52963,9 @@
     {
       "title": "Royal Family",
       "folder": "Royal Family",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "2641c820-94bd-47b9-a858-d69739f0ee87",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1772947596868_v9kzka.jpg",
+      "cover": "api/komik/Royal Family/Label/cover.jpg",
       "total_chapters": 15,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -52942,17 +52974,24 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "drama",
-        "seinen"
-      ]
+        "Action",
+        "Drama",
+        "Seinen"
+      ],
+      "slug": "royal-family",
+      "source_url": "https://s1.shinigami.mx/series/2641c820-94bd-47b9-a858-d69739f0ee87",
+      "status": "Ongoing",
+      "latest_chapter": 15,
+      "updated_at": "2026-12-26T15:35:33Z",
+      "cover_url": "api/komik/Royal Family/Label/cover.jpg",
+      "description": "gang ji-hyeok, cucu sulung dari chaebol terbesar di korea, taesung. seharusnya dia mewarisi seluruh taesung, tetapi karena konspirasi seseorang, dia kehilangan kedua orang tuanya dan dibuang ke panti asuhan. sekitar 20 tahun berlalu, dan de"
     },
     {
       "title": "Surviving an RPG Maker Horror Game",
       "folder": "Surviving an RPG Maker Horror Game",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "35ea6e6e-2941-47e1-b91c-c5f1c0bdbe2d",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787674999219_mstyx1.jpg",
+      "cover": "api/komik/Surviving an RPG Maker Horror Game/Label/cover.jpg",
       "total_chapters": 15,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -52961,11 +53000,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "drama",
-        "sci-fi",
-        "mystery"
-      ]
+        "Action",
+        "Drama",
+        "Sci-Fi",
+        "Mystery"
+      ],
+      "slug": "surviving-an-rpg-maker-horror-game",
+      "source_url": "https://s1.shinigami.mx/series/35ea6e6e-2941-47e1-b91c-c5f1c0bdbe2d",
+      "status": "Ongoing",
+      "latest_chapter": 15,
+      "updated_at": "2026-12-26T15:35:41Z",
+      "cover_url": "api/komik/Surviving an RPG Maker Horror Game/Label/cover.jpg",
+      "description": "Begitu Lee Hyun memulai permainan horor legendaris \\[Unreality], ia seketika terseret masuk ke dalam dunianya. Saat terbangun di sebuah sekolah yang gelap gulita di tengah malam, ia bertemu dengan seorang siswi SMA misterius bernama Dayeon."
     },
     {
       "title": "The Newbie Civil Servant Hunts Villains Before Going Home",
@@ -52997,10 +53043,10 @@
     {
       "title": "The Otherworld General Store",
       "folder": "The Otherworld General Store",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "8b2fcc06-1b9e-4ff2-9851-98a95c9379c2",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789725094863_mjldzw.webp",
-      "total_chapters": 15,
+      "cover": "api/komik/The Otherworld General Store/Label/cover.jpg",
+      "total_chapters": 16,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -53008,12 +53054,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "isekai"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai"
+      ],
+      "slug": "the-otherworld-general-store",
+      "source_url": "https://s1.shinigami.mx/series/8b2fcc06-1b9e-4ff2-9851-98a95c9379c2",
+      "status": "Ongoing",
+      "latest_chapter": 16,
+      "updated_at": "2026-12-26T15:35:48Z",
+      "cover_url": "api/komik/The Otherworld General Store/Label/cover.jpg",
+      "description": "Saat sebuah portal dimensi tak sengaja terbuka akibat tebasan pisau dapur, Han Ji-o—pemilik toko kelontong biasa—tiba-tiba memperoleh kemampuan untuk berpindah antara Bumi dan dunia lain. Memanfaatkan kesempatan itu, Ji-o menggunakan ruang "
     },
     {
       "title": "The Outcast Loser Necromancer",
@@ -53039,19 +53092,31 @@
       "manga_id": "2e65f4d4-cc6c-402b-a0dc-5e300d421c8c",
       "title": "Tomb Raider King Side Story",
       "folder": "Tomb Raider King Side Story",
-      "cover": "https://cdn.shinigami.gg/assets/cover/5bfd30eb0353.webp",
+      "cover": "api/komik/Tomb Raider King Side Story/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
       ],
       "rating": "8.8",
       "total_chapters": 14,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "tomb-raider-king-side-story",
+      "source_url": "https://s1.shinigami.mx/series/2e65f4d4-cc6c-402b-a0dc-5e300d421c8c",
+      "status": "Ongoing",
+      "latest_chapter": 14,
+      "updated_at": "2026-12-26T15:34:43Z",
+      "cover_url": "api/komik/Tomb Raider King Side Story/Label/cover.jpg",
+      "description": "Manhwa Tomb Raider King yang dibuat oleh komikus bernama Sanjijiksong ini bercerita tentang Makam Dewa mulai muncul di seluruh dunia Karena peninggalan di dalam makam ini banyak yang dapat menggunakan kekuatan legendaris ini untuk diri mere"
     },
     {
       "title": "Cyberpunk Swordsman",
@@ -53197,9 +53262,9 @@
     {
       "title": "UPSET",
       "folder": "UPSET",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "25f90283-c2f5-4888-a6aa-381ae51fa7e4",
-      "cover": "https://cdn.shinigami.gg/assets/image/b07a45fd-da70-47ee-b9e8-6b30076dedf2.jpg",
+      "cover": "api/komik/UPSET/Label/cover.jpg",
       "total_chapters": 14,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -53208,11 +53273,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "sports",
-        "action",
-        "drama",
-        "shounen"
-      ]
+        "Sports",
+        "Action",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "upset",
+      "source_url": "https://s1.shinigami.mx/series/25f90283-c2f5-4888-a6aa-381ae51fa7e4",
+      "status": "Ongoing",
+      "latest_chapter": 14,
+      "updated_at": "2026-12-26T15:34:53Z",
+      "cover_url": "api/komik/UPSET/Label/cover.jpg",
+      "description": "Setelah bersekolah di SMA Kashin yang bergengsi, Qin Jian menjadi frustrasi ketika melihat temannya di bangku cadangan sebagai kartu as tim, tetapi dia tidak bisa berhenti bermain bola basket, jadi dia pindah ke SMA Xiyun. Masalahnya adalah"
     },
     {
       "title": "The illegitimate son became a monster summoner",
@@ -55998,5 +56070,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:34:27Z"
+  "updated_at": "2026-12-26T15:35:56Z"
 }
