@@ -4468,10 +4468,20 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/tatsumigahara-san-no-ai-kara-wa-nigerarenai/",
-      "cover": "https://i0.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-18941-1797799544-720x1024.jpg",
-      "total_chapters": 7,
+      "cover": "api/Komik1/Tatsumigahara-san no Ai Kara wa Nigerarenai/kode/cover.jpg",
+      "total_chapters": 8,
       "latest_chapter": 7,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T08:59:35Z",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Romance",
+        "Tragedy"
+      ],
+      "cover_url": "api/Komik1/Tatsumigahara-san no Ai Kara wa Nigerarenai/kode/cover.jpg",
+      "description": "Kisah ini berpusat pada Tatsumigahara, sosok yang menyimpan perasaan sangat kuat kepada orang yang ia cintai. Perhatiannya terlihat manis, tetapi intensitasnya perlahan membuat hubungan mereka terasa sulit ditebak. Di balik sikapnya yang me"
     },
     {
       "title": "The Ten Thousandth Rebirth",
@@ -5383,11 +5393,21 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/akuyaku-reijou-tte-no-wa-kou-yaru-no-yo/",
-      "cover": "https://komiknesia.web.id/wp-content/uploads/2026/12/cover-28485-1798212645.webp",
-      "total_chapters": 8,
+      "cover": "api/Komik1/Akuyaku Reijou tte no wa Kou Yaru no yo/Kode/cover.jpg",
+      "total_chapters": 20,
       "latest_chapter": 8,
-      "updated_at": "2026-12-25T21:08:09Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T08:59:44Z",
+      "kode_dir": "Kode",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Isekai",
+        "Magic"
+      ],
+      "cover_url": "api/Komik1/Akuyaku Reijou tte no wa Kou Yaru no yo/Kode/cover.jpg",
+      "description": "Seorang putri bangsawan tiba-tiba mengingat kehidupan lamanya dan sadar bahwa ia adalah tokoh antagonis dalam game otome favoritnya. Alih-alih panik menanti akhir tragis, ia memutuskan bermain sesuai peran dengan caranya sendiri: tajam dala"
     },
     {
       "folder": "“Issho ni Netaindesu yo Ne, Senpai ” to Amaku Sasayakarete Kon’ya mo Nemurenai",
@@ -6536,11 +6556,22 @@
       "bucket": "komik2",
       "manga_id": "",
       "source": "komiknesia",
-      "cover": "https://komiknesia.web.id/wp-content/uploads/2026/12/cover-27515-1798167838.webp",
+      "cover": "api/komik2/Shujinkou-sama no Imouto ni Aisarete Iru Kedo, Shikkari Yandere/Kode/cover.jpg",
       "total_chapters": 7,
       "latest_chapter": 7,
-      "updated_at": "2026-12-25T07:28:58Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T08:59:28Z",
+      "kode_dir": "Kode",
+      "source_url": "https://komiknesia.web.id/manga/shujinkou-sama-no-imouto-ni-aisarete-iru-kedo-shikkari-yandere/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Mystery",
+        "Psychological"
+      ],
+      "cover_url": "api/komik2/Shujinkou-sama no Imouto ni Aisarete Iru Kedo, Shikkari Yandere/Kode/cover.jpg",
+      "description": "Seorang siswa biasa yang cuma ingin hidup low-profile tiba-tiba jadi pusat perhatian ketika adik perempuan sang protagonis sekolah menaruh hati padanya. Awalnya manis dan perhatian, tetapi perlahan muncul tanda-tanda posesif: cekikikan saat"
     },
     {
       "folder": "The Last Place Hero’s Return",
@@ -36632,12 +36663,25 @@
     {
       "title": "Dungeon Gakuen no Teihen ni Tensei Shita kedo, Naze ka Ore ni wa Kouryaku Hon ga Aru",
       "folder": "Dungeon Gakuen no Teihen ni Tensei Shita kedo, Naze ka Ore ni wa Kouryaku Hon ga Aru",
-      "cover": "https://img.mangaku.top/upload5/dungeon-gakuen-no-teihen-ni-tensei-/8/2026-12-13/1_part1.webp",
-      "total_chapters": 8,
-      "source": "komiknesia.web.id",
+      "cover": "api/komik/Dungeon Gakuen no Teihen ni Tensei Shita kedo, Naze ka Ore ni wa Kouryaku Hon ga Aru/kode/cover.jpg",
+      "total_chapters": 13,
+      "source": "komiknesia",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/dungeon-gakuen-no-teihen-ni-tensei-shita-kedo-naze-ka-ore-ni-wa-kouryaku-hon-ga-aru/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "School Life",
+        "Seinen"
+      ],
+      "updated_at": "2026-12-26T08:59:52Z",
+      "cover_url": "api/komik/Dungeon Gakuen no Teihen ni Tensei Shita kedo, Naze ka Ore ni wa Kouryaku Hon ga Aru/kode/cover.jpg",
+      "description": "Seorang pemuda bereinkarnasi ke dalam dunia novel fantasi dan mendapati dirinya menjadi siswa dengan peringkat terendah di Akademi Dungeon. Alih-alih terlahir sebagai tokoh utama atau bangsawan berbakat, ia justru berada di posisi yang penu"
     },
     {
       "title": "Koushaku Reijou Arialaine no Tsuihou the Banishment of Lady Arialaine",
@@ -36726,7 +36770,7 @@
       "source": "komiknesia",
       "total_chapter": 8,
       "latest_chapter": 8,
-      "cover": "api/komik/Koisuru Shikabane/Label/cover.jpg",
+      "cover": "api/komik/Koisuru Shikabane/kode/cover.jpg",
       "total_chapters": 8,
       "base": "komik",
       "bucket": "komik",
@@ -36735,7 +36779,17 @@
       "country_id": "JP",
       "rating": "8.5",
       "status": "Ongoing",
-      "kind": "Manga"
+      "kind": "Manga",
+      "source_url": "https://komiknesia.web.id/manga/koisuru-shikabane/",
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Romance",
+        "Supernatural"
+      ],
+      "updated_at": "2026-12-26T09:00:01Z",
+      "cover_url": "api/komik/Koisuru Shikabane/kode/cover.jpg",
+      "description": "Di tengah suasana mencekam yang dipenuhi mayat hidup, seorang remaja harus menghadapi kenyataan bahwa sosok yang ia cintai telah berubah menjadi bagian dari dunia para zombi. Meski naluri bertahan hidup menyuruhnya menjauh, perasaan yang be"
     },
     {
       "title": "The Three Genius Siblings Of Wudang",
@@ -37935,6 +37989,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T08:59:21Z",
+  "updated_at": "2026-12-26T09:00:11Z",
   "home_new_highlight": true
 }
