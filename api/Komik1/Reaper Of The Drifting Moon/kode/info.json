@@ -2,11 +2,11 @@
   "manga_id": "68c84e47-3920-4c33-b004-fddf0e34c59f",
   "title": "Reaper Of The Drifting Moon",
   "folder": "Reaper Of The Drifting Moon",
-  "cover": "api/komik/Reaper Of The Drifting Moon/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1798032100606_64cio8.jpg",
   "country_id": "KR",
   "rating": "9.5",
   "description": "Dia Terjebak di Sisi Gelap Dunia Murim nan kelam dan kejam Sebagai Seorang Assassin Bukalah Matamu yang lebar dan Teruslah Waspada Jika kau tak ingin Diseret Kedalam Kegelapan Abadi",
-  "total_chapters": 137,
+  "total_chapters": 140,
   "chapters": [
     {
       "chapter_id": "32fba763-8815-4552-b2ee-aa5f0a67a8cb",
@@ -966,6 +966,29 @@
       "label": "Chapter 135",
       "folder": "cp135",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "d2b7ea9d-1b68-41f1-b90f-aace692c4622",
+      "chapter_number": 136,
+      "label": "Chapter 136",
+      "folder": "cp136",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c50bcee5-c736-45a3-aca7-d6aa06ea5b63",
+      "chapter_number": 137,
+      "label": "Chapter 137",
+      "folder": "cp137",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3772d0d5-6b20-4c9f-9b73-c39b4075fde2",
+      "chapter_number": 138,
+      "label": "Chapter 138",
+      "folder": "cp138",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T06:08:48Z"
 }
