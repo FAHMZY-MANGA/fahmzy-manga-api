@@ -2,7 +2,7 @@
   "manga_id": "b53eb6f0-a256-457c-a531-d768b4c6336d",
   "title": "I’m Really Not A Demon Beast",
   "folder": "I’m Really Not A Demon Beast",
-  "cover": "api/komik/I’m Really Not A Demon Beast/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785247905431_vj23lb.jpg",
   "country_id": "CN",
   "genres": [
     "action",
@@ -11,7 +11,7 @@
   ],
   "rating": "7",
   "description": "Li Lin, seorang “penyendiri” biasa, dipindahkan ke dunia lain yang seluruhnya dihuni oleh wanita. Di sana, ia secara tak terduga membangkitkan Sistem Senjata—setiap kali ia bertemu musuh, emosi yang teraduk dalam dirinya termanifestasi sebagai senjata ampuh. Namun, sebagai satu-satunya pria di dunia ini, ia ditolak oleh kehendak dunia itu sendiri dan dicap dengan Tanda Kutukan Pengasingan. Kutukan itu menyebabkan tubuhnya secara bertahap menyusut hingga akhirnya ia menghilang dari keberadaan. Untuk mematahkan kutukan dan bertahan hidup, Li Lin memulai perjalanan ke tempat yang tidak dikenal.",
-  "total_chapters": 16,
+  "total_chapters": 18,
   "chapters": [
     {
       "chapter_id": "c2482085-e7af-4b85-8b24-c7045de99a90",
@@ -124,6 +124,22 @@
       "label": "Chapter 17",
       "folder": "cp17",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "192af64e-0969-402c-8ca0-2388b47e8f40",
+      "chapter_number": 18,
+      "label": "Chapter 18",
+      "folder": "cp18",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "51841a66-725a-4e5f-8ac9-fcd1e5565fad",
+      "chapter_number": 19,
+      "label": "Chapter 19",
+      "folder": "cp19",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T17:23:36Z"
 }
