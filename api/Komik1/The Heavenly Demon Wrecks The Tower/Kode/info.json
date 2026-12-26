@@ -2,7 +2,7 @@
   "manga_id": "c0d74f90-cabd-4395-937f-4276cbacfc35",
   "title": "The Heavenly Demon Wrecks The Tower",
   "folder": "The Heavenly Demon Wrecks The Tower",
-  "cover": "api/komik/The Heavenly Demon Wrecks The Tower/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1796047332182_01hg2i.jpg",
   "country_id": "KR",
   "genres": [
     "comedy",
@@ -14,7 +14,7 @@
   ],
   "rating": "8.5",
   "description": "Dari Author The Martial God Who Regressed To Level 2 dan dari Studio yang mengerjakan Got a Gallery in the Wild dan Talent-Swallowing Magician! Sepuluh tahun setelah Menara Tak Terbatas muncul di seluruh dunia.&#x20; Lee Kanghan, seorang pria dengan kondisi tubuh aneh yang membuatnya berotot hanya dengan tidur dan bangkit sebagai Heavenly Demon. \\[Fisik Heavenly Demon (Rank: F–SSS)] Namun, ada yang terasa janggal dengan peringkat itu. \"Apa ini… lemah?\" \"…Mana mungkin.\" \\[Pemberitahuan: Player \"Lee Kanghan\" telah meraih pencapaian \"S-Rank Pertama di Dunia\".] \\[Pemberitahuan: Player \"Lee Kanghan\" telah meraih pencapaian \"Pertama di Dunia...] Yang lemah justru lawan-lawannya... karena mereka adalah musuh sang Heavenly Demon.",
-  "total_chapters": 22,
+  "total_chapters": 23,
   "chapters": [
     {
       "chapter_id": "45d71215-5d6b-4c9f-b814-ccc4aff32a1e",
@@ -169,6 +169,15 @@
       "label": "Chapter 22",
       "folder": "cp22",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "c35496ac-37d7-41a3-a380-670203390c39",
+      "chapter_number": 23,
+      "label": "Chapter 23",
+      "folder": "cp23",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
