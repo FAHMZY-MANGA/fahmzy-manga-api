@@ -1,20 +1,7 @@
 {
-  "manga_id": "d63ec2a2-5f5e-4838-ba6c-d830c0a1fba7",
   "title": "Infinity Mailman",
   "folder": "Infinity Mailman",
-  "cover": "api/komik/Infinity Mailman/Label/cover.jpg",
-  "country_id": "CN",
-  "genres": [
-    "action",
-    "adventure",
-    "fantasy",
-    "horror",
-    "supernatural",
-    "mystery"
-  ],
-  "rating": "7",
-  "description": "Zhao Ke adalah seorang koki kelas atas yang mendapatkan kiriman paket yang memiliki perangko aneh, perangko aneh itu bersinar dan mengirimkan Zhao ke ke suatu tempat. Disana Zhao Ke dan beberapa orang lainnya diberitahukan bahwa mereka terpilih menjadi Infinity Mailman yang bertugas menyelesaikan misi di Infinity Mailman. Jika mereka menyelesaikan misi di infinity space akan diberikan hadiah kredit pos yang bisa digunakan untuk membeli apapun, jika mereka gagal menyelesaikan misi mereka akan mati. ini kisah Zhao Ke yang seorang koki kelas atas berusaha bertahan hidup di infinity space yang penuh marah bahaya.",
-  "total_chapters": 29,
+  "manga_id": "d63ec2a2-5f5e-4838-ba6c-d830c0a1fba7",
   "chapters": [
     {
       "chapter_id": "13b76eec-abfa-4735-937e-9d7e7603c07b",
@@ -219,5 +206,9 @@
       "folder": "cp29",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 29,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785597568702_7kid7q.jpg"
 }
