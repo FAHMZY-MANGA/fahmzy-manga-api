@@ -2,11 +2,11 @@
   "manga_id": "b1d8ffcb-5685-45c7-b370-fc7f01cd7568",
   "title": "The Clan’s Failure is the Former Strongest in the Continent",
   "folder": "The Clan’s Failure is the Former Strongest in the Continent",
-  "cover": "api/komik/The Clan’s Failure is the Former Strongest in the Continent/Label/cover.png",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1778322343207_hnio2r.png",
   "country_id": "CN",
   "rating": "7",
   "description": "“—Apakah ini… neraka?” Pernah menjadi yang terkuat di benua, Yaemori Bakuto dikhianati dan dibunuh oleh sekutu-sekutunya sendiri. Ia terbangun dan terlahir kembali sebagai mahasiswa ringkih dari keluarga bangsawan, sosok yang dibuang oleh klannya dan dirundung di sekolah. Dengan tetap memegang teguh harga diri dari kehidupan masa lalunya, Bakuto mulai berlatih kembali, bersumpah untuk membalas dendam dan membidik posisi puncak sekali lagi. Jiwa terkuat dalam tubuh terlemah; pembalasan dendam yang kejam pun dimulai.",
-  "total_chapters": 70,
+  "total_chapters": 71,
   "chapters": [
     {
       "chapter_id": "14fcc8dd-384a-4957-9a1e-42d491349341",
@@ -497,6 +497,15 @@
       "label": "Chapter 70",
       "folder": "cp70",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "d9f173f7-856d-4158-9bae-f7ca78634f30",
+      "chapter_number": 71,
+      "label": "Chapter 71",
+      "folder": "cp71",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T06:08:48Z"
 }
