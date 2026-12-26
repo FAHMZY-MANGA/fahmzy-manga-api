@@ -1,6 +1,6 @@
 {
   "title": "Osoraku Kanojo wa Ore no Aniki wo Neratteru",
-  "cover": "https://img.mangaku.top/upload5/osoraku-kanojo-wa-ore-no-aniki-wo-n/41.5/2026-12-16/1.webp",
+  "cover": "api/komik/Osoraku Kanojo wa Ore no Aniki wo Neratteru/kode/cover.jpg",
   "source": "komiknesia",
   "chapters": [
     {
@@ -13,6 +13,13 @@
       "total_pages": 26
     },
     {
+      "chapter_number": 1.5,
+      "label": "Chapter 1.5",
+      "folder": "cp1_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-1-5/",
+      "date": "Mei 26, 2025"
+    },
+    {
       "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-2/",
       "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-2/",
       "chapter_number": 2,
@@ -22,359 +29,555 @@
       "total_pages": 18
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-3-5/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-3-5/",
       "chapter_number": 3,
       "label": "Chapter 3",
       "folder": "cp3",
-      "source": "komiknesia",
-      "total_pages": 5
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-3/",
+      "date": "Mei 26, 2025"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-4/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-4/",
+      "chapter_number": 3.5,
+      "label": "Chapter 3.5",
+      "folder": "cp3_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-3-5/",
+      "date": "Mei 26, 2025"
+    },
+    {
       "chapter_number": 4,
       "label": "Chapter 4",
       "folder": "cp4",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-4/",
+      "date": "Mei 26, 2025"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-5-5/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-5-5/",
+      "chapter_number": 4.5,
+      "label": "Chapter 4.5",
+      "folder": "cp4_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-4-5/",
+      "date": "Juni 10, 2025"
+    },
+    {
       "chapter_number": 5,
       "label": "Chapter 5",
       "folder": "cp5",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-5/",
+      "date": "Juni 11, 2025"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-6/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-6/",
+      "chapter_number": 5.5,
+      "label": "Chapter 5.5",
+      "folder": "cp5_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-5-5/",
+      "date": "Juni 29, 2025"
+    },
+    {
       "chapter_number": 6,
       "label": "Chapter 6",
       "folder": "cp6",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-6/",
+      "date": "Juni 30, 2025"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-7/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-7/",
+      "chapter_number": 6.5,
+      "label": "Chapter 6.5",
+      "folder": "cp6_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-6-5/",
+      "date": "Juli 19, 2025"
+    },
+    {
       "chapter_number": 7,
       "label": "Chapter 7",
       "folder": "cp7",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-7/",
+      "date": "Juli 20, 2025"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-8-5/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-8-5/",
+      "chapter_number": 7.5,
+      "label": "Chapter 7.5",
+      "folder": "cp7_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-7-5/",
+      "date": "Juli 20, 2025"
+    },
+    {
       "chapter_number": 8,
       "label": "Chapter 8",
       "folder": "cp8",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-8/",
+      "date": "Agustus 8, 2025"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-9/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-9/",
+      "chapter_number": 8.5,
+      "label": "Chapter 8.5",
+      "folder": "cp8_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-8-5/",
+      "date": "Agustus 8, 2025"
+    },
+    {
       "chapter_number": 9,
       "label": "Chapter 9",
       "folder": "cp9",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-9/",
+      "date": "Agustus 11, 2025"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-10-5/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-10-5/",
+      "chapter_number": 9.5,
+      "label": "Chapter 9.5",
+      "folder": "cp9_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-9-5/",
+      "date": "Agustus 11, 2025"
+    },
+    {
       "chapter_number": 10,
       "label": "Chapter 10",
       "folder": "cp10",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-10/",
+      "date": "Agustus 29, 2025"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-11/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-11/",
+      "chapter_number": 10.5,
+      "label": "Chapter 10.5",
+      "folder": "cp10_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-10-5/",
+      "date": "Agustus 29, 2025"
+    },
+    {
       "chapter_number": 11,
       "label": "Chapter 11",
       "folder": "cp11",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-11/",
+      "date": "September 26, 2025"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-12/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-12/",
+      "chapter_number": 11.5,
+      "label": "Chapter 11.5",
+      "folder": "cp11_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-11-5/",
+      "date": "November 5, 2025"
+    },
+    {
       "chapter_number": 12,
       "label": "Chapter 12",
       "folder": "cp12",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-12/",
+      "date": "November 5, 2025"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-13/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-13/",
+      "chapter_number": 12.5,
+      "label": "Chapter 12.5",
+      "folder": "cp12_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-12-5/",
+      "date": "November 5, 2025"
+    },
+    {
       "chapter_number": 13,
       "label": "Chapter 13",
       "folder": "cp13",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-13/",
+      "date": "November 6, 2025"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-14/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-14/",
+      "chapter_number": 13.5,
+      "label": "Chapter 13.5",
+      "folder": "cp13_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-13-5/",
+      "date": "November 6, 2025"
+    },
+    {
       "chapter_number": 14,
       "label": "Chapter 14",
       "folder": "cp14",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-14/",
+      "date": "November 25, 2025"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-15-5/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-15-5/",
+      "chapter_number": 14.5,
+      "label": "Chapter 14.5",
+      "folder": "cp14_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-14-5/",
+      "date": "November 25, 2025"
+    },
+    {
       "chapter_number": 15,
       "label": "Chapter 15",
       "folder": "cp15",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-15/",
+      "date": "Desember 8, 2025"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-16/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-16/",
+      "chapter_number": 15.5,
+      "label": "Chapter 15.5",
+      "folder": "cp15_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-15-5/",
+      "date": "Desember 8, 2025"
+    },
+    {
       "chapter_number": 16,
       "label": "Chapter 16",
       "folder": "cp16",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-16/",
+      "date": "Desember 10, 2025"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-17/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-17/",
+      "chapter_number": 16.5,
+      "label": "Chapter 16.5",
+      "folder": "cp16_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-16-5/",
+      "date": "Desember 10, 2025"
+    },
+    {
       "chapter_number": 17,
       "label": "Chapter 17",
       "folder": "cp17",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-17/",
+      "date": "Desember 26, 2025"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-18/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-18/",
+      "chapter_number": 17.5,
+      "label": "Chapter 17.5",
+      "folder": "cp17_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-17-5/",
+      "date": "Desember 26, 2025"
+    },
+    {
       "chapter_number": 18,
       "label": "Chapter 18",
       "folder": "cp18",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-18/",
+      "date": "Desember 27, 2025"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-19-5/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-19-5/",
       "chapter_number": 19,
       "label": "Chapter 19",
       "folder": "cp19",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-19/",
+      "date": "Januari 18, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-20-5/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-20-5/",
+      "chapter_number": 19.5,
+      "label": "Chapter 19.5",
+      "folder": "cp19_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-19-5/",
+      "date": "Januari 18, 2026"
+    },
+    {
       "chapter_number": 20,
       "label": "Chapter 20",
       "folder": "cp20",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-20/",
+      "date": "Februari 13, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-21-5/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-21-5/",
+      "chapter_number": 20.5,
+      "label": "Chapter 20.5",
+      "folder": "cp20_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-20-5/",
+      "date": "Februari 13, 2026"
+    },
+    {
       "chapter_number": 21,
       "label": "Chapter 21",
       "folder": "cp21",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-21/",
+      "date": "Februari 16, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-22-5/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-22-5/",
+      "chapter_number": 21.5,
+      "label": "Chapter 21.5",
+      "folder": "cp21_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-21-5/",
+      "date": "Februari 16, 2026"
+    },
+    {
       "chapter_number": 22,
       "label": "Chapter 22",
       "folder": "cp22",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-22/",
+      "date": "Maret 13, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-23/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-23/",
+      "chapter_number": 22.5,
+      "label": "Chapter 22.5",
+      "folder": "cp22_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-22-5/",
+      "date": "Maret 13, 2026"
+    },
+    {
       "chapter_number": 23,
       "label": "Chapter 23",
       "folder": "cp23",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-23/",
+      "date": "Juni 10, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-24/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-24/",
+      "chapter_number": 23.5,
+      "label": "Chapter 23.5",
+      "folder": "cp23_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-23-5/",
+      "date": "April 22, 2026"
+    },
+    {
       "chapter_number": 24,
       "label": "Chapter 24",
       "folder": "cp24",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-24/",
+      "date": "April 23, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-25/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-25/",
+      "chapter_number": 24.5,
+      "label": "Chapter 24.5",
+      "folder": "cp24_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-24-5/",
+      "date": "April 23, 2026"
+    },
+    {
       "chapter_number": 25,
       "label": "Chapter 25",
       "folder": "cp25",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-25/",
+      "date": "April 24, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-26-5/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-26-5/",
+      "chapter_number": 25.5,
+      "label": "Chapter 25.5",
+      "folder": "cp25_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-25-5/",
+      "date": "Juli 22, 2026"
+    },
+    {
       "chapter_number": 26,
       "label": "Chapter 26",
       "folder": "cp26",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-26/",
+      "date": "April 27, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-27-5/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-27-5/",
+      "chapter_number": 26.5,
+      "label": "Chapter 26.5",
+      "folder": "cp26_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-26-5/",
+      "date": "April 27, 2026"
+    },
+    {
       "chapter_number": 27,
       "label": "Chapter 27",
       "folder": "cp27",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-27/",
+      "date": "Mei 9, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-28/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-28/",
+      "chapter_number": 27.5,
+      "label": "Chapter 27.5",
+      "folder": "cp27_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-27-5/",
+      "date": "Mei 9, 2026"
+    },
+    {
       "chapter_number": 28,
       "label": "Chapter 28",
       "folder": "cp28",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-28/",
+      "date": "Mei 28, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-29/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-29/",
+      "chapter_number": 28.5,
+      "label": "Chapter 28.5",
+      "folder": "cp28_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-28-5/",
+      "date": "Mei 28, 2026"
+    },
+    {
       "chapter_number": 29,
       "label": "Chapter 29",
       "folder": "cp29",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-29/",
+      "date": "Juni 10, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-30/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-30/",
+      "chapter_number": 29.5,
+      "label": "Chapter 29.5",
+      "folder": "cp29_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-29-5/",
+      "date": "Juni 10, 2026"
+    },
+    {
       "chapter_number": 30,
       "label": "Chapter 30",
       "folder": "cp30",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-30/",
+      "date": "Juni 21, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-31-5/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-31-5/",
+      "chapter_number": 30.5,
+      "label": "Chapter 30.5",
+      "folder": "cp30_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-30-5/",
+      "date": "Juni 21, 2026"
+    },
+    {
       "chapter_number": 31,
       "label": "Chapter 31",
       "folder": "cp31",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-31/",
+      "date": "Juli 7, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-32/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-32/",
+      "chapter_number": 31.5,
+      "label": "Chapter 31.5",
+      "folder": "cp31_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-31-5/",
+      "date": "Juli 7, 2026"
+    },
+    {
       "chapter_number": 32,
       "label": "Chapter 32",
       "folder": "cp32",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-32/",
+      "date": "Juli 23, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-33-5/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-33-5/",
+      "chapter_number": 32.5,
+      "label": "Chapter 32.5",
+      "folder": "cp32_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-32-5/",
+      "date": "Juli 23, 2026"
+    },
+    {
       "chapter_number": 33,
       "label": "Chapter 33",
       "folder": "cp33",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-33/",
+      "date": "Agustus 14, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-34/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-34/",
+      "chapter_number": 33.5,
+      "label": "Chapter 33.5",
+      "folder": "cp33_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-33-5/",
+      "date": "Agustus 14, 2026"
+    },
+    {
       "chapter_number": 34,
       "label": "Chapter 34",
       "folder": "cp34",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-34/",
+      "date": "September 12, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-35/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-35/",
       "chapter_number": 35,
       "label": "Chapter 35",
       "folder": "cp35",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-35/",
+      "date": "September 16, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-36-5/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-36-5/",
+      "chapter_number": 35.5,
+      "label": "Chapter 35.5",
+      "folder": "cp35_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-35-5/",
+      "date": "September 23, 2026"
+    },
+    {
       "chapter_number": 36,
       "label": "Chapter 36",
       "folder": "cp36",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-36/",
+      "date": "September 23, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-37/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-37/",
+      "chapter_number": 36.5,
+      "label": "Chapter 36.5",
+      "folder": "cp36_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-36-5/",
+      "date": "September 23, 2026"
+    },
+    {
       "chapter_number": 37,
       "label": "Chapter 37",
       "folder": "cp37",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-37/",
+      "date": "September 28, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-38/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-38/",
+      "chapter_number": 37.5,
+      "label": "Chapter 37.5",
+      "folder": "cp37_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-37-5/",
+      "date": "September 29, 2026"
+    },
+    {
       "chapter_number": 38,
       "label": "Chapter 38",
       "folder": "cp38",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-38/",
+      "date": "Oktober 19, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-39-5/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-39-5/",
+      "chapter_number": 38.5,
+      "label": "Chapter 38.5",
+      "folder": "cp38_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-38-5/",
+      "date": "Oktober 27, 2026"
+    },
+    {
       "chapter_number": 39,
       "label": "Chapter 39",
       "folder": "cp39",
-      "source": "komiknesia",
-      "total_pages": 4
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-39/",
+      "date": "November 3, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-40-5/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-40-5/",
+      "chapter_number": 39.5,
+      "label": "Chapter 39.5",
+      "folder": "cp39_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-39-5/",
+      "date": "November 7, 2026"
+    },
+    {
       "chapter_number": 40,
       "label": "Chapter 40",
       "folder": "cp40",
-      "source": "komiknesia",
-      "total_pages": 4
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-40/",
+      "date": "November 10, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-41-5/",
-      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-41-5/",
+      "chapter_number": 40.5,
+      "label": "Chapter 40.5",
+      "folder": "cp40_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-40-5/",
+      "date": "November 18, 2026"
+    },
+    {
       "chapter_number": 41,
       "label": "Chapter 41",
       "folder": "cp41",
-      "source": "komiknesia",
-      "total_pages": 9
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-41/",
+      "date": "Desember 5, 2026"
+    },
+    {
+      "chapter_number": 41.5,
+      "label": "Chapter 41.5",
+      "folder": "cp41_5",
+      "chapter_url": "https://komiknesia.web.id/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru-chapter-41-5/",
+      "date": "Desember 16, 2026"
     }
   ],
-  "total_chapters": 41,
+  "total_chapters": 79,
   "folder": "Osoraku Kanojo wa Ore no Aniki wo Neratteru",
   "source_url": "https://komiknesia.web.id/manga/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru/",
-  "updated_at": "2026-12-17T17:35:29Z"
+  "updated_at": "2026-12-26T09:11:48Z",
+  "slug": "osoraku-kanojo-wa-ore-no-aniki-wo-neratteru",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Comedy",
+    "Romance",
+    "School Life",
+    "Slice Of Life"
+  ],
+  "description": "Cerita ini berpusat pada hubungan rumit antara seorang pria muda dan pacar kakaknya yang diam-diam menyimpan perasaan. Ketika situasi mulai memanas, konflik dan dilema emosional membuat mereka harus menghadapi batasan antara keluarga dan cinta. Lebih dari sekadar kisah asmara, manga ini mengeksplorasi dinamika keluarga dan kejujuran hati.",
+  "synopsis": "Cerita ini berpusat pada hubungan rumit antara seorang pria muda dan pacar kakaknya yang diam-diam menyimpan perasaan. Ketika situasi mulai memanas, konflik dan dilema emosional membuat mereka harus menghadapi batasan antara keluarga dan cinta. Lebih dari sekadar kisah asmara, manga ini mengeksplorasi dinamika keluarga dan kejujuran hati.",
+  "cover_url": "api/komik/Osoraku Kanojo wa Ore no Aniki wo Neratteru/kode/cover.jpg"
 }
