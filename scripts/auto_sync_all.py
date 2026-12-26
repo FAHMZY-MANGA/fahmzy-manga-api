@@ -281,6 +281,25 @@ def _pick_sharded_bucket(index_items, max_per_bucket=1000):
             return casing.get(cand, cand)
         n += 1
 
+def _lc_is_antiscrape_cover(url_or_bytes):
+    if isinstance(url_or_bytes, str):
+        u = url_or_bytes.lower()
+        return any(k in u for k in ("lexl6agkdhbnmlnbnump9jrh", "luacomic.org/file/v4iklhs/lexl6agkdhbnmlnbnump9jrh", "anti-scrape", "watermark"))
+    if isinstance(url_or_bytes, (bytes, bytearray)):
+        if len(url_or_bytes) < 2500:
+            return True
+        h = hashlib.sha256(url_or_bytes).hexdigest()
+        return h in set()
+    return False
+
+def _lc_safe_cover_url(cand_urls, fallback_existing=""):
+    if fallback_existing and not _lc_is_antiscrape_cover(fallback_existing):
+        return fallback_existing
+    for u in (cand_urls or []):
+        if isinstance(u, str) and u.startswith("http") and not _lc_is_antiscrape_cover(u):
+            return u
+    return fallback_existing or ""
+
 def _lc_put_json_safe(rel_path, obj, msg):
     if "gh_put_json" in globals() and callable(globals()["gh_put_json"]):
         try:
