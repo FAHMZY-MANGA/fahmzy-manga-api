@@ -14,7 +14,7 @@
   ],
   "rating": "8.5",
   "description": "Aku kembali ke Bumi setelah berburu Demon selama 300 tahun di dunia lain Tetapi aku tidak kembali sendirian",
-  "total_chapters": 188,
+  "total_chapters": 189,
   "chapters": [
     {
       "chapter_id": "40d06718-1282-4459-aa78-197d641d4e74",
@@ -1331,6 +1331,15 @@
       "label": "Chapter 187",
       "folder": "cp187",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "22df369a-4286-4d58-b917-7cf7e247ffdb",
+      "chapter_number": 188,
+      "label": "Chapter 188",
+      "folder": "cp188",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
