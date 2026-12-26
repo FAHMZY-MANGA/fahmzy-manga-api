@@ -20110,11 +20110,13 @@
       "manga_id": "f546fb19-b56a-4cee-b046-78808d799641",
       "title": "Time of the Blind Beast",
       "folder": "Time of the Blind Beast",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780740940873_1ijcqh.jpg",
+      "cover": "api/Komik1/Time of the Blind Beast/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Drama",
+        "Josei"
       ],
       "rating": "7",
       "total_chapters": 80,
@@ -20124,7 +20126,12 @@
       "latest_chapter": 80,
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T17:07:08Z",
+      "slug": "time-of-the-blind-beast",
+      "source_url": "https://s1.shinigami.mx/series/f546fb19-b56a-4cee-b046-78808d799641",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Time of the Blind Beast/kode/cover.jpg",
+      "description": "Dulu seorang pahlawan perang yang dihormati, Ezekiel kini menjadi pria yang menderita setelah matanya buta akibat racun. Ezekiel berusaha memulihkan penglihatannya dan membalas dendam pada wanita yang meracuni dirinya, namun ia sama sekali "
     },
     {
       "title": "My Avatar Is Becoming the Final Boss (Remake)",
@@ -20245,7 +20252,7 @@
       "folder": "King Of Snow",
       "source": "shinigami",
       "manga_id": "4aec64ad-9e98-4596-86e3-439a61bdc63e",
-      "cover": "https://cdn.shinigami.gg/assets/image/96f6c084-4e27-480a-a101-855b317a60ff.jpg",
+      "cover": "api/komik/King Of Snow/Kode/cover.jpg",
       "total_chapters": 72,
       "base": "komik",
       "bucket": "komik",
@@ -20254,14 +20261,19 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "ecchi",
-        "shounen"
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Ecchi",
+        "Shounen"
       ],
       "latest_chapter": 72,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T17:06:07Z",
+      "slug": "king-of-snow",
+      "source_url": "https://s1.shinigami.mx/series/4aec64ad-9e98-4596-86e3-439a61bdc63e",
+      "status": "Ongoing",
+      "cover_url": "api/komik/King Of Snow/Kode/cover.jpg",
+      "description": "Perubahan bintang, badai salju tak berhenti, hari kiamat es akan tiba besok, makanan! Suhu! Kekerasan! Ketergantungan! Dalam situasi sulit ini, keinginan melahirkan monster di bawah distorsi manusia? Bagaimana cara keluar dari keterpurukan "
     },
     {
       "manga_id": "f2d34a9b-09a1-4be7-b61d-66002a464bc2",
@@ -36539,19 +36551,33 @@
       "manga_id": "733283af-d98d-4e4f-a89d-fe89608e9dc1",
       "title": "The Girl Who See It",
       "folder": "The Girl Who See It",
-      "cover": "https://cdn.shinigami.gg/assets/cover/92c0fda5dc6d.jpeg",
+      "cover": "api/komik/The Girl Who See It/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Comedy",
+        "Slice Of Life",
+        "Drama",
+        "Horror",
+        "Supernatural",
+        "Tragedy",
+        "Psychological",
+        "Mystery",
+        "Thriller"
       ],
       "rating": "8.8",
       "total_chapters": 84,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "the-girl-who-see-it",
+      "source_url": "https://s1.shinigami.mx/series/733283af-d98d-4e4f-a89d-fe89608e9dc1",
+      "status": "Ongoing",
+      "latest_chapter": 73,
+      "updated_at": "2026-12-26T17:06:22Z",
+      "cover_url": "api/komik/The Girl Who See It/Label/cover.jpg",
+      "description": "Kisah horror dari gadis yang tautau bisa melihat mahkluk gaib disekitarnya"
     },
     {
       "title": "Weapon-Eating Bastard",
@@ -37227,20 +37253,32 @@
       "manga_id": "d7ea5d9c-a643-4fa6-8dbd-794070ba6b2d",
       "title": "The High Energy Attack",
       "folder": "The High Energy Attack",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1777996874465_ztlz5c.webp",
+      "cover": "api/Komik1/The High Energy Attack/kode/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "School Life",
+        "Supernatural",
+        "Shounen",
+        "Sci-Fi"
       ],
       "rating": "7",
       "total_chapters": 81,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 80,
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "the-high-energy-attack",
+      "source_url": "https://s1.shinigami.mx/series/d7ea5d9c-a643-4fa6-8dbd-794070ba6b2d",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T17:07:37Z",
+      "cover_url": "api/Komik1/The High Energy Attack/kode/cover.jpg",
+      "description": "seorang pemuda yang bernama Korneng, dimana dunia telah mencapai titik akhir dan kesempatan untuk bertahan hidup sangat sulit, tapi dengan memasuki akademi militer, orang-orang berharap untuk bisa mengubah hidup mereka. ikuti perjalan korne"
     },
     {
       "title": "Heavenly Demon Tavern",
@@ -37598,9 +37636,9 @@
     {
       "title": "Unemployed Gye Baek Soon",
       "folder": "Unemployed Gye Baek Soon",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d42c999c-94ee-4a04-927e-edd844e9e089",
-      "cover": "https://cdn.shinigami.gg/assets/image/74a2b383-d503-412b-8901-e57bf0699a17.jpg",
+      "cover": "api/komik/Unemployed Gye Baek Soon/Label/cover.jpg",
       "total_chapters": 79,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -37609,11 +37647,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "drama",
-        "shoujo"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Drama",
+        "Shoujo"
+      ],
+      "slug": "unemployed-gye-baek-soon",
+      "source_url": "https://s1.shinigami.mx/series/d42c999c-94ee-4a04-927e-edd844e9e089",
+      "status": "Ongoing",
+      "latest_chapter": 79,
+      "updated_at": "2026-12-26T17:07:22Z",
+      "cover_url": "api/komik/Unemployed Gye Baek Soon/Label/cover.jpg",
+      "description": "Tidak ada yang dilakukan, spesifikasinya rata-rata, dan saldo rekening bank selalu kurang dari 10.000 won. Bisakah Gye Baek-soon, si tukang patah tulang, lepas dari pengangguran?"
     },
     {
       "title": "History Of The Three States",
@@ -37750,19 +37795,30 @@
       "manga_id": "59912029-b1c2-4ee7-b69a-bfac78a181fc",
       "title": "The Male Leads Are Trapped in My House",
       "folder": "The Male Leads Are Trapped in My House",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1786377923982_6e970y.webp",
+      "cover": "api/komik/The Male Leads Are Trapped in My House/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Drama",
+        "Isekai",
+        "Historical",
+        "Josei"
       ],
       "rating": "7",
-      "total_chapters": 78,
-      "source": "Komik1",
+      "total_chapters": 79,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-male-leads-are-trapped-in-my-house",
+      "source_url": "https://s1.shinigami.mx/series/59912029-b1c2-4ee7-b69a-bfac78a181fc",
+      "status": "Ongoing",
+      "latest_chapter": 78,
+      "updated_at": "2026-12-26T17:06:54Z",
+      "cover_url": "api/komik/The Male Leads Are Trapped in My House/Label/cover.jpg",
+      "description": "Aku bereinkarnasi sebagai pewaris sebuah konglomerat dalam novel tersebut. Namun, ada masalah, dunia ini akan dihancurkan oleh monster virus. Yang tersisa hanya uang, aku harus segera membeli tanah di pedesaan dan membangun tempat perlindun"
     },
     {
       "manga_id": "f7971864-3583-409c-8112-fd1fe458213e",
@@ -38115,20 +38171,31 @@
       "manga_id": "dcab6069-1747-49b6-807a-a940add77bf4",
       "title": "Surviving in a School of Ghost Stories",
       "folder": "Surviving in a School of Ghost Stories",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771063954398_cvlg5a.webp",
+      "cover": "api/Komik1/Surviving in a School of Ghost Stories/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Drama",
+        "Horror",
+        "Supernatural",
+        "Shoujo",
+        "Mystery"
       ],
       "rating": "7",
       "total_chapters": 78,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "latest_chapter": 75
+      "latest_chapter": 75,
+      "slug": "surviving-in-a-school-of-ghost-stories",
+      "source_url": "https://s1.shinigami.mx/series/dcab6069-1747-49b6-807a-a940add77bf4",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T17:06:37Z",
+      "cover_url": "api/Komik1/Surviving in a School of Ghost Stories/kode/cover.jpg",
+      "description": "Adik laki-laki saya meninggal. Dan itu terjadi di sekolah swasta bergengsi sehingga saya berjuang keras untuk memasukkannya ke dalamnya. Saat aku menangis putus asa di depan kuburnya, Seorang pria aneh yang mengaku sebagai ketua OSIS muncul"
     },
     {
       "manga_id": "16ab4e4f-3026-4df1-8593-5c78b3c13f52",
@@ -38922,9 +38989,9 @@
     {
       "title": "War of Corpses",
       "folder": "War of Corpses",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "e4ec47f1-032e-45f6-9543-ea71b06cff26",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1769246739670_1dwjfm.jpg",
+      "cover": "api/Komik1/War of Corpses/Kode/cover.jpg",
       "total_chapters": 71,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -38934,32 +39001,49 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "seinen",
-        "supernatural",
-        "psychological"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Seinen",
+        "Supernatural",
+        "Psychological"
+      ],
+      "slug": "war-of-corpses",
+      "source_url": "https://s1.shinigami.mx/series/e4ec47f1-032e-45f6-9543-ea71b06cff26",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T17:05:32Z",
+      "cover_url": "api/Komik1/War of Corpses/Kode/cover.jpg",
+      "description": "Uce, seorang pemuda yang sedang sial, bermimpi menjadi juara dalam Perang Mayat yang brutal dan legendaris—sebuah olahraga di mana para necromancer dan ksatria mereka bertarung untuk supremasi. Dalam upaya putus asa, ia menghidupkan kembali"
     },
     {
       "manga_id": "cc788ba5-dc41-4d95-82d1-5da1b17ed825",
       "title": "The 101st Confession",
       "folder": "The 101st Confession",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780741308828_hn4a2m.png",
+      "cover": "api/Komik1/The 101st Confession/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Fantasy",
+        "Drama",
+        "Psychological",
+        "Josei"
       ],
       "rating": "7",
       "total_chapters": 70,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 70,
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-101st-confession",
+      "source_url": "https://s1.shinigami.mx/series/cc788ba5-dc41-4d95-82d1-5da1b17ed825",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T17:05:17Z",
+      "cover_url": "api/Komik1/The 101st Confession/kode/cover.jpg",
+      "description": "Lucia Agnes telah menyatakan perasaannya kepada pria yang sudah lama ia sukai sebanyak 98 kali selama 13 tahun terakhir. Dan Herwin Peneus selalu menolaknya. Setelah pernyataan cintanya yang ke-99 juga ditolak, Lucia akhirnya memutuskan unt"
     },
     {
       "title": "100 Years Old Top Chef",
@@ -40101,9 +40185,9 @@
     {
       "title": "Saihate no Paladin",
       "folder": "Saihate no Paladin",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "74428511-b178-48ad-9534-cb2a287bf5e8",
-      "cover": "https://cdn.shinigami.gg/assets/cover/5fb043bf362f.jpeg",
+      "cover": "api/komik/Saihate no Paladin/Label/cover.jpg",
       "total_chapters": 65,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -40112,12 +40196,19 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "saihate-no-paladin",
+      "source_url": "https://s1.shinigami.mx/series/74428511-b178-48ad-9534-cb2a287bf5e8",
+      "status": "Ongoing",
+      "latest_chapter": 71.2,
+      "updated_at": "2026-12-26T17:05:47Z",
+      "cover_url": "api/komik/Saihate no Paladin/Label/cover.jpg",
+      "description": "William adalah satusatunya manusia di kota orang mati Terlahir dengan ingatan yang samarsamar tentang kehidupan masa lalu di mana ia gagal melakukan sesuatu yang berguna ia bertekad untuk tidak membuat kesalahan yang sama lagi dan bahwa kal"
     },
     {
       "title": "Starting with a Mythic Talent, I Cut Down Gods!",
@@ -88387,5 +88478,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T17:04:48Z"
+  "updated_at": "2026-12-26T17:07:48Z"
 }
