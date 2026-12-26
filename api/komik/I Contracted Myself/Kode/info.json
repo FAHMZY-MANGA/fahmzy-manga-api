@@ -1,25 +1,7 @@
 {
-  "manga_id": "8570a563-da40-412f-89d3-8d5689893350",
   "title": "I Contracted Myself",
   "folder": "I Contracted Myself",
-  "cover": "api/komik/I Contracted Myself/Label/cover.jpg",
-  "country_id": "CN",
-  "genres": [
-    "comedy",
-    "action",
-    "adventure",
-    "fantasy",
-    "martial arts",
-    "drama",
-    "horror",
-    "supernatural",
-    "tragedy",
-    "shounen",
-    "isekai"
-  ],
-  "rating": "7.5",
-  "description": "Ini adalah dunia di mana para Awakened hidup berdampingan dengan binatang buas Zhang Ping cukup beruntung untuk menjadi seorang Awakened tetapi kemampuannya dinilai tidak berguna Tidak mau menjalani kehidupan yang biasabiasa saja dia menelan Permata Perjanjian yang dihindari orang biasa dan mengontrak dirinya sendiri menjadi binatang yang dipanggilnya sendiri Sejak saat itu seluruh dunia meluas di hadapannya Kemampuan yang selalu berubah binatang buas yang tak ada habisnya dan dunia paralel yang berbahaya semuanya mungkin terjadi",
-  "total_chapters": 84,
+  "manga_id": "8570a563-da40-412f-89d3-8d5689893350",
   "chapters": [
     {
       "chapter_id": "9a05cfaf-3e26-48b6-9e54-9dd91efbaed5",
@@ -609,5 +591,9 @@
       "folder": "cp84",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 84,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/cover/6738dda3e1af.webp"
 }
