@@ -2,7 +2,7 @@
   "manga_id": "d5d062e6-6ddb-445d-a3e4-2eba67cca1da",
   "title": "The Great Heavenly Demon Sovereign",
   "folder": "The Great Heavenly Demon Sovereign",
-  "cover": "api/komik/The Great Heavenly Demon Sovereign/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795909258854_yjgmrf.jpg",
   "country_id": "KR",
   "genres": [
     "Action",
@@ -16,7 +16,7 @@
   ],
   "rating": "8.5",
   "description": "[Dari Studio yang mengerjakan <Regressing As The Reincarnated Bastard Of The Sword Clan> Tanah suci Jalan Iblis, Sepuluh Sekte Iblis. Ketika mereka menyatukan kekuatan, dunia pun menyebut mereka Istana Iblis. Dan kini, di tanah suci seluruh iblis dunia, seorang Iblis Langit terbangun, siap melahap dunia murim.",
-  "total_chapters": 78,
+  "total_chapters": 79,
   "chapters": [
     {
       "chapter_id": "b8708687-e417-4143-8f4d-15db1dc7ec22",
@@ -718,6 +718,13 @@
       "folder": "cp78",
       "chapter_url": "https://s1.shinigami.mx/chapter/c10338a6-8aae-4670-b2f4-6d27da7bb026",
       "date": "2026-12-19"
+    },
+    {
+      "chapter_id": "7e960499-01c9-47d4-b51b-79b4a0d49770",
+      "chapter_number": 79,
+      "label": "Chapter 79",
+      "folder": "cp79",
+      "total_pages": 0
     }
   ],
   "slug": "the-great-heavenly-demon-sovereign",
@@ -729,6 +736,6 @@
   "kind": "Manhwa",
   "status": "Ongoing",
   "synopsis": "[Dari Studio yang mengerjakan <Regressing As The Reincarnated Bastard Of The Sword Clan> Tanah suci Jalan Iblis, Sepuluh Sekte Iblis. Ketika mereka menyatukan kekuatan, dunia pun menyebut mereka Istana Iblis. Dan kini, di tanah suci seluruh iblis dunia, seorang Iblis Langit terbangun, siap melahap dunia murim.",
-  "updated_at": "2026-12-26T12:12:00Z",
+  "updated_at": "2026-12-26T17:23:36Z",
   "cover_url": "api/komik/The Great Heavenly Demon Sovereign/Label/cover.jpg"
 }
