@@ -44288,13 +44288,13 @@
     {
       "title": "9th Class Sword Master",
       "folder": "9th Class Sword Master",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "22a62379-d33a-4edd-a51b-175967736efb",
-      "cover": "https://cdn.shinigami.gg/assets/cover/5e5b68a798fd.jpeg",
+      "cover": "api/komik/9th Class Sword Master/Label/cover.jpg",
       "total_chapters": 61,
       "status": "Ongoing",
       "type": "Manhwa",
-      "updated_at": "2026-12-22T21:13:48Z",
+      "updated_at": "2026-12-26T17:52:27Z",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
@@ -44302,12 +44302,16 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
       ],
-      "latest_chapter": 61
+      "latest_chapter": 61,
+      "slug": "9th-class-sword-master",
+      "source_url": "https://s1.shinigami.mx/series/22a62379-d33a-4edd-a51b-175967736efb",
+      "cover_url": "api/komik/9th Class Sword Master/Label/cover.jpg",
+      "description": "Tahun 237 Kalender Kekaisaran Pada akhir perang Trust untuk melindungi umat manusia dari Korupsi yang merajalela Sang Sword Saint Karryl McGovern dihadapkan dengan pengkhianatan oleh Oliver yang merupakan teman baiknya sekalligus Kaisar dar"
     },
     {
       "title": "I Was Mistaken as a S-Class Employee",
@@ -47634,19 +47638,31 @@
       "manga_id": "2117a402-4b65-479b-9e2f-400537016127",
       "title": "Archmage Restaurant",
       "folder": "Archmage Restaurant",
-      "cover": "api/komik/Archmage Restaurant/Label/cover.png",
+      "cover": "api/komik/Archmage Restaurant/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai"
       ],
       "rating": "8.2",
-      "total_chapters": 164,
-      "source": "komik",
+      "total_chapters": 165,
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "archmage-restaurant",
+      "source_url": "https://s1.shinigami.mx/series/2117a402-4b65-479b-9e2f-400537016127",
+      "status": "Ongoing",
+      "latest_chapter": 165,
+      "updated_at": "2026-12-26T17:53:17Z",
+      "cover_url": "api/komik/Archmage Restaurant/kode/cover.jpg",
+      "description": "Aku selalu bermimpi untuk menjadi koki terkenal tapi aku malah dikirim ke dunia lain setelah mengalami kecelakaan Dunia ini dipenuhi monster dan sihir tapi tidak ada yang tidak bisa kulakukan kalau aku membuka restoran kan Namun aku malah l"
     },
     {
       "title": "Oh My Boy!",
@@ -48969,16 +48985,33 @@
     {
       "title": "From Goblin To Goblin God",
       "folder": "From Goblin To Goblin God",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "9c356f48-035c-40b4-9834-c491e031fb0f",
       "cover": "api/komik/From Goblin To Goblin God/Label/cover.jpg",
-      "total_chapters": 133,
+      "total_chapters": 134,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "country_id": "CN",
       "rating": "9.4",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "from-goblin-to-goblin-god",
+      "source_url": "https://s1.shinigami.mx/series/9c356f48-035c-40b4-9834-c491e031fb0f",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Horror",
+        "Supernatural",
+        "Ecchi",
+        "Isekai"
+      ],
+      "latest_chapter": 134,
+      "updated_at": "2026-12-26T17:54:28Z",
+      "cover_url": "api/komik/From Goblin To Goblin God/Label/cover.jpg",
+      "description": "Lin Tian bereinkarnasi menjadi goblin makhluk sihir terlemah di dunia dan awalnya dia harus bersembunyi Namun dia berhasil membangkitkan potensi penuhnya sebagai goblin Dia diberkahi dengan banyak keturunan dan semakin banyak anak yang dia "
     },
     {
       "title": "Maybe Meant to Be",
@@ -50115,16 +50148,32 @@
     {
       "title": "Childhood Friend Of The Zenith",
       "folder": "Childhood Friend Of The Zenith",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "a0b5651b-584b-4f5b-a4aa-8a68c15320c0",
       "cover": "api/komik/Childhood Friend Of The Zenith/Label/cover.jpg",
-      "total_chapters": 119,
+      "total_chapters": 120,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "8.7",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "childhood-friend-of-the-zenith",
+      "source_url": "https://s1.shinigami.mx/series/a0b5651b-584b-4f5b-a4aa-8a68c15320c0",
+      "status": "Ongoing",
+      "genres": [
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural"
+      ],
+      "latest_chapter": 120,
+      "updated_at": "2026-12-26T17:53:34Z",
+      "cover_url": "api/komik/Childhood Friend Of The Zenith/Label/cover.jpg",
+      "description": "Gu Yangchun orang yang mengkhianati sektesekte ortodoks menjadi Demonic Human dibawah Heavenly Demon Hidup sebagai Demonic Human dia menjalani kehidupan yang penuh penyesalan Dia melakukan banyak kejahatan sampai tak terhitung jumlahnya buk"
     },
     {
       "title": "Drug Devourer",
@@ -50388,17 +50437,29 @@
     {
       "title": "A Dragonslayer’s Peerless Regression",
       "folder": "A Dragonslayer’s Peerless Regression",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "fa2897c2-9805-409e-a952-e5e25329b44f",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795924734787_bdnr7p.jpg",
-      "total_chapters": 115,
+      "cover": "api/komik/A Dragonslayer’s Peerless Regression/kode/cover.jpg",
+      "total_chapters": 116,
       "base": "komik",
       "bucket": "komik",
-      "latest_chapter": 115,
+      "latest_chapter": 116,
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "8.9",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "a-dragonslayers-peerless-regression",
+      "source_url": "https://s1.shinigami.mx/series/fa2897c2-9805-409e-a952-e5e25329b44f",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "updated_at": "2026-12-26T17:52:47Z",
+      "cover_url": "api/komik/A Dragonslayer’s Peerless Regression/kode/cover.jpg",
+      "description": "Zeke Draker adalah orang pertama dari keturunan langsung keluarga Dragon Slayer yang gagal untuk awakening Memiliki bakat sebagai Healer alihalih Swordsman dia diusir oleh keluarganya Saat berjuang untuk bertambah kuat Zeke menemui akhir ya"
     },
     {
       "title": "I Am the Virus Monarch",
@@ -55176,16 +55237,27 @@
       "cover": "api/komik/Chronicle of Runes/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Thriller"
       ],
       "rating": "7.5",
-      "total_chapters": 73,
-      "source": "komik",
+      "total_chapters": 74,
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "chronicle-of-runes",
+      "source_url": "https://s1.shinigami.mx/series/7d9ed930-ebb4-436e-91e3-5b130cff7b73",
+      "status": "Ongoing",
+      "latest_chapter": 74,
+      "updated_at": "2026-12-26T17:53:57Z",
+      "cover_url": "api/komik/Chronicle of Runes/Label/cover.jpg",
+      "description": "Di dunia dimana runecraft muncul, ban terlahir dengan rune asura, rune yang paling terkutuk dalam sejarah, dikatakan hanya akan membawa kehancuran. Saat seorang penyihir yang mendambakan kekuatan menyerangnya, ban kehilangan segalanya dan d"
     },
     {
       "manga_id": "de464194-274e-4155-9e13-4bcec02d7917",
@@ -60791,16 +60863,35 @@
     {
       "title": "A Regressor’s Tale of Cultivation",
       "folder": "A Regressor’s Tale of Cultivation",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "2b614e49-fbc3-49a7-b9c0-0c35fc4caa07",
       "cover": "api/komik/A Regressor’s Tale of Cultivation/Label/cover.jpg",
-      "total_chapters": 42,
+      "total_chapters": 43,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "7.5",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "a-regressors-tale-of-cultivation",
+      "source_url": "https://s1.shinigami.mx/series/2b614e49-fbc3-49a7-b9c0-0c35fc4caa07",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Supernatural",
+        "Tragedy",
+        "Isekai",
+        "Psychological",
+        "Historical",
+        "Wuxia"
+      ],
+      "latest_chapter": 43,
+      "updated_at": "2026-12-26T17:53:02Z",
+      "cover_url": "api/komik/A Regressor’s Tale of Cultivation/Label/cover.jpg",
+      "description": "Sebuah kematian yang datang setelah penderitaan bertahun-tahun di titik terendah, tanpa bakat sedikit pun. Itulah kehidupan pertamaku, dan awal dari sebuah regresi yang terus berulang."
     },
     {
       "title": "Extraordinary World! Me… A Vampire!",
@@ -63005,16 +63096,26 @@
     {
       "title": "Contract Killer Enrollment",
       "folder": "Contract Killer Enrollment",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "e6f3b404-6613-49d1-9116-00a210d4f3b7",
       "cover": "api/komik/Contract Killer Enrollment/Label/cover.jpg",
-      "total_chapters": 32,
+      "total_chapters": 33,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "8.5",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "contract-killer-enrollment",
+      "source_url": "https://s1.shinigami.mx/series/e6f3b404-6613-49d1-9116-00a210d4f3b7",
+      "status": "Ongoing",
+      "genres": [
+        "Action"
+      ],
+      "latest_chapter": 33,
+      "updated_at": "2026-12-26T17:54:09Z",
+      "cover_url": "api/komik/Contract Killer Enrollment/Label/cover.jpg",
+      "description": "Ryu Gang-min adalah anggota Batala, sebuah organisasi pembunuh bayaran besar.  Begitu memasuki tempat ini, tidak ada jalan keluar.  Kemudian suatu hari, ia menerima tugas khusus sebagai imbalan atas kebebasannya.  Permintaan tersebut adalah"
     },
     {
       "title": "Dororo ReVerse",
@@ -63797,16 +63898,30 @@
       "cover": "api/komik/30 Years Have Passed Since The Prologue/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Tragedy",
+        "Isekai"
       ],
       "rating": "8.5",
-      "total_chapters": 29,
-      "source": "komik",
+      "total_chapters": 30,
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "30-years-have-passed-since-the-prologue",
+      "source_url": "https://s1.shinigami.mx/series/887d8064-1be0-4810-ac92-ce205231d62f",
+      "status": "Ongoing",
+      "latest_chapter": 30,
+      "updated_at": "2026-12-26T17:52:14Z",
+      "cover_url": "api/komik/30 Years Have Passed Since The Prologue/Label/cover.jpg",
+      "description": "Dari studio yang mengerjakan \\<I Killed An Academy Player> dan \\<The Extra’s Academy Survival Guide> Aku berpindah ke dunia game yang belum pernah kulihat sebelumnya. Kupikir itu RPG kelas atas dan menghabiskan 30 tahun untuk memainkannya. "
     },
     {
       "title": "#moments",
@@ -65978,16 +66093,28 @@
       "cover": "api/komik/Copy Skills With Affinity!/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural",
+        "Isekai"
       ],
       "rating": "8.5",
-      "total_chapters": 18,
-      "source": "komik",
+      "total_chapters": 19,
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "copy-skills-with-affinity",
+      "source_url": "https://s1.shinigami.mx/series/3f69cbfe-5eae-4562-bc2e-eb0359c5c8f1",
+      "status": "Ongoing",
+      "latest_chapter": 19,
+      "updated_at": "2026-12-26T17:54:17Z",
+      "cover_url": "api/komik/Copy Skills With Affinity!/Label/cover.jpg",
+      "description": "Dari Studio dan Author yang mengerjakan ***The Knight King Who Returned With A God***. Aiden, yang hidup sebagai penipu di gang-gang kumuh, suatu hari tiba-tiba diculik oleh ksatria wanita terhebat Kekaisaran. \"Ayo kita menikah. Maukah kamu"
     },
     {
       "title": "Fighting Is Too Easy",
@@ -80763,5 +80890,5 @@
     "komik2",
     "komik3"
   ],
-  "updated_at": "2026-12-26T17:52:02Z"
+  "updated_at": "2026-12-26T17:54:49Z"
 }
