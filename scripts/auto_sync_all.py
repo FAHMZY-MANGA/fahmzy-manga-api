@@ -258,23 +258,41 @@ def extract_shini_cover(item):
 
 # --- LUACOMIC.ORG AUTO-SYNC INTEGRATION ---
 
+_LC_PENDING_INDEX_ITEMS = []
+
 def _pick_sharded_bucket(index_items, max_per_bucket=1000):
-    """Pilih bucket komik yang masih < 1000 judul; kalau penuh lanjut ke komik1, komik2, komik3, dst."""
+    """Pilih bucket komik yang masih < 1000 judul; pertahankan casing existing (mis. Komik1), lanjut komik2."""
     counts = {}
+    casing = {}
     for it in (index_items or []):
         if not isinstance(it, dict):
             continue
         b = str(it.get("bucket") or it.get("base") or "komik").strip()
         if b:
-            counts[b.lower()] = counts.get(b.lower(), 0) + 1
+            bl = b.lower()
+            counts[bl] = counts.get(bl, 0) + 1
+            casing.setdefault(bl, b)
     if counts.get("komik", 0) < max_per_bucket:
-        return "komik"
+        return casing.get("komik", "komik")
     n = 1
     while True:
         cand = f"komik{n}"
         if counts.get(cand, 0) < max_per_bucket:
-            return cand
+            return casing.get(cand, cand)
         n += 1
+
+def _lc_put_json_safe(rel_path, obj, msg):
+    if "gh_put_json" in globals() and callable(globals()["gh_put_json"]):
+        try:
+            globals()["gh_put_json"](rel_path, obj, msg, compact=True)
+            return True
+        except TypeError:
+            globals()["gh_put_json"](rel_path, obj, msg)
+            return True
+        except Exception as e:
+            print(f"    [luacomic] gh_put_json err {rel_path}: {e}", flush=True)
+            return False
+    return False
 
 def _lc_norm_key(s):
     return re.sub(r"[^a-z0-9]+", "", str(s or "").lower())
@@ -800,36 +818,28 @@ def main():
                     _kd = "kode"
                 _p0 = _lc_pages(_chs[0]["chapter_url"], _lc_slug)
                 print(f"  [luacomic] {_lc_slug} -> bucket={_bkt} | {len(_chs)} ch | Ch.{_chs[0]['chapter_number']}={len(_p0)} panel", flush=True)
-                _base_dir = Path("api") / _bkt / _fld / _kd if "Path" in globals() else None
-                if _base_dir is not None and _p0:
-                    _base_dir.mkdir(parents=True, exist_ok=True)
-                    _inf_p = _base_dir / "info.json"
-                    _pc_p = _base_dir / "pages_cache.json"
-                    _inf = json.loads(_inf_p.read_text(encoding="utf-8")) if _inf_p.exists() else {
+                if _p0:
+                    _rel_base = f"api/{_bkt}/{_fld}/{_kd}"
+                    _inf = {
                         "title": _fld, "folder": _fld, "source": "luacomic",
                         "source_url": f"https://luacomic.org/series/{_lc_slug}",
                         "bucket": _bkt, "base": _bkt, "kode_dir": _kd,
-                        "country_id": "KR", "kind": "Manhwa", "status": "Ongoing", "chapters": [],
+                        "country_id": "KR", "kind": "Manhwa", "status": "Ongoing",
+                        "chapters": sorted(_chs, key=lambda x: float(x.get("chapter_number") or 0)),
+                        "total_chapters": len(_chs),
                     }
-                    _old_nums = {str(c.get("chapter_number")) for c in (_inf.get("chapters") or []) if isinstance(c, dict)}
-                    for _c in _chs:
-                        if str(_c["chapter_number"]) not in _old_nums:
-                            _inf.setdefault("chapters", []).append(_c)
-                            _old_nums.add(str(_c["chapter_number"]))
-                    _inf["chapters"].sort(key=lambda x: float(x.get("chapter_number") or 0))
-                    _inf["total_chapters"] = len(_inf["chapters"])
-                    _pc = json.loads(_pc_p.read_text(encoding="utf-8")) if _pc_p.exists() else {}
-                    _pc[_chs[0]["chapter_url"]] = _p0
-                    _inf_p.write_text(json.dumps(_inf, ensure_ascii=False, indent=2), encoding="utf-8")
-                    _pc_p.write_text(json.dumps(_pc, ensure_ascii=False, indent=2), encoding="utf-8")
-                    if not _hit and isinstance(_lc_items, list):
-                        _lc_items.append({
-                            "title": _fld, "folder": _fld, "slug": _lc_slug,
-                            "source": "luacomic", "source_url": f"https://luacomic.org/series/{_lc_slug}",
-                            "bucket": _bkt, "base": _bkt, "kode_dir": _kd,
-                            "country_id": "KR", "kind": "Manhwa", "total_chapters": _inf["total_chapters"],
-                        })
-                        _lc_by_key[_nk_slug] = _lc_items[-1]
+                    _pc = {_chs[0]["chapter_url"]: _p0}
+                    _ok_i = _lc_put_json_safe(f"{_rel_base}/info.json", _inf, f"auto-sync(luacomic): {_fld} info")
+                    _ok_p = _lc_put_json_safe(f"{_rel_base}/pages_cache.json", _pc, f"auto-sync(luacomic): {_fld} pages")
+                    _entry = {
+                        "title": _fld, "folder": _fld, "slug": _lc_slug,
+                        "source": "luacomic", "source_url": f"https://luacomic.org/series/{_lc_slug}",
+                        "bucket": _bkt, "base": _bkt, "kode_dir": _kd,
+                        "country_id": "KR", "kind": "Manhwa", "total_chapters": _inf["total_chapters"],
+                    }
+                    if not _hit:
+                        _LC_PENDING_INDEX_ITEMS.append(_entry)
+                    print(f"    -> gh_put info={_ok_i} pages={_ok_p} queued_index={not _hit}", flush=True)
             except Exception as _lc_e:
                 print(f"  [luacomic] {_lc_slug} ERR: {_lc_e}", flush=True)
     for row in discover_latest_komiknesia():
@@ -906,6 +916,18 @@ def main():
                 "total_komik": len(final_list), "buckets": sorted(ACTIVE_BUCKETS, key=bucket_order_key),
                 "updated_at": now_iso,
             }
+        if _LC_PENDING_INDEX_ITEMS and isinstance(new_idx_data, dict) and isinstance(new_idx_data.get("items"), list):
+            _seen_keys = {_lc_norm_key(x.get("slug")) or _lc_norm_key(x.get("folder")) or _lc_norm_key(x.get("title")) for x in new_idx_data["items"] if isinstance(x, dict)}
+            _merged = 0
+            for _pe in _LC_PENDING_INDEX_ITEMS:
+                _pk = _lc_norm_key(_pe.get("slug")) or _lc_norm_key(_pe.get("folder")) or _lc_norm_key(_pe.get("title"))
+                if _pk and _pk not in _seen_keys:
+                    new_idx_data["items"].append(_pe)
+                    _seen_keys.add(_pk)
+                    _merged += 1
+            if _merged:
+                new_idx_data["total"] = len(new_idx_data["items"])
+                print(f"[luacomic] TAHAP D merged {_merged} entri baru ke api/index.json (total={new_idx_data['total']})", flush=True)
         gh_put_json("api/index.json", new_idx_data, f"auto-sync: rebuild api/index.json ({len(final_list)} judul, {now_iso})", compact=True)
         print(f"api/index.json UPDATED! total={len(final_list)}", flush=True)
     else:
