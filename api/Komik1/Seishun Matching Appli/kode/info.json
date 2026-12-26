@@ -1,79 +1,96 @@
 {
   "title": "Seishun Matching Appli",
-  "cover": "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/1.webp",
-  "source": "komiknesia.web.id",
+  "cover": "api/Komik1/Seishun Matching Appli/kode/cover.jpg",
+  "source": "komiknesia",
   "chapters": [
     {
-      "id": "cp9",
-      "no": 9,
-      "title": "Chapter 9",
-      "date": "2026-12-07",
-      "thumb": "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/1.webp",
-      "pages": [
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/1.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/2.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/3.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/4.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/5.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/6.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/7.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/8.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/9.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/10.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/11.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/12.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/13.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/14.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/15.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/16.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/17.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/18.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/19.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/20.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/21.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/22.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/23.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/24.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/25.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/9/2026-12-07/26.webp"
-      ]
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "chapter_url": "https://komiknesia.web.id/seishun-matching-appli-chapter-1/",
+      "date": "Agustus 24, 2026"
     },
     {
-      "id": "cp10",
-      "no": 10,
-      "title": "Chapter 10",
-      "date": "2026-12-07",
-      "thumb": "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/1.webp",
-      "pages": [
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/1.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/2.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/3.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/4.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/5.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/6.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/7.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/8.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/9.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/10.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/11.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/12.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/13.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/14.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/15.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/16.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/17.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/18.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/19.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/20.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/21.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/22.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/23.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/24.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/25.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/26.webp",
-        "https://images.komiknesia.biz.id/komiku/upload5/seishun-matching-appli/10/2026-12-07/27.webp"
-      ]
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "chapter_url": "https://komiknesia.web.id/seishun-matching-appli-chapter-2/",
+      "date": "Agustus 27, 2026"
+    },
+    {
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "chapter_url": "https://komiknesia.web.id/seishun-matching-appli-chapter-3/",
+      "date": "September 10, 2026"
+    },
+    {
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "chapter_url": "https://komiknesia.web.id/seishun-matching-appli-chapter-4/",
+      "date": "September 20, 2026"
+    },
+    {
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "chapter_url": "https://komiknesia.web.id/seishun-matching-appli-chapter-5/",
+      "date": "September 20, 2026"
+    },
+    {
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "chapter_url": "https://komiknesia.web.id/seishun-matching-appli-chapter-6/",
+      "date": "September 20, 2026"
+    },
+    {
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "chapter_url": "https://komiknesia.web.id/seishun-matching-appli-chapter-7/",
+      "date": "Desember 5, 2026"
+    },
+    {
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "chapter_url": "https://komiknesia.web.id/seishun-matching-appli-chapter-8/",
+      "date": "Desember 5, 2026"
+    },
+    {
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "chapter_url": "https://komiknesia.web.id/seishun-matching-appli-chapter-9/",
+      "date": "Desember 7, 2026"
+    },
+    {
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "chapter_url": "https://komiknesia.web.id/seishun-matching-appli-chapter-10/",
+      "date": "Desember 7, 2026"
     }
   ],
-  "total_chapters": 2
+  "total_chapters": 10,
+  "folder": "Seishun Matching Appli",
+  "slug": "seishun-matching-appli",
+  "source_url": "https://komiknesia.web.id/manga/seishun-matching-appli/",
+  "bucket": "Komik1",
+  "base": "Komik1",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Comedy",
+    "Romance",
+    "School Life",
+    "Slice Of Life"
+  ],
+  "description": "Di sebuah SMA yang lagi hype dengan aplikasi matching anonim berbasis hobi, seorang siswa pemalu iseng membuat akun dengan persona yang jauh lebih percaya diri. Ia cocok dengan pengguna lain yang hangat dan suportif, tanpa sadar sebenarnya teman sekelas yang setiap hari ia lihat. Obrolan digital mereka jadi ruang aman buat curhat, ngetes batasan diri, dan menantang misi harian aplikasi yang mendorong keduanya keluar dari zona nyaman.\n\nMenjelang festival sekolah, aplikasi meluncurkan fitur temu langsung yang bikin rahasia hampir terbongkar. Rangkaian salah paham, chat yang salah kirim, dan momen canggung menguji seberapa siap mereka jujur soal identitas dan perasaan. Pada akhirnya, keduanya belajar menyeimbangkan persona online dengan diri asli, memilih komunikasi yang sehat, dan berani mengambil langkah kecil di dunia nyata tanpa kehilangan diri sendiri.",
+  "synopsis": "Di sebuah SMA yang lagi hype dengan aplikasi matching anonim berbasis hobi, seorang siswa pemalu iseng membuat akun dengan persona yang jauh lebih percaya diri. Ia cocok dengan pengguna lain yang hangat dan suportif, tanpa sadar sebenarnya teman sekelas yang setiap hari ia lihat. Obrolan digital mereka jadi ruang aman buat curhat, ngetes batasan diri, dan menantang misi harian aplikasi yang mendorong keduanya keluar dari zona nyaman.\n\nMenjelang festival sekolah, aplikasi meluncurkan fitur temu langsung yang bikin rahasia hampir terbongkar. Rangkaian salah paham, chat yang salah kirim, dan momen canggung menguji seberapa siap mereka jujur soal identitas dan perasaan. Pada akhirnya, keduanya belajar menyeimbangkan persona online dengan diri asli, memilih komunikasi yang sehat, dan berani mengambil langkah kecil di dunia nyata tanpa kehilangan diri sendiri.",
+  "updated_at": "2026-12-26T08:55:40Z",
+  "cover_url": "api/Komik1/Seishun Matching Appli/kode/cover.jpg"
 }
