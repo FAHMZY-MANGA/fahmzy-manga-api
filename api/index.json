@@ -4222,14 +4222,19 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 45,
-      "source": "shinigami",
+      "total_chapters": 47,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 45,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T08:22:26Z",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "i-will-raise-the-villain-properly",
+      "source_url": "https://luacomic.org/series/i-will-raise-the-villain-properly",
+      "status": "Ongoing",
+      "cover_url": "https://cdn.shinigami.gg/assets/cover/banner_1780386419893_721kba.jpg",
+      "is_new": true
     },
     {
       "manga_id": "c8077427-0ad6-4358-9497-98fd338f6425",
@@ -19597,19 +19602,25 @@
       "manga_id": "96b418d0-dee4-4ef7-bde0-ec9faa913729",
       "title": "The Beloved Gardener of the World Tree",
       "folder": "The Beloved Gardener of the World Tree",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1788101846611_ltrv63.jpg",
+      "cover": "api/komik/The Beloved Gardener of the World Tree/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
         "thriller",
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 66,
-      "source": "Komik1",
+      "total_chapters": 69,
+      "source": "luacomic",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "the-beloved-gardener-of-the-world-tree",
+      "source_url": "https://luacomic.org/series/the-beloved-gardener-of-the-world-tree",
+      "status": "Ongoing",
+      "cover_url": "api/komik/The Beloved Gardener of the World Tree/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:23:02Z"
     },
     {
       "manga_id": "8aa2c632-78c1-4ab0-a9ec-f58bb3a201a3",
@@ -26268,20 +26279,26 @@
       "manga_id": "d79bf910-8a51-4bdc-8ffa-3663d083b25e",
       "title": "Once an Assassin, Now a Royal Nanny",
       "folder": "Once an Assassin, Now a Royal Nanny",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1779616328341_yqaags.jpg",
+      "cover": "https://assets.shngm.id/thumbnail/cover/banner_1779616328341_yqaags.jpg",
       "country_id": "KR",
       "genres": [
         "thriller",
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 40,
-      "source": "komik",
+      "total_chapters": 42,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 40,
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "once-an-assassin-now-a-royal-nanny",
+      "source_url": "https://luacomic.org/series/once-an-assassin-now-a-royal-nanny",
+      "status": "Ongoing",
+      "cover_url": "https://assets.shngm.id/thumbnail/cover/banner_1779616328341_yqaags.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:22:36Z"
     },
     {
       "manga_id": "e7fc1b71-01ec-4c4f-a2e6-b2a8a971c8b6",
@@ -27673,19 +27690,25 @@
       "manga_id": "ca39359e-3359-4d20-a050-7361e9fd39c8",
       "title": "The Nerd Next Door Turned Out to Be the Magic Tower Master",
       "folder": "The Nerd Next Door Turned Out to Be the Magic Tower Master",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1786720932582_jtfv83.jpg",
+      "cover": "api/komik/The Nerd Next Door Turned Out to Be the Magic Tower Master/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
         "thriller",
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 34,
-      "source": "Komik1",
+      "total_chapters": 36,
+      "source": "luacomic",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "the-nerd-next-door-turned-out-to-be-the-magic-tower-master",
+      "source_url": "https://luacomic.org/series/the-nerd-next-door-turned-out-to-be-the-magic-tower-master",
+      "status": "Ongoing",
+      "cover_url": "api/komik/The Nerd Next Door Turned Out to Be the Magic Tower Master/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:22:53Z"
     },
     {
       "title": "Artifact Reading Appraiser",
@@ -27952,12 +27975,18 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 34,
-      "source": "komik",
+      "total_chapters": 36,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "marked-as-the-tyrants-daughter-in-law",
+      "source_url": "https://luacomic.org/series/marked-as-the-tyrants-daughter-in-law",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Marked as the Tyrant’s Daughter-in-law/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:22:44Z"
     },
     {
       "manga_id": "ec50bcfd-9430-415e-855c-fe333a47dfcc",
@@ -35500,6 +35529,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T08:22:20Z",
+  "updated_at": "2026-12-26T08:23:12Z",
   "home_new_highlight": true
 }
