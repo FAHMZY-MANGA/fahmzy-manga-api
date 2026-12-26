@@ -48816,9 +48816,9 @@
     {
       "title": "Reborn in a Cyber-Cultivation World I Fight My Way to the Top",
       "folder": "Reborn in a Cyber-Cultivation World I Fight My Way to the Top",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "462adeef-c8a4-4bda-9f44-add26d350a9e",
-      "cover": "https://cdn.shinigami.gg/assets/image/5e60d4c5-d8f7-4cce-8241-cd69a7b08248.jpg",
+      "cover": "api/komik/Reborn in a Cyber-Cultivation World I Fight My Way to the Top/Label/cover.jpg",
       "total_chapters": 31,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -48827,13 +48827,20 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "historical"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Historical"
+      ],
+      "slug": "reborn-in-a-cyber-cultivation-world-i-fight-my-way-to-the-top",
+      "source_url": "https://s1.shinigami.mx/series/462adeef-c8a4-4bda-9f44-add26d350a9e",
+      "status": "Ongoing",
+      "latest_chapter": 30,
+      "updated_at": "2026-12-26T15:49:23Z",
+      "cover_url": "api/komik/Reborn in a Cyber-Cultivation World I Fight My Way to the Top/Label/cover.jpg",
+      "description": "Di era “Shenzhou Baru,” sekte-sekte kultivasi kuno runtuh—hancur di bawah cengkeraman besi Sekte-Sekte Cyber ​​berteknologi tinggi."
     },
     {
       "title": "State-Level Labyrinth Designer",
@@ -49032,20 +49039,27 @@
       "manga_id": "ddfa604f-1a3d-44b2-9418-6436d4b1ba6a",
       "title": "The Arranged Suitor Was the Kidnapper",
       "folder": "The Arranged Suitor Was the Kidnapper",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1781679106638_bxsnvq.jpg",
+      "cover": "api/Komik1/The Arranged Suitor Was the Kidnapper/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 31,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "latest_chapter": 30
+      "latest_chapter": 30,
+      "slug": "the-arranged-suitor-was-the-kidnapper",
+      "source_url": "https://s1.shinigami.mx/series/ddfa604f-1a3d-44b2-9418-6436d4b1ba6a",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:49:31Z",
+      "cover_url": "api/Komik1/The Arranged Suitor Was the Kidnapper/kode/cover.jpg",
+      "description": "Karena tidak dapat sepenuhnya berubah menjadi manusia, Laria, manusia setengah rubah putih yang dianggap gagal di antara suku rubah, akhirnya berhasil berubah menjadi wujud rubah kecil dengan telinga putih berbulu. Namun, kegembiraannya han"
     },
     {
       "manga_id": "891c5c09-9c05-4c18-8eea-0e41e18bcc6f",
@@ -49187,9 +49201,9 @@
     {
       "title": "Shadow Agents Suit Up",
       "folder": "Shadow Agents Suit Up",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "74c0954f-5142-4e43-8c35-18e767cfef6b",
-      "cover": "https://cdn.shinigami.gg/assets/image/0dc2f428-898b-4e46-81e4-fca81b86ba7e.jpg",
+      "cover": "api/Komik1/Shadow Agents Suit Up/Kode/cover.jpg",
       "total_chapters": 30,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49199,17 +49213,23 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "shadow-agents-suit-up",
+      "source_url": "https://s1.shinigami.mx/series/74c0954f-5142-4e43-8c35-18e767cfef6b",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:49:44Z",
+      "cover_url": "api/Komik1/Shadow Agents Suit Up/Kode/cover.jpg",
+      "description": "Aku memakaikan jas pada pria yang seharusnya tidak memakainya! Kim Ji-won tumbuh tanpa orang tua dan menjalani kehidupan yang gelap. Satu-satunya pakaian yang ada dalam pikirannya adalah tudung gelap yang menyembunyikannya dari dunia. Namun"
     },
     {
       "title": "Solo Eating To Overpowered",
       "folder": "Solo Eating To Overpowered",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "53046827-4e06-4092-97ef-af5235bff0de",
-      "cover": "https://cdn.shinigami.gg/assets/cover/1ab68f6b3bfc.webp",
+      "cover": "api/Komik1/Solo Eating To Overpowered/Kode/cover.jpg",
       "total_chapters": 30,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49219,18 +49239,24 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "solo-eating-to-overpowered",
+      "source_url": "https://s1.shinigami.mx/series/53046827-4e06-4092-97ef-af5235bff0de",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:49:54Z",
+      "cover_url": "api/Komik1/Solo Eating To Overpowered/Kode/cover.jpg",
+      "description": "Ex berkuasa atas game Lin Online Namun dia dikhianati oleh bawahan kepercayaannya dan pensiun dari game Dua tahun kemudian dia menemukan VMMORPG Dia bersumpah untuk membalas dendam pada guild Kaimus yang telah mengkhianatinya Anda telah men"
     },
     {
       "title": "Tales of the Moonlit Night",
       "folder": "Tales of the Moonlit Night",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "1979c154-8889-413a-9273-af2f63392144",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771115547757_aiul4c.webp",
+      "cover": "api/komik/Tales of the Moonlit Night/Label/cover.jpg",
       "total_chapters": 30,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49239,21 +49265,28 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "shounen",
-        "mystery"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Shounen",
+        "Mystery"
+      ],
+      "slug": "tales-of-the-moonlit-night",
+      "source_url": "https://s1.shinigami.mx/series/1979c154-8889-413a-9273-af2f63392144",
+      "status": "Ongoing",
+      "latest_chapter": 30,
+      "updated_at": "2026-12-26T15:50:05Z",
+      "cover_url": "api/komik/Tales of the Moonlit Night/Label/cover.jpg",
+      "description": "Ketika Segun Han, seorang remaja berusia 16 tahun yang bermimpi menjadi pembalap motor, pulang ke rumah suatu malam setelah baku tembak dengan para pengendara motor, ia menemukan bahwa orang tua dan kakak laki-lakinya telah dibunuh oleh vam"
     },
     {
       "title": "The Absolute Scholar",
       "folder": "The Absolute Scholar",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "7ed6df1c-542b-48d6-9b3f-0603c4a5b529",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771064919314_11jgzl.jpg",
+      "cover": "api/komik/The Absolute Scholar/Label/cover.jpg",
       "total_chapters": 30,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49262,13 +49295,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "martial arts",
-        "drama",
-        "shounen",
-        "historical"
-      ]
+        "Comedy",
+        "Action",
+        "Martial Arts",
+        "Drama",
+        "Shounen",
+        "Historical"
+      ],
+      "slug": "the-absolute-scholar",
+      "source_url": "https://s1.shinigami.mx/series/7ed6df1c-542b-48d6-9b3f-0603c4a5b529",
+      "status": "Ongoing",
+      "latest_chapter": 30,
+      "updated_at": "2026-12-26T15:50:16Z",
+      "cover_url": "api/komik/The Absolute Scholar/Label/cover.jpg",
+      "description": "Cheon Taesan, Ahli Reformasi Penjahat. Ia terkenal karena merehabilitasi penjahat-penjahat paling terkenal di Dunia Bela Diri (Murim). Lahir dengan Tubuh Bela Diri Langit, ia menghadapi nasib tragis di mana ia harus memperoleh Qi Primordial"
     },
     {
       "title": "The Academy’s Weapon Replicator",
@@ -49656,9 +49696,9 @@
     {
       "title": "The Regressor Protects Only Me",
       "folder": "The Regressor Protects Only Me",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "bfb0941b-a4a9-4b49-a151-71ec91b9dd91",
-      "cover": "https://cdn.shinigami.gg/assets/image/440be22c-a3c2-40cb-a986-7cee32c05d99.jpg",
+      "cover": "api/komik/The Regressor Protects Only Me/Label/cover.jpg",
       "total_chapters": 29,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49667,18 +49707,25 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "the-regressor-protects-only-me",
+      "source_url": "https://s1.shinigami.mx/series/bfb0941b-a4a9-4b49-a151-71ec91b9dd91",
+      "status": "Ongoing",
+      "latest_chapter": 29,
+      "updated_at": "2026-12-26T15:48:40Z",
+      "cover_url": "api/komik/The Regressor Protects Only Me/Label/cover.jpg",
+      "description": "Kemanusiaan ditetapkan sebagai spesies pengganggu Ekosistem Kosmik. Untuk mengurangi jumlah umat manusia, pengelola alam semesta memulai permainan bertahan hidup. Jin Jaehee, setelah kembali dari tahap akhir permainan, mencapai satu kesimpu"
     },
     {
       "title": "Titan Forge",
       "folder": "Titan Forge",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "2cab9ce5-36fd-4a55-abdd-273b067a8b8a",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1775470239666_mep3ot.jpg",
+      "cover": "api/komik/Titan Forge/Label/cover.jpg",
       "total_chapters": 29,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49687,18 +49734,25 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "titan-forge",
+      "source_url": "https://s1.shinigami.mx/series/2cab9ce5-36fd-4a55-abdd-273b067a8b8a",
+      "status": "Ongoing",
+      "latest_chapter": 29,
+      "updated_at": "2026-12-26T15:48:50Z",
+      "cover_url": "api/komik/Titan Forge/Label/cover.jpg",
+      "description": "Setelah mengalami transmigrasi, Aiven terlahir kembali sebagai sosok yang ditakdirkan menjadi villain di masa depan. Melalui modifikasi tubuh dengan sihir, ia mengubah dirinya menjadi sesuatu yang melampaui manusia, dan perlahan terjerat da"
     },
     {
       "title": "Venta Black",
       "folder": "Venta Black",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "6d83eab4-6d4f-41f5-bf58-c0d4d06364cd",
-      "cover": "https://cdn.shinigami.gg/assets/image/0789a981-cddd-4b7f-86e8-2db10263a70f.jpg",
+      "cover": "api/Komik1/Venta Black/Kode/cover.jpg",
       "total_chapters": 29,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49707,11 +49761,17 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "drama",
-        "seinen"
+        "Action",
+        "Drama",
+        "Seinen"
       ],
-      "latest_chapter": 29
+      "latest_chapter": 29,
+      "slug": "venta-black",
+      "source_url": "https://s1.shinigami.mx/series/6d83eab4-6d4f-41f5-bf58-c0d4d06364cd",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:49:00Z",
+      "cover_url": "api/Komik1/Venta Black/Kode/cover.jpg",
+      "description": "“Kau telah mengusik sesuatu yang seharusnya dibiarkan.” Lee Shinhyuk, dengan codename “Ventablack”, adalah pemimpin asal Korea dari “55”, sebuah unit operasional khusus yang diseleksi dari para black agent terbaik di dunia. Suatu hari, adik"
     },
     {
       "title": "Wild Ranker",
@@ -49865,9 +49925,9 @@
     {
       "title": "The Invincible Escort",
       "folder": "The Invincible Escort",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ba0a0b99-135f-4cc0-a9cc-4ed6de511615",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789541215237_e93kwr.png",
+      "cover": "api/komik/The Invincible Escort/Label/cover.jpg",
       "total_chapters": 28,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49876,12 +49936,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "martial arts",
-        "shounen",
-        "historical"
-      ]
+        "Comedy",
+        "Action",
+        "Martial Arts",
+        "Shounen",
+        "Historical"
+      ],
+      "slug": "the-invincible-escort",
+      "source_url": "https://s1.shinigami.mx/series/ba0a0b99-135f-4cc0-a9cc-4ed6de511615",
+      "status": "Ongoing",
+      "latest_chapter": 29,
+      "updated_at": "2026-12-26T15:49:13Z",
+      "cover_url": "api/komik/The Invincible Escort/Label/cover.jpg",
+      "description": "Setelah menyelamatkan seorang pendekar tua misterius, Jang Cheoneun memperoleh kekuatan bela diri melalui mimpi-mimpi aneh. Takdir membawanya menjadi pengawal pribadi Tuan Muda Gucheon Fortress, tetapi tugasnya jauh lebih berbahaya dari sek"
     },
     {
       "title": "The Retired Killer Wants a Quiet Life",
@@ -87608,5 +87675,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:48:31Z"
+  "updated_at": "2026-12-26T15:50:27Z"
 }
