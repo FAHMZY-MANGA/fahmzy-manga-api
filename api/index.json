@@ -21294,21 +21294,26 @@
       "folder": "High School Musical Genius Is Paganini Reincarnated",
       "source": "shinigami",
       "manga_id": "059096f7-2a22-4d73-b16b-2df4ab5209a7",
-      "cover": "https://cdn.shinigami.gg/assets/cover/2c56f1be25d7.png",
+      "cover": "api/komik/High School Musical Genius Is Paganini Reincarnated/Kode/cover.jpg",
       "total_chapters": 125,
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 125,
-      "updated_at": "2026-12-25T21:08:09Z",
+      "updated_at": "2026-12-26T13:44:49Z",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "fantasy",
-        "school life",
-        "shounen"
-      ]
+        "Fantasy",
+        "School Life",
+        "Shounen"
+      ],
+      "slug": "high-school-musical-genius-is-paganini-reincarnated",
+      "source_url": "https://s1.shinigami.mx/series/059096f7-2a22-4d73-b16b-2df4ab5209a7",
+      "status": "Ongoing",
+      "cover_url": "api/komik/High School Musical Genius Is Paganini Reincarnated/Kode/cover.jpg",
+      "description": "Joowon Moon si jenius biola dahlah males ngetikintinya komik Biolangerti kan gw tempeleng nih kalau gak ngerti"
     },
     {
       "manga_id": "bbebbe87-dc16-4bcc-88b9-c76c7dbf4afe",
@@ -22213,23 +22218,28 @@
       "folder": "The Last All-Knowing Man Collected Trillions of Stuff from Day One",
       "source": "shinigami",
       "manga_id": "63b75631-19f8-4bf7-a686-19fa6531d26d",
-      "cover": "https://cdn.shinigami.gg/assets/image/41fbb2f8-f81d-42e8-ae0b-026ae7a47c0a.jpg",
+      "cover": "api/Komik1/The Last All-Knowing Man Collected Trillions of Stuff from Day One/Kode/cover.jpg",
       "total_chapters": 125,
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 125,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T13:45:25Z",
       "kode_dir": "Kode",
       "country_id": "CN",
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "the-last-all-knowing-man-collected-trillions-of-stuff-from-day-one",
+      "source_url": "https://s1.shinigami.mx/series/63b75631-19f8-4bf7-a686-19fa6531d26d",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Last All-Knowing Man Collected Trillions of Stuff from Day One/Kode/cover.jpg",
+      "description": "Garis besarnya sih, mc tau segalanya tentang masa depan karena dia jadi manusia terakhir di kehidupan sebelumnya, dan mulai menimbun banyak persediaan lalu menjadi kuat"
     },
     {
       "title": "Reincarnation Of Suicidal Battle God",
@@ -23012,11 +23022,11 @@
     {
       "title": "Genius Archer’s Streaming",
       "folder": "Genius Archer’s Streaming",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "081176a9-ebbd-42bf-8631-05f503e474f8",
       "cover": "api/komik/Genius Archer’s Streaming/Label/cover.jpg",
       "total_chapters": 121,
-      "updated_at": "2026-12-20T13:20:07Z",
+      "updated_at": "2026-12-26T13:45:44Z",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -23024,11 +23034,17 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "sports",
-        "action",
-        "adventure",
-        "shounen"
-      ]
+        "Sports",
+        "Action",
+        "Adventure",
+        "Shounen"
+      ],
+      "slug": "genius-archers-streaming",
+      "source_url": "https://s1.shinigami.mx/series/081176a9-ebbd-42bf-8631-05f503e474f8",
+      "status": "Ongoing",
+      "latest_chapter": 121,
+      "cover_url": "api/komik/Genius Archer’s Streaming/Label/cover.jpg",
+      "description": "Artist yang sama dengan komik The Novels Extra Yoo Sanghyun yang pernah menjadi juara termuda di kompetisi panahan nasional dan bakat yang amat menjanjikanmenyaksikan mimpinya hancur karena kecelakaan tragis yang membuatnya tidak bisa mengg"
     },
     {
       "title": "Full-time Hunter I Hunt the World!",
@@ -30601,9 +30617,9 @@
     {
       "title": "Magical Realm Shopkeeper",
       "folder": "Magical Realm Shopkeeper",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "09fe2c93-3624-4296-9091-b830770207fd",
-      "cover": "https://cdn.shinigami.gg/assets/image/ec10e7ac-fc9a-42a3-b4a5-90b16b2df387.jpg",
+      "cover": "api/komik/Magical Realm Shopkeeper/Kode/cover.jpg",
       "total_chapters": 128,
       "base": "komik",
       "bucket": "komik",
@@ -30613,29 +30629,45 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "fantasy",
-        "isekai"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Fantasy",
+        "Isekai"
+      ],
+      "slug": "magical-realm-shopkeeper",
+      "source_url": "https://s1.shinigami.mx/series/09fe2c93-3624-4296-9091-b830770207fd",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:43:40Z",
+      "cover_url": "api/komik/Magical Realm Shopkeeper/Kode/cover.jpg",
+      "description": "Chan-yi, karakter utama, sedang mencari pekerjaan paruh waktu setelah perusahaannya bangkrut, dan dia menemukan sebuah toko serba ada. Dia tertarik dengan upah per jam yang sangat tinggi dan memutuskan untuk menjadi pegawai mulai hari ini… "
     },
     {
       "manga_id": "5e42d88e-b24a-4268-8273-64b59c1099e2",
       "title": "Traveling Through Time and Space to Become an Unlucky NPC I Have a Wife to Protect Me",
       "folder": "Traveling Through Time and Space to Become an Unlucky NPC I Have a Wife to Protect Me",
-      "cover": "https://cdn.shinigami.gg/assets/image/d077dc32-ab90-417a-a2fd-5524d7b7e514.jpg",
+      "cover": "api/komik/Traveling Through Time and Space to Become an Unlucky NPC I Have a Wife to Protect Me/Label/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts"
       ],
       "rating": "7.5",
       "total_chapters": 127,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "traveling-through-time-and-space-to-become-an-unlucky-npc-i-have-a-wife-to-protect-me",
+      "source_url": "https://s1.shinigami.mx/series/5e42d88e-b24a-4268-8273-64b59c1099e2",
+      "status": "Ongoing",
+      "latest_chapter": 127,
+      "updated_at": "2026-12-26T13:44:00Z",
+      "cover_url": "api/komik/Traveling Through Time and Space to Become an Unlucky NPC I Have a Wife to Protect Me/Label/cover.jpg",
+      "description": "He Qingyang menemukan dirinya terjebak dalam permainan yang sering ia mainkan, “Swordman Immortal fate” menjadi seorang NPC malang yang ceritanya selalu ia lewati. NPC ini terus-menerus mengganggu protagonis wanita utama, Ning Yiwan, dan ak"
     },
     {
       "title": "I Became a Sales Prodigy",
@@ -30659,7 +30691,7 @@
     {
       "title": "I’m Not That Kind of Talent",
       "folder": "I’m Not That Kind of Talent",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "73ac7058-ab0b-4660-8cb9-74e22f25fab5",
       "cover": "api/komik/I’m Not That Kind of Talent/Label/cover.jpg",
       "total_chapters": 126,
@@ -30670,13 +30702,20 @@
       "rating": "8.7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "tragedy"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Tragedy"
+      ],
+      "slug": "im-not-that-kind-of-talent",
+      "source_url": "https://s1.shinigami.mx/series/73ac7058-ab0b-4660-8cb9-74e22f25fab5",
+      "status": "Ongoing",
+      "latest_chapter": 126,
+      "updated_at": "2026-12-26T13:44:16Z",
+      "cover_url": "api/komik/I’m Not That Kind of Talent/Label/cover.jpg",
+      "description": "Dia adalah manusia terlemah yang bisa pingsan karena sedikit tekanan namun demon King Salah paham dan menganggapnya orang kuat yang membunuh Sang Hero yang terkenal kuat Namun dia sendiri tidak tahu kalau dia seseorang yang kuat dan kejam k"
     },
     {
       "title": "Urban Dragon Revealed",
@@ -30711,9 +30750,9 @@
     {
       "title": "Versatile Sword Cultivator",
       "folder": "Versatile Sword Cultivator",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "cfdb751d-a817-493f-a796-ab42f30dcc7a",
-      "cover": "https://cdn.shinigami.gg/assets/cover/9fd39ec091cb.webp",
+      "cover": "api/komik/Versatile Sword Cultivator/Label/cover.jpg",
       "total_chapters": 126,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -30722,15 +30761,22 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "shounen",
-        "wuxia"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Shounen",
+        "Wuxia"
+      ],
+      "slug": "versatile-sword-cultivator",
+      "source_url": "https://s1.shinigami.mx/series/cfdb751d-a817-493f-a796-ab42f30dcc7a",
+      "status": "Ongoing",
+      "latest_chapter": 126,
+      "updated_at": "2026-12-26T13:44:33Z",
+      "cover_url": "api/komik/Versatile Sword Cultivator/Label/cover.jpg",
+      "description": "Di zaman game online dan realita bersatu Lin Jichen magic kultivator pertama dan pemain terkuat di Gane Eight wasteland mati karena pengkhianatan kekasihnya dan saudaranya gimanapun surga tak mencampakannya dan Lin Jichen kembali sebelum ga"
     },
     {
       "manga_id": "7d975e4f-6dda-4acb-b4dd-ee20248ca2e1",
@@ -30774,7 +30820,7 @@
     {
       "title": "I Was More Overpowered Than the Hero, so I Hid My Power!",
       "folder": "I Was More Overpowered Than the Hero, so I Hid My Power!",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "61d5e828-64c7-4c9a-b985-5dbeff2628d6",
       "cover": "api/komik/I Was More Overpowered Than the Hero, so I Hid My Power!/Label/cover.jpg",
       "total_chapters": 125,
@@ -30785,13 +30831,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "isekai"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "i-was-more-overpowered-than-the-hero-so-i-hid-my-power",
+      "source_url": "https://s1.shinigami.mx/series/61d5e828-64c7-4c9a-b985-5dbeff2628d6",
+      "status": "Ongoing",
+      "latest_chapter": 125,
+      "updated_at": "2026-12-26T13:45:06Z",
+      "cover_url": "api/komik/I Was More Overpowered Than the Hero, so I Hid My Power!/Label/cover.jpg",
+      "description": "Sejak aku masih kecil aku menyukai tipe karakter penampilan normal dan santai namun menyembunyikan kekuatannya Kemudian kesempatan untuk terlahir kembali turun padaku Kau ingin menjadi apa di dunia yang baru ini tanya mereka Aku ingin menja"
     },
     {
       "manga_id": "3b7c4052-7566-4754-a0e4-cc7683a9fceb",
@@ -31012,9 +31065,9 @@
     {
       "title": "The Creator Is On Hiatus",
       "folder": "The Creator Is On Hiatus",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "9ca54deb-209f-423f-b2ad-4af1b3b77a46",
-      "cover": "https://cdn.shinigami.gg/assets/cover/22ca2add0d89.jpeg",
+      "cover": "api/komik/The Creator Is On Hiatus/Label/cover.jpg",
       "total_chapters": 121,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -31023,27 +31076,47 @@
       "rating": "7.7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "the-creator-is-on-hiatus",
+      "source_url": "https://s1.shinigami.mx/series/9ca54deb-209f-423f-b2ad-4af1b3b77a46",
+      "status": "Completed",
+      "latest_chapter": 120,
+      "updated_at": "2026-12-26T13:46:00Z",
+      "cover_url": "api/komik/The Creator Is On Hiatus/Label/cover.jpg",
+      "description": "Namaku Yu Ilshin dan aku adalah novelis kasta ketiga yang tidak becus Dalam bahasa Korea namaku memang memiliki arti Only God tapi kumohon jangan berdoa padaku Ini hanya sebuah nama Di suatu hari keinginanku untuk awakening terkabul tapi ke"
     },
     {
       "manga_id": "82a64744-d5c9-4cdb-8e5e-895b2aeae50d",
       "title": "The Last Adventurer",
       "folder": "The Last Adventurer",
-      "cover": "https://cdn.shinigami.gg/assets/image/4354bb5e-9907-4500-b019-1bf45784c2cc.jpg",
+      "cover": "api/komik/The Last Adventurer/Label/cover.jpg",
       "country_id": "KR",
       "rating": "8.2",
       "total_chapters": 121,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-last-adventurer",
+      "source_url": "https://s1.shinigami.mx/series/82a64744-d5c9-4cdb-8e5e-895b2aeae50d",
+      "status": "Completed",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "latest_chapter": 120,
+      "updated_at": "2026-12-26T13:46:15Z",
+      "cover_url": "api/komik/The Last Adventurer/Label/cover.jpg",
+      "description": "Dari studio yang membawakan Solo Leveling dan Revenge of the IronBlooded Sword Hound The World After The End dan masih banyak lagi Sebuah Gate terbuka dan era petualangan pun dimulai Era ketakutan keputusasaan dan kesengsaraan saat di mana "
     },
     {
       "manga_id": "d7fc197d-ed75-4047-ab73-607e1e118ab0",
@@ -52328,5 +52401,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T13:43:23Z"
+  "updated_at": "2026-12-26T13:46:25Z"
 }
