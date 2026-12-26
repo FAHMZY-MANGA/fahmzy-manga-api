@@ -19334,7 +19334,7 @@
       "manga_id": "5458871a-88ca-4197-8b21-756b199d8b0a",
       "title": "Second Life Ranker",
       "folder": "Second Life Ranker",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1776875036268_q6dh3d.jpg",
+      "cover": "api/Komik1/Second Life Ranker/kode/cover.jpg",
       "country_id": "KR",
       "rating": "7",
       "total_chapters": 240,
@@ -19344,7 +19344,22 @@
       "latest_chapter": 239,
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T12:50:38Z",
+      "slug": "second-life-ranker",
+      "source_url": "https://s1.shinigami.mx/series/5458871a-88ca-4197-8b21-756b199d8b0a",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Seinen",
+        "Supernatural",
+        "Isekai"
+      ],
+      "cover_url": "api/Komik1/Second Life Ranker/kode/cover.jpg",
+      "description": "Yeonwoo memiliki saudara kembar yang menghilang lima tahun lalu. Suatu hari sebuah jam saku yang ditinggalkan oleh saudaranya kembali menjadi miliknya. Di dalam dia menemukan buku harian tersembunyi yang di dalamnya tertulis saat kau membac"
     },
     {
       "title": "Matchless Emperor",
@@ -24675,9 +24690,9 @@
     {
       "title": "Worn and Torn Newbie",
       "folder": "Worn and Torn Newbie",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "971f5dea-016d-4b83-8e35-2b1ab4c377ee",
-      "cover": "https://cdn.shinigami.gg/assets/cover/bbd10958a6a0.jpeg",
+      "cover": "api/komik/Worn and Torn Newbie/Label/cover.jpg",
       "total_chapters": 243,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -24686,18 +24701,25 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "slug": "worn-and-torn-newbie",
+      "source_url": "https://s1.shinigami.mx/series/971f5dea-016d-4b83-8e35-2b1ab4c377ee",
+      "status": "Ongoing",
+      "latest_chapter": 242,
+      "updated_at": "2026-12-26T12:49:20Z",
+      "cover_url": "api/komik/Worn and Torn Newbie/Label/cover.jpg",
+      "description": "15 tahun sebelum penutupan layanan akhir yang cuman diketahui olehku aku veteran"
     },
     {
       "title": "Return to Player",
       "folder": "Return to Player",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "b9f402d9-169e-479d-af49-fe196430d585",
-      "cover": "https://cdn.shinigami.gg/assets/cover/eedf18dc976d.jpeg",
+      "cover": "api/komik/Return to Player/Label/cover.jpg",
       "total_chapters": 241,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -24706,26 +24728,46 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "supernatural",
-        "tragedy"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural",
+        "Tragedy"
+      ],
+      "slug": "return-to-player",
+      "source_url": "https://s1.shinigami.mx/series/b9f402d9-169e-479d-af49-fe196430d585",
+      "status": "Ongoing",
+      "latest_chapter": 241,
+      "updated_at": "2026-12-26T12:49:47Z",
+      "cover_url": "api/komik/Return to Player/Label/cover.jpg",
+      "description": "Suatu hari dunia menjadi sebuah permainan Monster yang muncul tibatiba membunuh orang dan orang harus menjadi pemain dan menyelesaikan misi Kim Sehan pemain top player yang kembali dari akhir umat manusia Akankah dia mampu menghancurkan sis"
     },
     {
       "title": "The Youngest Son Of A Rich Family",
       "folder": "The Youngest Son Of A Rich Family",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "42a015ae-107b-4634-a14c-9b9f9ecbf404",
-      "cover": "https://cdn.shinigami.gg/assets/cover/8339bbff59b6.jpeg",
+      "cover": "api/komik/The Youngest Son Of A Rich Family/Label/cover.jpg",
       "total_chapters": 241,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "8.8",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-youngest-son-of-a-rich-family",
+      "source_url": "https://s1.shinigami.mx/series/42a015ae-107b-4634-a14c-9b9f9ecbf404",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Drama",
+        "Psychological"
+      ],
+      "latest_chapter": 241,
+      "updated_at": "2026-12-26T12:50:13Z",
+      "cover_url": "api/komik/The Youngest Son Of A Rich Family/Label/cover.jpg",
+      "description": "Demi mendapatkan kembali haknya setelah 13 tahun bekerja keras tapi yang dia dapat hanya pengkhianatan Yoon Hyunwoo kepala Grup Sunyang yang hidup seperti seorang pelayan lalu di singkirkan begitu saja Tepat ketika dia mengira semuanya suda"
     },
     {
       "title": "Endless Devourer",
@@ -24780,7 +24822,7 @@
     {
       "title": "My Dad Is Too Strong",
       "folder": "My Dad Is Too Strong",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "a0115272-ce06-4c28-82e0-d4106df1abe3",
       "cover": "api/komik/My Dad Is Too Strong/Label/cover.jpg",
       "total_chapters": 237,
@@ -24791,14 +24833,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "isekai"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Isekai"
+      ],
+      "slug": "my-dad-is-too-strong",
+      "source_url": "https://s1.shinigami.mx/series/a0115272-ce06-4c28-82e0-d4106df1abe3",
+      "status": "Ongoing",
+      "latest_chapter": 237,
+      "updated_at": "2026-12-26T12:51:04Z",
+      "cover_url": "api/komik/My Dad Is Too Strong/Label/cover.jpg",
+      "description": "Pegawai negeri sipil yang tidak memiliki bakat kembali sebagai heavenly demon sekarang dia ingin menjalani sisa hidupnya dengan damai karena hariharinya di dunia murim penuh dengan konflik dan pertumpahan darah namun tolong jadilah ayahku s"
     },
     {
       "manga_id": "df7f58d4-b29d-4566-87a1-ff6ff2311419",
@@ -24807,16 +24856,27 @@
       "cover": "api/komik/Juujika no Rokunin/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Action",
+        "Drama",
+        "Horror",
+        "Tragedy",
+        "Psychological",
+        "Thriller"
       ],
       "rating": "8.8",
       "total_chapters": 236,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "juujika-no-rokunin",
+      "source_url": "https://s1.shinigami.mx/series/df7f58d4-b29d-4566-87a1-ff6ff2311419",
+      "status": "Ongoing",
+      "latest_chapter": 232.5,
+      "updated_at": "2026-12-26T12:51:29Z",
+      "cover_url": "api/komik/Juujika no Rokunin/Label/cover.jpg",
+      "description": "Bercerita tentang seorang lelaki bernama Shun Uruma yang menjadi target pembullyan dari kelima temannya sewaktu Shun masih kelas 6 SD Semakin dia menahan diri semakin kejam pembullyan yang diterima Shun Hingga puncaknya dia kehilangan segal"
     },
     {
       "title": "God Killer (Job Changing for the Entire Population The Jobless Me Will Terminate the Gods)",
@@ -24987,21 +25047,32 @@
       "cover": "api/komik/Judge Lee Han Young/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Tragedy",
+        "Thriller",
+        "Crime"
       ],
       "rating": "7.5",
       "total_chapters": 228,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "judge-lee-han-young",
+      "source_url": "https://s1.shinigami.mx/series/8a83b805-a44f-4a18-8a8f-659c3951a389",
+      "status": "Ongoing",
+      "latest_chapter": 227.5,
+      "updated_at": "2026-12-26T12:51:54Z",
+      "cover_url": "api/komik/Judge Lee Han Young/Label/cover.jpg",
+      "description": "Sebelum akhirnya dibunuh, Hakim Lee, seorang hakim yang percaya bahwa keadilan dapat direalisasikan di ruang pengadilan, melawan perintah sang atasan dan malah memvonis seorang konglomerat dengan hukuman penjara. Namun, apakah itu karena uc"
     },
     {
       "title": "Player",
       "folder": "Player",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "cfbfa453-75b2-42dc-9ac2-34aeeb1b750f",
       "cover": "api/komik/Player/Label/cover.jpg",
       "total_chapters": 228,
@@ -25012,21 +25083,28 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "isekai"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Isekai"
+      ],
+      "slug": "player",
+      "source_url": "https://s1.shinigami.mx/series/cfbfa453-75b2-42dc-9ac2-34aeeb1b750f",
+      "status": "Ongoing",
+      "latest_chapter": 229,
+      "updated_at": "2026-12-26T12:52:20Z",
+      "cover_url": "api/komik/Player/Label/cover.jpg",
+      "description": "Setelah memposting “Komentar Terbaik”, aku entah kenapa bisa menjadi karakter utama webtoon!"
     },
     {
       "title": "The Lord’s Coins Aren’t Decreasing",
       "folder": "The Lord’s Coins Aren’t Decreasing",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "dfe695dd-0f80-4a69-b535-aebcdc1a94ba",
-      "cover": "https://cdn.shinigami.gg/assets/cover/2a4393b3ea8d.jpeg",
+      "cover": "api/komik/The Lord’s Coins Aren’t Decreasing/Label/cover.jpg",
       "total_chapters": 228,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -25035,12 +25113,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "supernatural"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Supernatural"
+      ],
+      "slug": "the-lords-coins-arent-decreasing",
+      "source_url": "https://s1.shinigami.mx/series/dfe695dd-0f80-4a69-b535-aebcdc1a94ba",
+      "status": "Ongoing",
+      "latest_chapter": 228,
+      "updated_at": "2026-12-26T12:54:06Z",
+      "cover_url": "api/komik/The Lord’s Coins Aren’t Decreasing/Label/cover.jpg",
+      "description": "Baiklah mari kita pertahankan dan lakukan heaveho Angkat Ho Angkat Kita bisa mengangkat semua yang kita inginkan tapi aku pikir kita semua kacau karena orang itu Pasar Koin yang melampaui dimensi Seorang pendatang baru telah muncul dan menj"
     },
     {
       "manga_id": "f70af567-5f45-4859-8222-e41eb10ac169",
@@ -25076,16 +25161,30 @@
       "manga_id": "6193d77a-1470-4365-9663-33027409325f",
       "title": "The Greatest Estate Developer",
       "folder": "The Greatest Estate Developer",
-      "cover": "https://cdn.shinigami.gg/assets/cover/873573ffed79.jpeg",
+      "cover": "api/Komik1/The Greatest Estate Developer/kode/cover.jpg",
       "country_id": "KR",
       "rating": "9.5",
       "total_chapters": 243,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 222,
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-greatest-estate-developer",
+      "source_url": "https://s1.shinigami.mx/series/6193d77a-1470-4365-9663-33027409325f",
+      "status": "Completed",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "updated_at": "2026-12-26T12:48:52Z",
+      "cover_url": "api/Komik1/The Greatest Estate Developer/kode/cover.jpg",
+      "description": "Kim SooHo seorang insinyur sipil menjadi bangsawan dari sebuah novel Tapi apa ini Harta saya akan segera dihancurkan Kemudian saya harus mendesain membangun dan menjual"
     },
     {
       "title": "Records Of The Swordsman Scholar",
@@ -51083,5 +51182,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T12:48:11Z"
+  "updated_at": "2026-12-26T12:54:18Z"
 }
