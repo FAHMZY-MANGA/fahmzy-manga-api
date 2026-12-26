@@ -1,6 +1,6 @@
 {
   "title": "Houkago Kitaku Biyori",
-  "cover": "https://img.mangaku.top/upload5/houkago-kitaku-biyori/69/2026-12-16/1.webp",
+  "cover": "api/komik/Houkago Kitaku Biyori/kode/cover.jpg",
   "source": "komiknesia",
   "chapters": [
     {
@@ -628,5 +628,21 @@
   "total_chapters": 69,
   "folder": "Houkago Kitaku Biyori",
   "source_url": "https://komiknesia.web.id/manga/houkago-kitaku-biyori/",
-  "updated_at": "2026-12-17T17:35:29Z"
+  "updated_at": "2026-12-26T09:18:11Z",
+  "slug": "houkago-kitaku-biyori",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Comedy",
+    "Romance",
+    "School Life",
+    "Seinen",
+    "Slice Of Life"
+  ],
+  "description": "Houkago Kitaku Biyori mengisahkan kehidupan sehari-hari sekelompok siswa setelah pulang sekolah. Mereka menavigasi masa remaja dengan segala suka duka, menemukan persahabatan sejati dan belajar menghadapi masalah pribadi di tengah dinamika kehidupan kampus.",
+  "synopsis": "Houkago Kitaku Biyori mengisahkan kehidupan sehari-hari sekelompok siswa setelah pulang sekolah. Mereka menavigasi masa remaja dengan segala suka duka, menemukan persahabatan sejati dan belajar menghadapi masalah pribadi di tengah dinamika kehidupan kampus.",
+  "cover_url": "api/komik/Houkago Kitaku Biyori/kode/cover.jpg"
 }
