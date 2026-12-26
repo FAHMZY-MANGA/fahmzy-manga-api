@@ -1,160 +1,299 @@
 {
   "title": "Osananananajimi",
-  "cover": "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/1.webp",
-  "source": "komiknesia.web.id",
+  "cover": "api/komik/Osananananajimi/kode/cover.jpg",
+  "source": "komiknesia",
   "chapters": [
     {
-      "id": "cp33",
-      "no": 33,
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-1/",
+      "date": "Maret 20, 2026"
+    },
+    {
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-2/",
+      "date": "Maret 20, 2026"
+    },
+    {
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-3/",
+      "date": "Maret 20, 2026"
+    },
+    {
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-4/",
+      "date": "Maret 20, 2026"
+    },
+    {
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-5/",
+      "date": "Maret 20, 2026"
+    },
+    {
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-6/",
+      "date": "Maret 20, 2026"
+    },
+    {
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-7/",
+      "date": "Maret 20, 2026"
+    },
+    {
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-8/",
+      "date": "Maret 20, 2026"
+    },
+    {
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-9/",
+      "date": "Maret 20, 2026"
+    },
+    {
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-10/",
+      "date": "Maret 20, 2026"
+    },
+    {
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-11/",
+      "date": "Maret 20, 2026"
+    },
+    {
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-12/",
+      "date": "April 5, 2026"
+    },
+    {
+      "chapter_number": 13,
+      "label": "Chapter 13",
+      "folder": "cp13",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-13/",
+      "date": "April 13, 2026"
+    },
+    {
+      "chapter_number": 14,
+      "label": "Chapter 14",
+      "folder": "cp14",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-14/",
+      "date": "April 26, 2026"
+    },
+    {
+      "chapter_number": 15,
+      "label": "Chapter 15",
+      "folder": "cp15",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-15/",
+      "date": "Mei 4, 2026"
+    },
+    {
+      "chapter_number": 16,
+      "label": "Chapter 16",
+      "folder": "cp16",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-16/",
+      "date": "Mei 24, 2026"
+    },
+    {
+      "chapter_number": 17,
+      "label": "Chapter 17",
+      "folder": "cp17",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-17/",
+      "date": "Juni 23, 2026"
+    },
+    {
+      "chapter_number": 18,
+      "label": "Chapter 18",
+      "folder": "cp18",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-18/",
+      "date": "Juni 23, 2026"
+    },
+    {
+      "chapter_number": 18.1,
+      "label": "Chapter 18.1",
+      "folder": "cp18_1",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-18-1/",
+      "date": "Juni 23, 2026"
+    },
+    {
+      "chapter_number": 19,
+      "label": "Chapter 19",
+      "folder": "cp19",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-19/",
+      "date": "Juni 23, 2026"
+    },
+    {
+      "chapter_number": 20,
+      "label": "Chapter 20",
+      "folder": "cp20",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-20/",
+      "date": "Juni 24, 2026"
+    },
+    {
+      "chapter_number": 21,
+      "label": "Chapter 21",
+      "folder": "cp21",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-21/",
+      "date": "Juni 24, 2026"
+    },
+    {
+      "chapter_number": 22,
+      "label": "Chapter 22",
+      "folder": "cp22",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-22/",
+      "date": "Juni 24, 2026"
+    },
+    {
+      "chapter_number": 23,
+      "label": "Chapter 23",
+      "folder": "cp23",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-23/",
+      "date": "Juni 24, 2026"
+    },
+    {
+      "chapter_number": 23.1,
+      "label": "Chapter 23.1",
+      "folder": "cp23_1",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-23-1/",
+      "date": "Juni 24, 2026"
+    },
+    {
+      "chapter_number": 24,
+      "label": "Chapter 24",
+      "folder": "cp24",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-24/",
+      "date": "Juni 25, 2026"
+    },
+    {
+      "chapter_number": 25,
+      "label": "Chapter 25",
+      "folder": "cp25",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-25/",
+      "date": "Juni 25, 2026"
+    },
+    {
+      "chapter_number": 26,
+      "label": "Chapter 26",
+      "folder": "cp26",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-26/",
+      "date": "Juni 26, 2026"
+    },
+    {
+      "chapter_number": 27,
+      "label": "Chapter 27",
+      "folder": "cp27",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-27/",
+      "date": "Juli 3, 2026"
+    },
+    {
+      "chapter_number": 28,
+      "label": "Chapter 28",
+      "folder": "cp28",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-28/",
+      "date": "Juli 16, 2026"
+    },
+    {
+      "chapter_number": 29,
+      "label": "Chapter 29",
+      "folder": "cp29",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-29/",
+      "date": "Agustus 5, 2026"
+    },
+    {
+      "chapter_number": 29.5,
+      "label": "Chapter 29.5",
+      "folder": "cp29_5",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-29-5/",
+      "date": "Agustus 9, 2026"
+    },
+    {
+      "chapter_number": 30,
+      "label": "Chapter 30",
+      "folder": "cp30",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-30/",
+      "date": "Agustus 21, 2026"
+    },
+    {
+      "chapter_number": 31,
+      "label": "Chapter 31",
+      "folder": "cp31",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-31/",
+      "date": "September 3, 2026"
+    },
+    {
+      "chapter_number": 32,
+      "label": "Chapter 32",
+      "folder": "cp32",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-32/",
+      "date": "September 22, 2026"
+    },
+    {
+      "chapter_number": 32.5,
+      "label": "Chapter 32.5",
+      "folder": "cp32_5",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-32-5/",
+      "date": "Oktober 28, 2026"
+    },
+    {
       "chapter_number": 33,
-      "title": "Chapter 33",
-      "date": "2026-12-14",
-      "thumb": "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/1.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/2.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/3.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/4.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/5.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/6.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/7.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/8.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/9.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/10.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/11.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/12.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/13.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/14.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/15.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/16.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/17.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/18.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/1.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/2.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/3.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/4.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/5.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/6.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/7.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/8.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/9.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/10.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/11.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/12.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/13.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/14.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/15.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/16.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/17.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/33/2026-12-13/18.webp"
-      ]
+      "label": "Chapter 33",
+      "folder": "cp33",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-33/",
+      "date": "Desember 14, 2026"
     },
     {
-      "id": "cp34",
-      "no": 34,
       "chapter_number": 34,
-      "title": "Chapter 34",
-      "date": "2026-12-14",
-      "thumb": "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/1.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/2.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/3.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/4.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/5.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/6.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/7.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/8.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/9.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/10.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/11.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/12.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/13.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/14.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/15.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/16.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/17.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/18.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/19.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/20.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/1.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/2.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/3.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/4.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/5.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/6.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/7.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/8.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/9.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/10.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/11.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/12.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/13.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/14.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/15.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/16.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/17.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/18.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/19.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/34/2026-12-13/20.webp"
-      ]
+      "label": "Chapter 34",
+      "folder": "cp34",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-34/",
+      "date": "Desember 14, 2026"
     },
     {
-      "id": "cp35",
-      "no": 35,
       "chapter_number": 35,
-      "title": "Chapter 35",
-      "date": "2026-12-14",
-      "thumb": "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/1.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/2.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/3.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/4.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/5.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/6.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/7.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/8.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/9.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/10.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/11.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/12.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/13.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/14.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/15.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/16.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/17.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/18.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/19.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/20.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/1.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/2.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/3.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/4.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/5.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/6.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/7.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/8.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/9.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/10.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/11.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/12.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/13.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/14.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/15.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/16.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/17.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/18.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/19.webp",
-        "https://img.mangaku.top/upload5/osananananajimi/35/2026-12-13/20.webp"
-      ]
+      "label": "Chapter 35",
+      "folder": "cp35",
+      "chapter_url": "https://komiknesia.web.id/osananananajimi-chapter-35/",
+      "date": "Desember 14, 2026"
     }
   ],
-  "total_chapters": 3
+  "total_chapters": 39,
+  "folder": "Osananananajimi",
+  "slug": "osananananajimi",
+  "source_url": "https://komiknesia.web.id/manga/osananananajimi/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Comedy",
+    "Romance",
+    "Seinen",
+    "Slice Of Life"
+  ],
+  "description": "Ketika Arata Seno balik ke kampung halamannya dan masuk SMA lokal, ia mengira hidup barunya bakal chill. Ternyata, satu per satu teman masa kecil muncul lagi dalam wujud yang totally berbeda: Kana si atlet yang kompetitif, Miho yang kini jadi streamer populer, Riri si tetangga pintar yang perfeksionis, dan Yua yang dulu partner main kini jadi ketua OSIS karismatik. Mereka sama-sama yakin punya momen spesial dengan Arata dan menuntut “hak istimewa” sebagai osananajimi. Arata yang tadinya pengen low profile malah terseret ke drama harian, dari tantangan olahraga absurd sampai kolaborasi live stream yang bikin satu sekolah heboh. Di tengah kekacauan, ia mulai sadar bahwa masa kecil menyimpan janji yang belum selesai.",
+  "synopsis": "Ketika Arata Seno balik ke kampung halamannya dan masuk SMA lokal, ia mengira hidup barunya bakal chill. Ternyata, satu per satu teman masa kecil muncul lagi dalam wujud yang totally berbeda: Kana si atlet yang kompetitif, Miho yang kini jadi streamer populer, Riri si tetangga pintar yang perfeksionis, dan Yua yang dulu partner main kini jadi ketua OSIS karismatik. Mereka sama-sama yakin punya momen spesial dengan Arata dan menuntut “hak istimewa” sebagai osananajimi. Arata yang tadinya pengen low profile malah terseret ke drama harian, dari tantangan olahraga absurd sampai kolaborasi live stream yang bikin satu sekolah heboh. Di tengah kekacauan, ia mulai sadar bahwa masa kecil menyimpan janji yang belum selesai.",
+  "updated_at": "2026-12-26T08:57:15Z",
+  "cover_url": "api/komik/Osananananajimi/kode/cover.jpg"
 }
