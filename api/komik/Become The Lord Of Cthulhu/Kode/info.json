@@ -2,7 +2,7 @@
   "manga_id": "6cf81406-3bed-4a8e-a8dd-af51baf164b1",
   "title": "Become The Lord Of Cthulhu",
   "folder": "Become The Lord Of Cthulhu",
-  "cover": "api/komik/Become The Lord Of Cthulhu/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771049599158_7k4y8d.jpg",
   "country_id": "CN",
   "genres": [
     "adventure",
@@ -13,7 +13,7 @@
   ],
   "rating": "7.5",
   "description": "Karakter utama, Su Qi, meninggal dan menyeberang ke Los Angeles dan menjadi siswa sekolah menengah. Karena inspirasi dunia lain, ia menemukan dirinya dikelilingi oleh berbagai roh dan setan. Untuk bertahan hidup dan tidak dimakan oleh roh atau mengalami gangguan mental, sang pahlawan memulai perjalanan menjadi dewa dan menjelajahi dunia misterius Kepulauan Cthulhu.",
-  "total_chapters": 62,
+  "total_chapters": 63,
   "chapters": [
     {
       "chapter_id": "6518750e-61cc-42c5-8f69-b4ba54894c76",
@@ -448,9 +448,18 @@
       "label": "Chapter 62",
       "folder": "cp62",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "8274fab3-e36c-47d7-a080-a8db7ba445fc",
+      "chapter_number": 63,
+      "label": "Chapter 63",
+      "folder": "cp63",
+      "total_pages": 0
     }
   ],
   "sinopsis": "Baca Become The Lord Of Cthulhu dengan update chapter terbaru di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manhwa"
+  "type": "Manhwa",
+  "source": "shinigami",
+  "updated_at": "2026-12-26T21:26:46Z"
 }
