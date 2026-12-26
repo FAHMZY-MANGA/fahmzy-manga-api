@@ -1,17 +1,7 @@
 {
-  "manga_id": "9fdec403-8aef-4ae6-b7cd-7dca57d8ffe7",
   "title": "The Genius Decided to Live an Ordinary Life",
   "folder": "The Genius Decided to Live an Ordinary Life",
-  "cover": "https://assets.shngm.id/thumbnail/image/cfa4045a-b9f9-4c08-881b-398a338e37bf.jpg",
-  "country_id": "KR",
-  "genres": [
-    "slice of life",
-    "fantasy",
-    "drama"
-  ],
-  "rating": "7.5",
-  "description": "Namun, Jinhyeok hanya ingin menjalani kehidupan normal bersama keluarga tercintanya, dan dia tidak bisa menyembunyikan perasaan kesepian dan putus asa karena kenyataan bahwa dia tidak bisa melakukannya… Suatu hari, ketika aku terbangun dalam sebuah kecelakaan, aku kembali ke masa ketika aku berumur 9 tahun, sebelum aku kehilangan orang tua yang sangat kuinginkan! Akankah Jinhyuk bisa menyelamatkan orang tuanya dan menjalani kehidupan normal?",
-  "total_chapters": 87,
+  "manga_id": "9fdec403-8aef-4ae6-b7cd-7dca57d8ffe7",
   "chapters": [
     {
       "chapter_id": "7fdef101-2009-4856-b771-9fbe0119c404",
@@ -621,6 +611,37 @@
       "label": "Chapter 85",
       "folder": "cp85",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "5fc0546d-f683-4e29-8cfe-7d1bd8ca10db",
+      "chapter_number": 86,
+      "label": "Chapter 86",
+      "folder": "cp86",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "923cb9bb-31a0-426e-a192-d3c5040e031f",
+      "chapter_number": 87,
+      "label": "Chapter 87",
+      "folder": "cp87",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9a79667b-b0d1-4801-aec4-08b8ef48179d",
+      "chapter_number": 88,
+      "label": "Chapter 88",
+      "folder": "cp88",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e9ee17fa-99f1-4271-9682-32b384f10fea",
+      "chapter_number": 89,
+      "label": "Chapter 89",
+      "folder": "cp89",
+      "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 91,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
