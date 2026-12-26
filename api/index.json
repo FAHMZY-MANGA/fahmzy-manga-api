@@ -27184,13 +27184,19 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 36,
-      "source": "komik",
+      "total_chapters": 45,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa",
-      "latest_chapter": 36
+      "kind": "Comic",
+      "latest_chapter": 36,
+      "slug": "en-travesti-i-became-a-fake-prince",
+      "source_url": "https://luacomic.org/series/en-travesti-i-became-a-fake-prince",
+      "status": "Ongoing",
+      "cover_url": "https://cdn.shinigami.gg/assets/cover/banner_1784359820244_yw0cjh.png",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:18:00Z"
     },
     {
       "manga_id": "e5c6c4e5-959e-4de4-9549-db50fa76cacd",
@@ -30654,22 +30660,28 @@
     {
       "title": "The Villainess Gets Her Sponsorship",
       "folder": "The Villainess Gets Her Sponsorship",
-      "source": "Komik1",
+      "source": "luacomic",
       "manga_id": "30a40b3f-b7ca-4244-a43f-2661c2d58a86",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787070148409_i4qa7g.jpg",
-      "total_chapters": 23,
+      "cover": "api/komik/The Villainess Gets Her Sponsorship/Label/cover.jpg",
+      "total_chapters": 35,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "7",
-      "kind": "Manhwa",
+      "kind": "Comic",
       "genres": [
         "romance",
         "fantasy",
         "isekai",
         "shoujo"
-      ]
+      ],
+      "slug": "the-villainess-gets-her-sponsorship",
+      "source_url": "https://luacomic.org/series/the-villainess-gets-her-sponsorship",
+      "status": "Hiatus",
+      "cover_url": "api/komik/The Villainess Gets Her Sponsorship/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:17:40Z"
     },
     {
       "title": "Tenmaku no Jaadugar",
@@ -31022,12 +31034,18 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 22,
-      "source": "komik",
+      "total_chapters": 34,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Comic",
+      "slug": "i-married-the-impotent-duke-and-now-i-want-to-protect-his-child",
+      "source_url": "https://luacomic.org/series/i-married-the-impotent-duke-and-now-i-want-to-protect-his-child",
+      "status": "Ongoing",
+      "cover_url": "api/komik/I Married the Impotent Duke and Now I Want to Protect His Child/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:17:33Z"
     },
     {
       "manga_id": "ad42e1b8-7195-4660-bf53-e2151256de02",
@@ -31279,19 +31297,25 @@
       "manga_id": "1fdfa75e-66b1-4fbf-8c78-6f51a2761cc7",
       "title": "To You Who Killed Me The Villainess’s Final Dance",
       "folder": "To You Who Killed Me The Villainess’s Final Dance",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789374736726_mxvkgz.jpg",
+      "cover": "api/komik/To You Who Killed Me The Villainess’s Final Dance/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
         "thriller",
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 20,
-      "source": "Komik1",
+      "total_chapters": 32,
+      "source": "luacomic",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Comic",
+      "slug": "to-you-who-killed-me-the-villainesss-final-dance",
+      "source_url": "https://luacomic.org/series/to-you-who-killed-me-the-villainesss-final-dance",
+      "status": "Completed",
+      "cover_url": "api/komik/To You Who Killed Me The Villainess’s Final Dance/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:17:47Z"
     },
     {
       "manga_id": "ec550474-f569-4b80-82bd-7014fe4deedb",
@@ -34062,12 +34086,18 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 10,
-      "source": "komik",
+      "total_chapters": 22,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "please-help-princess-deokhye",
+      "source_url": "https://luacomic.org/series/please-help-princess-deokhye",
+      "status": "Dropped",
+      "cover_url": "api/komik/Please Help Princess Deokhye/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:17:54Z"
     },
     {
       "manga_id": "589de99a-7488-409e-ab31-92c71d0edfe2",
@@ -35322,6 +35352,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T08:17:26Z",
+  "updated_at": "2026-12-26T08:18:09Z",
   "home_new_highlight": true
 }
