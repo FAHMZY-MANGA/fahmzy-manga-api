@@ -20903,11 +20903,12 @@
       "manga_id": "02a204f8-41dc-4138-9ed9-c74ef8ab6bed",
       "title": "The Villainous Duke’s Daughter Hides Her Identity",
       "folder": "The Villainous Duke’s Daughter Hides Her Identity",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789743583373_vdopvi.jpg",
+      "cover": "api/komik/The Villainous Duke’s Daughter Hides Her Identity/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 31,
@@ -20917,7 +20918,12 @@
       "kode_dir": "kode",
       "kind": "Manhwa",
       "latest_chapter": 31,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T15:51:08Z",
+      "slug": "the-villainous-dukes-daughter-hides-her-identity",
+      "source_url": "https://s1.shinigami.mx/series/02a204f8-41dc-4138-9ed9-c74ef8ab6bed",
+      "status": "Ongoing",
+      "cover_url": "api/komik/The Villainous Duke’s Daughter Hides Her Identity/Label/cover.jpg",
+      "description": "Aku adalah mata-mata sempurna yang dibesarkan oleh Paus. Demi mencuri pusaka Keluarga Duke Crytan, aku mencoba menyusup dengan meminum ramuan pengecil tubuh. “Kenapa tanganku kecil sekali? Ada apa dengan suaraku? Ah! Cara bicaraku! Kenapa a"
     },
     {
       "title": "The Crazy Villain Regains His Sanity",
@@ -20974,7 +20980,7 @@
       "folder": "The Necromancer Who Spares No Expense",
       "source": "shinigami",
       "manga_id": "d8da271a-ca8a-42c9-859e-71e6f8550216",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795876268965_pxlohp.jpg",
+      "cover": "api/Komik1/The Necromancer Who Spares No Expense/Kode/cover.jpg",
       "total_chapters": 30,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -20983,14 +20989,19 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "shounen"
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen"
       ],
       "latest_chapter": 30,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T15:50:57Z",
+      "slug": "the-necromancer-who-spares-no-expense",
+      "source_url": "https://s1.shinigami.mx/series/d8da271a-ca8a-42c9-859e-71e6f8550216",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Necromancer Who Spares No Expense/Kode/cover.jpg",
+      "description": "Sebuah game realitas virtual yang mereplikasi dunia modern para Hunter dan Gate, bernama Gate Hunter. Di dalamnya, Kim Woojin adalah pemain nomor satu yang tak tertandingi oleh siapa pun. Pemberitahuan: Tahap terakhir, Tahap 6, telah dibuka"
     },
     {
       "title": "Infinity Mailman",
@@ -23028,22 +23039,27 @@
       "folder": "Like Father, Like Son",
       "source": "shinigami",
       "manga_id": "326225a3-ea2e-463b-8870-88e37a86b874",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1778743263129_kkdc1e.jpg",
+      "cover": "api/komik/Like Father, Like Son/Kode/cover.jpg",
       "total_chapters": 32,
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 32,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T15:52:09Z",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "drama",
-        "school life",
-        "shounen"
-      ]
+        "Action",
+        "Drama",
+        "School Life",
+        "Shounen"
+      ],
+      "slug": "like-father-like-son",
+      "source_url": "https://s1.shinigami.mx/series/326225a3-ea2e-463b-8870-88e37a86b874",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Like Father, Like Son/Kode/cover.jpg",
+      "description": "Tentu, ini adalah terjemahan bahasa Indonesia untuk sinopsis tersebut dengan gaya bahasa yang sesuai untuk platform konten atau komik: “Semua Ini Gara-Gara Ayah!!” Tahun 2026. ‘Kang Kwon’ memiliki tubuh mungil dengan tinggi 159 cm dan berat"
     },
     {
       "manga_id": "0a4e0cc4-f49e-41f6-ab36-5ba905108b8d",
@@ -48344,9 +48360,9 @@
     {
       "title": "Sicario",
       "folder": "Sicario",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "dd296aa1-451c-4fab-adbe-3775826f013e",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1788598833448_7pahs4.jpg",
+      "cover": "api/komik/Sicario/Label/cover.jpg",
       "total_chapters": 33,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -48355,9 +48371,16 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "drama",
-        "seinen"
-      ]
+        "Drama",
+        "Seinen"
+      ],
+      "slug": "sicario",
+      "source_url": "https://s1.shinigami.mx/series/dd296aa1-451c-4fab-adbe-3775826f013e",
+      "status": "Ongoing",
+      "latest_chapter": 32,
+      "updated_at": "2026-12-26T15:51:59Z",
+      "cover_url": "api/komik/Sicario/Label/cover.jpg",
+      "description": "Kartel narkoba telah mengubah benua Amerika menjadi sarang kejahatan. Di antara mereka, “Kinalroa”—organisasi terbesar dan paling kuat—merekrut anak-anak dengan segala cara dan melatih mereka menjadi pembunuh bayaran yang dikenal sebagai “S"
     },
     {
       "title": "The Boss Is Too Strong",
@@ -48865,9 +48888,9 @@
     {
       "title": "Temporarily Under Devil’s Protection!",
       "folder": "Temporarily Under Devil’s Protection!",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "3ce19644-3f91-4688-a4c4-dac921c55be6",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795780421921_e8e8ym.jpg",
+      "cover": "api/komik/Temporarily Under Devil’s Protection!/Label/cover.jpg",
       "total_chapters": 31,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -48876,9 +48899,16 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "supernatural"
-      ]
+        "Comedy",
+        "Supernatural"
+      ],
+      "slug": "temporarily-under-devils-protection",
+      "source_url": "https://s1.shinigami.mx/series/3ce19644-3f91-4688-a4c4-dac921c55be6",
+      "status": "Ongoing",
+      "latest_chapter": 31,
+      "updated_at": "2026-12-26T15:51:30Z",
+      "cover_url": "api/komik/Temporarily Under Devil’s Protection!/Label/cover.jpg",
+      "description": "Mahasiswa biasa, Ryu Dan-woo, secara tak terduga dipilih oleh seorang iblis muda yang ia temui di jalan. Tanpa izin, iblis itu mengikutinya pulang dan menetap di apartemen kecilnya, membuat kehidupan sehari-hari Dan-woo yang tadinya normal "
     },
     {
       "title": "The Crimson Dragon Martial Emperor",
@@ -48911,10 +48941,10 @@
     {
       "title": "The Heavenly Demon’s Otherworld Livestream",
       "folder": "The Heavenly Demon’s Otherworld Livestream",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "6e8bd3fa-4e94-4012-8840-05273960c1ae",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787843454423_ygdhu5.jpg",
-      "total_chapters": 31,
+      "cover": "api/komik/The Heavenly Demon’s Otherworld Livestream/Label/cover.jpg",
+      "total_chapters": 33,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -48922,21 +48952,28 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "supernatural",
-        "shounen"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Supernatural",
+        "Shounen"
+      ],
+      "slug": "the-heavenly-demons-otherworld-livestream",
+      "source_url": "https://s1.shinigami.mx/series/6e8bd3fa-4e94-4012-8840-05273960c1ae",
+      "status": "Ongoing",
+      "latest_chapter": 33,
+      "updated_at": "2026-12-26T15:51:40Z",
+      "cover_url": "api/komik/The Heavenly Demon’s Otherworld Livestream/Label/cover.jpg",
+      "description": "“Di atas langit dan di bawah langit, hanya akulah yang tertinggi!” Cheonma Chi Yu-rang, master terhebat di dunia bela diri, terperangkap di sebuah pulau tak dikenal bernama Magyeong oleh kekuatan misterius. Setelah hidup menyendiri selama s"
     },
     {
       "title": "The Ultimate Weapon Returns After 100 Million Years",
       "folder": "The Ultimate Weapon Returns After 100 Million Years",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "82a92720-365d-49dc-8eed-1c0630b86940",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1774506569075_a6yifs.jpg",
+      "cover": "api/komik/The Ultimate Weapon Returns After 100 Million Years/Label/cover.jpg",
       "total_chapters": 31,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -48945,13 +48982,20 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "the-ultimate-weapon-returns-after-100-million-years",
+      "source_url": "https://s1.shinigami.mx/series/82a92720-365d-49dc-8eed-1c0630b86940",
+      "status": "Ongoing",
+      "latest_chapter": 31,
+      "updated_at": "2026-12-26T15:51:49Z",
+      "cover_url": "api/komik/The Ultimate Weapon Returns After 100 Million Years/Label/cover.jpg",
+      "description": "Para “Perusak” adalah monster yang lahir dari sampah yang dimuntahkan umat manusia ke dunia, dan keberadaan mereka perlahan-lahan menggerogoti planet ini, mendorong umat manusia ke ambang kehancuran. Agen terkuat umat manusia, Jin Shidō, me"
     },
     {
       "title": "World's Strongest Punch",
@@ -49065,19 +49109,28 @@
       "manga_id": "891c5c09-9c05-4c18-8eea-0e41e18bcc6f",
       "title": "The Maid Kills Her Master Again Today",
       "folder": "The Maid Kills Her Master Again Today",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780385988776_v1l058.jpg",
+      "cover": "api/komik/The Maid Kills Her Master Again Today/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Fantasy",
+        "Isekai"
       ],
       "rating": "7",
       "total_chapters": 30,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-maid-kills-her-master-again-today",
+      "source_url": "https://s1.shinigami.mx/series/891c5c09-9c05-4c18-8eea-0e41e18bcc6f",
+      "status": "Ongoing",
+      "latest_chapter": 30,
+      "updated_at": "2026-12-26T15:50:47Z",
+      "cover_url": "api/komik/The Maid Kills Her Master Again Today/Label/cover.jpg",
+      "description": "Setelah dirasuki, Luana hanya punya satu tujuan: mengubah nasib hidupnya! Berharap untuk mendapatkan harta, Luana mencoba mencuri brankas sang dalang, Eden, tetapi saat Eden memergokinya, ia panik dan menembaknya hingga tewas. “Aku yakin ak"
     },
     {
       "title": "Becoming the Cheon Clan’s Mad Dog (I Became the Scoundrel of the Cheon Family)",
@@ -49340,9 +49393,9 @@
     {
       "title": "The Dignity of a Chaebol",
       "folder": "The Dignity of a Chaebol",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "2471ca46-b129-413f-a1de-99c0c3b69cb9",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795694908379_y1dilo.webp",
+      "cover": "api/Komik1/The Dignity of a Chaebol/Kode/cover.jpg",
       "total_chapters": 30,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49352,9 +49405,15 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "drama",
-        "shounen"
-      ]
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "the-dignity-of-a-chaebol",
+      "source_url": "https://s1.shinigami.mx/series/2471ca46-b129-413f-a1de-99c0c3b69cb9",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:50:36Z",
+      "cover_url": "api/Komik1/The Dignity of a Chaebol/Kode/cover.jpg",
+      "description": "Pada tahun 1990-an, Son Jung Gil adalah sosok legendaris di dunia bisnis, Ketua Grup Jaekyung yang pernah menjadi wajah perekonomian Korea Selatan. Namun, tiga puluh tahun setelah memejamkan mata, takdir membawanya kembali ke tahun 2024 di "
     },
     {
       "title": "Zombie Papa",
@@ -49433,9 +49492,9 @@
     {
       "title": "The Transcendent Holy Swordsman Regresses as the Youngest Son of a Magic Swordsman Family",
       "folder": "The Transcendent Holy Swordsman Regresses as the Youngest Son of a Magic Swordsman Family",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "16ff844b-2e2d-41d2-a221-e51cd70cd79e",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1784710638648_2hiw9t.jpg",
+      "cover": "api/Komik1/The Transcendent Holy Swordsman Regresses as the Youngest Son of a Magic Swordsman Family/Kode/cover.jpg",
       "total_chapters": 29,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49444,11 +49503,17 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen"
+        "Action",
+        "Fantasy",
+        "Shounen"
       ],
-      "latest_chapter": 30
+      "latest_chapter": 30,
+      "slug": "the-transcendent-holy-swordsman-regresses-as-the-youngest-son-of-a-magic-swordsman-family",
+      "source_url": "https://s1.shinigami.mx/series/16ff844b-2e2d-41d2-a221-e51cd70cd79e",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:51:19Z",
+      "cover_url": "api/Komik1/The Transcendent Holy Swordsman Regresses as the Youngest Son of a Magic Swordsman Family/Kode/cover.jpg",
+      "description": "Di dunia di mana umat manusia telah didorong ke ambang kepunahan oleh “Penyerbu,” Zenon Glorious, seorang Pendekar Pedang Suci kelas Bintang 9, berjuang hingga akhir. Sebagai imbalan atas nyawa rekan-rekannya, ia dikirim kembali ke masa lal"
     },
     {
       "title": "Part-Time Grim Reaper",
@@ -87675,5 +87740,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:50:27Z"
+  "updated_at": "2026-12-26T15:52:21Z"
 }
