@@ -8,8 +8,8 @@
   "base": "komik",
   "kode_dir": "kode",
   "country_id": "KR",
-  "kind": "Manhwa",
-  "status": "Ongoing",
+  "kind": "Comic",
+  "status": "Completed",
   "chapters": [
     {
       "chapter_number": 1,
@@ -330,6 +330,726 @@
       "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-53"
     },
     {
+      "chapter_number": 54,
+      "label": "Chapter 54",
+      "folder": "cp54",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-54"
+    },
+    {
+      "chapter_number": 55,
+      "label": "Chapter 55",
+      "folder": "cp55",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-55"
+    },
+    {
+      "chapter_number": 56,
+      "label": "Chapter 56",
+      "folder": "cp56",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-56"
+    },
+    {
+      "chapter_number": 57,
+      "label": "Chapter 57",
+      "folder": "cp57",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-57"
+    },
+    {
+      "chapter_number": 58,
+      "label": "Chapter 58",
+      "folder": "cp58",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-58"
+    },
+    {
+      "chapter_number": 59,
+      "label": "Chapter 59",
+      "folder": "cp59",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-59"
+    },
+    {
+      "chapter_number": 60,
+      "label": "Chapter 60",
+      "folder": "cp60",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-60"
+    },
+    {
+      "chapter_number": 61,
+      "label": "Chapter 61",
+      "folder": "cp61",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-61"
+    },
+    {
+      "chapter_number": 62,
+      "label": "Chapter 62",
+      "folder": "cp62",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-62"
+    },
+    {
+      "chapter_number": 63,
+      "label": "Chapter 63",
+      "folder": "cp63",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-63"
+    },
+    {
+      "chapter_number": 64,
+      "label": "Chapter 64",
+      "folder": "cp64",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-64"
+    },
+    {
+      "chapter_number": 65,
+      "label": "Chapter 65",
+      "folder": "cp65",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-65"
+    },
+    {
+      "chapter_number": 66,
+      "label": "Chapter 66",
+      "folder": "cp66",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-66"
+    },
+    {
+      "chapter_number": 67,
+      "label": "Chapter 67",
+      "folder": "cp67",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-67"
+    },
+    {
+      "chapter_number": 68,
+      "label": "Chapter 68",
+      "folder": "cp68",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-68"
+    },
+    {
+      "chapter_number": 69,
+      "label": "Chapter 69",
+      "folder": "cp69",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-69"
+    },
+    {
+      "chapter_number": 70,
+      "label": "Chapter 70",
+      "folder": "cp70",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-70"
+    },
+    {
+      "chapter_number": 71,
+      "label": "Chapter 71",
+      "folder": "cp71",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-71"
+    },
+    {
+      "chapter_number": 72,
+      "label": "Chapter 72",
+      "folder": "cp72",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-72"
+    },
+    {
+      "chapter_number": 73,
+      "label": "Chapter 73",
+      "folder": "cp73",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-73"
+    },
+    {
+      "chapter_number": 74,
+      "label": "Chapter 74",
+      "folder": "cp74",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-74"
+    },
+    {
+      "chapter_number": 75,
+      "label": "Chapter 75",
+      "folder": "cp75",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-75"
+    },
+    {
+      "chapter_number": 76,
+      "label": "Chapter 76",
+      "folder": "cp76",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-76"
+    },
+    {
+      "chapter_number": 77,
+      "label": "Chapter 77",
+      "folder": "cp77",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-77"
+    },
+    {
+      "chapter_number": 78,
+      "label": "Chapter 78",
+      "folder": "cp78",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-78"
+    },
+    {
+      "chapter_number": 79,
+      "label": "Chapter 79",
+      "folder": "cp79",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-79"
+    },
+    {
+      "chapter_number": 80,
+      "label": "Chapter 80",
+      "folder": "cp80",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-80"
+    },
+    {
+      "chapter_number": 81,
+      "label": "Chapter 81",
+      "folder": "cp81",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-81"
+    },
+    {
+      "chapter_number": 82,
+      "label": "Chapter 82",
+      "folder": "cp82",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-82"
+    },
+    {
+      "chapter_number": 83,
+      "label": "Chapter 83",
+      "folder": "cp83",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-83"
+    },
+    {
+      "chapter_number": 84,
+      "label": "Chapter 84",
+      "folder": "cp84",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-84"
+    },
+    {
+      "chapter_number": 85,
+      "label": "Chapter 85",
+      "folder": "cp85",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-85"
+    },
+    {
+      "chapter_number": 86,
+      "label": "Chapter 86",
+      "folder": "cp86",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-86"
+    },
+    {
+      "chapter_number": 87,
+      "label": "Chapter 87",
+      "folder": "cp87",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-87"
+    },
+    {
+      "chapter_number": 88,
+      "label": "Chapter 88",
+      "folder": "cp88",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-88"
+    },
+    {
+      "chapter_number": 89,
+      "label": "Chapter 89",
+      "folder": "cp89",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-89"
+    },
+    {
+      "chapter_number": 90,
+      "label": "Chapter 90",
+      "folder": "cp90",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-90"
+    },
+    {
+      "chapter_number": 91,
+      "label": "Chapter 91",
+      "folder": "cp91",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-91"
+    },
+    {
+      "chapter_number": 92,
+      "label": "Chapter 92",
+      "folder": "cp92",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-92"
+    },
+    {
+      "chapter_number": 93,
+      "label": "Chapter 93",
+      "folder": "cp93",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-93"
+    },
+    {
+      "chapter_number": 94,
+      "label": "Chapter 94",
+      "folder": "cp94",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-94"
+    },
+    {
+      "chapter_number": 95,
+      "label": "Chapter 95",
+      "folder": "cp95",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-95"
+    },
+    {
+      "chapter_number": 96,
+      "label": "Chapter 96",
+      "folder": "cp96",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-96"
+    },
+    {
+      "chapter_number": 97,
+      "label": "Chapter 97",
+      "folder": "cp97",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-97"
+    },
+    {
+      "chapter_number": 98,
+      "label": "Chapter 98",
+      "folder": "cp98",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-98"
+    },
+    {
+      "chapter_number": 99,
+      "label": "Chapter 99",
+      "folder": "cp99",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-99"
+    },
+    {
+      "chapter_number": 100,
+      "label": "Chapter 100",
+      "folder": "cp100",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-100"
+    },
+    {
+      "chapter_number": 101,
+      "label": "Chapter 101",
+      "folder": "cp101",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-101"
+    },
+    {
+      "chapter_number": 102,
+      "label": "Chapter 102",
+      "folder": "cp102",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-102"
+    },
+    {
+      "chapter_number": 103,
+      "label": "Chapter 103",
+      "folder": "cp103",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-103"
+    },
+    {
+      "chapter_number": 104,
+      "label": "Chapter 104",
+      "folder": "cp104",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-104"
+    },
+    {
+      "chapter_number": 105,
+      "label": "Chapter 105",
+      "folder": "cp105",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-105"
+    },
+    {
+      "chapter_number": 106,
+      "label": "Chapter 106",
+      "folder": "cp106",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-106"
+    },
+    {
+      "chapter_number": 107,
+      "label": "Chapter 107",
+      "folder": "cp107",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-107"
+    },
+    {
+      "chapter_number": 108,
+      "label": "Chapter 108",
+      "folder": "cp108",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-108"
+    },
+    {
+      "chapter_number": 109,
+      "label": "Chapter 109",
+      "folder": "cp109",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-109"
+    },
+    {
+      "chapter_number": 110,
+      "label": "Chapter 110",
+      "folder": "cp110",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-110"
+    },
+    {
+      "chapter_number": 111,
+      "label": "Chapter 111",
+      "folder": "cp111",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-111"
+    },
+    {
+      "chapter_number": 112,
+      "label": "Chapter 112",
+      "folder": "cp112",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-112"
+    },
+    {
+      "chapter_number": 113,
+      "label": "Chapter 113",
+      "folder": "cp113",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-113"
+    },
+    {
+      "chapter_number": 114,
+      "label": "Chapter 114",
+      "folder": "cp114",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-114"
+    },
+    {
+      "chapter_number": 115,
+      "label": "Chapter 115",
+      "folder": "cp115",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-115"
+    },
+    {
+      "chapter_number": 116,
+      "label": "Chapter 116",
+      "folder": "cp116",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-116"
+    },
+    {
+      "chapter_number": 117,
+      "label": "Chapter 117",
+      "folder": "cp117",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-117"
+    },
+    {
+      "chapter_number": 118,
+      "label": "Chapter 118",
+      "folder": "cp118",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-118"
+    },
+    {
+      "chapter_number": 119,
+      "label": "Chapter 119",
+      "folder": "cp119",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-119"
+    },
+    {
+      "chapter_number": 120,
+      "label": "Chapter 120",
+      "folder": "cp120",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-120"
+    },
+    {
+      "chapter_number": 121,
+      "label": "Chapter 121",
+      "folder": "cp121",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-121"
+    },
+    {
+      "chapter_number": 122,
+      "label": "Chapter 122",
+      "folder": "cp122",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-122"
+    },
+    {
+      "chapter_number": 123,
+      "label": "Chapter 123",
+      "folder": "cp123",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-123"
+    },
+    {
+      "chapter_number": 124,
+      "label": "Chapter 124",
+      "folder": "cp124",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-124"
+    },
+    {
+      "chapter_number": 125,
+      "label": "Chapter 125",
+      "folder": "cp125",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-125"
+    },
+    {
+      "chapter_number": 126,
+      "label": "Chapter 126",
+      "folder": "cp126",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-126"
+    },
+    {
+      "chapter_number": 127,
+      "label": "Chapter 127",
+      "folder": "cp127",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-127"
+    },
+    {
+      "chapter_number": 128,
+      "label": "Chapter 128",
+      "folder": "cp128",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-128"
+    },
+    {
+      "chapter_number": 129,
+      "label": "Chapter 129",
+      "folder": "cp129",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-129"
+    },
+    {
+      "chapter_number": 130,
+      "label": "Chapter 130",
+      "folder": "cp130",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-130"
+    },
+    {
+      "chapter_number": 131,
+      "label": "Chapter 131",
+      "folder": "cp131",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-131"
+    },
+    {
+      "chapter_number": 132,
+      "label": "Chapter 132",
+      "folder": "cp132",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-132"
+    },
+    {
+      "chapter_number": 133,
+      "label": "Chapter 133",
+      "folder": "cp133",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-133"
+    },
+    {
+      "chapter_number": 134,
+      "label": "Chapter 134",
+      "folder": "cp134",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-134"
+    },
+    {
+      "chapter_number": 135,
+      "label": "Chapter 135",
+      "folder": "cp135",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-135"
+    },
+    {
+      "chapter_number": 136,
+      "label": "Chapter 136",
+      "folder": "cp136",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-136"
+    },
+    {
+      "chapter_number": 137,
+      "label": "Chapter 137",
+      "folder": "cp137",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-137"
+    },
+    {
+      "chapter_number": 138,
+      "label": "Chapter 138",
+      "folder": "cp138",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-138"
+    },
+    {
+      "chapter_number": 139,
+      "label": "Chapter 139",
+      "folder": "cp139",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-139"
+    },
+    {
+      "chapter_number": 140,
+      "label": "Chapter 140",
+      "folder": "cp140",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-140"
+    },
+    {
+      "chapter_number": 141,
+      "label": "Chapter 141",
+      "folder": "cp141",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-141"
+    },
+    {
+      "chapter_number": 142,
+      "label": "Chapter 142",
+      "folder": "cp142",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-142"
+    },
+    {
+      "chapter_number": 143,
+      "label": "Chapter 143",
+      "folder": "cp143",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-143"
+    },
+    {
+      "chapter_number": 144,
+      "label": "Chapter 144",
+      "folder": "cp144",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-144"
+    },
+    {
+      "chapter_number": 145,
+      "label": "Chapter 145",
+      "folder": "cp145",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-145"
+    },
+    {
+      "chapter_number": 146,
+      "label": "Chapter 146",
+      "folder": "cp146",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-146"
+    },
+    {
+      "chapter_number": 147,
+      "label": "Chapter 147",
+      "folder": "cp147",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-147"
+    },
+    {
+      "chapter_number": 148,
+      "label": "Chapter 148",
+      "folder": "cp148",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-148"
+    },
+    {
+      "chapter_number": 149,
+      "label": "Chapter 149",
+      "folder": "cp149",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-149"
+    },
+    {
+      "chapter_number": 150,
+      "label": "Chapter 150",
+      "folder": "cp150",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-150"
+    },
+    {
+      "chapter_number": 151,
+      "label": "Chapter 151",
+      "folder": "cp151",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-151"
+    },
+    {
+      "chapter_number": 152,
+      "label": "Chapter 152",
+      "folder": "cp152",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-152"
+    },
+    {
+      "chapter_number": 153,
+      "label": "Chapter 153",
+      "folder": "cp153",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-153"
+    },
+    {
+      "chapter_number": 154,
+      "label": "Chapter 154",
+      "folder": "cp154",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-154"
+    },
+    {
+      "chapter_number": 155,
+      "label": "Chapter 155",
+      "folder": "cp155",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-155"
+    },
+    {
+      "chapter_number": 156,
+      "label": "Chapter 156",
+      "folder": "cp156",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-156"
+    },
+    {
+      "chapter_number": 157,
+      "label": "Chapter 157",
+      "folder": "cp157",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-157"
+    },
+    {
+      "chapter_number": 158,
+      "label": "Chapter 158",
+      "folder": "cp158",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-158"
+    },
+    {
+      "chapter_number": 159,
+      "label": "Chapter 159",
+      "folder": "cp159",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-159"
+    },
+    {
+      "chapter_number": 160,
+      "label": "Chapter 160",
+      "folder": "cp160",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-160"
+    },
+    {
+      "chapter_number": 161,
+      "label": "Chapter 161",
+      "folder": "cp161",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-161"
+    },
+    {
+      "chapter_number": 162,
+      "label": "Chapter 162",
+      "folder": "cp162",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-162"
+    },
+    {
+      "chapter_number": 163,
+      "label": "Chapter 163",
+      "folder": "cp163",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-163"
+    },
+    {
+      "chapter_number": 164,
+      "label": "Chapter 164",
+      "folder": "cp164",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-164"
+    },
+    {
+      "chapter_number": 165,
+      "label": "Chapter 165",
+      "folder": "cp165",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-165"
+    },
+    {
+      "chapter_number": 166,
+      "label": "Chapter 166",
+      "folder": "cp166",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-166"
+    },
+    {
+      "chapter_number": 167,
+      "label": "Chapter 167",
+      "folder": "cp167",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-167"
+    },
+    {
+      "chapter_number": 168,
+      "label": "Chapter 168",
+      "folder": "cp168",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-168"
+    },
+    {
+      "chapter_number": 169,
+      "label": "Chapter 169",
+      "folder": "cp169",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-169"
+    },
+    {
+      "chapter_number": 170,
+      "label": "Chapter 170",
+      "folder": "cp170",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-170"
+    },
+    {
+      "chapter_number": 171,
+      "label": "Chapter 171",
+      "folder": "cp171",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-171"
+    },
+    {
+      "chapter_number": 172,
+      "label": "Chapter 172",
+      "folder": "cp172",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-172"
+    },
+    {
+      "chapter_number": 173,
+      "label": "Chapter 173",
+      "folder": "cp173",
+      "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-173"
+    },
+    {
       "chapter_number": 174,
       "label": "Chapter 174",
       "folder": "cp174",
@@ -402,7 +1122,9 @@
       "chapter_url": "https://luacomic.org/series/dreaming-freedom/chapter-185"
     }
   ],
-  "total_chapters": 65,
+  "total_chapters": 185,
   "cover": "api/komik/Dreaming Freedom/kode/cover.jpg",
-  "cover_url": "api/komik/Dreaming Freedom/kode/cover.jpg"
+  "cover_url": "api/komik/Dreaming Freedom/kode/cover.jpg",
+  "genres": [],
+  "updated_at": "2026-12-26T08:14:09Z"
 }
