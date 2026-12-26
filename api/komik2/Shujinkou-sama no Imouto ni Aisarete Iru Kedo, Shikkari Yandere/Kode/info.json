@@ -3,7 +3,7 @@
   "manga_id": "",
   "source": "komiknesia",
   "source_url": "https://komiknesia.web.id/manga/shujinkou-sama-no-imouto-ni-aisarete-iru-kedo-shikkari-yandere/",
-  "cover": "https://komiknesia.web.id/wp-content/uploads/2026/12/cover-27515-1798167838.webp",
+  "cover": "api/komik2/Shujinkou-sama no Imouto ni Aisarete Iru Kedo, Shikkari Yandere/Kode/cover.jpg",
   "chapters": [
     {
       "chapter_id": "https://komiknesia.web.id/shujinkou-sama-no-imouto-ni-aisarete-iru-kedo-shikkari-yandere-chapter-1/",
@@ -60,16 +60,29 @@
       "total_pages": 20
     },
     {
-      "chapter_id": "https://komiknesia.web.id/shujinkou-sama-no-imouto-ni-aisarete-iru-kedo-shikkari-yandere-chapter-7/",
-      "chapter_url": "https://komiknesia.web.id/shujinkou-sama-no-imouto-ni-aisarete-iru-kedo-shikkari-yandere-chapter-7/",
       "chapter_number": 7,
       "label": "Chapter 7",
       "folder": "cp7",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/shujinkou-sama-no-imouto-ni-aisarete-iru-kedo-shikkari-yandere-chapter-7/",
+      "date": "Desember 25, 2026"
     }
   ],
   "total_chapters": 7,
-  "updated_at": "2026-12-25T07:28:58Z",
-  "folder": "Shujinkou-sama no Imouto ni Aisarete Iru Kedo, Shikkari Yandere"
+  "updated_at": "2026-12-26T08:59:28Z",
+  "folder": "Shujinkou-sama no Imouto ni Aisarete Iru Kedo, Shikkari Yandere",
+  "slug": "shujinkou-sama-no-imouto-ni-aisarete-iru-kedo-shikkari-yandere",
+  "bucket": "komik2",
+  "base": "komik2",
+  "kode_dir": "Kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery",
+    "Psychological"
+  ],
+  "description": "Seorang siswa biasa yang cuma ingin hidup low-profile tiba-tiba jadi pusat perhatian ketika adik perempuan sang protagonis sekolah menaruh hati padanya. Awalnya manis dan perhatian, tetapi perlahan muncul tanda-tanda posesif: cekikikan saat cemburu, mengatur jarak pergaulan, dan selalu “kebetulan” ada di mana pun ia berada. Ia mencoba menetapkan batasan, namun gadis itu cerdas, tenang, dan selalu menemukan cara untuk tetap dekat.",
+  "synopsis": "Seorang siswa biasa yang cuma ingin hidup low-profile tiba-tiba jadi pusat perhatian ketika adik perempuan sang protagonis sekolah menaruh hati padanya. Awalnya manis dan perhatian, tetapi perlahan muncul tanda-tanda posesif: cekikikan saat cemburu, mengatur jarak pergaulan, dan selalu “kebetulan” ada di mana pun ia berada. Ia mencoba menetapkan batasan, namun gadis itu cerdas, tenang, dan selalu menemukan cara untuk tetap dekat.",
+  "cover_url": "api/komik2/Shujinkou-sama no Imouto ni Aisarete Iru Kedo, Shikkari Yandere/Kode/cover.jpg"
 }
