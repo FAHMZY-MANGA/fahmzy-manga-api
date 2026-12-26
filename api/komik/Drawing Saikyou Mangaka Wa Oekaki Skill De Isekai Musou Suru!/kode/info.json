@@ -6,7 +6,7 @@
   "country_id": "JP",
   "rating": "8.8",
   "description": "Akira Kamidai yang telah sangat sukses sebagai Author komikus dia baru mengethaui dirinya mempunyai kanker darah aku menyesali hidup ku ketika aku hanya bisa membangun hubungan kosong kesepian Dengan momentum kemarahan pada ibu yang hanya peduli pada uang Menunggu dia mati dalam kecelakaan yang merusak diri sendiri namun satu sisi Itu adalah kesempatan untuk memilih ibuku sendiri dan bereinkarnasi di dunia lain",
-  "total_chapters": 211,
+  "total_chapters": 213,
   "chapters": [
     {
       "chapter_id": "3c1290c4-4eae-4dea-bce0-0f4cb2b4d120",
@@ -1484,6 +1484,22 @@
       "label": "Chapter 210",
       "folder": "cp210",
       "total_pages": 21
+    },
+    {
+      "chapter_id": "bd3dff5f-50ca-4cff-8d84-fc6fd42b4df9",
+      "chapter_number": 211,
+      "label": "Chapter 211",
+      "folder": "cp211",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "72cae56a-74ea-4706-a641-5020601a2997",
+      "chapter_number": 212,
+      "label": "Chapter 212",
+      "folder": "cp212",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
