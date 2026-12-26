@@ -1,18 +1,7 @@
 {
-  "manga_id": "4ee65711-ed7c-4279-bbf5-99098dfb8fec",
   "title": "Irregular Of 1 In 7 Billion",
   "folder": "Irregular Of 1 In 7 Billion",
-  "cover": "api/komik/Irregular Of 1 In 7 Billion/Label/cover.jpg",
-  "country_id": "KR",
-  "genres": [
-    "action",
-    "adventure",
-    "fantasy",
-    "drama"
-  ],
-  "rating": "7",
-  "description": "Joo Seungho tidak dapat melakukan virtual reality karena congenital hyperimmersion syndrome sebuah fenomena amplifikasi sensorik yang berlebihan Suatu hari serangkaian warna yang tidak diketahui turun kepadanya Ini adalah penguji perangkat VRS generasi ke4 Ketika saya bisa melakukan virtual reality melalui penguji saya pikir untuk pertama kalinya Yang dia tangkap adalah tali tembaga yang terbuat dari emas Ketika saya mengalami Lost Sky Online yang biasa disebut generasi keempat saya menyadarinya Sindrom hyperimmersion bawaan adalah racun di masa lalu tetapi sebenarnya itu adalah berkah",
-  "total_chapters": 103,
+  "manga_id": "4ee65711-ed7c-4279-bbf5-99098dfb8fec",
   "chapters": [
     {
       "chapter_id": "19d09af8-095c-4405-ae0d-423304c726f4",
@@ -735,5 +724,9 @@
       "folder": "cp103",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 103,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/cover/6328b41319f3.jpeg"
 }
