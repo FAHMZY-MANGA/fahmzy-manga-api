@@ -25708,19 +25708,25 @@
       "manga_id": "5208efe2-2cb5-4319-80ad-743f1ad04616",
       "title": "The Villainess I Possessed Is Raising Hell",
       "folder": "The Villainess I Possessed Is Raising Hell",
-      "cover": "https://cdn.shinigami.gg/assets/image/8cb5b906-7b46-4caf-a0a5-0a6be0258f20.jpg",
+      "cover": "api/komik/The Villainess I Possessed Is Raising Hell/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
         "thriller",
         "romance"
       ],
       "rating": "7.5",
-      "total_chapters": 40,
-      "source": "Komik1",
+      "total_chapters": 66,
+      "source": "luacomic",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "the-villainess-i-possessed-is-raising-hell",
+      "source_url": "https://luacomic.org/series/the-villainess-i-possessed-is-raising-hell",
+      "status": "Dropped",
+      "cover_url": "api/komik/The Villainess I Possessed Is Raising Hell/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:16:21Z"
     },
     {
       "manga_id": "35c3d371-dadf-40b3-83d7-745ad3436477",
@@ -31004,12 +31010,18 @@
         "romance"
       ],
       "rating": "7.5",
-      "total_chapters": 22,
-      "source": "komik",
+      "total_chapters": 60,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "its-annoying-because-my-childhood-friend-is-an-archmage",
+      "source_url": "https://luacomic.org/series/its-annoying-because-my-childhood-friend-is-an-archmage",
+      "status": "Completed",
+      "cover_url": "api/komik/It’s Annoying Because My Childhood Friend Is An Archmage/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:15:45Z"
     },
     {
       "manga_id": "4cbde138-34a4-4710-b377-7a6888dc1247",
@@ -32141,12 +32153,18 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 18,
-      "source": "komik",
+      "total_chapters": 51,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "ill-protect-my-handsome-older-brother",
+      "source_url": "https://luacomic.org/series/ill-protect-my-handsome-older-brother",
+      "status": "Ongoing",
+      "cover_url": "api/komik/I’ll Protect My Handsome Older Brother/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:15:54Z"
     },
     {
       "manga_id": "5aa6919c-c563-40cc-9bbc-7656a935d1bb",
@@ -32315,20 +32333,26 @@
       "manga_id": "a2b3340e-201d-4167-965d-9d0eac8135ed",
       "title": "Abandoned, Is It Really Okay to Be Loved This Much",
       "folder": "Abandoned, Is It Really Okay to Be Loved This Much",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1781018735413_30o2lk.jpg",
+      "cover": "api/komik/Abandoned, Is It Really Okay to Be Loved This Much/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
         "thriller",
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 17,
-      "source": "komik",
+      "total_chapters": 40,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manga",
-      "latest_chapter": 17
+      "kind": "Comic",
+      "latest_chapter": 17,
+      "slug": "abandoned-is-it-really-okay-to-be-loved-this-much",
+      "source_url": "https://luacomic.org/series/abandoned-is-it-really-okay-to-be-loved-this-much",
+      "status": "Hiatus",
+      "cover_url": "api/komik/Abandoned, Is It Really Okay to Be Loved This Much/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:16:12Z"
     },
     {
       "title": "Blood Demon Reincarnation",
@@ -33147,12 +33171,18 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 12,
-      "source": "komik",
+      "total_chapters": 42,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "a-word-from-violet",
+      "source_url": "https://luacomic.org/series/a-word-from-violet",
+      "status": "Hiatus",
+      "cover_url": "api/komik/A Word from Violet/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:16:03Z"
     },
     {
       "manga_id": "91a3bba2-a037-4f38-8d51-ac9c0a3e7fa7",
@@ -35262,6 +35292,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T08:15:39Z",
+  "updated_at": "2026-12-26T08:16:30Z",
   "home_new_highlight": true
 }
