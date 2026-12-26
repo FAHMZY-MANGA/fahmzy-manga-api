@@ -2,7 +2,7 @@
   "manga_id": "7f0922b4-6f92-410b-a6d2-807ff7175a12",
   "title": "Trauma Center Trauma Surgeon, Baek Kanghyuk",
   "folder": "Trauma Center Trauma Surgeon, Baek Kanghyuk",
-  "cover": "api/komik/Trauma Center Trauma Surgeon, Baek Kanghyuk/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/99d7a333-d129-466e-945c-89e92e358e48.jpg",
   "country_id": "KR",
   "genres": [
     "drama",
@@ -10,7 +10,7 @@
   ],
   "rating": "7.5",
   "description": "Prequel dari Manhwa Trauma CenterGolden hour yang sudah tamat Pria dengan kemampuan sensorik luar biasa Baek Kanghyeok Setelah kehilangan ayahnya ia bertekad menjadi ahli bedah trauma terbaik dengan ambisinya yang menggebugebu Dengan penampilan menawan seperti model dengan tinggi 185 cm ia menghadapi pasien dengan dedikasi penuh untuk menjadi ahli bedah trauma terbaik manhwa ini fokusnya ke baek kanghyuk y",
-  "total_chapters": 65,
+  "total_chapters": 66,
   "chapters": [
     {
       "chapter_id": "2186838d-76e1-4f69-a3b7-c078e032f289",
@@ -466,6 +466,15 @@
       "label": "Chapter 65",
       "folder": "cp65",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "969abd44-6741-4438-815c-2cf14d872f0e",
+      "chapter_number": 66,
+      "label": "Chapter 66",
+      "folder": "cp66",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T06:08:48Z"
 }
