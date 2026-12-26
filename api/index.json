@@ -21461,7 +21461,7 @@
       "folder": "Offering Kimchi Cup Noodles to the Gods’ Group Chat",
       "source": "shinigami",
       "manga_id": "3f1ed055-0663-4a2c-9a60-2badfa0ddbe0",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795572166847_p57rag.png",
+      "cover": "api/komik/Offering Kimchi Cup Noodles to the Gods’ Group Chat/Kode/cover.jpg",
       "total_chapters": 18,
       "base": "komik",
       "bucket": "komik",
@@ -21470,13 +21470,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "fantasy",
-        "shounen"
+        "Comedy",
+        "Slice Of Life",
+        "Fantasy",
+        "Shounen"
       ],
       "latest_chapter": 18,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T15:37:03Z",
+      "slug": "offering-kimchi-cup-noodles-to-the-gods-group-chat",
+      "source_url": "https://s1.shinigami.mx/series/3f1ed055-0663-4a2c-9a60-2badfa0ddbe0",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Offering Kimchi Cup Noodles to the Gods’ Group Chat/Kode/cover.jpg",
+      "description": "Saat era Menara misterius mendadak muncul, Kang Ji-heon yang hanya seorang pemilik truk makanan yang hampir bangkrut tak sengaja masuk ke grup obrolan para dewa lintas dimensi. Semuanya berubah saat ia menyajikan semangkuk sederhana Kimchi "
     },
     {
       "manga_id": "6d775395-205a-46f1-8fea-64d9da51faa1",
@@ -23414,22 +23419,27 @@
       "folder": "Pick Up a Grimoire, Become a Mage",
       "source": "shinigami",
       "manga_id": "2d2a943b-a043-428c-8c87-3d9d4251368d",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795835638279_jmr9i8.webp",
+      "cover": "api/komik/Pick Up a Grimoire, Become a Mage/Kode/cover.jpg",
       "total_chapters": 17,
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 17,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T15:36:48Z",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "magic"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Magic"
+      ],
+      "slug": "pick-up-a-grimoire-become-a-mage",
+      "source_url": "https://s1.shinigami.mx/series/2d2a943b-a043-428c-8c87-3d9d4251368d",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Pick Up a Grimoire, Become a Mage/Kode/cover.jpg",
+      "description": "\\[Dari studio yang menggarap Lookism dan The Shepherd Wizard!] Hidup seorang mahasiswa biasa berubah total setelah ia tanpa sengaja menemukan sebuah grimoire kuno di toko buku bekas. Terikat oleh perjanjian berbahaya dengan sesosok vampir t"
     },
     {
       "folder": "The Flawed Knight Returns With The Power Of The Phoenix",
@@ -23462,12 +23472,22 @@
       "bucket": "komik",
       "manga_id": "079a1326-7016-45db-ae48-2b3bb0b7a5cd",
       "source": "shinigami",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1798209751797_f0tot4.webp",
+      "cover": "api/komik/The Assassin Hero’s Astra Path/Kode/cover.jpg",
       "total_chapters": 16,
       "latest_chapter": 16,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T15:36:20Z",
       "kode_dir": "Kode",
-      "status": "Ongoing"
+      "status": "Ongoing",
+      "slug": "the-assassin-heros-astra-path",
+      "source_url": "https://s1.shinigami.mx/series/079a1326-7016-45db-ae48-2b3bb0b7a5cd",
+      "kind": "Manga",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "cover_url": "api/komik/The Assassin Hero’s Astra Path/Kode/cover.jpg",
+      "description": "Seorang gadis berusia tujuh tahun seharusnya tidak perlu memikul beban menyelamatkan dunia di pundaknya. Setelah Asha sang Hero gugur di tangan Demon King, Vash tiba-tiba terbangun sepuluh tahun di masa lalu. Dengan ingatan tentang masa dep"
     },
     {
       "folder": "The Last Place Hero’s Return",
@@ -52678,9 +52698,9 @@
     {
       "title": "The Demon King’s Friend",
       "folder": "The Demon King’s Friend",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "e286fba9-88d1-48e6-9470-d89ae837f3ba",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1788933838401_m2mokp.jpg",
+      "cover": "api/komik/The Demon King’s Friend/Label/cover.jpg",
       "total_chapters": 18,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -52689,17 +52709,24 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "the-demon-kings-friend",
+      "source_url": "https://s1.shinigami.mx/series/e286fba9-88d1-48e6-9470-d89ae837f3ba",
+      "status": "Ongoing",
+      "latest_chapter": 18,
+      "updated_at": "2026-12-26T15:37:20Z",
+      "cover_url": "api/komik/The Demon King’s Friend/Label/cover.jpg",
+      "description": "Selama seratus tahun, manusia berperang melawan bangsa iblis. Kini, harapan terakhir untuk mengakhiri perang itu berada di tangan pahlawan Parte dan penyihir kekaisaran Noah. Bersama Roro, seorang penggembala muda, mereka hampir menyelesaik"
     },
     {
       "title": "The Final Boss Wants to Die",
       "folder": "The Final Boss Wants to Die",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "56b672b5-315b-42ca-bfd9-3427d797d29b",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1788157337762_7zw3m3.webp",
+      "cover": "api/komik/The Final Boss Wants to Die/Label/cover.jpg",
       "total_chapters": 18,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -52708,12 +52735,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "romance",
-        "fantasy",
-        "isekai",
-        "shoujo",
-        "mystery"
-      ]
+        "Romance",
+        "Fantasy",
+        "Isekai",
+        "Shoujo",
+        "Mystery"
+      ],
+      "slug": "the-final-boss-wants-to-die",
+      "source_url": "https://s1.shinigami.mx/series/56b672b5-315b-42ca-bfd9-3427d797d29b",
+      "status": "Ongoing",
+      "latest_chapter": 18,
+      "updated_at": "2026-12-26T15:37:27Z",
+      "cover_url": "api/komik/The Final Boss Wants to Die/Label/cover.jpg",
+      "description": "Terperangkap di dalam sebuah game realitas virtual besar selama enam tahun, Iroha hidup sebagai bos terakhir, Dewa Jahat Penguasa Neraka, mengetahui satu-satunya cara untuk melarikan diri kembali ke dunia aslinya adalah dengan dikalahkan. H"
     },
     {
       "title": "Underboxer",
@@ -52777,19 +52811,30 @@
       "manga_id": "97f8fe35-4616-4abc-a6c7-b3596b6af727",
       "title": "The Youngest Child of the Family Is Preventing the World From Ending",
       "folder": "The Youngest Child of the Family Is Preventing the World From Ending",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1782396673121_hpec28.jpg",
+      "cover": "api/komik/The Youngest Child of the Family Is Preventing the World From Ending/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Fantasy",
+        "Drama",
+        "Isekai",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 17,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-youngest-child-of-the-family-is-preventing-the-world-from-ending",
+      "source_url": "https://s1.shinigami.mx/series/97f8fe35-4616-4abc-a6c7-b3596b6af727",
+      "status": "Ongoing",
+      "latest_chapter": 17,
+      "updated_at": "2026-12-26T15:36:56Z",
+      "cover_url": "api/komik/The Youngest Child of the Family Is Preventing the World From Ending/Label/cover.jpg",
+      "description": "Yang termuda yang bodoh, orang yang tidak tahu bagaimana melakukan apa pun, tetapi menyebabkan masalah dengan wajahnya yang imut.” Kesal, saya melihat ke cermin sekali lagi dan berseru. “Mengapa saya ‘yang termuda bodoh’ Diana Cartier!” Dal"
     },
     {
       "manga_id": "162ab027-3987-4397-b286-51341391de69",
@@ -52983,9 +53028,9 @@
     {
       "title": "Return of the Adopted Child in a World of Bloodline Supremacy",
       "folder": "Return of the Adopted Child in a World of Bloodline Supremacy",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "93980d75-b0a2-4756-836b-47e3671ee112",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1784711200940_2ksor3.jpg",
+      "cover": "api/Komik1/Return of the Adopted Child in a World of Bloodline Supremacy/Kode/cover.jpg",
       "total_chapters": 16,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -52995,17 +53040,23 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "return-of-the-adopted-child-in-a-world-of-bloodline-supremacy",
+      "source_url": "https://s1.shinigami.mx/series/93980d75-b0a2-4756-836b-47e3671ee112",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:36:12Z",
+      "cover_url": "api/Komik1/Return of the Adopted Child in a World of Bloodline Supremacy/Kode/cover.jpg",
+      "description": "Di dunia di mana supremasi garis keturunan berkuasa mutlak, sihir adalah hak istimewa kaum bangsawan. Namun, dengan invasi iblis, sihir kaum bangsawan menjadi tak berdaya, dan dunia menuju kehancuran. Harapan terakhir umat manusia terletak "
     },
     {
       "title": "The Avenging Assassin Doll",
       "folder": "The Avenging Assassin Doll",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "3583ccf4-116d-47bd-9301-cbb590e4e37d",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780918839857_vhre0f.jpg",
+      "cover": "api/Komik1/The Avenging Assassin Doll/Kode/cover.jpg",
       "total_chapters": 16,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -53015,17 +53066,23 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "the-avenging-assassin-doll",
+      "source_url": "https://s1.shinigami.mx/series/3583ccf4-116d-47bd-9301-cbb590e4e37d",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:36:30Z",
+      "cover_url": "api/Komik1/The Avenging Assassin Doll/Kode/cover.jpg",
+      "description": "Di usia senja, Ryot—mantan pahlawan perang legendaris yang menghilang dari dunia—memilih hidup tenang bersama cucunya sambil menyembunyikan rahasia besar: ia adalah pencipta Mythic Items, artefak terlarang yang mampu mengguncang kerajaan. N"
     },
     {
       "title": "The Black Haired Knight King",
       "folder": "The Black Haired Knight King",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ac36c21d-b189-403a-8e06-1d495dc309e5",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1778137426612_xfv9rc.jpg",
+      "cover": "api/Komik1/The Black Haired Knight King/Kode/cover.jpg",
       "total_chapters": 16,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -53035,10 +53092,16 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "historical"
-      ]
+        "Action",
+        "Fantasy",
+        "Historical"
+      ],
+      "slug": "the-black-haired-knight-king",
+      "source_url": "https://s1.shinigami.mx/series/ac36c21d-b189-403a-8e06-1d495dc309e5",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:36:40Z",
+      "cover_url": "api/Komik1/The Black Haired Knight King/Kode/cover.jpg",
+      "description": "Di antara orc dan elf, manusia berada di ambang kepunahan. Era manusia dianggap telah berakhir. Hingga ia bertemu dengan gadis berambut hitam, keturunan Raja Ksatria, yang bertugas membesarkan raja berikutnya. Untuk merebut kembali era manu"
     },
     {
       "manga_id": "e5d7a13f-5d60-4b6c-9e0f-4268e540cc68",
@@ -53320,10 +53383,10 @@
     {
       "title": "The Outcast Loser Necromancer",
       "folder": "The Outcast Loser Necromancer",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "46aa9c42-8b06-46a8-986e-9d95bc903413",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1790089330264_878jvx.webp",
-      "total_chapters": 15,
+      "cover": "api/komik/The Outcast Loser Necromancer/Label/cover.jpg",
+      "total_chapters": 17,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -53331,11 +53394,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen",
-        "isekai"
-      ]
+        "Action",
+        "Fantasy",
+        "Shounen",
+        "Isekai"
+      ],
+      "slug": "the-outcast-loser-necromancer",
+      "source_url": "https://s1.shinigami.mx/series/46aa9c42-8b06-46a8-986e-9d95bc903413",
+      "status": "Ongoing",
+      "latest_chapter": 17,
+      "updated_at": "2026-12-26T15:36:04Z",
+      "cover_url": "api/komik/The Outcast Loser Necromancer/Label/cover.jpg",
+      "description": "Di planet Tebé, Baek Eunha dipuja sebagai Penguasa Kematian dan Kiamat Hidup, ahli sihir necromancy terkuat dari semuanya. Setelah mendapatkan bantuan Serezia, ia akhirnya berhasil kembali ke Bumi—tetapi sebagai efek samping, ia kehilangan "
     },
     {
       "manga_id": "2e65f4d4-cc6c-402b-a0dc-5e300d421c8c",
@@ -88168,12 +88238,12 @@
       "is_new": true
     }
   ],
-  "total": 2459,
+  "total": 3976,
   "total_komik": 2293,
   "buckets": [
     "komik",
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:34:27Z"
+  "updated_at": "2026-12-26T15:37:35Z"
 }
