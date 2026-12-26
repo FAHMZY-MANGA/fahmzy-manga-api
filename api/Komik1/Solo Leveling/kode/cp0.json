@@ -6,11 +6,18 @@
   "chapter_number": 0,
   "label": "Chapter 0",
   "chapter_label_image": "",
+  "images": [
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d4ec1890-ac9c-4044-9259-a76186ee79ea/1-82b284d4c8f8.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d4ec1890-ac9c-4044-9259-a76186ee79ea/2-d53f67d66fa2.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d4ec1890-ac9c-4044-9259-a76186ee79ea/3-ed2543524357.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d4ec1890-ac9c-4044-9259-a76186ee79ea/4-149e00385058.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d4ec1890-ac9c-4044-9259-a76186ee79ea/5-3d8eecacf8bb.jpg"
+  ],
   "pages": [
-    "api/komik/Solo Leveling/Chapter/cp0/001.jpg",
-    "api/komik/Solo Leveling/Chapter/cp0/002.jpg",
-    "api/komik/Solo Leveling/Chapter/cp0/003.jpg",
-    "api/komik/Solo Leveling/Chapter/cp0/004.jpg",
-    "api/komik/Solo Leveling/Chapter/cp0/005.jpg"
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d4ec1890-ac9c-4044-9259-a76186ee79ea/1-82b284d4c8f8.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d4ec1890-ac9c-4044-9259-a76186ee79ea/2-d53f67d66fa2.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d4ec1890-ac9c-4044-9259-a76186ee79ea/3-ed2543524357.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d4ec1890-ac9c-4044-9259-a76186ee79ea/4-149e00385058.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d4ec1890-ac9c-4044-9259-a76186ee79ea/5-3d8eecacf8bb.jpg"
   ]
 }

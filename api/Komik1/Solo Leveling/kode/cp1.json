@@ -6,13 +6,22 @@
   "chapter_number": 1,
   "label": "Chapter 1",
   "chapter_label_image": "",
+  "images": [
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d3016bcc-ad3e-43c5-b621-4b9cdd17df3f/1-0a33ddd6707e.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d3016bcc-ad3e-43c5-b621-4b9cdd17df3f/2-d49031a70482.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d3016bcc-ad3e-43c5-b621-4b9cdd17df3f/3-2fcd4c539341.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d3016bcc-ad3e-43c5-b621-4b9cdd17df3f/4-f135e786d589.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d3016bcc-ad3e-43c5-b621-4b9cdd17df3f/5-c0b46a3287e0.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d3016bcc-ad3e-43c5-b621-4b9cdd17df3f/6-cd8318c12ad0.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d3016bcc-ad3e-43c5-b621-4b9cdd17df3f/7-b50f882f8863.jpg"
+  ],
   "pages": [
-    "api/komik/Solo Leveling/Chapter/cp1/001.jpg",
-    "api/komik/Solo Leveling/Chapter/cp1/002.jpg",
-    "api/komik/Solo Leveling/Chapter/cp1/003.jpg",
-    "api/komik/Solo Leveling/Chapter/cp1/004.jpg",
-    "api/komik/Solo Leveling/Chapter/cp1/005.jpg",
-    "api/komik/Solo Leveling/Chapter/cp1/006.jpg",
-    "api/komik/Solo Leveling/Chapter/cp1/007.jpg"
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d3016bcc-ad3e-43c5-b621-4b9cdd17df3f/1-0a33ddd6707e.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d3016bcc-ad3e-43c5-b621-4b9cdd17df3f/2-d49031a70482.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d3016bcc-ad3e-43c5-b621-4b9cdd17df3f/3-2fcd4c539341.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d3016bcc-ad3e-43c5-b621-4b9cdd17df3f/4-f135e786d589.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d3016bcc-ad3e-43c5-b621-4b9cdd17df3f/5-c0b46a3287e0.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d3016bcc-ad3e-43c5-b621-4b9cdd17df3f/6-cd8318c12ad0.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_5c612573-fe38-42df-8618-dc3de1c9d04a/chapter_d3016bcc-ad3e-43c5-b621-4b9cdd17df3f/7-b50f882f8863.jpg"
   ]
 }
