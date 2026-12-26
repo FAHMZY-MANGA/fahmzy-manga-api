@@ -1,20 +1,7 @@
 {
-  "manga_id": "f4e5d01c-dd1f-4ae7-afe4-e603ab422209",
   "title": "The Reincarnation of the Forbidden Archmage",
   "folder": "The Reincarnation of the Forbidden Archmage",
-  "cover": "https://assets.shngm.id/thumbnail/cover/6df3443f3a32.png",
-  "country_id": "JP",
-  "genres": [
-    "action",
-    "adventure",
-    "fantasy",
-    "martial arts",
-    "drama",
-    "shounen"
-  ],
-  "rating": "7",
-  "description": "Suatu hari dungeon muncul tibatiba Manusia dengan kekuatan yang telah di bangkitkan kemudian menghadapi dungeon ini demi harapan dan kekayaan Protagonis kita saeki tidak memiliki kemampuan Demi menghasilkan uang yang cukup untuk perawatan adiknya yang memiliki suatu penyakit yang tidak bisa di sembuhkan dia memutuskan untuk menjadi seorang adventurer Saeki memiliki rahasia di kehidupan sebelumnya dia adalah mage terkuat Karena reinkarnasinya dia harus naik level untuk mendapatkan kekuatannya semula Ini adalah kisah dari seseorang yang tidak memiliki kemampuan yang akan membalikkan dunia dengan kekuatannya",
-  "total_chapters": 168,
+  "manga_id": "f4e5d01c-dd1f-4ae7-afe4-e603ab422209",
   "chapters": [
     {
       "chapter_id": "128d8a2c-6bf2-4b06-afd0-50d625b24fe7",
@@ -1192,5 +1179,8 @@
       "folder": "cp168",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 168,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
