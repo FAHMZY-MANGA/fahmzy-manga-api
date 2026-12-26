@@ -21954,11 +21954,13 @@
       "manga_id": "4a9d72fe-a059-4097-bf52-55f8fa88b543",
       "title": "The Serpent of Paradise",
       "folder": "The Serpent of Paradise",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787069758925_59m1dh.png",
+      "cover": "api/Komik1/The Serpent of Paradise/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Drama",
+        "Josei"
       ],
       "rating": "7",
       "total_chapters": 36,
@@ -21966,9 +21968,14 @@
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 36,
-      "updated_at": "2026-12-25T21:08:09Z",
+      "updated_at": "2026-12-26T15:57:41Z",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-serpent-of-paradise",
+      "source_url": "https://s1.shinigami.mx/series/4a9d72fe-a059-4097-bf52-55f8fa88b543",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Serpent of Paradise/kode/cover.jpg",
+      "description": "Edenhurst, surga yang indah. Satu-satunya makhluk yang ditolak masuk ke sana adalah Anastasia. Menerima masa depan yang tak berubah dan hanya menunggu akhir hidupnya, seorang pria muncul di hadapannya. Ia menghancurkan tuhan yang selama ini"
     },
     {
       "manga_id": "fc8337f8-e668-4ea2-aed1-49e18a3ae837",
@@ -23412,21 +23419,28 @@
       "manga_id": "69b19d2a-4596-4689-b296-71cfa1ac62f9",
       "title": "Marriage Protection Scandal",
       "folder": "Marriage Protection Scandal",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780741517741_fyahoe.jpg",
+      "cover": "api/komik/Marriage Protection Scandal/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Drama",
+        "Josei"
       ],
       "rating": "7",
       "total_chapters": 37,
-      "source": "komik",
-      "updated_at": "2026-12-21T17:17:21Z",
+      "source": "shinigami",
+      "updated_at": "2026-12-26T16:03:48Z",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 38,
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "marriage-protection-scandal",
+      "source_url": "https://s1.shinigami.mx/series/69b19d2a-4596-4689-b296-71cfa1ac62f9",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Marriage Protection Scandal/kode/cover.jpg",
+      "description": "Chae Eun-ah, cucu bungsu dari keluarga chaebol, memiliki segalanya: kecantikan, kekayaan, dan kecerdasan. Saat berusia dua puluh tahun, ia mengharapkan masa depan yang gemilang, tetapi sebaliknya, ia dihadapkan pada ultimatum: menikah! Mesk"
     },
     {
       "title": "The Lord Who Levels Up By Devouring",
@@ -46891,9 +46905,9 @@
     {
       "title": "Starting with Ten Billion Billion Spirit Stones, I Buy Out the Fantasy World",
       "folder": "Starting with Ten Billion Billion Spirit Stones, I Buy Out the Fantasy World",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "9e60b813-3546-431f-a3eb-946c0d87d2c0",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1769315267147_pwkpjh.jpg",
+      "cover": "api/komik/Starting with Ten Billion Billion Spirit Stones, I Buy Out the Fantasy World/Label/cover.jpg",
       "total_chapters": 39,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -46902,12 +46916,19 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "starting-with-ten-billion-billion-spirit-stones-i-buy-out-the-fantasy-world",
+      "source_url": "https://s1.shinigami.mx/series/9e60b813-3546-431f-a3eb-946c0d87d2c0",
+      "status": "Ongoing",
+      "latest_chapter": 39,
+      "updated_at": "2026-12-26T16:03:59Z",
+      "cover_url": "api/komik/Starting with Ten Billion Billion Spirit Stones, I Buy Out the Fantasy World/Label/cover.jpg",
+      "description": "Setelah bertransmigrasi ke tubuh seorang playboy yang tidak berguna, Lin Bei langsung diburu oleh sebuah keluarga kaya raya, namun sistem memberinya miliaran batu spiritual? Saksikan bagaimana Lin Bei mengubah dunia fantasi ini menjadi perm"
     },
     {
       "title": "Sword God Dragon",
@@ -47029,38 +47050,56 @@
       "manga_id": "8f47b605-dffc-41a9-b893-9e7ccc7173c2",
       "title": "To My Husband’s New Wife",
       "folder": "To My Husband’s New Wife",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789726397472_6eqric.png",
+      "cover": "api/komik/To My Husband’s New Wife/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Drama",
+        "Josei"
       ],
       "rating": "7",
       "total_chapters": 38,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "to-my-husbands-new-wife",
+      "source_url": "https://s1.shinigami.mx/series/8f47b605-dffc-41a9-b893-9e7ccc7173c2",
+      "status": "Ongoing",
+      "latest_chapter": 38,
+      "updated_at": "2026-12-26T16:03:38Z",
+      "cover_url": "api/komik/To My Husband’s New Wife/Label/cover.jpg",
+      "description": "Anida sudah menyukai putra sang Duke Lancelot, sejak mereka masih kecil. Ketika bisnis keluarganya bangkrut dan ayahnya menghilang, Lancelot adalah satu-satunya orang yang bisa diandalkan Anida untuk meminta bantuan. Karena Anida saat ini h"
     },
     {
       "manga_id": "04d3dbca-9dab-47df-8ab5-dcfeac1e132f",
       "title": "The Abandoned Prince’s Ghost Bride",
       "folder": "The Abandoned Prince’s Ghost Bride",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1781864772489_eu7pmy.jpg",
+      "cover": "api/Komik1/The Abandoned Prince’s Ghost Bride/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Fantasy",
+        "Supernatural",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 38,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 38,
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-abandoned-princes-ghost-bride",
+      "source_url": "https://s1.shinigami.mx/series/04d3dbca-9dab-47df-8ab5-dcfeac1e132f",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T16:03:25Z",
+      "cover_url": "api/Komik1/The Abandoned Prince’s Ghost Bride/kode/cover.jpg",
+      "description": "Nama: Tidak ada. Usia: Tidak pernah menghitungnya lagi setelah lewat dari 100 tahun. Penampilan: Tidak tahu, karena tidak memantul di cermin. Sudah sekitar 300 tahun aku hidup sebagai hantu di rumah besar kuno ini. Padahal aku hanya hidup n"
     },
     {
       "manga_id": "742d9721-7cb4-4cce-8aac-83e1ef3c9ab9",
@@ -47172,9 +47211,9 @@
     {
       "title": "Nine Star Jinx",
       "folder": "Nine Star Jinx",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "94ad5279-94a6-4a49-9eec-797e960b249f",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785243439484_ybm8oi.jpg",
+      "cover": "api/komik/Nine Star Jinx/Kode/cover.jpg",
       "total_chapters": 38,
       "base": "komik",
       "bucket": "komik",
@@ -47184,13 +47223,19 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "ecchi",
-        "shounen",
-        "sci-fi"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Ecchi",
+        "Shounen",
+        "Sci-Fi"
+      ],
+      "slug": "nine-star-jinx",
+      "source_url": "https://s1.shinigami.mx/series/94ad5279-94a6-4a49-9eec-797e960b249f",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T16:03:15Z",
+      "cover_url": "api/komik/Nine Star Jinx/Kode/cover.jpg",
+      "description": "Niatnya mau malas-malasan karena tak punya bakat, Jiang Xiao malah ketiban takdir tak terduga. Terjebak di dunia Star Force, sebuah misteri di tubuhnya membangkitkan kekuatan healer super langka. Langkah demi langkah, Jiang Xiao merayap nai"
     },
     {
       "title": "The Heavenly Demon’s Descendant",
@@ -47401,9 +47446,9 @@
     {
       "title": "To Hell With the Status Window",
       "folder": "To Hell With the Status Window",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "f77e0fb2-9346-4569-81ed-068bb56380a9",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1772024482969_22f8bp.jpg",
+      "cover": "api/komik/To Hell With the Status Window/Label/cover.jpg",
       "total_chapters": 37,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -47412,20 +47457,27 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "shounen",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Shounen",
+        "Isekai"
+      ],
+      "slug": "to-hell-with-the-status-window",
+      "source_url": "https://s1.shinigami.mx/series/f77e0fb2-9346-4569-81ed-068bb56380a9",
+      "status": "Ongoing",
+      "latest_chapter": 37,
+      "updated_at": "2026-12-26T16:01:35Z",
+      "cover_url": "api/komik/To Hell With the Status Window/Label/cover.jpg",
+      "description": "manusia terkuat di Murim, “Asura” telah dipindahkan ke dunia lain. Setelah mencapai puncak kesuksesan hanya berkat kemampuan bela dirinya, ia menghancurkan status window dan tower dengan tangannya sendiri, dan secara tegas menolak untuk ber"
     },
     {
       "title": "Wasteland Domination ( I Dominate the Apocalypse Through Cultivation )",
       "folder": "Wasteland Domination ( I Dominate the Apocalypse Through Cultivation )",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "993992cd-5025-42de-acb4-44c95aa48bcb",
-      "cover": "https://cdn.shinigami.gg/assets/image/238c8d74-e963-421c-a22d-962c33d3830b.jpg",
+      "cover": "api/komik/Wasteland Domination ( I Dominate the Apocalypse Through Cultivation )/Label/cover.jpg",
       "total_chapters": 37,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -47434,12 +47486,19 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "isekai",
-        "sci-fi"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai",
+        "Sci-Fi"
+      ],
+      "slug": "wasteland-domination-i-dominate-the-apocalypse-through-cultivation",
+      "source_url": "https://s1.shinigami.mx/series/993992cd-5025-42de-acb4-44c95aa48bcb",
+      "status": "Ongoing",
+      "latest_chapter": 37,
+      "updated_at": "2026-12-26T16:03:03Z",
+      "cover_url": "api/komik/Wasteland Domination ( I Dominate the Apocalypse Through Cultivation )/Label/cover.jpg",
+      "description": "Di tengah reruntuhan dunia yang telah hancur, di mana peradaban hanya tinggal puing dan debu, seorang pemuda bangkit dengan kekuatan tak biasa. Ia mengumpulkan barang-barang rongsokan—sisa-sisa teknologi dan senjata dari zaman sebelum kiama"
     },
     {
       "manga_id": "88d68e24-9f3d-4836-984b-5a567cf661f4",
@@ -47463,22 +47522,34 @@
       "manga_id": "c12b2ddc-557f-4f2b-afd2-116926129899",
       "title": "Tomb Raider King End Line",
       "folder": "Tomb Raider King End Line",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1782376240675_wy288e.jpg",
+      "cover": "api/Komik1/Tomb Raider King End Line/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Shounen",
+        "Mystery"
       ],
       "rating": "7",
       "total_chapters": 36,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 36,
       "kode_dir": "kode",
       "kind": "Manhwa",
       "titleNo": 10659,
-      "source_url": "https://www.webtoons.com/id/fantasy/tomb-raider-king-end-line/list?title_no=10659&sort=NEWEST"
+      "source_url": "https://s1.shinigami.mx/series/c12b2ddc-557f-4f2b-afd2-116926129899",
+      "slug": "tomb-raider-king-end-line",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:57:53Z",
+      "cover_url": "api/Komik1/Tomb Raider King End Line/kode/cover.jpg",
+      "description": "Di dunia tempat artefak mitologi menjadi sumber kekuatan dan kekayaan, ia berhasil menaklukkan segalanya hingga dinobatkan sebagai Raja Artefak. Namun, kemenangan itu ternyata hanyalah awal. Saat umat manusia di-reset dan Perang Majesty dim"
     },
     {
       "title": "Blood Wing Hunter",
@@ -47628,9 +47699,9 @@
     {
       "title": "Top 1 Fighting Tutoring",
       "folder": "Top 1 Fighting Tutoring",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "98dc2229-089b-4bdf-944b-8fddd91c3167",
-      "cover": "https://cdn.shinigami.gg/assets/cover/77546e835766.jpeg",
+      "cover": "api/Komik1/Top 1 Fighting Tutoring/Kode/cover.jpg",
       "total_chapters": 36,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -47639,14 +47710,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "martial arts",
-        "drama",
-        "seinen",
-        "school life"
+        "Comedy",
+        "Action",
+        "Martial Arts",
+        "Drama",
+        "Seinen",
+        "School Life"
       ],
-      "latest_chapter": 36
+      "latest_chapter": 36,
+      "slug": "top-1-fighting-tutoring",
+      "source_url": "https://s1.shinigami.mx/series/98dc2229-089b-4bdf-944b-8fddd91c3167",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:58:04Z",
+      "cover_url": "api/Komik1/Top 1 Fighting Tutoring/Kode/cover.jpg",
+      "description": "The bullied loser Kim Jaehyuk receives Top 1 Fighting TutoringKim Jaehyuk is a high school student who has been living in despair under the torment of bullies Hes good at studying but hed rather be good at fightingThen as if by fate a fight"
     },
     {
       "title": "Who’s threatening you with a knife to make you a Heavenly Demon (Did Someone Force You to Become the Heavenly Demon)",
@@ -87740,5 +87817,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:52:21Z"
+  "updated_at": "2026-12-26T16:04:08Z"
 }
