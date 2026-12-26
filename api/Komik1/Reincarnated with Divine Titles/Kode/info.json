@@ -2,7 +2,7 @@
   "manga_id": "7ce74bb3-643f-4c42-b0a5-ecc35be85e3d",
   "title": "Reincarnated with Divine Titles",
   "folder": "Reincarnated with Divine Titles",
-  "cover": "api/komik/Reincarnated with Divine Titles/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1788672795319_zsktcb.webp",
   "country_id": "JP",
   "genres": [
     "action",
@@ -11,7 +11,7 @@
   ],
   "rating": "7",
   "description": "Gim daring “The Fantastic Lands” telah beroperasi selama empat tahun. Colin, seorang pemain berbakat namun tak punya uang, hanyalah satu dari sekian banyak pemain biasa—hingga suatu hari, ulah seorang perundung di sekolahnya menyebabkan ia tewas tenggelam. Setelah dibangkitkan kembali oleh sistem gim dan dikirim kembali ke masa tiga tahun yang lalu, ia bertekad bulat untuk menaklukkan “The Fantastic Lands” dengan mengandalkan pengetahuan serta keahlian yang dimilikinya dari masa lalu. Baik di dalam gim maupun di dunia nyata, ia akan menjadi sosok dewa!",
-  "total_chapters": 38,
+  "total_chapters": 40,
   "chapters": [
     {
       "chapter_id": "3118c194-f089-4430-974d-faa65aa7af5c",
@@ -278,6 +278,22 @@
       "label": "Chapter 38",
       "folder": "cp38",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "8e4fe5a6-0da4-4fb9-a879-a83daecaf006",
+      "chapter_number": 39,
+      "label": "Chapter 39",
+      "folder": "cp39",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1f1edbd6-513e-4478-afb3-4f7229cbe4af",
+      "chapter_number": 40,
+      "label": "Chapter 40",
+      "folder": "cp40",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T17:23:36Z"
 }
