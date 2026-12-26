@@ -1,19 +1,7 @@
 {
-  "manga_id": "f195d5a5-0949-4327-91db-c76ad90fc92d",
   "title": "I Will Remarry the Ex-Husband I Killed",
   "folder": "I Will Remarry the Ex-Husband I Killed",
-  "cover": "api/komik/I Will Remarry the Ex-Husband I Killed/Label/cover.jpg",
-  "country_id": "KR",
-  "genres": [
-    "romance",
-    "comedy",
-    "fantasy",
-    "supernatural",
-    "josei"
-  ],
-  "rating": "7",
-  "description": "“Akulah yang membunuhmu di kehidupan kita sebelumnya. Dan akulah juga yang menyelamatkanmu di kehidupan ini.” Seorang suami yang membantai seluruh keluarga istrinya. Seorang istri yang membalas dendam dengan membunuhnya. Dua musuh yang saling menghancurkan. Kini, bereinkarnasi di dunia modern, mereka harus saling menemukan dan menikah lagi dalam batas waktu tertentu — karena itulah satu-satunya cara bagi Bari untuk mematahkan kutukan keabadian yang dijatuhkan para dewa yang murka kepadanya karena telah menodai tangannya dengan darah. “Kang Hae-an. Aku bisa menyembuhkannya.”…",
-  "total_chapters": 9,
+  "manga_id": "f195d5a5-0949-4327-91db-c76ad90fc92d",
   "chapters": [
     {
       "chapter_id": "55e58a01-820b-41a7-9971-b23a191d0cac",
@@ -78,5 +66,9 @@
       "folder": "cp9",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 9,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780386235096_i18bn3.jpg"
 }
