@@ -5,8 +5,13 @@
   "cover": "api/komik/The Profound Mirror Immortal Clan/Label/cover.jpg",
   "country_id": "CN",
   "genres": [
-    "thriller",
-    "romance"
+    "Action",
+    "Adventure",
+    "Martial Arts",
+    "Seinen",
+    "Supernatural",
+    "Mystery",
+    "Thriller"
   ],
   "rating": "7",
   "description": "Lu Jiangxian, yang tiba-tiba meninggal setelah begadang semalaman, mendapati sisa jiwanya menempel pada sebuah cermin perunggu abu-abu kebiruan yang dipenuhi retakan. Cermin itu hanyut turun ke dalam dunia luas dan tak terbatas dari kultivasi abadi. Di Gunung Li yang berbahaya dan tak terduga, dekat sebuah desa kecil di sepanjang Sungai Mei Chi, sebuah klan kecil menemukan cermin itu. Dengan demikian, mereka mulai menurunkan jalan keabadian dan mengajarkan metode esoterisnya, membuka era baru yang megah dan epik.",
@@ -17,154 +22,209 @@
       "chapter_number": 0.5,
       "label": "Chapter 0.5",
       "folder": "cp0_5",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/321081a1-b86d-4b1b-8dc9-5a2ef4c5844f",
+      "date": "2026-03-09"
     },
     {
       "chapter_id": "21598208-0764-44c0-995e-876fefd8bec3",
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/21598208-0764-44c0-995e-876fefd8bec3",
+      "date": "2026-03-12"
     },
     {
       "chapter_id": "5dea3cb4-a96c-44c9-a3fd-17deea8e6224",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/5dea3cb4-a96c-44c9-a3fd-17deea8e6224",
+      "date": "2026-03-09"
     },
     {
       "chapter_id": "f9188c7f-922e-46b7-807c-a5d4c4c18434",
       "chapter_number": 3,
       "label": "Chapter 3",
       "folder": "cp3",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/f9188c7f-922e-46b7-807c-a5d4c4c18434",
+      "date": "2026-03-09"
     },
     {
       "chapter_id": "bd521507-6af0-4f03-a6e3-1c05127e1287",
       "chapter_number": 4,
       "label": "Chapter 4",
       "folder": "cp4",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/bd521507-6af0-4f03-a6e3-1c05127e1287",
+      "date": "2026-03-09"
     },
     {
       "chapter_id": "701d8afa-a567-4566-aa43-2cc30e6f9b4c",
       "chapter_number": 5,
       "label": "Chapter 5",
       "folder": "cp5",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/701d8afa-a567-4566-aa43-2cc30e6f9b4c",
+      "date": "2026-03-09"
     },
     {
       "chapter_id": "d26c43fc-7956-44f0-b812-6782396e243f",
       "chapter_number": 6,
       "label": "Chapter 6",
       "folder": "cp6",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/d26c43fc-7956-44f0-b812-6782396e243f",
+      "date": "2026-03-09"
     },
     {
       "chapter_id": "030f8a40-6b37-4f5b-99ff-346691132579",
       "chapter_number": 7,
       "label": "Chapter 7",
       "folder": "cp7",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/030f8a40-6b37-4f5b-99ff-346691132579",
+      "date": "2026-03-09"
     },
     {
       "chapter_id": "4528fc20-b010-4fdc-a687-4167c871d5f6",
       "chapter_number": 8,
       "label": "Chapter 8",
       "folder": "cp8",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/4528fc20-b010-4fdc-a687-4167c871d5f6",
+      "date": "2026-03-09"
     },
     {
       "chapter_id": "682d491a-5e5a-4f55-b6ab-00888ee5e5ff",
       "chapter_number": 9,
       "label": "Chapter 9",
       "folder": "cp9",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/682d491a-5e5a-4f55-b6ab-00888ee5e5ff",
+      "date": "2026-03-09"
     },
     {
       "chapter_id": "d215c5e8-050d-47d8-a472-ab8cc36d6ba2",
       "chapter_number": 10,
       "label": "Chapter 10",
       "folder": "cp10",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/d215c5e8-050d-47d8-a472-ab8cc36d6ba2",
+      "date": "2026-03-09"
     },
     {
       "chapter_id": "b743a03a-da84-4441-b787-c42a5e24da36",
       "chapter_number": 11,
       "label": "Chapter 11",
       "folder": "cp11",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/b743a03a-da84-4441-b787-c42a5e24da36",
+      "date": "2026-03-12"
     },
     {
       "chapter_id": "7640d60e-6cfb-4d20-bf2a-79b10ebf8a03",
       "chapter_number": 12,
       "label": "Chapter 12",
       "folder": "cp12",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/7640d60e-6cfb-4d20-bf2a-79b10ebf8a03",
+      "date": "2026-03-25"
     },
     {
       "chapter_id": "4d23ecd5-ea2c-416d-a73e-eeb12bfc8b8d",
       "chapter_number": 13,
       "label": "Chapter 13",
       "folder": "cp13",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/4d23ecd5-ea2c-416d-a73e-eeb12bfc8b8d",
+      "date": "2026-04-08"
     },
     {
       "chapter_id": "fdd96b1f-5368-4c83-86e3-735f709f4775",
       "chapter_number": 14,
       "label": "Chapter 14",
       "folder": "cp14",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/fdd96b1f-5368-4c83-86e3-735f709f4775",
+      "date": "2026-04-09"
     },
     {
       "chapter_id": "b83c4448-2cde-4bf5-879d-522cb02dd115",
       "chapter_number": 15,
       "label": "Chapter 15",
       "folder": "cp15",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/b83c4448-2cde-4bf5-879d-522cb02dd115",
+      "date": "2026-05-05"
     },
     {
       "chapter_id": "97370614-e28d-474f-acff-f4ae31a6799a",
       "chapter_number": 16,
       "label": "Chapter 16",
       "folder": "cp16",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/97370614-e28d-474f-acff-f4ae31a6799a",
+      "date": "2026-05-08"
     },
     {
       "chapter_id": "5f068059-8f5a-4e7b-94f8-66392032f3ec",
       "chapter_number": 17,
       "label": "Chapter 17",
       "folder": "cp17",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/5f068059-8f5a-4e7b-94f8-66392032f3ec",
+      "date": "2026-05-08"
     },
     {
       "chapter_id": "b2d69872-0c40-4825-a08e-1d3d052b0c40",
       "chapter_number": 18,
       "label": "Chapter 18",
       "folder": "cp18",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/b2d69872-0c40-4825-a08e-1d3d052b0c40",
+      "date": "2026-05-12"
     },
     {
       "chapter_id": "3753d91b-5bfc-4998-8981-9eda2732bb81",
       "chapter_number": 19,
       "label": "Chapter 19",
       "folder": "cp19",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/3753d91b-5bfc-4998-8981-9eda2732bb81",
+      "date": "2026-05-17"
     },
     {
       "chapter_id": "f57447f6-c374-45dc-a909-cfb1f7a2a2ce",
       "chapter_number": 20,
       "label": "Chapter 20",
       "folder": "cp20",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/f57447f6-c374-45dc-a909-cfb1f7a2a2ce",
+      "date": "2026-05-28"
     },
     {
       "chapter_id": "51caf3ac-a21a-4195-8832-de6f81a6f6a3",
       "chapter_number": 21,
       "label": "Chapter 21",
       "folder": "cp21",
-      "total_pages": 0
+      "total_pages": 0,
+      "chapter_url": "https://s1.shinigami.mx/chapter/51caf3ac-a21a-4195-8832-de6f81a6f6a3",
+      "date": "2026-05-28"
     }
-  ]
+  ],
+  "slug": "the-profound-mirror-immortal-clan",
+  "source": "shinigami",
+  "source_url": "https://s1.shinigami.mx/series/1abd9bc6-afc5-40ea-bd21-13f27d535575",
+  "bucket": "Komik1",
+  "base": "Komik1",
+  "kode_dir": "kode",
+  "kind": "Manhua",
+  "status": "Ongoing",
+  "synopsis": "Lu Jiangxian, yang tiba-tiba meninggal setelah begadang semalaman, mendapati sisa jiwanya menempel pada sebuah cermin perunggu abu-abu kebiruan yang dipenuhi retakan. Cermin itu hanyut turun ke dalam dunia luas dan tak terbatas dari kultivasi abadi. Di Gunung Li yang berbahaya dan tak terduga, dekat sebuah desa kecil di sepanjang Sungai Mei Chi, sebuah klan kecil menemukan cermin itu. Dengan demikian, mereka mulai menurunkan jalan keabadian dan mengajarkan metode esoterisnya, membuka era baru yang megah dan epik.",
+  "updated_at": "2026-12-26T15:40:22Z",
+  "cover_url": "api/komik/The Profound Mirror Immortal Clan/Label/cover.jpg"
 }
