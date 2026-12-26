@@ -27869,9 +27869,9 @@
     {
       "title": "The New Employee Kim Chul-Soo",
       "folder": "The New Employee Kim Chul-Soo",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "a669961a-6e31-4d6d-9552-8c868fbca0bc",
-      "cover": "https://cdn.shinigami.gg/assets/cover/9247fe9833e0.jpeg",
+      "cover": "api/Komik1/The New Employee Kim Chul-Soo/Kode/cover.jpg",
       "total_chapters": 161,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -27881,17 +27881,23 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "the-new-employee-kim-chul-soo",
+      "source_url": "https://s1.shinigami.mx/series/a669961a-6e31-4d6d-9552-8c868fbca0bc",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:22:26Z",
+      "cover_url": "api/Komik1/The New Employee Kim Chul-Soo/Kode/cover.jpg",
+      "description": "Pada hari saya ditinggalkan oleh perusahaan tempat saya mendedikasikan hidup saya Apakah Anda kembali ke momen itu pada hari pertama bergabung dengan perusahaan Cheolsoo Kim karyawan baru tanpa spesifikasi bergabung dengan Hanyoung Tongsan "
     },
     {
       "title": "Level 1 Player",
       "folder": "Level 1 Player",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "53d2affa-fb41-4cf2-b7d1-e1de3e1aeff6",
-      "cover": "https://cdn.shinigami.gg/assets/cover/09390e5945a8.jpeg",
+      "cover": "api/komik/Level 1 Player/Kode/cover.jpg",
       "total_chapters": 160,
       "base": "komik",
       "bucket": "komik",
@@ -27901,17 +27907,23 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "slug": "level-1-player",
+      "source_url": "https://s1.shinigami.mx/series/53d2affa-fb41-4cf2-b7d1-e1de3e1aeff6",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:22:48Z",
+      "cover_url": "api/komik/Level 1 Player/Kode/cover.jpg",
+      "description": "Choi HyunSung seorang mahasiswa biasa yang bekerja menjadi kuli untuk membayar biaya pengobatan rumah sakit ayahnya Selamat anda telah awakened Sebuah pesan ajaib yang ia tunggu sejak lama akhirnya tiba Sekarang dia telah menjadi seorang Aw"
     },
     {
       "title": "Rebirth of the 8-Circled Mage",
       "folder": "Rebirth of the 8-Circled Mage",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "0239aff5-69b9-4f66-982e-cab280f5a5cf",
-      "cover": "https://cdn.shinigami.gg/assets/cover/270078f5da08.jpeg",
+      "cover": "api/komik/Rebirth of the 8-Circled Mage/Label/cover.jpg",
       "total_chapters": 160,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -27920,12 +27932,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "historical"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Historical"
+      ],
+      "slug": "rebirth-of-the-8-circled-mage",
+      "source_url": "https://s1.shinigami.mx/series/0239aff5-69b9-4f66-982e-cab280f5a5cf",
+      "status": "Ongoing",
+      "latest_chapter": 160,
+      "updated_at": "2026-12-26T13:23:11Z",
+      "cover_url": "api/komik/Rebirth of the 8-Circled Mage/Label/cover.jpg",
+      "description": "Penyihir tingkat 8 yang di eksekusi karena dianggap berkhianat mati dan dia tereinkarnasi"
     },
     {
       "manga_id": "03826143-4f20-45d8-8426-af1236324ff1",
@@ -28020,9 +28039,9 @@
     {
       "title": "Modern Man Who Fall Into Murim",
       "folder": "Modern Man Who Fall Into Murim",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "2ca7ed33-284a-4469-8104-9864c17e5770",
-      "cover": "https://cdn.shinigami.gg/assets/cover/4038a6a4804b.jpeg",
+      "cover": "api/komik/Modern Man Who Fall Into Murim/Kode/cover.jpg",
       "total_chapters": 155,
       "base": "komik",
       "bucket": "komik",
@@ -28032,19 +28051,25 @@
       "rating": "7.7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "isekai",
-        "historical"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Isekai",
+        "Historical"
+      ],
+      "slug": "modern-man-who-fall-into-murim",
+      "source_url": "https://s1.shinigami.mx/series/2ca7ed33-284a-4469-8104-9864c17e5770",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:23:30Z",
+      "cover_url": "api/komik/Modern Man Who Fall Into Murim/Kode/cover.jpg",
+      "description": "Saya adalah seorang pejabat publik yang bekerja paruh waktu untuk bertahan hidup Saya tertabrak oleh mobil yang melaju kencang saat melakukan pengiriman di tengah malam Saya memiliki ingatan yang kuat tentang kematian dini dalam tabrak lari"
     },
     {
       "title": "Lu Bu’s Life Simulator",
       "folder": "Lu Bu’s Life Simulator",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "f01801fa-c570-49cb-83b6-dfb83ba42d6b",
       "cover": "api/komik/Lu Bu’s Life Simulator/Label/cover.jpg",
       "total_chapters": 154,
@@ -28055,21 +28080,28 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "historical",
-        "sci-fi"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Historical",
+        "Sci-Fi"
+      ],
+      "slug": "lu-bus-life-simulator",
+      "source_url": "https://s1.shinigami.mx/series/f01801fa-c570-49cb-83b6-dfb83ba42d6b",
+      "status": "Ongoing",
+      "latest_chapter": 153,
+      "updated_at": "2026-12-26T13:23:51Z",
+      "cover_url": "api/komik/Lu Bu’s Life Simulator/Label/cover.jpg",
+      "description": "Ambil wanita tercantik kendarai kuda perang tercepat gunakan senjata terkuat satu pengendara memblokir jalan GuanDong Satu orang berdiri melawan sepuluh ribu pasukan mereka tunduk pada pahlawan masa peperangan ini Orang mengatakan jika Lu B"
     },
     {
       "title": "Sleeping Ranker",
       "folder": "Sleeping Ranker",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "1b39f568-3bbe-4b82-ba4e-2123bbe00078",
-      "cover": "https://cdn.shinigami.gg/assets/cover/2c62cabfd1da.jpeg",
+      "cover": "api/Komik1/Sleeping Ranker/Kode/cover.jpg",
       "total_chapters": 154,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -28078,15 +28110,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "game"
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Game"
       ],
-      "latest_chapter": 154
+      "latest_chapter": 154,
+      "slug": "sleeping-ranker",
+      "source_url": "https://s1.shinigami.mx/series/1b39f568-3bbe-4b82-ba4e-2123bbe00078",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:24:28Z",
+      "cover_url": "api/Komik1/Sleeping Ranker/Kode/cover.jpg",
+      "description": "Kita hanya akan istirahat untuk 30 detik Aku tidak sedang berkhayal kan Iya Setelah 15 jam berburu Hyunsung meminta untuk beristirahat sejenak dan setelah 30 detik dia harus bangun dan mulai berburu lagi Sebenarnya Hyunsung punya skill spes"
     },
     {
       "manga_id": "0789be04-e787-48e2-9c16-edd4523bf4d8",
@@ -28095,39 +28133,62 @@
       "cover": "api/komik/My Wife Comes From the Thousand-Year-Old Underworld/Label/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Drama",
+        "Horror",
+        "Supernatural",
+        "Isekai"
       ],
       "rating": "7.5",
       "total_chapters": 154,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "my-wife-comes-from-the-thousand-year-old-underworld",
+      "source_url": "https://s1.shinigami.mx/series/0789be04-e787-48e2-9c16-edd4523bf4d8",
+      "status": "Ongoing",
+      "latest_chapter": 155,
+      "updated_at": "2026-12-26T13:24:09Z",
+      "cover_url": "api/komik/My Wife Comes From the Thousand-Year-Old Underworld/Label/cover.jpg",
+      "description": "Seorang pengantar barang secara tak terduga menemukan dirinya dengan seorang pacar yang cantik setelah pertemuan yang tidak disengaja, hanya untuk menyadari bahwa keberuntungan romantisnya baru saja dimulai! Wanita-wanita cantik dari segala"
     },
     {
       "manga_id": "96d8bafd-c79a-4e40-a5e9-c796ac4ebd94",
       "title": "My School Life Pretending to Be a Worthless Person",
       "folder": "My School Life Pretending to Be a Worthless Person",
-      "cover": "api/komik/My School Life Pretending to Be a Worthless Person/Label/cover.webp",
+      "cover": "api/komik/My School Life Pretending to Be a Worthless Person/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Supernatural",
+        "Psychological",
+        "Thriller"
       ],
       "rating": "7.5",
       "total_chapters": 153,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "my-school-life-pretending-to-be-a-worthless-person",
+      "source_url": "https://s1.shinigami.mx/series/96d8bafd-c79a-4e40-a5e9-c796ac4ebd94",
+      "status": "Ongoing",
+      "latest_chapter": 153,
+      "updated_at": "2026-12-26T13:25:29Z",
+      "cover_url": "api/komik/My School Life Pretending to Be a Worthless Person/kode/cover.jpg",
+      "description": "Umat manusia menemukan esensi jiwa manusia Edeya dan mencapai materialisasi Masyarakat dibangun di sekitar Edeya yang kebal terhadap senjata konvensional Umat manusia mulai menempatkan semua fokus mereka ke dalam kekuatan tempur Edeya Park "
     },
     {
       "title": "Kill The Hero",
       "folder": "Kill The Hero",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "fe8b4b5a-d417-4650-9d43-c3bb5930afcc",
       "cover": "api/komik/Kill The Hero/Label/cover.jpg",
       "total_chapters": 153,
@@ -28138,12 +28199,19 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "supernatural",
-        "psychological"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural",
+        "Psychological"
+      ],
+      "slug": "kill-the-hero",
+      "source_url": "https://s1.shinigami.mx/series/fe8b4b5a-d417-4650-9d43-c3bb5930afcc",
+      "status": "Completed",
+      "latest_chapter": 153,
+      "updated_at": "2026-12-26T13:25:10Z",
+      "cover_url": "api/komik/Kill The Hero/Label/cover.jpg",
+      "description": "Setelah dia dibunuh oleh pemimpin guildnya sendiri Woojin mendapat kesempatan untuk memulai kembali hidupnya Kali ini dia tidak tertarik untuk menyelamatkan dunia dari monsterdia mengarahkan pandangannya untuk balas dendam Skill tingkat tin"
     },
     {
       "title": "Second Life Produser",
@@ -28173,11 +28241,29 @@
       "country_id": "KR",
       "rating": "8.4",
       "total_chapters": 153,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "heavenly-inquisition-sword",
+      "source_url": "https://s1.shinigami.mx/series/c96d8977-b202-4bc1-8855-5d39d60b6402",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Murim",
+        "Drama",
+        "Shounen",
+        "Psychological",
+        "Wuxia"
+      ],
+      "latest_chapter": 153,
+      "updated_at": "2026-12-26T13:24:51Z",
+      "cover_url": "api/komik/Heavenly Inquisition Sword/Label/cover.jpg",
+      "description": "Dari Redice Studio yang juga mengerjakan Return of the DisasterClass Hero and Solo Leveling Dia adalah penguasa Sembilan Langit Yeon Jeokha adalah anak dari istri kedua Dia di bully dan disiksa dengan kejam oleh istri pertama ayahnya dan sa"
     },
     {
       "title": "Limit Breaker",
@@ -51804,5 +51890,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T13:22:08Z"
+  "updated_at": "2026-12-26T13:25:40Z"
 }
