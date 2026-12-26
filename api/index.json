@@ -2455,7 +2455,7 @@
       "folder": "One Piece",
       "source": "shinigami",
       "manga_id": "48270276-bd79-4a46-b15e-fdd2cf5655b1",
-      "cover": "https://cdn.shinigami.gg/assets/cover/f9325dbc0a80.jpeg",
+      "cover": "api/komik/One Piece/Kode/cover.jpg",
       "total_chapters": 1227,
       "base": "komik",
       "bucket": "komik",
@@ -2464,23 +2464,28 @@
       "rating": "9",
       "kind": "Manga",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "sci-fi"
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Sci-Fi"
       ],
       "latest_chapter": 1203,
-      "updated_at": "2026-12-26T10:49:49Z"
+      "updated_at": "2026-12-26T11:56:06Z",
+      "slug": "one-piece",
+      "source_url": "https://s1.shinigami.mx/series/48270276-bd79-4a46-b15e-fdd2cf5655b1",
+      "status": "Ongoing",
+      "cover_url": "api/komik/One Piece/Kode/cover.jpg",
+      "description": "Bercerita tentang seorang lakilaki bernama Monkey D Luffy yang menentang arti dari gelar bajak laut Daripada kesannama besar kejahatan kekerasan dia lebih terlihat seperti bajak laut rendahan yang suka bersenangsenang alasanLuffy menjadi ba"
     },
     {
       "title": "Nano Machine",
       "folder": "Nano Machine",
       "source": "shinigami",
       "manga_id": "d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795918941952_8332ku.jpg",
+      "cover": "api/komik/Nano Machine/kode/cover.jpg",
       "total_chapters": 343,
       "base": "komik",
       "bucket": "komik",
@@ -2489,13 +2494,29 @@
       "rating": "9.4",
       "kind": "Manhwa",
       "latest_chapter": 343,
-      "updated_at": "2026-12-26T10:49:49Z"
+      "updated_at": "2026-12-26T11:57:45Z",
+      "slug": "nano-machine",
+      "source_url": "https://s1.shinigami.mx/series/d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c",
+      "status": "Ongoing",
+      "genres": [
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Supernatural",
+        "Historical",
+        "Sci-Fi",
+        "Wuxia"
+      ],
+      "cover_url": "api/komik/Nano Machine/kode/cover.jpg",
+      "description": "Setelah direndahkan dan menghabiskan hidupnya dalam bahaya seorang yatim piatu dari pemuja iblis YeoWoon mendapatkan kunjungan tak terduga dari keturunannya dari masa depan yang memasukkan sebuah mesin nano ke dalam tubuh CheonWoon yang men"
     },
     {
       "manga_id": "ad6fa0a8-43b5-4dd1-aa89-1a1bbde66f65",
       "title": "Solo Max-Level Newbie",
       "folder": "Solo Max-Level Newbie",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795910147595_iqgvc6.jpg",
+      "cover": "api/Komik1/Solo Max-Level Newbie/kode/cover.jpg",
       "country_id": "KR",
       "rating": "8.8",
       "total_chapters": 291,
@@ -2505,7 +2526,19 @@
       "kode_dir": "kode",
       "kind": "Manhwa",
       "latest_chapter": 290,
-      "updated_at": "2026-12-26T10:49:49Z"
+      "updated_at": "2026-12-26T11:59:19Z",
+      "slug": "solo-max-level-newbie",
+      "source_url": "https://s1.shinigami.mx/series/ad6fa0a8-43b5-4dd1-aa89-1a1bbde66f65",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "cover_url": "api/Komik1/Solo Max-Level Newbie/kode/cover.jpg",
+      "description": "Jinhyuk, satu-satunya pemain game \\[MENARA UJIAN] yang menyelesaikan sampai akhir meski popularitas game telah menurun. Hingga suatu hari \\[MENARA UJIAN] menjadi kenyataan, Jinhyuk harus menyelesaikannya dengan segala elemen yang ia ketahui"
     },
     {
       "manga_id": "d4b5c290-19b8-4073-b9e9-18066ad007ae",
@@ -23194,10 +23227,10 @@
     {
       "title": "My Female Apprentices Are All Big Shots From the Future",
       "folder": "My Female Apprentices Are All Big Shots From the Future",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "49c35e26-2f78-4f21-838b-5f49660731fe",
       "cover": "api/komik/My Female Apprentices Are All Big Shots From the Future/Label/cover.jpg",
-      "total_chapters": 426,
+      "total_chapters": 427,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -23205,16 +23238,23 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "shounen",
-        "historical",
-        "wuxia"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Shounen",
+        "Historical",
+        "Wuxia"
+      ],
+      "slug": "my-female-apprentices-are-all-big-shots-from-the-future",
+      "source_url": "https://s1.shinigami.mx/series/49c35e26-2f78-4f21-838b-5f49660731fe",
+      "status": "Ongoing",
+      "latest_chapter": 425,
+      "updated_at": "2026-12-26T11:57:09Z",
+      "cover_url": "api/komik/My Female Apprentices Are All Big Shots From the Future/Label/cover.jpg",
+      "description": "Sejarah long river sedang menghadapi keruntuhan seorang Taoist terkuat kembali ke seratus ribu tahun yang lalu dengan basis kultivasi seluruh tubuh Ding Tugas sistemmu telah tiba dan tugasnya adalah menaklukkan murid perempuan terserah pada"
     },
     {
       "manga_id": "7d401ca2-228b-4323-8b9b-3a3fb06f4501",
@@ -23491,10 +23531,10 @@
     {
       "title": "Otherworldly Sword King’s Survival Records",
       "folder": "Otherworldly Sword King’s Survival Records",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "c4870878-b89e-477e-a30d-0946246cecc3",
       "cover": "api/komik/Otherworldly Sword King’s Survival Records/Label/cover.jpg",
-      "total_chapters": 313,
+      "total_chapters": 314,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -23502,14 +23542,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "tragedy",
-        "isekai"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Tragedy",
+        "Isekai"
+      ],
+      "slug": "otherworldly-sword-kings-survival-records",
+      "source_url": "https://s1.shinigami.mx/series/c4870878-b89e-477e-a30d-0946246cecc3",
+      "status": "Ongoing",
+      "latest_chapter": 313,
+      "updated_at": "2026-12-26T11:58:22Z",
+      "cover_url": "api/komik/Otherworldly Sword King’s Survival Records/Label/cover.jpg",
+      "description": "Kau terpilih sebagai yang paling cocok Dengan bakatmu tingkat kelangsungan hidup 5 di Selha Latna lebih rendah Apakah kau ingin bunuh diri Y T 22 tahun Pertempuran yang tak terhitung jumlahnya dengan anjing iblis Di neraka ini aku bertahan "
     },
     {
       "title": "Manager Kim",
@@ -23697,19 +23744,33 @@
       "manga_id": "9c415bd1-bc00-4b29-9d18-0d5f2f94aa6f",
       "title": "Shangri-La Frontier ~ Kusoge Hunter, Kamige ni Idoman to su~",
       "folder": "Shangri-La Frontier ~ Kusoge Hunter, Kamige ni Idoman to su~",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780569864509_hm93w4.webp",
+      "cover": "api/komik/Shangri-La Frontier ~ Kusoge Hunter, Kamige ni Idoman to su~/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen",
+        "Sci-Fi",
+        "Thriller"
       ],
       "rating": "7",
-      "total_chapters": 290,
-      "source": "Komik1",
+      "total_chapters": 291,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "shangri-la-frontier-kusoge-hunter-kamige-ni-idoman-to-su",
+      "source_url": "https://s1.shinigami.mx/series/9c415bd1-bc00-4b29-9d18-0d5f2f94aa6f",
+      "status": "Ongoing",
+      "latest_chapter": 291,
+      "updated_at": "2026-12-26T11:58:56Z",
+      "cover_url": "api/komik/Shangri-La Frontier ~ Kusoge Hunter, Kamige ni Idoman to su~/Label/cover.jpg",
+      "description": "Adaptasi komik dari novel super populer dari syosetu ni narou. Hizutome Rakurou menyukai game yang menyebalkan. Tantangan berikutnya adalah Shangri-la Frontier, game tingkat dewa dengan total playerbase 30.000.000. Mengumpulkan rekan-rekan "
     },
     {
       "manga_id": "debeb8f9-9feb-4c01-bdb3-75dad510a076",
@@ -41328,16 +41389,28 @@
       "cover": "api/komik/My Wife Waited for Me in the Wheat Field/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Fantasy",
+        "Drama",
+        "Shounen",
+        "Historical"
       ],
       "rating": "7",
-      "total_chapters": 41,
-      "source": "komik",
+      "total_chapters": 43,
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "my-wife-waited-for-me-in-the-wheat-field",
+      "source_url": "https://s1.shinigami.mx/series/f74fe88a-5228-4f13-bf7d-4168d0c37a83",
+      "status": "Ongoing",
+      "latest_chapter": 43,
+      "updated_at": "2026-12-26T11:54:07Z",
+      "cover_url": "api/komik/My Wife Waited for Me in the Wheat Field/Label/cover.jpg",
+      "description": "Sepuluh tahun lalu, ia melarikan diri dari pernikahan yang tak pernah diinginkannya—bahkan di malam pertama mereka. Demi kebebasan, ia meninggalkan nama, keluarga, dan seorang istri yang nyaris tak dikenalnya. Namun ketika kabar duka memaks"
     },
     {
       "title": "Leu Leu Leu",
@@ -42407,19 +42480,33 @@
       "manga_id": "361235a6-c79e-4b28-9675-786b10887be9",
       "title": "The Story of Becoming a Married Man in Another World",
       "folder": "The Story of Becoming a Married Man in Another World",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1779261227018_vhbppq.jpg",
+      "cover": "api/komik/The Story of Becoming a Married Man in Another World/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Seinen",
+        "Isekai"
       ],
       "rating": "7",
-      "total_chapters": 38,
-      "source": "Komik1",
+      "total_chapters": 40,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-story-of-becoming-a-married-man-in-another-world",
+      "source_url": "https://s1.shinigami.mx/series/361235a6-c79e-4b28-9675-786b10887be9",
+      "status": "Ongoing",
+      "latest_chapter": 40,
+      "updated_at": "2026-12-26T11:54:18Z",
+      "cover_url": "api/komik/The Story of Becoming a Married Man in Another World/Label/cover.jpg",
+      "description": "“Aku menginginkan istri yang semanis kelinci dan anak perempuan yang secantik musang.” Saat itu malam Natal, dan aku sedang dalam perjalanan pulang setelah memohon kepada Santa yang misterius. Tapi ketika aku membuka mata… aku berada di dun"
     },
     {
       "title": "Greetings, Sect Leader",
@@ -46570,10 +46657,10 @@
     {
       "title": "World Extinction War",
       "folder": "World Extinction War",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "79180172-90b5-41a9-a577-60b259e83026",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795919120713_lp153f.jpg",
-      "total_chapters": 21,
+      "cover": "api/komik/World Extinction War/Label/cover.jpg",
+      "total_chapters": 23,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -46581,13 +46668,20 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "isekai",
-        "historical",
-        "sci-fi"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Isekai",
+        "Historical",
+        "Sci-Fi"
+      ],
+      "slug": "world-extinction-war",
+      "source_url": "https://s1.shinigami.mx/series/79180172-90b5-41a9-a577-60b259e83026",
+      "status": "Ongoing",
+      "latest_chapter": 23,
+      "updated_at": "2026-12-26T11:54:28Z",
+      "cover_url": "api/komik/World Extinction War/Label/cover.jpg",
+      "description": "Seorang Heavenly Demon, seorang Hunter, Giant Mecha, Demon King, dan superhuman. Sosok-sosok terkuat mutlak dari berbagai dimensi berkumpul di satu tempat, mempertaruhkan kelangsungan hidup dunia mereka masing-masing. Di tengah perang demi "
     },
     {
       "manga_id": "ca94ec8a-7652-4b67-ba65-7f6dfb96b72d",
@@ -47558,10 +47652,10 @@
     {
       "title": "The Northern Grand Duke’s Crazy Son-In-Law",
       "folder": "The Northern Grand Duke’s Crazy Son-In-Law",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "8b92ac83-0002-4b61-841b-b2c037c70cc4",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795923494854_i7f5jr.jpg",
-      "total_chapters": 17,
+      "cover": "api/komik/The Northern Grand Duke’s Crazy Son-In-Law/Label/cover.jpg",
+      "total_chapters": 19,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -47569,12 +47663,19 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "demon",
-        "magic"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Demon",
+        "Magic"
+      ],
+      "slug": "the-northern-grand-dukes-crazy-son-in-law",
+      "source_url": "https://s1.shinigami.mx/series/8b92ac83-0002-4b61-841b-b2c037c70cc4",
+      "status": "Ongoing",
+      "latest_chapter": 18,
+      "updated_at": "2026-12-26T11:54:37Z",
+      "cover_url": "api/komik/The Northern Grand Duke’s Crazy Son-In-Law/Label/cover.jpg",
+      "description": "Dari studio yang mengerjakan Ode Of The Brave, Pick Me Up, The World After The Fall dan masih banyak lagi. Galahad, seorang penyihir sekaligus agen elite dari badan intelijen, mendapati dirinya \"dijual\" untuk menjadi menantu dari sang Grand"
     },
     {
       "manga_id": "117f2303-cd45-46ed-8dd0-fda8a0e37026",
@@ -49975,5 +50076,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T11:20:45Z"
+  "updated_at": "2026-12-26T11:59:32Z"
 }
