@@ -5856,20 +5856,22 @@
       "title": "The Mad Princess Reclaims the Throne",
       "folder": "The Mad Princess Reclaims the Throne",
       "slug": "the-mad-princess-reclaims-the-throne",
-      "source": "luacomic",
-      "source_url": "https://luacomic.org/series/the-mad-princess-reclaims-the-throne",
+      "source": "komiku",
+      "source_url": "https://komiku.org/manga/the-mad-princess-reclaims-the-throne/",
       "bucket": "komik2",
       "base": "komik2",
       "kode_dir": "kode",
       "kind": "Comic",
       "status": "Ongoing",
       "genres": [],
-      "total_chapters": 23,
+      "total_chapters": 21,
       "cover": "api/komik2/The Mad Princess Reclaims the Throne/kode/cover.jpg",
       "cover_url": "api/komik2/The Mad Princess Reclaims the Throne/kode/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T10:26:18Z",
-      "added_at": "2026-12-26T10:26:18Z"
+      "updated_at": "2026-12-26T14:03:22Z",
+      "added_at": "2026-12-26T10:26:18Z",
+      "lang": "id",
+      "latest_chapter": 21
     },
     {
       "title": "That's How I Became a Villainess",
@@ -8970,20 +8972,22 @@
       "title": "I Accidentally Resurrected My Dead Husband",
       "folder": "I Accidentally Resurrected My Dead Husband",
       "slug": "i-accidentally-resurrected-my-dead-husband",
-      "source": "luacomic",
-      "source_url": "https://luacomic.org/series/i-accidentally-resurrected-my-dead-husband",
+      "source": "komiku",
+      "source_url": "https://komiku.org/manga/i-accidentally-resurrected-my-dead-husband/",
       "bucket": "komik2",
       "base": "komik2",
       "kode_dir": "kode",
       "kind": "Comic",
       "status": "Ongoing",
       "genres": [],
-      "total_chapters": 34,
+      "total_chapters": 32,
       "cover": "api/komik2/I Accidentally Resurrected My Dead Husband/kode/cover.jpg",
       "cover_url": "api/komik2/I Accidentally Resurrected My Dead Husband/kode/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T09:54:04Z",
-      "added_at": "2026-12-26T09:54:04Z"
+      "updated_at": "2026-12-26T14:03:12Z",
+      "added_at": "2026-12-26T09:54:04Z",
+      "lang": "id",
+      "latest_chapter": 32
     },
     {
       "title": "Having Turned Back Time, I Want to Live a Different Life",
@@ -17439,18 +17443,20 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 12,
-      "source": "luacomic",
+      "total_chapters": 10,
+      "source": "komiku",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Comic",
       "slug": "you-are-at-the-end-of-the-downfall",
-      "source_url": "https://luacomic.org/series/you-are-at-the-end-of-the-downfall",
+      "source_url": "https://komiku.org/manga/you-are-at-the-end-of-the-downfall/",
       "status": "Dropped",
       "cover_url": "api/komik/You Are at the End of the Downfall/Label/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T08:23:18Z"
+      "updated_at": "2026-12-26T14:03:30Z",
+      "lang": "id",
+      "latest_chapter": 10
     },
     {
       "manga_id": "96b418d0-dee4-4ef7-bde0-ec9faa913729",
@@ -17834,10 +17840,10 @@
     {
       "title": "About Perfect Revenge",
       "folder": "About Perfect Revenge",
-      "source": "luacomic",
+      "source": "komiku",
       "manga_id": "431a2339-eb2c-4840-82c1-c00529fe9c3a",
       "cover": "api/komik/About Perfect Revenge/Label/cover.jpg",
-      "total_chapters": 40,
+      "total_chapters": 38,
       "status": "Hiatus",
       "type": "Manhwa",
       "base": "komik",
@@ -17853,10 +17859,12 @@
         "josei"
       ],
       "slug": "about-perfect-revenge",
-      "source_url": "https://luacomic.org/series/about-perfect-revenge",
+      "source_url": "https://komiku.org/manga/about-perfect-revenge/",
       "cover_url": "api/komik/About Perfect Revenge/Label/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T08:20:22Z"
+      "updated_at": "2026-12-26T14:03:02Z",
+      "lang": "id",
+      "latest_chapter": 37.2
     },
     {
       "manga_id": "1f326e1b-2f36-4558-9bab-85fc55d44dd2",
@@ -18381,19 +18389,20 @@
         "romance"
       ],
       "rating": "8.8",
-      "total_chapters": 91,
-      "source": "luacomic",
+      "total_chapters": 88,
+      "source": "komiku",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "kind": "Comic",
-      "latest_chapter": 73,
+      "latest_chapter": 90,
       "slug": "perhaps-invincible",
-      "source_url": "https://luacomic.org/series/perhaps-invincible",
+      "source_url": "https://komiku.org/manga/perhaps-invincible/",
       "status": "Ongoing",
       "cover_url": "https://cdn.shinigami.gg/assets/cover/banner_1770006635928_rsncqp.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T08:16:56Z"
+      "updated_at": "2026-12-26T14:03:41Z",
+      "lang": "id"
     },
     {
       "manga_id": "95854e71-395e-46c7-bf25-8355aaf3ba11",
@@ -52721,5 +52730,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T14:02:54Z"
+  "updated_at": "2026-12-26T14:03:52Z"
 }
