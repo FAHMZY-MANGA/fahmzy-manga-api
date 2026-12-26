@@ -44605,9 +44605,9 @@
     {
       "title": "Apotheosis",
       "folder": "Apotheosis",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "886e5ceb-3bc9-4872-b559-6ab59cd26c92",
-      "cover": "https://cdn.shinigami.gg/assets/cover/9115dc15c20b.jpeg",
+      "cover": "api/komik/Apotheosis/Kode/cover.jpg",
       "total_chapters": 1300,
       "status": "Ongoing",
       "type": "Manhwa",
@@ -44616,16 +44616,21 @@
       "kode_dir": "Kode",
       "country_id": "CN",
       "rating": "7",
-      "kind": "Manhwa",
+      "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "wuxia"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Wuxia"
       ],
-      "latest_chapter": 1301
+      "latest_chapter": 1301,
+      "slug": "apotheosis",
+      "source_url": "https://s1.shinigami.mx/series/886e5ceb-3bc9-4872-b559-6ab59cd26c92",
+      "updated_at": "2026-12-26T17:57:06Z",
+      "cover_url": "api/komik/Apotheosis/Kode/cover.jpg",
+      "description": "Luo Zheng anak dari keluarga utama Luo keluarga yang dikhianati oleh keluarga cabang dan sampai membuat dirinya menjadi budak Demi menyelamatkan adiknya Luo Zheng memasuki jalan seni beladiri dan berusaha menjadi lebih kuat Bertahuntahun be"
     },
     {
       "title": "Si Ocong",
@@ -44672,7 +44677,7 @@
     {
       "title": "Against the Gods",
       "folder": "Against the Gods",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "de9d3b05-0c30-4c4e-8f93-b0624a7738c1",
       "cover": "api/komik/Against the Gods/Label/cover.jpg",
       "total_chapters": 811,
@@ -44683,16 +44688,22 @@
       "kode_dir": "Kode",
       "country_id": "CN",
       "rating": "7",
-      "kind": "Manhwa",
+      "kind": "Manhua",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "wuxia"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Wuxia"
+      ],
+      "slug": "against-the-gods",
+      "source_url": "https://s1.shinigami.mx/series/de9d3b05-0c30-4c4e-8f93-b0624a7738c1",
+      "latest_chapter": 805,
+      "updated_at": "2026-12-26T17:59:12Z",
+      "cover_url": "api/komik/Against the Gods/Label/cover.jpg",
+      "description": "Ini adalah kisah seorang pemuda yang mempunya mutiara racun langit mengkultivasi kekuatan untuk menentang surga dan bumi seorang penguasa menghadapi dunia"
     },
     {
       "title": "Tahilalats",
@@ -44806,16 +44817,26 @@
       "cover": "api/komik/I Really Don’t Want to Be Reborn/Label/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Fantasy",
+        "Drama",
+        "School Life"
       ],
       "rating": "7.5",
       "total_chapters": 514,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "i-really-dont-want-to-be-reborn",
+      "source_url": "https://s1.shinigami.mx/series/a280c3fc-69d8-4b1b-b576-8e4904ed9a16",
+      "status": "Ongoing",
+      "latest_chapter": 512,
+      "updated_at": "2026-12-26T18:00:30Z",
+      "cover_url": "api/komik/I Really Don’t Want to Be Reborn/Label/cover.jpg",
+      "description": "Sedikit yang saya tahu, saya Chen Hansheng; mantan elit masyarakat dan Sarjana Berlian, terlahir kembali. Ketika saya bangun, saya adalah lulusan senior di sekolah menengah. Kemudian, Chen Hansheng sedang berjalan di dekat penyeberangan, di"
     },
     {
       "title": "Girl's World",
@@ -45043,9 +45064,9 @@
     {
       "title": "Ao Ashi",
       "folder": "Ao Ashi",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "0e33b0e7-fb94-4f24-af57-6c221f72397c",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780741644258_t5hi74.webp",
+      "cover": "api/komik/Ao Ashi/Kode/cover.jpg",
       "total_chapters": 410,
       "status": "Ongoing",
       "type": "Manhwa",
@@ -45054,22 +45075,27 @@
       "kode_dir": "Kode",
       "country_id": "JP",
       "rating": "7",
-      "kind": "Manhwa",
+      "kind": "Manga",
       "genres": [
-        "slice of life",
-        "sports",
-        "drama",
-        "seinen",
-        "school life"
+        "Slice Of Life",
+        "Sports",
+        "Drama",
+        "Seinen",
+        "School Life"
       ],
-      "latest_chapter": 410
+      "latest_chapter": 410,
+      "slug": "ao-ashi",
+      "source_url": "https://s1.shinigami.mx/series/0e33b0e7-fb94-4f24-af57-6c221f72397c",
+      "updated_at": "2026-12-26T18:01:35Z",
+      "cover_url": "api/komik/Ao Ashi/Kode/cover.jpg",
+      "description": "Aoi Ashito adalah murid kelas tiga SMP asal Ehima. Pemain muda berbakat yang memiliki kelemahan karena sifatnya yang terlalu terang-terangan. Pelatih tim muda Tokyo City Esperion, Fukuda Tetsuya, muncul di hadapannya. Fukuda melihat potensi"
     },
     {
       "title": "Black Clover",
       "folder": "Black Clover",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "149209d2-2275-4ab7-8a17-728c2a5c981b",
-      "cover": "https://cdn.shinigami.gg/assets/cover/ad305cfebed8.jpeg",
+      "cover": "api/komik/Black Clover/Kode/cover.jpg",
       "total_chapters": 393,
       "status": "Ongoing",
       "type": "Manhwa",
@@ -45079,16 +45105,21 @@
       "kode_dir": "Kode",
       "country_id": "JP",
       "rating": "7",
-      "kind": "Manhwa",
+      "kind": "Manga",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "mystery"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Mystery"
+      ],
+      "slug": "black-clover",
+      "source_url": "https://s1.shinigami.mx/series/149209d2-2275-4ab7-8a17-728c2a5c981b",
+      "updated_at": "2026-12-26T18:02:35Z",
+      "cover_url": "api/komik/Black Clover/Kode/cover.jpg",
+      "description": "Aster dan Yuno ditelantarkan bersama di gereja yang sama Sebagai anakanak mereka berjanji bahwa mereka akan bersaing satu sama lain untuk melihat siapa yang akan menjadi kaisar sihir berikutnya Namun saat mereka dewasa beberapa perbedaan di"
     },
     {
       "title": "GOOD/BAD FORTUNE",
@@ -45291,16 +45322,29 @@
       "cover": "api/komik/God Of Blackfield/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Action",
+        "Adventure",
+        "Martial Arts",
+        "Drama",
+        "School Life",
+        "Supernatural",
+        "Crime"
       ],
       "rating": "8.8",
       "total_chapters": 340,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "god-of-blackfield",
+      "source_url": "https://s1.shinigami.mx/series/137f0f4d-c55c-4ee5-9193-49deabb749a6",
+      "status": "Ongoing",
+      "latest_chapter": 340,
+      "updated_at": "2026-12-26T18:03:36Z",
+      "cover_url": "api/komik/God Of Blackfield/Label/cover.jpg",
+      "description": "Siapa aku Legenda Legiun Asing Prancis Kang Chan Selama perang Afrika dia disebut Dewa Blackfield Dewa tanah hitam oleh musuhmusuhnya yang ketakutan tetapi kagum padanya Namun selama misi untuk membunuh Masallan otak di belakang SISS kelomp"
     },
     {
       "title": "Enak Gak Enak",
@@ -45450,9 +45494,9 @@
     {
       "title": "Eternal Club",
       "folder": "Eternal Club",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "826090f7-459c-430d-9d74-dbdf9e3d9086",
-      "cover": "https://cdn.shinigami.gg/assets/cover/f88d9da517b6.jpeg",
+      "cover": "api/komik/Eternal Club/Kode/cover.jpg",
       "total_chapters": 309,
       "base": "komik",
       "bucket": "komik",
@@ -45462,13 +45506,19 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "psychological",
-        "sci-fi"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Psychological",
+        "Sci-Fi"
+      ],
+      "slug": "eternal-club",
+      "source_url": "https://s1.shinigami.mx/series/826090f7-459c-430d-9d74-dbdf9e3d9086",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T18:04:24Z",
+      "cover_url": "api/komik/Eternal Club/Kode/cover.jpg",
+      "description": "Chen Li bekerja di kota Mo dia bekerja di sana setiap hari tanpa harapan untuk masa depan sampai satu malam Chen Li mendapatkan kemampuan khusus kemampuan untuk membeli Waktu dan masa hidup dari orangorang menjual Waktu dan masa hidup dan j"
     },
     {
       "title": "BAD GUY",
@@ -45683,7 +45733,7 @@
     {
       "title": "Dungeon Reset",
       "folder": "Dungeon Reset",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "d882f412-d45b-44ef-b13c-0c13f363bcd7",
       "cover": "api/komik/Dungeon Reset/Label/cover.jpg",
       "total_chapters": 266,
@@ -45694,14 +45744,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "isekai"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Isekai"
+      ],
+      "slug": "dungeon-reset",
+      "source_url": "https://s1.shinigami.mx/series/d882f412-d45b-44ef-b13c-0c13f363bcd7",
+      "status": "Ongoing",
+      "latest_chapter": 266,
+      "updated_at": "2026-12-26T18:05:11Z",
+      "cover_url": "api/komik/Dungeon Reset/Label/cover.jpg",
+      "description": "Setelah dimulai dungeon melewati proses yang disebut Reset Pengguna Berikutnya Mengapa proses reset ini tidak berlaku untukku Aku adalah satusatunya yang tersisa dari reset bawah tanah yang tak berujung ini Dengan keterampilan sederhana dan"
     },
     {
       "manga_id": "687615a2-4367-41fe-b456-a24b305c332c",
@@ -45889,7 +45946,7 @@
     {
       "title": "Chronicles Of Heavenly Demon",
       "folder": "Chronicles Of Heavenly Demon",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "678020f0-114a-474b-b83e-6e904c682fc8",
       "cover": "api/komik/Chronicles Of Heavenly Demon/Label/cover.jpg",
       "total_chapters": 252,
@@ -45900,20 +45957,27 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "supernatural",
-        "historical",
-        "wuxia"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Historical",
+        "Wuxia"
+      ],
+      "slug": "chronicles-of-heavenly-demon",
+      "source_url": "https://s1.shinigami.mx/series/678020f0-114a-474b-b83e-6e904c682fc8",
+      "status": "Ongoing",
+      "latest_chapter": 252,
+      "updated_at": "2026-12-26T18:05:42Z",
+      "cover_url": "api/komik/Chronicles Of Heavenly Demon/Label/cover.jpg",
+      "description": "Penerus Sekte Tombak dan muridnya Hyuk Woon Seong dibunuh karena mempelajari seni Iblis terlarang Saat Woon Seong menghadapi kematiannya artefak Sekte Tombak memancarkan cahaya dan memberinya kehidupan baru dan di kehidupan barunya dia memb"
     },
     {
       "title": "Doctor’s Rebirth",
       "folder": "Doctor’s Rebirth",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "ab799228-fb93-48b4-befc-973878496419",
       "cover": "api/komik/Doctor’s Rebirth/Label/cover.jpg",
       "total_chapters": 252,
@@ -45924,16 +45988,23 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "medical",
-        "isekai",
-        "wuxia"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Medical",
+        "Isekai",
+        "Wuxia"
+      ],
+      "slug": "doctors-rebirth",
+      "source_url": "https://s1.shinigami.mx/series/ab799228-fb93-48b4-befc-973878496419",
+      "status": "Ongoing",
+      "latest_chapter": 252,
+      "updated_at": "2026-12-26T18:06:27Z",
+      "cover_url": "api/komik/Doctor’s Rebirth/Label/cover.jpg",
+      "description": "Seorang dokter yang tewas diakibatkan melakukan tugas volunteer di daerah korea utara yang dimana terlibat perang sipil Sewaktu tewas dokter ini masuk ke dunia murim dan disinilah cerita dimulai"
     },
     {
       "title": "I Reincarnated as a Legendary Surgeon",
@@ -80890,5 +80961,5 @@
     "komik2",
     "komik3"
   ],
-  "updated_at": "2026-12-26T17:54:49Z"
+  "updated_at": "2026-12-26T18:06:47Z"
 }
