@@ -44933,16 +44933,31 @@
     {
       "title": "Eleceed",
       "folder": "Eleceed",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "05bbcbc4-56a6-47e6-ac36-1d482339a322",
       "cover": "api/komik/Eleceed/Label/cover.jpg",
-      "total_chapters": 431,
+      "total_chapters": 433,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "8.7",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "eleceed",
+      "source_url": "https://s1.shinigami.mx/series/05bbcbc4-56a6-47e6-ac36-1d482339a322",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Supernatural"
+      ],
+      "latest_chapter": 432,
+      "updated_at": "2026-12-26T17:40:48Z",
+      "cover_url": "api/komik/Eleceed/Label/cover.jpg",
+      "description": "Kaiden Pengguna kemampuan misterius yang bersembunyi di dalam tubuh kucing jalanan Dia kemudian dijemput oleh Jiwoo setelah terluka setelah berkelahi dengan pengguna kemampuan lain Ia memiliki kepribadian yang keras kepala dan suka memerint"
     },
     {
       "title": "Boku No Hero Academia",
@@ -46355,10 +46370,10 @@
     {
       "title": "Divine Leveling System",
       "folder": "Divine Leveling System",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "022acd6f-c80a-47f5-8d08-0d84701ddbb8",
       "cover": "api/komik/Divine Leveling System/Label/cover.jpg",
-      "total_chapters": 215,
+      "total_chapters": 216,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -46366,15 +46381,22 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "isekai",
-        "sci-fi",
-        "wuxia"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Isekai",
+        "Sci-Fi",
+        "Wuxia"
+      ],
+      "slug": "divine-leveling-system",
+      "source_url": "https://s1.shinigami.mx/series/022acd6f-c80a-47f5-8d08-0d84701ddbb8",
+      "status": "Ongoing",
+      "latest_chapter": 219,
+      "updated_at": "2026-12-26T17:42:16Z",
+      "cover_url": "api/komik/Divine Leveling System/Label/cover.jpg",
+      "description": "“Selama aku naik level 10 level lagi, aku akan bisa membuka kunci gennya lagi, dan kemudian aku akan bisa menghancurkan planet ini!” Bepergian ke masa depan, terlahir kembali dalam tubuh yang dikenal sebagai sampah akademi, di dunia masa de"
     },
     {
       "title": "Devious Son Of Heaven",
@@ -46490,10 +46512,10 @@
     {
       "title": "Baek XX",
       "folder": "Baek XX",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "e83f8eb5-9bd4-45d4-a489-7d9175256baa",
       "cover": "api/komik/Baek XX/Label/cover.jpg",
-      "total_chapters": 208,
+      "total_chapters": 209,
       "status": "Ongoing",
       "type": "Manhwa",
       "base": "komik",
@@ -46503,12 +46525,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "martial arts",
-        "drama",
-        "crime"
-      ]
+        "Action",
+        "Adventure",
+        "Martial Arts",
+        "Drama",
+        "Crime"
+      ],
+      "slug": "baek-xx",
+      "source_url": "https://s1.shinigami.mx/series/e83f8eb5-9bd4-45d4-a489-7d9175256baa",
+      "latest_chapter": 209,
+      "updated_at": "2026-12-26T17:44:25Z",
+      "cover_url": "api/komik/Baek XX/Label/cover.jpg",
+      "description": "Park Taejun Company mempersembahkan BaekXX HID Informan federal Baek Yisoo dan bos geng kriminal Baek Dogyeong adalah kakakberadik kembar siam Meski muka mereka sama kakakberadik itu memiliki kehidupan yang sangat berbeda Yisu yang telah di"
     },
     {
       "title": "Family Over Flowers",
@@ -47866,10 +47894,10 @@
     {
       "title": "God-level Assassin, I’m the Shadow",
       "folder": "God-level Assassin, I’m the Shadow",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "05011698-d494-4dab-869c-fdb3f4bbe01a",
       "cover": "api/komik/God-level Assassin, I’m the Shadow/Label/cover.jpg",
-      "total_chapters": 155,
+      "total_chapters": 156,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -47877,12 +47905,19 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "god-level-assassin-im-the-shadow",
+      "source_url": "https://s1.shinigami.mx/series/05011698-d494-4dab-869c-fdb3f4bbe01a",
+      "status": "Ongoing",
+      "latest_chapter": 155,
+      "updated_at": "2026-12-26T17:45:08Z",
+      "cover_url": "api/komik/God-level Assassin, I’m the Shadow/Label/cover.jpg",
+      "description": "Di dunia tempat orang-orang tidur dan memasuki wilayah yang ditinggalkan oleh Dewa, Qin Feng, yang telah mengorbankan segalanya untuk saudara perempuannya, dikhianati olehnya. Namun, takdir memberinya kesempatan kedua, mengirimnya kembali s"
     },
     {
       "title": "Mantradeva",
@@ -49055,10 +49090,10 @@
     {
       "title": "Absolute Regression",
       "folder": "Absolute Regression",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "2a6bd6e1-9afe-4242-8a77-58da7cb77b4f",
       "cover": "api/komik/Absolute Regression/Label/cover.jpg",
-      "total_chapters": 131,
+      "total_chapters": 133,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
@@ -49066,11 +49101,22 @@
       "rating": "8.6",
       "kind": "Manhwa",
       "titleNo": 6911,
-      "source_url": "https://www.webtoons.com/id/fantasy/absolute-regression/list?title_no=6911&sort=NEWEST",
+      "source_url": "https://s1.shinigami.mx/series/2a6bd6e1-9afe-4242-8a77-58da7cb77b4f",
       "genres": [
+        "Comedy",
+        "Action",
+        "Adventure",
         "Fantasy",
-        "Manhwa"
-      ]
+        "Martial Arts",
+        "Historical",
+        "Wuxia"
+      ],
+      "slug": "absolute-regression",
+      "status": "Ongoing",
+      "latest_chapter": 133,
+      "updated_at": "2026-12-26T17:40:11Z",
+      "cover_url": "api/komik/Absolute Regression/Label/cover.jpg",
+      "description": "Oleh studio yang membawakan The Return of the Crazy Demon Dan artist yang membawakan The Breaker Tolong kirim aku ke masa lalu Jika dia tidak bisa membunuh orang itu di era sekarang dia hanya perlu kembali ke masa lalu Pria itu menggunakan "
     },
     {
       "title": "I have An SSS-rank Trait",
@@ -50158,16 +50204,31 @@
       "cover": "api/komik/Entomologist in Sichuan Tang Clan/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Isekai",
+        "Historical",
+        "Wuxia"
       ],
       "rating": "8.1",
-      "total_chapters": 117,
-      "source": "komik",
+      "total_chapters": 119,
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "entomologist-in-sichuan-tang-clan",
+      "source_url": "https://s1.shinigami.mx/series/14af3339-8ec1-46e8-9d81-c962674c4aa6",
+      "status": "Ongoing",
+      "latest_chapter": 119,
+      "updated_at": "2026-12-26T17:41:09Z",
+      "cover_url": "api/komik/Entomologist in Sichuan Tang Clan/Label/cover.jpg",
+      "description": "00400Streamer dengan subcriber jutaan, Spicy Fabre, dikenal sebagai ahlinya racun dan serangga beracun mati tergigit ular black mamba dalam perjalanan memotret di afrika dan mengalami reinkarnasi ke dunia murim. Streamer yang memelihara ban"
     },
     {
       "title": "I Became The Game’s Biggest Villain",
@@ -55755,10 +55816,10 @@
     {
       "title": "I Became The First Prince",
       "folder": "I Became The First Prince",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "2bae604f-a7da-41a1-9fca-588d699b5507",
       "cover": "api/komik/I Became The First Prince/Label/cover.jpg",
-      "total_chapters": 66,
+      "total_chapters": 68,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -55766,11 +55827,18 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "slug": "i-became-the-first-prince",
+      "source_url": "https://s1.shinigami.mx/series/2bae604f-a7da-41a1-9fca-588d699b5507",
+      "status": "Ongoing",
+      "latest_chapter": 67,
+      "updated_at": "2026-12-26T17:39:37Z",
+      "cover_url": "api/komik/I Became The First Prince/Label/cover.jpg",
+      "description": "Hidup ratusan tahun setelah bereinkarnasi menjadi pedang, aku menghabiskan seumur hidup hanya membereskan urusan orang lain. Lalu tiba-tiba—aku merebut tubuh seorang pangeran pertama berandalan berusia lima belas tahun. “Berapa banyak anak "
     },
     {
       "title": "Not Over",
@@ -55835,16 +55903,31 @@
     {
       "title": "Became The Patron Of Villains",
       "folder": "Became The Patron Of Villains",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "84561956-c987-491d-a189-ba1af3c22810",
       "cover": "api/komik/Became The Patron Of Villains/Label/cover.jpg",
-      "total_chapters": 65,
+      "total_chapters": 67,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "9.5",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "became-the-patron-of-villains",
+      "source_url": "https://s1.shinigami.mx/series/84561956-c987-491d-a189-ba1af3c22810",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "latest_chapter": 67,
+      "updated_at": "2026-12-26T17:40:32Z",
+      "cover_url": "api/komik/Became The Patron Of Villains/Label/cover.jpg",
+      "description": "The Youngest Child of the Family Is Preventing the World From Ending"
     },
     {
       "title": "Dr. Player",
@@ -63881,18 +63964,26 @@
       "cover": "api/komik/I Married The Dragon I Killed/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Fantasy"
       ],
       "rating": "8.5",
-      "total_chapters": 27,
-      "source": "komik",
+      "total_chapters": 29,
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "kind": "Manhwa",
       "titleNo": 11420,
-      "source_url": "https://www.webtoons.com/id/fantasy/i-married-the-dragon-i-killed/list?title_no=11420&sort=NEWEST"
+      "source_url": "https://s1.shinigami.mx/series/0e65aff8-2b74-404a-8664-4363d0b9e45e",
+      "slug": "i-married-the-dragon-i-killed",
+      "status": "Ongoing",
+      "latest_chapter": 29,
+      "updated_at": "2026-12-26T17:39:49Z",
+      "cover_url": "api/komik/I Married The Dragon I Killed/Label/cover.jpg",
+      "description": "Circle ke-9, yang disebut sebagai tataran demigod. Kunci terakhir menuju ke sana adalah jantung Naga Merah, Valdrova. \"Tak kusangka, calon tunanganku sendiri yang datang untuk membunuhku.\" Entah mengapa, Valdrova menyerahkan jantungnya send"
     },
     {
       "title": "Archmage Curriculum",
@@ -64028,10 +64119,10 @@
     {
       "title": "Chronicles Of The Demon-Slaying Cultivator",
       "folder": "Chronicles Of The Demon-Slaying Cultivator",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "a61d6822-6001-45f1-99f5-501c81441583",
       "cover": "api/komik/Chronicles Of The Demon-Slaying Cultivator/Label/cover.jpg",
-      "total_chapters": 26,
+      "total_chapters": 28,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -64039,15 +64130,22 @@
       "rating": "8.6",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "murim",
-        "supernatural",
-        "tragedy",
-        "historical"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Murim",
+        "Supernatural",
+        "Tragedy",
+        "Historical"
+      ],
+      "slug": "chronicles-of-the-demon-slaying-cultivator",
+      "source_url": "https://s1.shinigami.mx/series/a61d6822-6001-45f1-99f5-501c81441583",
+      "status": "Ongoing",
+      "latest_chapter": 28,
+      "updated_at": "2026-12-26T17:40:00Z",
+      "cover_url": "api/komik/Chronicles Of The Demon-Slaying Cultivator/Label/cover.jpg",
+      "description": "Dari Author yang mengerjakan \\<The Last Adventurer> dan Studio yang mengerjakan \\<Nano Machine, Pick Me Up, Omniscient Reader’s Viewpoint>. \"Balas dendamku baru akan berakhir setelah aku memusnahkan seluruh Demon Spirit.\" Setelah secara bru"
     },
     {
       "title": "Hand Over The Money!",
@@ -80519,5 +80617,5 @@
     "komik2",
     "komik3"
   ],
-  "updated_at": "2026-12-26T17:39:01Z"
+  "updated_at": "2026-12-26T17:45:24Z"
 }
