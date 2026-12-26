@@ -21920,16 +21920,29 @@
       "folder": "Infinite Mage",
       "source": "shinigami",
       "manga_id": "dd8ac0a4-b6ec-4f46-842c-98871ea3dc43",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1796139680492_mzxl6u.jpg",
+      "cover": "api/komik/Infinite Mage/kode/cover.jpg",
       "total_chapters": 199,
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 199,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T13:04:40Z",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "9.4",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "infinite-mage",
+      "source_url": "https://s1.shinigami.mx/series/dd8ac0a4-b6ec-4f46-842c-98871ea3dc43",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Isekai"
+      ],
+      "cover_url": "api/komik/Infinite Mage/kode/cover.jpg",
+      "description": "Shirone seorang anak yang ditinggalkan di kandang dan dibesarkan sebagai orang biasa Seorang anak yang terbangun untuk menulis dengan wawasan bawaan Suatu hari ketika dia pergi ke kota dia mengalami keajaiban yang sangat dia ingin tahu Di j"
     },
     {
       "title": "The S-Classes That I Raised",
@@ -21960,16 +21973,31 @@
       "folder": "Return Of The Mount Hua Sect",
       "source": "shinigami",
       "manga_id": "1aba726d-fb23-4e05-aafa-f6b5bb67c489",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795921032980_eljln2.jpg",
+      "cover": "api/Komik1/Return Of The Mount Hua Sect/kode/cover.jpg",
       "total_chapters": 198,
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 192,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T13:05:23Z",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "9.8",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "return-of-the-mount-hua-sect",
+      "source_url": "https://s1.shinigami.mx/series/1aba726d-fb23-4e05-aafa-f6b5bb67c489",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Shounen",
+        "Wuxia"
+      ],
+      "cover_url": "api/Komik1/Return Of The Mount Hua Sect/kode/cover.jpg",
+      "description": "Chung Myung Murid ke- 13 dari Mount hua sect salah satu dari 3 swordsman terkuat Plum Blossom Sword Saint Mengalahkan Cheonn Ma yang membawa kehancuran pada dunia ini. Setelah pertarungan tersebut ia menghembuskan nafas terakhirnya di atas "
     },
     {
       "title": "Reincarnated as an Aristocrat with an Appraisal Skill",
@@ -25912,9 +25940,9 @@
     {
       "title": "This Is The Law",
       "folder": "This Is The Law",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "f67b9977-a2c3-4849-b8d7-8abd9c714b2a",
-      "cover": "https://cdn.shinigami.gg/assets/cover/c3148aae7161.jpeg",
+      "cover": "api/komik/This Is The Law/Label/cover.jpg",
       "total_chapters": 202,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -25923,14 +25951,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "crime"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Crime"
+      ],
+      "slug": "this-is-the-law",
+      "source_url": "https://s1.shinigami.mx/series/f67b9977-a2c3-4849-b8d7-8abd9c714b2a",
+      "status": "Ongoing",
+      "latest_chapter": 202,
+      "updated_at": "2026-12-26T13:03:11Z",
+      "cover_url": "api/komik/This Is The Law/Label/cover.jpg",
+      "description": "Cerita fantasi tentang kembalinya penegak keadilan pengacara jenius bernama Noh Hyung Jin Siswa nomor satu dan valedictorian dari universitasnya skor sempurna di ujian bar dan bahkan memiliki tingkat kemenangan kasus sebesar 95 Noh HyungJin"
     },
     {
       "title": "Ha Buk Paeng’s Youngest Son",
@@ -25958,9 +25993,9 @@
     {
       "title": "Reincarnation of the Murim Clan’s Former",
       "folder": "Reincarnation of the Murim Clan’s Former",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "7a118722-4762-4b2d-9b06-5a5fe88ceee2",
-      "cover": "https://cdn.shinigami.gg/assets/cover/a342eeb363a9.webp",
+      "cover": "api/komik/Reincarnation of the Murim Clan’s Former/Label/cover.jpg",
       "total_chapters": 201,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -25969,14 +26004,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "supernatural"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "reincarnation-of-the-murim-clans-former",
+      "source_url": "https://s1.shinigami.mx/series/7a118722-4762-4b2d-9b06-5a5fe88ceee2",
+      "status": "Ongoing",
+      "latest_chapter": 201,
+      "updated_at": "2026-12-26T13:03:35Z",
+      "cover_url": "api/komik/Reincarnation of the Murim Clan’s Former/Label/cover.jpg",
+      "description": "Pada suatu hari ada seorang ranker SSS bernama Gang Tae menantang guild terkuat bernama Griffin Kerennya dia menantang guild tersebut seorang diri Sayangnya dia malah menemui ajalnya setelah pertarungan yang sengit nan menegangkan tersebut "
     },
     {
       "title": "I Really Don’t Want To Learn Forbidden Spells",
@@ -26003,7 +26045,7 @@
     {
       "title": "I Reincarnated As The Crazed Heir",
       "folder": "I Reincarnated As The Crazed Heir",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "556b4b39-683e-4cdd-8ccb-325001827ad4",
       "cover": "api/komik/I Reincarnated As The Crazed Heir/Label/cover.jpg",
       "total_chapters": 200,
@@ -26014,14 +26056,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "supernatural",
-        "historical"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Historical"
+      ],
+      "slug": "i-reincarnated-as-the-crazed-heir",
+      "source_url": "https://s1.shinigami.mx/series/556b4b39-683e-4cdd-8ccb-325001827ad4",
+      "status": "Ongoing",
+      "latest_chapter": 197.5,
+      "updated_at": "2026-12-26T13:03:57Z",
+      "cover_url": "api/komik/I Reincarnated As The Crazed Heir/Label/cover.jpg",
+      "description": "Yang Jagak orang yang terbunuh karena racun selama masa perang politik Murim Ketika dirinya berpikir sudah mati dia baru menyadari dirinya berada di dalam tubuh orang lain Dia menyadari kalau dirinya berada di kultus demonic seni yang dipel"
     },
     {
       "title": "Kuro no Shoukanshi",
@@ -26051,20 +26100,36 @@
       "manga_id": "e92cae9f-32c2-4d9a-a655-5e60eeb337eb",
       "title": "Return of the SSS-Class Ranker",
       "folder": "Return of the SSS-Class Ranker",
-      "cover": "https://cdn.shinigami.gg/assets/cover/dbb7ba7a798a.jpeg",
+      "cover": "api/komik/Return of the SSS-Class Ranker/Label/cover.jpg",
       "country_id": "KR",
       "rating": "8",
       "total_chapters": 200,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "return-of-the-sss-class-ranker",
+      "source_url": "https://s1.shinigami.mx/series/e92cae9f-32c2-4d9a-a655-5e60eeb337eb",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen",
+        "Sci-Fi"
+      ],
+      "latest_chapter": 200,
+      "updated_at": "2026-12-26T13:04:23Z",
+      "cover_url": "api/komik/Return of the SSS-Class Ranker/Label/cover.jpg",
+      "description": "Rokan Sang King of Violence Orang yang terkuat di game virtual reality The Lord. Sayangnya dia harus berhadapan Dengan Guild Ragnarök, guild yang dipimpin Karakter Overpower yang tiba-tiba muncul. Dengan penghinaan Seperti itu Dia Tidak aka"
     },
     {
       "title": "It All Starts with Playing Game Seriously",
       "folder": "It All Starts with Playing Game Seriously",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "bc049244-d610-47a7-9ce8-70246bfa724e",
       "cover": "api/komik/It All Starts with Playing Game Seriously/Label/cover.jpg",
       "total_chapters": 199,
@@ -26075,10 +26140,17 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "drama"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "it-all-starts-with-playing-game-seriously",
+      "source_url": "https://s1.shinigami.mx/series/bc049244-d610-47a7-9ce8-70246bfa724e",
+      "status": "Ongoing",
+      "latest_chapter": 199,
+      "updated_at": "2026-12-26T13:05:06Z",
+      "cover_url": "api/komik/It All Starts with Playing Game Seriously/Label/cover.jpg",
+      "description": "Bahkan semut pun bisa bangkit kembali dalam hidup, jika dia bekerja keras. Tidak ada yang ditakdirkan, kamu dan aku sama-sama bisa menjadi kuda hitam. Game (dunia yuan) turun dalam kenyataan, pemain memperoleh kemampuan karakter, dunia kemu"
     },
     {
       "manga_id": "31a469c7-f11e-47a0-ad1f-76a8e33339b2",
@@ -26124,7 +26196,7 @@
     {
       "title": "Mr. Zombie",
       "folder": "Mr. Zombie",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "24dadf1b-1f92-43a9-b665-39beb31dfa09",
       "cover": "api/komik/Mr. Zombie/Label/cover.jpg",
       "total_chapters": 197,
@@ -26135,14 +26207,21 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "drama",
-        "horror",
-        "supernatural",
-        "shounen"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Horror",
+        "Supernatural",
+        "Shounen"
+      ],
+      "slug": "mr-zombie",
+      "source_url": "https://s1.shinigami.mx/series/24dadf1b-1f92-43a9-b665-39beb31dfa09",
+      "status": "Ongoing",
+      "latest_chapter": 195,
+      "updated_at": "2026-12-26T13:05:50Z",
+      "cover_url": "api/komik/Mr. Zombie/Label/cover.jpg",
+      "description": "1000 Tahun yang lalu Main Character kita menjadi zombie biasa di masa kiamat Karena diburu oleh para manusia yang datang terus menerus dia terus melatih dirinya sendiri hingga menjadi sangat kuat Setelah 1000 tahun berlalu dia sekarang siap"
     },
     {
       "title": "Super God Gene",
@@ -26172,9 +26251,9 @@
     {
       "title": "World’s Strongest Troll (The Game’s Greatest Troll)",
       "folder": "World’s Strongest Troll (The Game’s Greatest Troll)",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "a8016277-0c13-464e-8274-b51bc690abbe",
-      "cover": "https://cdn.shinigami.gg/assets/cover/5032e00e08b4.jpeg",
+      "cover": "api/Komik1/World’s Strongest Troll (The Game’s Greatest Troll)/Kode/cover.jpg",
       "total_chapters": 197,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -26184,13 +26263,19 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "game",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Game",
+        "Shounen"
+      ],
+      "slug": "worlds-strongest-troll-the-games-greatest-troll",
+      "source_url": "https://s1.shinigami.mx/series/a8016277-0c13-464e-8274-b51bc690abbe",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:06:12Z",
+      "cover_url": "api/Komik1/World’s Strongest Troll (The Game’s Greatest Troll)/Kode/cover.jpg",
+      "description": "Arcadia Online Game Cerita Tentang Jenius Penyendiri Yang menjadi Troll Dalam game Paling populer yang baru di luncurkan Welcome to Arcadia the world of fantasy"
     },
     {
       "title": "Heavenly Grand Archive’s Young Master",
@@ -26219,9 +26304,9 @@
     {
       "title": "I Obtained a Mythic Item",
       "folder": "I Obtained a Mythic Item",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "2835965e-14ff-4344-9489-222489a384f4",
-      "cover": "https://cdn.shinigami.gg/assets/image/d32027bf-1c48-4dde-8a13-508f28702326.jpg",
+      "cover": "api/komik/I Obtained a Mythic Item/kode/cover.jpg",
       "total_chapters": 196,
       "base": "komik",
       "bucket": "komik",
@@ -26229,7 +26314,21 @@
       "country_id": "KR",
       "rating": "8.6",
       "kind": "Manhwa",
-      "latest_chapter": 194
+      "latest_chapter": 194,
+      "slug": "i-obtained-a-mythic-item",
+      "source_url": "https://s1.shinigami.mx/series/2835965e-14ff-4344-9489-222489a384f4",
+      "status": "Ongoing",
+      "genres": [
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
+      ],
+      "updated_at": "2026-12-26T13:06:33Z",
+      "cover_url": "api/komik/I Obtained a Mythic Item/kode/cover.jpg",
+      "description": "Yggdrasil Pohon Dunia Mitologi Nordik tibatiba muncul di Bumi Dan bersamaan dengan itu datanglah Demonic Creature yang menghancurkan seluruh kota Meskipun harapan umatt manusia tersebut belum hilang karena Sistem yang diperoleh beberapa man"
     },
     {
       "manga_id": "0507ae34-5c3f-47f4-bd2b-87ec5112c89c",
@@ -51394,5 +51493,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T13:02:49Z"
+  "updated_at": "2026-12-26T13:06:46Z"
 }
