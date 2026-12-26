@@ -2,11 +2,20 @@
   "manga_id": "musume-ni-danzai-sareru-akuyaku-koushaku-ni-tensei-shitemashita-akuyaku-muubu-o-yameta-no-ni-nazeka-musume-ga-koori-no-reijou-ka-suru-ken",
   "title": "Musume Ni Danzai Sareru Akuyaku Koushaku Ni Tensei Shitemashita ~Akuyaku Muubu o Yameta no ni Nazeka Musume ga Koori No Reijou Ka Suru Ken~",
   "folder": "Musume Ni Danzai Sareru Akuyaku Koushaku Ni Tensei Shitemashita ~Akuyaku Muubu o Yameta no ni Nazeka Musume ga Koori No Reijou Ka Suru Ken~",
-  "cover": "api/komik/Musume Ni Danzai Sareru Akuyaku Koushaku Ni Tensei Shitemashita ~Akuyaku Muubu o Yameta no ni Nazeka Musume ga Koori No Reijou Ka Suru Ken~/Label/cover.jpg",
+  "cover": "api/komik/Musume Ni Danzai Sareru Akuyaku Koushaku Ni Tensei Shitemashita ~Akuyaku Muubu o Yameta no ni Nazeka Musume ga Koori No Reijou Ka Suru Ken~/kode/cover.jpg",
   "country_id": "JP",
-  "genres": [],
+  "genres": [
+    "Comedy",
+    "Fantasy",
+    "Harem",
+    "Isekai",
+    "Magic",
+    "Monster Girls",
+    "Reincarnation",
+    "Shounen"
+  ],
   "rating": "8.5",
-  "description": "Baca Musume Ni Danzai Sareru Akuyaku Koushaku Ni Tensei Shitemashita ~Akuyaku Muubu o Yameta no ni Nazeka Musume ga Koori No Reijou Ka Suru Ken~ bahasa Indonesia di FAHMZY.",
+  "description": "Seorang pria modern tiba-tiba bereinkarnasi sebagai adipati penjahat yang di masa depan akan diadili dan dijatuhi hukuman oleh putrinya sendiri. Berbekal ingatan akan akhir tragis itu, ia memutuskan berhenti total dari aksi jahat, merombak kebijakan wilayah, serta menjadi ayah yang benar-benar hadir. Namun upaya canggungnya justru menimbulkan salah paham di kalangan bangsawan dan rakyat, sementara putrinya tumbuh menjadi sosok berwibawa yang dingin, dijuluki Nona Es.\n\nSaat intrik politik dan ramalan buruk kembali bermunculan, sang ayah berjuang membalik semua bendera kemalangan tanpa mengulang kesalahan lamanya. Ia menavigasi perebutan kekuasaan, menjaga keamanan wilayah, dan yang paling sulit, mencairkan hati putrinya yang makin tertutup. Humor salah paham, momen wholesome keluarga, dan duel akal para bangsawan berpadu dalam kisah tebusan dosa seorang ayah yang ingin membuktikan bahwa masa depan tidak harus berakhir di ruang pengadilan putrinya.",
   "total_chapters": 15,
   "chapters": [
     {
@@ -117,5 +126,15 @@
   ],
   "sinopsis": "Baca Musume Ni Danzai Sareru Akuyaku Koushaku Ni Tensei Shitemashita ~Akuyaku Muubu o Yameta no ni Nazeka Musume ga Koori No Reijou Ka Suru Ken~ bahasa Indonesia di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manga"
+  "type": "Manga",
+  "slug": "musume-ni-danzai-sareru-akuyaku-koushaku-ni-tensei-shitemashita-akuyaku-muubu-o-yameta-no-ni-nazeka-musume-ga-koori-no-reijou-ka-suru-ken",
+  "source": "komiknesia",
+  "source_url": "https://komiknesia.web.id/manga/musume-ni-danzai-sareru-akuyaku-koushaku-ni-tensei-shitemashita-akuyaku-muubu-o-yameta-no-ni-nazeka-musume-ga-koori-no-reijou-ka-suru-ken/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "synopsis": "Seorang pria modern tiba-tiba bereinkarnasi sebagai adipati penjahat yang di masa depan akan diadili dan dijatuhi hukuman oleh putrinya sendiri. Berbekal ingatan akan akhir tragis itu, ia memutuskan berhenti total dari aksi jahat, merombak kebijakan wilayah, serta menjadi ayah yang benar-benar hadir. Namun upaya canggungnya justru menimbulkan salah paham di kalangan bangsawan dan rakyat, sementara putrinya tumbuh menjadi sosok berwibawa yang dingin, dijuluki Nona Es.\n\nSaat intrik politik dan ramalan buruk kembali bermunculan, sang ayah berjuang membalik semua bendera kemalangan tanpa mengulang kesalahan lamanya. Ia menavigasi perebutan kekuasaan, menjaga keamanan wilayah, dan yang paling sulit, mencairkan hati putrinya yang makin tertutup. Humor salah paham, momen wholesome keluarga, dan duel akal para bangsawan berpadu dalam kisah tebusan dosa seorang ayah yang ingin membuktikan bahwa masa depan tidak harus berakhir di ruang pengadilan putrinya.",
+  "updated_at": "2026-12-26T09:05:03Z",
+  "cover_url": "api/komik/Musume Ni Danzai Sareru Akuyaku Koushaku Ni Tensei Shitemashita ~Akuyaku Muubu o Yameta no ni Nazeka Musume ga Koori No Reijou Ka Suru Ken~/kode/cover.jpg"
 }
