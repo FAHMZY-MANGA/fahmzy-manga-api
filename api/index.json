@@ -19915,7 +19915,7 @@
       "folder": "Irregular Of 1 In 7 Billion",
       "source": "shinigami",
       "manga_id": "4ee65711-ed7c-4279-bbf5-99098dfb8fec",
-      "cover": "https://cdn.shinigami.gg/assets/cover/6328b41319f3.jpeg",
+      "cover": "api/komik/Irregular Of 1 In 7 Billion/Kode/cover.jpg",
       "total_chapters": 103,
       "base": "komik",
       "bucket": "komik",
@@ -19924,13 +19924,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
       ],
       "latest_chapter": 103,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T17:11:48Z",
+      "slug": "irregular-of-1-in-7-billion",
+      "source_url": "https://s1.shinigami.mx/series/4ee65711-ed7c-4279-bbf5-99098dfb8fec",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Irregular Of 1 In 7 Billion/Kode/cover.jpg",
+      "description": "Joo Seungho tidak dapat melakukan virtual reality karena congenital hyperimmersion syndrome sebuah fenomena amplifikasi sensorik yang berlebihan Suatu hari serangkaian warna yang tidak diketahui turun kepadanya Ini adalah penguji perangkat "
     },
     {
       "manga_id": "fe55ab5c-15fe-4f8d-82dd-59cbbd7705e4",
@@ -19980,11 +19985,14 @@
       "manga_id": "ebd77a15-f154-425f-9aef-dc45512a1ba3",
       "title": "I Became the Duke’s Servant in Disguise",
       "folder": "I Became the Duke’s Servant in Disguise",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789744532296_l91fgd.jpg",
+      "cover": "api/komik/I Became the Duke’s Servant in Disguise/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Drama",
+        "Isekai",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 99,
@@ -19994,7 +20002,12 @@
       "kode_dir": "kode",
       "kind": "Manhwa",
       "latest_chapter": 99,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T17:11:16Z",
+      "slug": "i-became-the-dukes-servant-in-disguise",
+      "source_url": "https://s1.shinigami.mx/series/ebd77a15-f154-425f-9aef-dc45512a1ba3",
+      "status": "Ongoing",
+      "cover_url": "api/komik/I Became the Duke’s Servant in Disguise/kode/cover.jpg",
+      "description": "Dalam cerita aslinya, Roselia adalah maid di rumah sang duke, digunakan hanya sebagai pion dalam rencananya sebelum dieksekusi oleh putra mahkota setelah dijebak sebagai pengkhianat. Tapi Roselia ini berbeda. Sang heroin, yang sekarang bera"
     },
     {
       "manga_id": "d343e302-b00d-4518-8387-42be2c023f88",
@@ -31504,22 +31517,30 @@
       "manga_id": "7d975e4f-6dda-4acb-b4dd-ee20248ca2e1",
       "title": "Philomel the Fake",
       "folder": "Philomel the Fake",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787674284575_a9pg5d.jpg",
+      "cover": "api/komik/Philomel the Fake/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Drama",
+        "Shoujo",
+        "Mystery"
       ],
       "rating": "7",
       "total_chapters": 127,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 126,
       "kode_dir": "kode",
       "kind": "Manhwa",
       "titleNo": 9210,
-      "source_url": "https://www.webtoons.com/id/romantic-fantasy/philomel-the-fake/list?title_no=9210&sort=NEWEST"
+      "source_url": "https://s1.shinigami.mx/series/7d975e4f-6dda-4acb-b4dd-ee20248ca2e1",
+      "slug": "philomel-the-fake",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T17:13:42Z",
+      "cover_url": "api/komik/Philomel the Fake/kode/cover.jpg",
+      "description": "Setelah menemukan sebuah buku misterius di taman kerajaan, Putri Philomel tidak hanya menyadari bahwa tokoh jahat dalam buku itu memiliki nama yang sama dengannya, tetapi juga bahwa peristiwa-peristiwa lain dalam cerita itu mulai menjadi ke"
     },
     {
       "title": "F-Class Destiny Hunter",
@@ -32168,22 +32189,31 @@
       "manga_id": "4ef0b99b-20d3-4da8-bb73-9c3768f32699",
       "title": "The Count’s Secret Maid",
       "folder": "The Count’s Secret Maid",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780918976110_xp79e8.png",
+      "cover": "api/Komik1/The Count’s Secret Maid/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Drama",
+        "Psychological",
+        "Shoujo",
+        "Historical"
       ],
       "rating": "7",
       "total_chapters": 118,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Manhwa",
       "latest_chapter": 118,
       "titleNo": 7015,
-      "source_url": "https://www.webtoons.com/id/romantic-fantasy/the-counts-secret-maid/list?title_no=7015&sort=NEWEST"
+      "source_url": "https://s1.shinigami.mx/series/4ef0b99b-20d3-4da8-bb73-9c3768f32699",
+      "slug": "the-counts-secret-maid",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T17:13:21Z",
+      "cover_url": "api/Komik1/The Count’s Secret Maid/kode/cover.jpg",
+      "description": "Bagi Paula, tak ada satu hari pun berlalu tanpa ada yang mengingatkannya akan ketidakcantikannya. Namun, justru wajah jeleknya itulah yang menyelamatkannya dari nasib dijual ke rumah bordil atau mati tragis seperti saudara-saudaranya. Maka,"
     },
     {
       "title": "The Investor Who Sees The Future",
@@ -32478,9 +32508,9 @@
     {
       "title": "Since the Red Moon Appeared",
       "folder": "Since the Red Moon Appeared",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "b57ad79f-be40-4d03-b094-8202b87d59be",
-      "cover": "https://cdn.shinigami.gg/assets/image/b416f505-bf5b-47af-8ea7-e748672e214b.jpg",
+      "cover": "api/Komik1/Since the Red Moon Appeared/Kode/cover.jpg",
       "total_chapters": 116,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -32489,14 +32519,20 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "horror",
-        "supernatural",
-        "mystery"
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Horror",
+        "Supernatural",
+        "Mystery"
       ],
-      "latest_chapter": 115
+      "latest_chapter": 115,
+      "slug": "since-the-red-moon-appeared",
+      "source_url": "https://s1.shinigami.mx/series/b57ad79f-be40-4d03-b094-8202b87d59be",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T17:12:41Z",
+      "cover_url": "api/Komik1/Since the Red Moon Appeared/Kode/cover.jpg",
+      "description": "Saat bulan merah muncul di langit, semua orang menjadi gila. Kecuali aku!"
     },
     {
       "title": "Grand General",
@@ -32591,9 +32627,9 @@
     {
       "title": "Kill Blue",
       "folder": "Kill Blue",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "f294630e-755e-4ea8-bb5e-2a1f3d0c020d",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780571780859_bayxv6.jpg",
+      "cover": "api/komik/Kill Blue/Kode/cover.jpg",
       "total_chapters": 115,
       "base": "komik",
       "bucket": "komik",
@@ -32603,14 +32639,20 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "comedy",
-        "sports",
-        "action",
-        "school life",
-        "supernatural",
-        "shounen",
-        "mystery"
-      ]
+        "Comedy",
+        "Sports",
+        "Action",
+        "School Life",
+        "Supernatural",
+        "Shounen",
+        "Mystery"
+      ],
+      "slug": "kill-blue",
+      "source_url": "https://s1.shinigami.mx/series/f294630e-755e-4ea8-bb5e-2a1f3d0c020d",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T17:13:00Z",
+      "cover_url": "api/komik/Kill Blue/Kode/cover.jpg",
+      "description": "Seri baru dari pencipta Bola Basket Kuroko! Bisakah seorang pembunuh legendaris mengulang hidupnya sebagai anak sekolah menengah?!"
     },
     {
       "title": "My Ruined Academy",
@@ -32918,20 +32960,31 @@
       "manga_id": "5cf1dc6c-cf7f-43a0-a4e2-b3d7a3bb5d1f",
       "title": "Tate No Yuusha No Nariagari",
       "folder": "Tate No Yuusha No Nariagari",
-      "cover": "https://cdn.shinigami.gg/assets/cover/605459a19612.jpeg",
+      "cover": "api/Komik1/Tate No Yuusha No Nariagari/kode/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
       ],
       "rating": "8.8",
       "total_chapters": 88,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Manga",
-      "latest_chapter": 114
+      "latest_chapter": 114,
+      "slug": "tate-no-yuusha-no-nariagari",
+      "source_url": "https://s1.shinigami.mx/series/5cf1dc6c-cf7f-43a0-a4e2-b3d7a3bb5d1f",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T17:12:21Z",
+      "cover_url": "api/Komik1/Tate No Yuusha No Nariagari/kode/cover.jpg",
+      "description": "Iwatani Naofumi dipanggil ke dunia lain untuk menjadi salah satu dari 4 pahlawan sayangnya dia terpilih menjadi pahlawan terlemah yaitu Pahlawan Perisai Dimulai dengan popularitas yang buruk dan dicap sebagai yang terlemah Naofumi menemukan"
     },
     {
       "manga_id": "6b942d3b-32f9-470e-b073-e5bb04497e46",
@@ -33076,19 +33129,31 @@
       "manga_id": "1619f737-e946-42be-99bd-7e1b047347f2",
       "title": "Rettou Me no Tensei Majutsushi Shiitage Rareta Moto Yuusha wa Mirai no Sekai o Yoyuu de Ikinuku",
       "folder": "Rettou Me no Tensei Majutsushi Shiitage Rareta Moto Yuusha wa Mirai no Sekai o Yoyuu de Ikinuku",
-      "cover": "https://cdn.shinigami.gg/assets/cover/a6ab0a622dc7.jpeg",
+      "cover": "api/komik/Rettou Me no Tensei Majutsushi Shiitage Rareta Moto Yuusha wa Mirai no Sekai o Yoyuu de Ikinuku/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "School Life",
+        "Shounen"
       ],
       "rating": "8.8",
       "total_chapters": 112,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "rettou-me-no-tensei-majutsushi-shiitage-rareta-moto-yuusha-wa-mirai-no-sekai-o-yoyuu-de-ikinuku",
+      "source_url": "https://s1.shinigami.mx/series/1619f737-e946-42be-99bd-7e1b047347f2",
+      "status": "Ongoing",
+      "latest_chapter": 114,
+      "updated_at": "2026-12-26T17:12:06Z",
+      "cover_url": "api/komik/Rettou Me no Tensei Majutsushi Shiitage Rareta Moto Yuusha wa Mirai no Sekai o Yoyuu de Ikinuku/Label/cover.jpg",
+      "description": "Manga kali ini agak berbeda dari yang bisanya lho Mengisahkan tentang sang MC kita ini yang di keluarkan secara paksa dari party pahlawannya karna alasan dia mempunyai mata yang berbeda dari yang lain nya mata sang MC bisa di sebuat mata te"
     },
     {
       "title": "Bad Born Blood",
@@ -33756,16 +33821,28 @@
       "cover": "https://cdn.shinigami.gg/assets/cover/banner_1768059337822_3g2wtn.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
       ],
       "rating": "8.8",
       "total_chapters": 104,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "shikkoku-tsukai-no-saikyo-yusha-nakama-zenin-ni-uragira-retanode-saikyo-no-mamono",
+      "source_url": "https://s1.shinigami.mx/series/bf5595d9-0628-45ff-addd-3987c2349ddd",
+      "status": "Ongoing",
+      "latest_chapter": 99,
+      "updated_at": "2026-12-26T17:11:00Z",
+      "cover_url": "https://cdn.shinigami.gg/assets/cover/banner_1768059337822_3g2wtn.jpg",
+      "description": "MC kita kali ini dia adalah seorang dark hero terkuat dari 16 hero yang ada didunia itu namun hero2 lain ngiri pada MC karna kuat dan sangat di hormati ama orang, nah di sini para hero lain menyusun rncana agar bisa menyingkirkan sang MC ki"
     },
     {
       "title": "Subscribing to the Transcendent’s Channel",
@@ -33912,9 +33989,9 @@
     {
       "title": "Tensei Shitara Ken Deshita",
       "folder": "Tensei Shitara Ken Deshita",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "0d5f7811-945f-4833-b4ca-9e6eab629b30",
-      "cover": "https://cdn.shinigami.gg/assets/cover/28b243e4eb73.jpeg",
+      "cover": "api/komik/Tensei Shitara Ken Deshita/Label/cover.jpg",
       "total_chapters": 103,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -33923,15 +34000,22 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "comedy",
-        "slice of life",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen",
-        "isekai"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen",
+        "Isekai"
+      ],
+      "slug": "tensei-shitara-ken-deshita",
+      "source_url": "https://s1.shinigami.mx/series/0d5f7811-945f-4833-b4ca-9e6eab629b30",
+      "status": "Ongoing",
+      "latest_chapter": 100,
+      "updated_at": "2026-12-26T17:11:33Z",
+      "cover_url": "api/komik/Tensei Shitara Ken Deshita/Label/cover.jpg",
+      "description": "Seperti cerita Isekai kebanyakan cuma yang satu ini reinkarnasinya jadi Pedang"
     },
     {
       "title": "The Invincible Man",
@@ -88554,5 +88638,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T17:10:45Z"
+  "updated_at": "2026-12-26T17:13:59Z"
 }
