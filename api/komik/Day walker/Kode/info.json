@@ -1,34 +1,21 @@
 {
-  "manga_id": "9a1b642b-b371-4b1b-b951-db119c04848d",
   "title": "Day walker",
   "folder": "Day walker",
-  "cover": "api/komik/Day walker/Label/cover.jpg",
-  "country_id": "KR",
-  "genres": [
-    "action",
-    "fantasy",
-    "drama",
-    "seinen",
-    "mature",
-    "adult"
-  ],
-  "rating": "7",
-  "description": "Black Agent Badan Intelijen Nasional BIN Suhyuk menerima tugas untuk membunuh pemimpin organisasi Nanayagumi yang terlibat dalam perdagangan narkoba di Korea Namun pemimpin itu ternyata seorang wanita menawan bernama Anna yang tampaknya tidak ada hubungannya dengan pertarungan Ada yang aneh dengan tugas ini Suhyuk memulai misinya untuk membalas dendam terhadap BIN yang mengkhianatinya dan Nanayagumi yang membantai rekanrekannya",
-  "total_chapters": 99,
+  "manga_id": "9a1b642b-b371-4b1b-b951-db119c04848d",
   "chapters": [
     {
       "chapter_id": "f115dff4-44f5-406e-9fc2-307841131d74",
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "total_pages": 46
+      "total_pages": 0
     },
     {
       "chapter_id": "c2e4905d-b428-47dc-b040-faaf1e456139",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "total_pages": 24
+      "total_pages": 0
     },
     {
       "chapter_id": "4fb76627-74d0-4a1e-b3e7-81a0b4bf3711",
@@ -709,5 +696,9 @@
       "folder": "cp99",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 99,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/cover/6d213a37c609.jpeg"
 }
