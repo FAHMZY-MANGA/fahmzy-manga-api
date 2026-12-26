@@ -1,20 +1,7 @@
 {
-  "manga_id": "f177f9f0-da34-48e0-9b6b-15a018ec4932",
   "title": "Overpowered Sword",
   "folder": "Overpowered Sword",
-  "cover": "https://cdn.shinigami.gg/assets/cover/c5b8830d315a.jpeg",
-  "country_id": "KR",
-  "genres": [
-    "action",
-    "adventure",
-    "fantasy",
-    "martial arts",
-    "drama",
-    "supernatural"
-  ],
-  "rating": "7.8",
-  "description": "Protagonis dari sebuah cerita selalu ditentukan sejak awal Tidak peduli seberapa keras peran pendukung mencoba mereka hanya akan menjadi peran pendukung pada akhirnya Kemudian suatu saat datang di mana semua itu berubah Leon apakah kamu pikir kamu memenuhi syarat Pedang suci yang seharusnya memilih pahlawan oracle datang kepadanya Apa Anda tidak berbakat miskin dan tidak memiliki koneksi Jangan khawatir Pahlawan yang bisa menyelesaikan apapun dengan pedang suci ada di sini Ada masa ketika aku berpikir seperti itu juga Di sinilah kisah Leon sebagai pahlawan dimulai",
-  "total_chapters": 144,
+  "manga_id": "f177f9f0-da34-48e0-9b6b-15a018ec4932",
   "chapters": [
     {
       "chapter_id": "8721edba-80df-4f76-8c1d-a93053aba862",
@@ -1024,5 +1011,8 @@
       "folder": "cp144",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 144,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
