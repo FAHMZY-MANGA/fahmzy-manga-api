@@ -29810,20 +29810,31 @@
       "manga_id": "991e78d6-943d-4c91-860e-9d52054f3af3",
       "title": "A Transmigrator’s Privilege",
       "folder": "A Transmigrator’s Privilege",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780387484762_4dlovp.webp",
+      "cover": "api/komik/A Transmigrator’s Privilege/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Isekai",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 148,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 147,
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "a-transmigrators-privilege",
+      "source_url": "https://s1.shinigami.mx/series/991e78d6-943d-4c91-860e-9d52054f3af3",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T17:18:25Z",
+      "cover_url": "api/komik/A Transmigrator’s Privilege/Label/cover.jpg",
+      "description": "Setelah melihat pesan spam di ponselku, kukira aku sudah mati tertabrak, tapi ternyata aku berada di kantor tes perasukan saat aku membuka mata. Jadi, aku akan merasuki tokoh di dalam novel? “Apakah ada genre yang anda harapkan?” Aku berhar"
     },
     {
       "manga_id": "9c3b5f3d-88ca-4736-9721-327f6fb013bd",
@@ -34517,12 +34528,31 @@
       "cover": "api/komik/Absolute Dominion/Label/cover.jpg",
       "country_id": "KR",
       "rating": "8.8",
-      "total_chapters": 100,
-      "source": "komik",
+      "total_chapters": 123,
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "absolute-dominion",
+      "source_url": "https://s1.shinigami.mx/series/0ee5001f-242f-439a-838b-1505a1a49cb7",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Psychological",
+        "Historical",
+        "Wuxia"
+      ],
+      "latest_chapter": 122,
+      "updated_at": "2026-12-26T17:18:42Z",
+      "cover_url": "api/komik/Absolute Dominion/Label/cover.jpg",
+      "description": "Aku akan melahap Jianghu ini Ucapan seorang anak misterius dari pedagang buah dengan Monarch Sword di tangan kirinya dan Hell Blade di tangan kanannya Tidak hanya ahli bersilat lidah tapi juga memiliki kemampuan martial yang sangat hebat ap"
     },
     {
       "manga_id": "294e2b53-bd51-416e-9831-4b2832363ec5",
@@ -34585,9 +34615,9 @@
     {
       "title": "A Genius Writer’s Random Workplace",
       "folder": "A Genius Writer’s Random Workplace",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "552832db-78db-4ce5-a984-5c0bf3badb27",
-      "cover": "https://cdn.shinigami.gg/assets/cover/b7635e5937b3.jpeg",
+      "cover": "api/komik/A Genius Writer’s Random Workplace/Label/cover.jpg",
       "total_chapters": 100,
       "status": "Ongoing",
       "type": "Manhwa",
@@ -34598,14 +34628,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen"
+        "Comedy",
+        "Slice Of Life",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen"
       ],
-      "latest_chapter": 100
+      "latest_chapter": 100,
+      "slug": "a-genius-writers-random-workplace",
+      "source_url": "https://s1.shinigami.mx/series/552832db-78db-4ce5-a984-5c0bf3badb27",
+      "updated_at": "2026-12-26T17:18:59Z",
+      "cover_url": "api/komik/A Genius Writer’s Random Workplace/Label/cover.jpg",
+      "description": "Jinwoo Kim telah bekerja keras sebagai asisten penulis selama 6 tahun tanpa menunjukkan apa pun Dia berhenti dari tempat kerjanya Kemudian dia tibatiba mendapat pemberitahuan muncul dan sekarang dia memiliki adegan yang muncul di kepalanya "
     },
     {
       "title": "Barbarian Quest",
@@ -35978,7 +36013,7 @@
     {
       "title": "A Hero Who Does Everything Well",
       "folder": "A Hero Who Does Everything Well",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "daf864d0-b031-47eb-9d42-8bfed276311a",
       "cover": "api/komik/A Hero Who Does Everything Well/Label/cover.jpg",
       "total_chapters": 89,
@@ -35991,12 +36026,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "drama",
-        "sci-fi"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "slug": "a-hero-who-does-everything-well",
+      "source_url": "https://s1.shinigami.mx/series/daf864d0-b031-47eb-9d42-8bfed276311a",
+      "latest_chapter": 89,
+      "updated_at": "2026-12-26T17:19:14Z",
+      "cover_url": "api/komik/A Hero Who Does Everything Well/Label/cover.jpg",
+      "description": "Na Kang In membuka matanya di tengah-tengah Korea Selatan, pada tahun 2024. Dia tidak ingat siapa dia atau di mana dia berada, tapi dia mengetahui dari dukungan tempur AI Jeon Ji In, di dalam tubuhnya, bahwa dia adalah anggota dari Aliansi "
     },
     {
       "title": "Ascension From Water Spirit to Deity",
@@ -39628,7 +39669,7 @@
     {
       "title": "A Thousand Faces",
       "folder": "A Thousand Faces",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "dd103e31-dfb6-4cc3-b5b0-0774633656e4",
       "cover": "api/komik/A Thousand Faces/Label/cover.jpg",
       "total_chapters": 68,
@@ -39641,10 +39682,16 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "slice of life",
-        "fantasy",
-        "drama"
-      ]
+        "Slice Of Life",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "a-thousand-faces",
+      "source_url": "https://s1.shinigami.mx/series/dd103e31-dfb6-4cc3-b5b0-0774633656e4",
+      "latest_chapter": 68,
+      "updated_at": "2026-12-26T17:20:09Z",
+      "cover_url": "api/komik/A Thousand Faces/Label/cover.jpg",
+      "description": "Kirakira bagaimana orangorang akan menyebutnya Seseorang bertanya Tapi tak seorang pun mampu menjawab Sebuah makhluk transenden muncul di dunia Ia menorehkan sejarah baru dalam dunia perfilman"
     },
     {
       "title": "Genius Mage Who Uses Fists",
@@ -41275,10 +41322,10 @@
     {
       "title": "A Mercenary’s Rebirth Among Nobles",
       "folder": "A Mercenary’s Rebirth Among Nobles",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "a5d0bb1f-bfe4-4a5a-a72d-b7fa3695b202",
       "cover": "api/komik/A Mercenary’s Rebirth Among Nobles/Label/cover.jpg",
-      "total_chapters": 61,
+      "total_chapters": 62,
       "status": "Ongoing",
       "type": "Manhwa",
       "base": "komik",
@@ -41288,10 +41335,16 @@
       "rating": "8.7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "slug": "a-mercenarys-rebirth-among-nobles",
+      "source_url": "https://s1.shinigami.mx/series/a5d0bb1f-bfe4-4a5a-a72d-b7fa3695b202",
+      "latest_chapter": 62,
+      "updated_at": "2026-12-26T17:20:20Z",
+      "cover_url": "api/komik/A Mercenary’s Rebirth Among Nobles/Label/cover.jpg",
+      "description": "[Dari Studio yang mengerjakan <Academy’s Genius Swordmaster dan The Nebula’s Civilization> Karena garis keturunanku, aku tidak pernah bisa naik status dan akhirnya mati sebagai tentara bayaran biasa. Namun, saat aku membuka mata lagi, merek"
     },
     {
       "title": "Regression Of The Yong Clan Heir",
@@ -41439,7 +41492,7 @@
     {
       "title": "A Tidal Wave of Glory",
       "folder": "A Tidal Wave of Glory",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "73bf3d64-13dc-4528-ab1b-98a7bd142e92",
       "cover": "api/komik/A Tidal Wave of Glory/Label/cover.jpg",
       "total_chapters": 60,
@@ -41452,11 +41505,17 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "slice of life",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Slice Of Life",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "a-tidal-wave-of-glory",
+      "source_url": "https://s1.shinigami.mx/series/73bf3d64-13dc-4528-ab1b-98a7bd142e92",
+      "latest_chapter": 60,
+      "updated_at": "2026-12-26T17:20:33Z",
+      "cover_url": "api/komik/A Tidal Wave of Glory/Label/cover.jpg",
+      "description": "Halo musisi terbaik saat itu mengalami kecelakaan lalu lintas dalam perjalanan ke upacara Grammy Dan ketika dia sadar kembali dia menemukan dirinya berada di tubuh seorang bocah lelaki Korea bernama No Haeil Dia menemukan dirinya berada dal"
     },
     {
       "title": "Colorist",
@@ -55133,16 +55192,26 @@
       "cover": "api/komik/Became the youngest Sister-in-Law of the Ruined Harem Male Leads/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Drama",
+        "Isekai",
+        "Shoujo"
       ],
       "rating": "7",
-      "total_chapters": 12,
-      "source": "komik",
+      "total_chapters": 88,
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "became-the-youngest-sister-in-law-of-the-ruined-harem-male-leads",
+      "source_url": "https://s1.shinigami.mx/series/fdcd0954-1a74-4dec-9b5b-f7f2c7624482",
+      "status": "Ongoing",
+      "latest_chapter": 87,
+      "updated_at": "2026-12-26T17:19:29Z",
+      "cover_url": "api/komik/Became the youngest Sister-in-Law of the Ruined Harem Male Leads/Label/cover.jpg",
+      "description": "Aku bereinkarnasi ke dalam novel harem terbalik yang menyedihkan dan tak berdaya, tetapi entah kenapa protagonis wanitanya meninggal. Keterkejutan atas kehancuran dan hilangnya novel aslinya hanya sesaat. Para kakak perempuan mulai terhubun"
     },
     {
       "manga_id": "93594f25-e4f4-4d87-8dc5-10bbbbd11589",
@@ -55151,16 +55220,30 @@
       "cover": "api/komik/All People Scramble for the Tower, I Cleared 999 Floors in Advance/Label/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Shounen",
+        "Mystery",
+        "Thriller"
       ],
       "rating": "7",
-      "total_chapters": 12,
-      "source": "komik",
+      "total_chapters": 78,
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "all-people-scramble-for-the-tower-i-cleared-999-floors-in-advance",
+      "source_url": "https://s1.shinigami.mx/series/93594f25-e4f4-4d87-8dc5-10bbbbd11589",
+      "status": "Ongoing",
+      "latest_chapter": 78,
+      "updated_at": "2026-12-26T17:19:57Z",
+      "cover_url": "api/komik/All People Scramble for the Tower, I Cleared 999 Floors in Advance/Label/cover.jpg",
+      "description": "Kisah ini berpusat pada Su Bai, yang memanfaatkan Clock of All Things untuk memperkuat skill dan meningkatkan perlengkapannya, terus-menerus memecahkan rekor dalam kompetisi tower climbing PvP berskala global. Alur cerita mencakup kemajuan "
     },
     {
       "manga_id": "c85e5761-6cc4-4fde-98e4-98a01a414f45",
@@ -55187,16 +55270,28 @@
       "cover": "api/komik/Bad Ending Maker/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen"
       ],
       "rating": "8.8",
-      "total_chapters": 12,
-      "source": "komik",
+      "total_chapters": 86,
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "bad-ending-maker",
+      "source_url": "https://s1.shinigami.mx/series/2ef4ab32-a3d0-4e06-8a37-a6a4d0a7a831",
+      "status": "Ongoing",
+      "latest_chapter": 86,
+      "updated_at": "2026-12-26T17:19:43Z",
+      "cover_url": "api/komik/Bad Ending Maker/Label/cover.jpg",
+      "description": "Mincheol adalah seorang pengembang game yang menghabiskan sebagian besar masa mudanya untuk membuat game virtual reality di mana setelah 5 tahun ia tibatiba dipecat karena menentang ide perusahaan untuk menerapkan Sistem Pembayaran Dalam Ga"
     },
     {
       "manga_id": "eb144391-253f-48cd-b7a8-411ab74656d4",
@@ -88720,5 +88815,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T17:18:08Z"
+  "updated_at": "2026-12-26T17:20:44Z"
 }
