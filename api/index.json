@@ -4308,14 +4308,19 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 36,
-      "source": "shinigami",
+      "total_chapters": 37,
+      "source": "luacomic",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 37,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T08:24:03Z",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "wasnt-i-the-female-lead-of-a-regret-novel",
+      "source_url": "https://luacomic.org/series/wasnt-i-the-female-lead-of-a-regret-novel",
+      "status": "Ongoing",
+      "cover_url": "https://cdn.shinigami.gg/assets/cover/banner_1788102002908_m0u425.jpg",
+      "is_new": true
     },
     {
       "title": "Like Father, Like Son",
@@ -7321,12 +7326,18 @@
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 245,
-      "source": "komik",
+      "total_chapters": 247,
+      "source": "luacomic",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "i-shall-master-this-family",
+      "source_url": "https://luacomic.org/series/i-shall-master-this-family",
+      "status": "Ongoing",
+      "cover_url": "api/komik/I Shall Master This Family/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:23:25Z"
     },
     {
       "manga_id": "3d7cb9bd-9ecf-44ed-9ad0-1c714b06d218",
@@ -17725,19 +17736,25 @@
       "manga_id": "3a77b638-407c-44ac-a842-3722ce664126",
       "title": "The Villain’s Daughter in law is Inherently Powerful",
       "folder": "The Villain’s Daughter in law is Inherently Powerful",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785512971472_wjnqfx.png",
+      "cover": "api/komik/The Villain’s Daughter in law is Inherently Powerful/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
         "thriller",
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 78,
-      "source": "Komik1",
+      "total_chapters": 80,
+      "source": "luacomic",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "the-villains-daughter-in-law-is-inherently-powerful",
+      "source_url": "https://luacomic.org/series/the-villains-daughter-in-law-is-inherently-powerful",
+      "status": "Hiatus",
+      "cover_url": "api/komik/The Villain’s Daughter in law is Inherently Powerful/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:23:52Z"
     },
     {
       "title": "History Of The Three States",
@@ -27326,19 +27343,25 @@
       "manga_id": "e5c6c4e5-959e-4de4-9549-db50fa76cacd",
       "title": "The Baddest Villainess Is Back",
       "folder": "The Baddest Villainess Is Back",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1786376333200_fczsqa.jpg",
+      "cover": "api/komik/The Baddest Villainess Is Back/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
         "thriller",
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 35,
-      "source": "Komik1",
+      "total_chapters": 36,
+      "source": "luacomic",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "the-baddest-villainess-is-back",
+      "source_url": "https://luacomic.org/series/the-baddest-villainess-is-back",
+      "status": "Ongoing",
+      "cover_url": "api/komik/The Baddest Villainess Is Back/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:23:44Z"
     },
     {
       "manga_id": "8768eca6-630a-4b53-9aa5-3d66b2c452f4",
@@ -34280,19 +34303,25 @@
       "manga_id": "589de99a-7488-409e-ab31-92c71d0edfe2",
       "title": "You Are at the End of the Downfall",
       "folder": "You Are at the End of the Downfall",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780919094428_us7f2v.jpg",
+      "cover": "api/komik/You Are at the End of the Downfall/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
         "thriller",
         "romance"
       ],
       "rating": "7",
-      "total_chapters": 10,
-      "source": "Komik1",
+      "total_chapters": 12,
+      "source": "luacomic",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Comic",
+      "slug": "you-are-at-the-end-of-the-downfall",
+      "source_url": "https://luacomic.org/series/you-are-at-the-end-of-the-downfall",
+      "status": "Dropped",
+      "cover_url": "api/komik/You Are at the End of the Downfall/Label/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:23:18Z"
     },
     {
       "manga_id": "f940ee67-bcb3-4466-9087-ab158335981b",
@@ -35529,6 +35558,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T08:23:12Z",
+  "updated_at": "2026-12-26T08:24:13Z",
   "home_new_highlight": true
 }
