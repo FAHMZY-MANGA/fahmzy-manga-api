@@ -1,13 +1,18 @@
 {
   "manga_id": "sore-wa-furitsumoru-yuki-no-you-na",
-  "title": "Sore wa, Furitsumoru Yuki no You na.",
+  "title": "Sore wa, Furitsumoru Yuki no You na",
   "folder": "Sore wa, Furitsumoru Yuki no You na",
-  "cover": "api/komik/Sore wa, Furitsumoru Yuki no You na/Label/cover.jpg",
+  "cover": "api/komik/Sore wa, Furitsumoru Yuki no You na/kode/cover.jpg",
   "country_id": "JP",
-  "genres": [],
+  "genres": [
+    "Drama",
+    "Romance",
+    "School Life",
+    "Slice Of Life"
+  ],
   "rating": "8.5",
-  "description": "Baca Sore wa, Furitsumoru Yuki no You na. bahasa Indonesia di FAHMZY.",
-  "total_chapters": 13,
+  "description": "Belum ada isi. \n Belum ada isi.",
+  "total_chapters": 14,
   "chapters": [
     {
       "chapter_id": "https://komiknesia.web.id/sore-wa-furitsumoru-yuki-no-you-na-chapter-1/",
@@ -99,9 +104,26 @@
       "label": "Chapter 7.1",
       "folder": "cp7_1",
       "total_pages": 11
+    },
+    {
+      "chapter_number": 7.2,
+      "label": "Chapter 7.2",
+      "folder": "cp7_2",
+      "chapter_url": "https://komiknesia.web.id/sore-wa-furitsumoru-yuki-no-you-na-chapter-7-2/",
+      "date": "Desember 25, 2026"
     }
   ],
   "sinopsis": "Baca Sore wa, Furitsumoru Yuki no You na. bahasa Indonesia di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manga"
+  "type": "Manga",
+  "slug": "sore-wa-furitsumoru-yuki-no-you-na",
+  "source": "komiknesia",
+  "source_url": "https://komiknesia.web.id/manga/sore-wa-furitsumoru-yuki-no-you-na/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "synopsis": "Belum ada isi. \n Belum ada isi.",
+  "updated_at": "2026-12-26T09:03:49Z",
+  "cover_url": "api/komik/Sore wa, Furitsumoru Yuki no You na/kode/cover.jpg"
 }
