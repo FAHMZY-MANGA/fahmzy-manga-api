@@ -2,7 +2,7 @@
   "manga_id": "43374cc9-4a60-4daf-999d-2cb17222d8cf",
   "title": "The Supreme Prodigy",
   "folder": "The Supreme Prodigy",
-  "cover": "api/komik/The Supreme Prodigy/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795326216651_3jf2lv.jpg",
   "country_id": "CN",
   "genres": [
     "thriller",
@@ -10,7 +10,7 @@
   ],
   "rating": "8.8",
   "description": "Yang Lin memiliki sedikit pengetahuan kultivasi dan beberapa mantra sederhana. Dia sangat kuat, sangat brutal, dan sangat memuaskan! Dia mempermalukan para ahli waris generasi kedua, menginjak-injak harga diri mereka yang kuat, dan secara santai membicarakan kehidupan idealnya. Hal yang lebih mengagumkan lagi adalah fakta bahwa dia merupakan seorang kultivator reinkarnasi! Mari kita saksikan pria reinkarnasi yang sombong dan mencolok ini menjalani kehidupan idealnya dengan cara yang paling memuaskan!",
-  "total_chapters": 25,
+  "total_chapters": 26,
   "chapters": [
     {
       "chapter_id": "68a58ed4-ad4d-4e2b-8889-e4c2407a5e84",
@@ -186,6 +186,15 @@
       "label": "Chapter 25",
       "folder": "cp25",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "01a24235-e807-431d-99dd-dcfdbf99fe67",
+      "chapter_number": 26,
+      "label": "Chapter 26",
+      "folder": "cp26",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T10:49:49Z"
 }
