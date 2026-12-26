@@ -2,11 +2,17 @@
   "manga_id": "the-e-rank-adventurer-mocked-as-the-eternal-herb-picker-is-actually-the-strongest-plant-mage",
   "title": "The E-Rank Adventurer Mocked as the Eternal Herb Picker Is Actually the Strongest Plant Mage",
   "folder": "The E-Rank Adventurer Mocked as the Eternal Herb Picker Is Actually the Strongest Plant Mage",
-  "cover": "api/komik/The E-Rank Adventurer Mocked as the Eternal Herb Picker Is Actually the Strongest Plant Mage/Label/cover.jpg",
+  "cover": "api/komik/The E-Rank Adventurer Mocked as the Eternal Herb Picker Is Actually the Strongest Plant Mage/kode/cover.jpg",
   "country_id": "JP",
-  "genres": [],
+  "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Shounen"
+  ],
   "rating": "8.5",
-  "description": "Baca The E-Rank Adventurer Mocked as the Eternal Herb Picker Is Actually the Strongest Plant Mage bahasa Indonesia di FAHMZY.",
+  "description": "Seorang petualang peringkat E terus diremehkan karena hanya ditugaskan memetik herbal. Bagi orang lain, pekerjaannya terlihat membosankan dan tidak menjanjikan, apalagi ia seolah tidak pernah naik tingkat. Namun, di balik rutinitas tersebut, ia menyimpan kemampuan unik untuk berkomunikasi dengan tumbuhan, mempercepat pertumbuhannya, serta memanfaatkan kekuatan alaminya dalam pertempuran.",
   "total_chapters": 16,
   "chapters": [
     {
@@ -124,5 +130,15 @@
   ],
   "sinopsis": "Baca The E-Rank Adventurer Mocked as the Eternal Herb Picker Is Actually the Strongest Plant Mage bahasa Indonesia di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manga"
+  "type": "Manga",
+  "slug": "the-e-rank-adventurer-mocked-as-the-eternal-herb-picker-is-actually-the-strongest-plant-mage",
+  "source": "komiknesia",
+  "source_url": "https://komiknesia.web.id/manga/the-e-rank-adventurer-mocked-as-the-eternal-herb-picker-is-actually-the-strongest-plant-mage/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "synopsis": "Seorang petualang peringkat E terus diremehkan karena hanya ditugaskan memetik herbal. Bagi orang lain, pekerjaannya terlihat membosankan dan tidak menjanjikan, apalagi ia seolah tidak pernah naik tingkat. Namun, di balik rutinitas tersebut, ia menyimpan kemampuan unik untuk berkomunikasi dengan tumbuhan, mempercepat pertumbuhannya, serta memanfaatkan kekuatan alaminya dalam pertempuran.",
+  "updated_at": "2026-12-26T09:05:37Z",
+  "cover_url": "api/komik/The E-Rank Adventurer Mocked as the Eternal Herb Picker Is Actually the Strongest Plant Mage/kode/cover.jpg"
 }
