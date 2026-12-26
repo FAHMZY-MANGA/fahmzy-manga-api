@@ -1,30 +1,21 @@
 {
-  "manga_id": "c11351a7-3a9e-4e39-9fbb-38bae43364bd",
   "title": "Foresighting Politician The Politician Who Can See the Future",
   "folder": "Foresighting Politician The Politician Who Can See the Future",
-  "cover": "api/komik/Foresighting Politician The Politician Who Can See the Future/Label/cover.jpg",
-  "country_id": "KR",
-  "genres": [
-    "fantasy",
-    "drama"
-  ],
-  "rating": "7",
-  "description": "Lima belas tahun yang lalu, saat melawan pemecatan yang tidak adil, ayahnya mengakhiri hidupnya sendiri di tengah sikap dingin dan tak peduli dari sebuah konglomerat raksasa. Bahkan sebelum keterkejutan itu mereda, adik perempuannya menghilang tanpa jejak. Dihantam tragedi demi tragedi, kedua orang tuanya pun akhirnya meninggal dunia, meninggalkan Do-jun seorang diri. Sejak hari ketika segalanya direnggut darinya, Do-jun hidup hanya untuk dua hal: balas dendam dan kebenaran. Ia menyadari bahwa tanpa berdiri di pusat kekuasaan, ia tak akan bisa mengubah apa pun. Dengan satu tujuan tunggal ‘menjadi seorang politikus’. Ia menahan kesepian selama bertahun-tahun. Akhirnya, pada hari ia menggenggam ijazah kelulusannya, ia bersumpah di hadapan guci abu orang tuanya. “Aku akan menemukan Yuri apa pun yang terjadi, dan membawanya pulang.” “Dan para bajingan itu… akan kubuat mereka menangis dengan air mata darah.” Malam itu juga, Do-jun untuk pertama kalinya mengalami ‘mimpi yang dapat melihat masa depan’ sebuah firasat yang terlalu nyata untuk dianggap sekadar kebetulan. Dan mimpi itu menjadi pertanda jalan politik yang kejam, yang telah ditakdirkan untuk ia lalui.",
-  "total_chapters": 58,
+  "manga_id": "c11351a7-3a9e-4e39-9fbb-38bae43364bd",
   "chapters": [
     {
       "chapter_id": "d050edac-0926-4bea-a13e-87f204af6f56",
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "total_pages": 20
+      "total_pages": 0
     },
     {
       "chapter_id": "846a9ee8-0f24-4317-9be5-0aea2398abf6",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "total_pages": 17
+      "total_pages": 0
     },
     {
       "chapter_id": "d39ed445-a747-4292-9077-c3d7fa8a7f02",
@@ -417,6 +408,17 @@
       "label": "Chapter 58",
       "folder": "cp58",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "28e1804c-765a-4c28-8dff-0186af4ae8e3",
+      "chapter_number": 59,
+      "label": "Chapter 59",
+      "folder": "cp59",
+      "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 59,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1769807544316_pnovx7.jpg"
 }
