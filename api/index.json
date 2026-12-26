@@ -2804,11 +2804,15 @@
       "manga_id": "e1d19a82-31f2-47c3-8937-0de79bc1bec3",
       "title": "Though I’m a Homebody, I Found Myself in a Dark Captive Genre",
       "folder": "Though I’m a Homebody, I Found Myself in a Dark Captive Genre",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1786287516772_mxqq8r.png",
+      "cover": "api/Komik1/Though I’m a Homebody, I Found Myself in a Dark Captive Genre/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Fantasy",
+        "Drama",
+        "Isekai",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 69,
@@ -2818,7 +2822,12 @@
       "kode_dir": "kode",
       "kind": "Manhwa",
       "latest_chapter": 69,
-      "updated_at": "2026-12-26T10:49:49Z"
+      "updated_at": "2026-12-26T17:02:35Z",
+      "slug": "though-im-a-homebody-i-found-myself-in-a-dark-captive-genre",
+      "source_url": "https://s1.shinigami.mx/series/e1d19a82-31f2-47c3-8937-0de79bc1bec3",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Though I’m a Homebody, I Found Myself in a Dark Captive Genre/kode/cover.jpg",
+      "description": "Setelah meninggal karena kerja berlebihan, dia membuka mata dan mendapati dirinya bereinkarnasi ke dunia fantasi hanya untuk berakhir sebagai wakil putri kerajaan yang terlalu banyak bekerja! Tidak makan, tidak tidur, hanya tugas tanpa hent"
     },
     {
       "title": "Ochikobore Datta Ani Ga Jitsuha Saikyou Shijou Saikyou No Yuusha Wa Tensei-shi, Gakuen De Mujikaku Ni Musou Suru",
@@ -19039,7 +19048,7 @@
       "folder": "Trauma Center Trauma Surgeon, Baek Kanghyuk",
       "source": "shinigami",
       "manga_id": "7f0922b4-6f92-410b-a6d2-807ff7175a12",
-      "cover": "https://cdn.shinigami.gg/assets/image/99d7a333-d129-466e-945c-89e92e358e48.jpg",
+      "cover": "api/Komik1/Trauma Center Trauma Surgeon, Baek Kanghyuk/Kode/cover.jpg",
       "total_chapters": 66,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -19048,11 +19057,16 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "drama",
-        "medical"
+        "Drama",
+        "Medical"
       ],
       "latest_chapter": 66,
-      "updated_at": "2026-12-26T06:08:48Z"
+      "updated_at": "2026-12-26T17:02:50Z",
+      "slug": "trauma-center-trauma-surgeon-baek-kanghyuk",
+      "source_url": "https://s1.shinigami.mx/series/7f0922b4-6f92-410b-a6d2-807ff7175a12",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Trauma Center Trauma Surgeon, Baek Kanghyuk/Kode/cover.jpg",
+      "description": "Prequel dari Manhwa Trauma CenterGolden hour yang sudah tamat Pria dengan kemampuan sensorik luar biasa Baek Kanghyeok Setelah kehilangan ayahnya ia bertekad menjadi ahli bedah trauma terbaik dengan ambisinya yang menggebugebu Dengan penamp"
     },
     {
       "manga_id": "38e76ae6-5cbf-4f97-ba8f-508f1e5507bb",
@@ -20309,11 +20323,14 @@
       "manga_id": "00c79a1d-647e-4d15-9758-09c1562b3e7b",
       "title": "One Day, My Sister Died",
       "folder": "One Day, My Sister Died",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1784360493567_fcr7vg.jpg",
+      "cover": "api/komik/One Day, My Sister Died/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Drama",
+        "Mystery",
+        "Josei"
       ],
       "rating": "7",
       "total_chapters": 68,
@@ -20323,7 +20340,12 @@
       "latest_chapter": 68,
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T17:03:18Z",
+      "slug": "one-day-my-sister-died",
+      "source_url": "https://s1.shinigami.mx/series/00c79a1d-647e-4d15-9758-09c1562b3e7b",
+      "status": "Ongoing",
+      "cover_url": "api/komik/One Day, My Sister Died/kode/cover.jpg",
+      "description": "Setelah kakaknya ditemukan tewas sebagai pengantin terbaru seorang pangeran monster yang diasingkan, Louanne ditugaskan untuk menggantikannya dan berharap dapat mengungkap kebenaran. Pangeran tersebut awalnya menolak dirinya, tetapi dengan "
     },
     {
       "manga_id": "e171325b-d137-4c45-9ad6-97a7bc572507",
@@ -20350,7 +20372,7 @@
       "folder": "Uncle Bungeoppang",
       "source": "shinigami",
       "manga_id": "25c4695d-197e-4022-b136-67c3b8a95031",
-      "cover": "https://cdn.shinigami.gg/assets/image/1e8e6252-25dc-48ee-81d6-d131447331ac.jpg",
+      "cover": "api/Komik1/Uncle Bungeoppang/kode/cover.jpg",
       "total_chapters": 69,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -20359,7 +20381,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "latest_chapter": 68,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T17:03:04Z",
+      "slug": "uncle-bungeoppang",
+      "source_url": "https://s1.shinigami.mx/series/25c4695d-197e-4022-b136-67c3b8a95031",
+      "status": "Ongoing",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Drama"
+      ],
+      "cover_url": "api/Komik1/Uncle Bungeoppang/kode/cover.jpg",
+      "description": "Meng Hoseok, seekor harimau yang bermimpi untuk menjual kue-kue manis. Dia pernah menjadi anggota organisasi yang menakutkan, tapi dia telah membersihkan diri dari organisasi tersebut dan memulai bisnisnya sendiri… menjual roti taiyaki! Tap"
     },
     {
       "title": "Limit-Breaking Genius Mage",
@@ -38034,9 +38067,9 @@
     {
       "title": "Tondemo Skill de Isekai Hourou Meshi",
       "folder": "Tondemo Skill de Isekai Hourou Meshi",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "04e89ca9-c390-45cc-989e-770e36638039",
-      "cover": "https://cdn.shinigami.gg/assets/cover/f155850598a4.jpeg",
+      "cover": "api/komik/Tondemo Skill de Isekai Hourou Meshi/Label/cover.jpg",
       "total_chapters": 76,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -38045,13 +38078,20 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "comedy",
-        "slice of life",
-        "action",
-        "adventure",
-        "fantasy",
-        "isekai"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai"
+      ],
+      "slug": "tondemo-skill-de-isekai-hourou-meshi",
+      "source_url": "https://s1.shinigami.mx/series/04e89ca9-c390-45cc-989e-770e36638039",
+      "status": "Ongoing",
+      "latest_chapter": 63.2,
+      "updated_at": "2026-12-26T17:02:06Z",
+      "cover_url": "api/komik/Tondemo Skill de Isekai Hourou Meshi/Label/cover.jpg",
+      "description": "Inti ceritanya memasak di dunia lain Isekai"
     },
     {
       "manga_id": "7216922e-1902-4b57-922f-aa7730aa3671",
@@ -38946,9 +38986,9 @@
     {
       "title": "Surviving with a SSS-Rank Inventory",
       "folder": "Surviving with a SSS-Rank Inventory",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "895d3e83-f2bf-4516-a9c8-e21e6912b20b",
-      "cover": "https://cdn.shinigami.gg/assets/image/3f8e844c-e24d-4326-8da7-4cb64fbd5683.jpg",
+      "cover": "api/komik/Surviving with a SSS-Rank Inventory/Label/cover.jpg",
       "total_chapters": 70,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -38957,10 +38997,17 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "surviving-with-a-sss-rank-inventory",
+      "source_url": "https://s1.shinigami.mx/series/895d3e83-f2bf-4516-a9c8-e21e6912b20b",
+      "status": "Ongoing",
+      "latest_chapter": 70,
+      "updated_at": "2026-12-26T17:04:16Z",
+      "cover_url": "api/komik/Surviving with a SSS-Rank Inventory/Label/cover.jpg",
+      "description": "“Suatu hari, aku menjadi ‘Storage Character’ dalam sebuah game!” Seorang gamer tanpa kehidupan dengan tujuh karakter level maksimalnya terjebak dalam game Virtual Reality (VR) dengan tingkat kesulitan tertinggi. Sial baginya, dia harus terj"
     },
     {
       "title": "Tower Of God Side Story Urek Mazino",
@@ -39054,20 +39101,32 @@
       "manga_id": "b8b7822a-c9b7-4e13-839f-0f082d48ff8f",
       "title": "The Jaegal Clan’s Son-in-Law for a Bowl of Jjajangmyeon",
       "folder": "The Jaegal Clan’s Son-in-Law for a Bowl of Jjajangmyeon",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795780550085_bt2eqi.png",
+      "cover": "api/Komik1/The Jaegal Clan’s Son-in-Law for a Bowl of Jjajangmyeon/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Seinen",
+        "Harem",
+        "Historical"
       ],
       "rating": "7.5",
       "total_chapters": 69,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 69,
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-jaegal-clans-son-in-law-for-a-bowl-of-jjajangmyeon",
+      "source_url": "https://s1.shinigami.mx/series/b8b7822a-c9b7-4e13-839f-0f082d48ff8f",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T17:04:01Z",
+      "cover_url": "api/Komik1/The Jaegal Clan’s Son-in-Law for a Bowl of Jjajangmyeon/kode/cover.jpg",
+      "description": "Berbekal impian menjadi koki masakan Tiongkok yang tiada duanya, sang tokoh utama tiba-tiba dan secara misterius berpindah ke masa Dinasti Song di Tiongkok! Namun, saat terbangun, ia mendapati dirinya sama sekali tidak memiliki kemampuan be"
     },
     {
       "title": "After Transmigrating into the Cyberpunk Game, I Defeated the BOSS and Successfully Rose to the Top",
@@ -39223,20 +39282,32 @@
       "manga_id": "6fb15741-a691-4575-a620-aa5b2cdafaeb",
       "title": "Welcome to the Rose Mansion",
       "folder": "Welcome to the Rose Mansion",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787069496231_v1nf9o.jpg",
+      "cover": "api/Komik1/Welcome to the Rose Mansion/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Drama",
+        "Horror",
+        "Supernatural",
+        "Historical",
+        "Mystery",
+        "Josei"
       ],
       "rating": "7",
       "total_chapters": 68,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "latest_chapter": 68
+      "latest_chapter": 68,
+      "slug": "welcome-to-the-rose-mansion",
+      "source_url": "https://s1.shinigami.mx/series/6fb15741-a691-4575-a620-aa5b2cdafaeb",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T17:03:32Z",
+      "cover_url": "api/Komik1/Welcome to the Rose Mansion/kode/cover.jpg",
+      "description": "Selamat datang di Rumah Besar Mawar. Surat ini ditulis untuk membantu Anda menjalani kehidupan yang aman dan damai di rumah besar ini selama tahun mendatang. Mohon luangkan waktu untuk memahami sepenuhnya peraturan berikut sesegera mungkin,"
     },
     {
       "title": "A Thousand Faces",
@@ -39374,9 +39445,9 @@
     {
       "title": "The Villain of the Octagon",
       "folder": "The Villain of the Octagon",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "1902655d-b347-4359-9483-b66e2f9bda94",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771066817084_hkvtrr.jpg",
+      "cover": "api/Komik1/The Villain of the Octagon/Kode/cover.jpg",
       "total_chapters": 66,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -39386,12 +39457,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "sports",
-        "action",
-        "martial arts",
-        "drama",
-        "seinen"
-      ]
+        "Sports",
+        "Action",
+        "Martial Arts",
+        "Drama",
+        "Seinen"
+      ],
+      "slug": "the-villain-of-the-octagon",
+      "source_url": "https://s1.shinigami.mx/series/1902655d-b347-4359-9483-b66e2f9bda94",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T17:03:47Z",
+      "cover_url": "api/Komik1/The Villain of the Octagon/Kode/cover.jpg",
+      "description": "Setelah ledakan amarah yang hebat di pertandingan pertamanya, seorang petarung MMA amatir yang dihantui mimpi tentang kehidupan masa lalunya sebagai gladiator ditawari kesempatan untuk menjadi petarung profesional, jika ia berhasil bertahan"
     },
     {
       "title": "Dear Anonymous Sponsor",
@@ -40186,19 +40263,28 @@
       "manga_id": "bf82dd69-459b-4eb4-be07-708e270d5d0b",
       "title": "The Emperor Is Annoyed by the Maid",
       "folder": "The Emperor Is Annoyed by the Maid",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789212976962_9h8z8n.jpg",
+      "cover": "api/komik/The Emperor Is Annoyed by the Maid/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Fantasy",
+        "Shoujo"
       ],
       "rating": "7",
-      "total_chapters": 64,
-      "source": "Komik1",
+      "total_chapters": 65,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-emperor-is-annoyed-by-the-maid",
+      "source_url": "https://s1.shinigami.mx/series/bf82dd69-459b-4eb4-be07-708e270d5d0b",
+      "status": "Ongoing",
+      "latest_chapter": 65,
+      "updated_at": "2026-12-26T17:02:20Z",
+      "cover_url": "api/komik/The Emperor Is Annoyed by the Maid/Label/cover.jpg",
+      "description": "Seorang kaisar muda yang rupawan dan penuh wibawa—Klaiden A. Rokarso. Di hadapan paras dan karismanya yang memikat, semua orang kehilangan akal sehat… Semua orang, kecuali satu sosok. Seorang pelayan wanita yang tetap tenang dan sama sekali"
     },
     {
       "title": "Heir Of Mythical Heroes",
@@ -88301,5 +88387,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T17:01:52Z"
+  "updated_at": "2026-12-26T17:04:48Z"
 }
