@@ -19072,7 +19072,7 @@
       "folder": "The Demon Slayer’s Restaurant",
       "source": "shinigami",
       "manga_id": "c6082f01-2ce9-4595-bbe1-b4be67843f16",
-      "cover": "https://cdn.shinigami.gg/assets/image/06b96afd-7680-43d2-a966-b07579792ab2.jpg",
+      "cover": "api/Komik1/The Demon Slayer’s Restaurant/Kode/cover.jpg",
       "total_chapters": 87,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -19081,14 +19081,19 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "slice of life",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "isekai"
+        "Slice Of Life",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Isekai"
       ],
       "latest_chapter": 87,
-      "updated_at": "2026-12-26T06:08:48Z"
+      "updated_at": "2026-12-26T14:28:59Z",
+      "slug": "the-demon-slayers-restaurant",
+      "source_url": "https://s1.shinigami.mx/series/c6082f01-2ce9-4595-bbe1-b4be67843f16",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Demon Slayer’s Restaurant/Kode/cover.jpg",
+      "description": "Pria terkuat Kang Chulho yang pernah mengalahkan raja iblis di dunia lain kembali ke Bumi setelah 30 tahun Namun Bumi kini telah berubah drastis Chulho yang merasa lelah dengan pertarungan terusmenerus memutuskan untuk meninggalkan kehidupa"
     },
     {
       "title": "Surviving as a PD Idol",
@@ -23426,11 +23431,11 @@
     {
       "title": "Executioner",
       "folder": "Executioner",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "d2908410-e359-4eab-b460-ca7c976b98c2",
-      "cover": "https://cdn.shinigami.gg/assets/cover/824f66879194.jpeg",
+      "cover": "api/komik/Executioner/Kode/cover.jpg",
       "total_chapters": 85,
-      "updated_at": "2026-12-18T19:21:01Z",
+      "updated_at": "2026-12-26T14:29:48Z",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 86,
@@ -23439,12 +23444,17 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "crime"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Crime"
+      ],
+      "slug": "executioner",
+      "source_url": "https://s1.shinigami.mx/series/d2908410-e359-4eab-b460-ca7c976b98c2",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Executioner/Kode/cover.jpg",
+      "description": "Villain orangorang yang tidak dieksekusi mati namun dipenjara saat aku masih seorang Hero Sekarang sebagai seorang sipir aku akan mengeksekusi mereka dengan tanganku sendiri"
     },
     {
       "title": "The Demon King Overrun By Heroes",
@@ -35497,9 +35507,9 @@
     {
       "title": "Trait Hoarder",
       "folder": "Trait Hoarder",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "7747449c-feb6-45fe-a6d2-6728ba79f599",
-      "cover": "https://cdn.shinigami.gg/assets/cover/c4d240a116a7.jpeg",
+      "cover": "api/komik/Trait Hoarder/Label/cover.jpg",
       "total_chapters": 88,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -35508,37 +35518,57 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "trait-hoarder",
+      "source_url": "https://s1.shinigami.mx/series/7747449c-feb6-45fe-a6d2-6728ba79f599",
+      "status": "Ongoing",
+      "latest_chapter": 88,
+      "updated_at": "2026-12-26T14:28:10Z",
+      "cover_url": "api/komik/Trait Hoarder/Label/cover.jpg",
+      "description": "Dari studio yang membawakan Return of the Mount Hua Sect kepada para pembaca Kim Joonsoo ranker freetoplay di sebuah game HP Arcane Seoul tibatiba ditarik menjadi karakter tutorial Warrior Kim Dia harus bertahan hidup sebagai karakter dasar"
     },
     {
       "manga_id": "e244efb4-a443-45a6-a211-9301fd8fa9ec",
       "title": "The Immortal as a Slave, the God as a Servant, the Emperor’s Watchdog",
       "folder": "The Immortal as a Slave, the God as a Servant, the Emperor’s Watchdog",
-      "cover": "https://cdn.shinigami.gg/assets/image/45f2d406-bffa-4897-bd50-3979d96412b6.jpg",
+      "cover": "api/komik/The Immortal as a Slave, the God as a Servant, the Emperor’s Watchdog/Label/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Shounen",
+        "Shoujo",
+        "Historical"
       ],
       "rating": "7.5",
       "total_chapters": 87,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "the-immortal-as-a-slave-the-god-as-a-servant-the-emperors-watchdog",
+      "source_url": "https://s1.shinigami.mx/series/e244efb4-a443-45a6-a211-9301fd8fa9ec",
+      "status": "Ongoing",
+      "latest_chapter": 87,
+      "updated_at": "2026-12-26T14:29:16Z",
+      "cover_url": "api/komik/The Immortal as a Slave, the God as a Servant, the Emperor’s Watchdog/Label/cover.jpg",
+      "description": "Penguasa Istana Tianli, Li Tianyuan, sebagai pemegang kendali, tak segan-segan memikul semua dendam dan kebencian, memimpin orang-orang Istana Tianli untuk melawan takdir, dengan visi membangun dunia yang setara, merasakan penderitaan penuh"
     },
     {
       "title": "King MMA",
       "folder": "King MMA",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "d23a65d5-0a63-4f15-904a-879480880e72",
-      "cover": "https://cdn.shinigami.gg/assets/cover/9bd320ddd2a1.png",
+      "cover": "api/komik/King MMA/Kode/cover.jpg",
       "total_chapters": 87,
       "base": "komik",
       "bucket": "komik",
@@ -35548,18 +35578,24 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "sports",
-        "action",
-        "drama",
-        "shounen"
-      ]
+        "Sports",
+        "Action",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "king-mma",
+      "source_url": "https://s1.shinigami.mx/series/d23a65d5-0a63-4f15-904a-879480880e72",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:28:26Z",
+      "cover_url": "api/komik/King MMA/Kode/cover.jpg",
+      "description": "Penaklukan MMA yang mendebarkan dari seorang petarung jenius pemula Wheesung yang merupakan olahragawan menjanjikan dengan rasa alami bergerak berhenti berolahraga di sekolah menengah karena cedera dan menjalani kehidupan paruh waktu Sement"
     },
     {
       "title": "Level-Up Doctor",
       "folder": "Level-Up Doctor",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "eef09c14-2864-4b22-876a-4be00c90384e",
-      "cover": "https://cdn.shinigami.gg/assets/cover/6c9cff6c0409.jpeg",
+      "cover": "api/komik/Level-Up Doctor/Kode/cover.jpg",
       "total_chapters": 87,
       "base": "komik",
       "bucket": "komik",
@@ -35568,13 +35604,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "slice of life",
-        "action",
-        "fantasy",
-        "drama",
-        "medical"
+        "Slice Of Life",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Medical"
       ],
-      "latest_chapter": 87
+      "latest_chapter": 87,
+      "slug": "level-up-doctor",
+      "source_url": "https://s1.shinigami.mx/series/eef09c14-2864-4b22-876a-4be00c90384e",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:28:44Z",
+      "cover_url": "api/komik/Level-Up Doctor/Kode/cover.jpg",
+      "description": "Tumbuh sebagai yatim piatu Jeong HeJin tidak membuka hatinya kepada siapa pun Setelah memberikan segalanya untuk menjadi ahli bedah kardiotoraks ia mengalami kecelakaan yang tidak menguntungkan setelah itu ia bangun bukan sebagai Jeon HeJin"
     },
     {
       "title": "Road to Stardom",
@@ -35600,9 +35642,9 @@
     {
       "title": "The Youngest Son Of The Eunhae Merchant Group",
       "folder": "The Youngest Son Of The Eunhae Merchant Group",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "19fba4b4-98fd-48e1-9672-a4a7d3cd7dc9",
-      "cover": "https://cdn.shinigami.gg/assets/image/2e6a4da7-957f-41e5-88e8-3412b33223f0.jpg",
+      "cover": "api/Komik1/The Youngest Son Of The Eunhae Merchant Group/Kode/cover.jpg",
       "total_chapters": 87,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -35611,13 +35653,19 @@
       "rating": "7.4",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "martial arts",
-        "drama",
-        "historical",
-        "wuxia"
+        "Action",
+        "Martial Arts",
+        "Drama",
+        "Historical",
+        "Wuxia"
       ],
-      "latest_chapter": 87
+      "latest_chapter": 87,
+      "slug": "the-youngest-son-of-the-eunhae-merchant-group",
+      "source_url": "https://s1.shinigami.mx/series/19fba4b4-98fd-48e1-9672-a4a7d3cd7dc9",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:29:31Z",
+      "cover_url": "api/Komik1/The Youngest Son Of The Eunhae Merchant Group/Kode/cover.jpg",
+      "description": "\\[Dari studio yang mengerjakan Solo Leveling bersama Redice Studio! Dan juga Martial God Regressed to Level 2] Putra bungsu dari Grup Dagang Eunhae, Eun Seoho, terlahir dengan bakat dalam bidang bisnis.. \"Bagaimana mungkin Aliansi Murim mel"
     },
     {
       "title": "Kage No Jitsuryokusha Ni Naritakute",
@@ -35869,7 +35917,7 @@
     {
       "title": "Moon-Shadow Sword Emperor",
       "folder": "Moon-Shadow Sword Emperor",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "1b534263-f63f-48e2-9668-13a273e7e7f2",
       "cover": "api/komik/Moon-Shadow Sword Emperor/Label/cover.jpg",
       "total_chapters": 85,
@@ -35880,18 +35928,25 @@
       "rating": "8.4",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "historical"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Historical"
+      ],
+      "slug": "moon-shadow-sword-emperor",
+      "source_url": "https://s1.shinigami.mx/series/1b534263-f63f-48e2-9668-13a273e7e7f2",
+      "status": "Ongoing",
+      "latest_chapter": 85,
+      "updated_at": "2026-12-26T14:30:02Z",
+      "cover_url": "api/komik/Moon-Shadow Sword Emperor/Label/cover.jpg",
+      "description": "Jujur Sungguh hidup yang malang Walau dia telah menjadi murid dari Heavenly Demon di tengahtengah Sekte Demonic yang penuh dengan perselisihan Yeon SoWoon dikhianati oleh saudara seperguruannya dan mencapai ajalnya Namun Saat dia bangun dia"
     },
     {
       "title": "My Civil Servant Life Reborn in the Strange World",
       "folder": "My Civil Servant Life Reborn in the Strange World",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "12b93191-22d5-49db-b641-3b726f218fb5",
       "cover": "api/komik/My Civil Servant Life Reborn in the Strange World/Label/cover.jpg",
       "total_chapters": 85,
@@ -35902,21 +35957,28 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "isekai",
-        "historical"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai",
+        "Historical"
+      ],
+      "slug": "my-civil-servant-life-reborn-in-the-strange-world",
+      "source_url": "https://s1.shinigami.mx/series/12b93191-22d5-49db-b641-3b726f218fb5",
+      "status": "Ongoing",
+      "latest_chapter": 84,
+      "updated_at": "2026-12-26T14:30:18Z",
+      "cover_url": "api/komik/My Civil Servant Life Reborn in the Strange World/Label/cover.jpg",
+      "description": "Denburg Blade putra dari kepala ras petarung legendaris menjalani kehidupan seharihari yang tidak manusiawi Aku harus meninggalkan tempat yang jauh dari kata damai ini Dia kemudian memutuskan untuk menjadi seorang pegawai negeri kekaisaran "
     },
     {
       "title": "The Mad Dog Of The Duke’s Estate",
       "folder": "The Mad Dog Of The Duke’s Estate",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d09ef88a-65c5-461c-9c73-84d3c16231b9",
-      "cover": "https://cdn.shinigami.gg/assets/image/f725c373-16a7-46d4-9103-c765c747363d.jpg",
+      "cover": "api/komik/The Mad Dog Of The Duke’s Estate/Label/cover.jpg",
       "total_chapters": 85,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -35925,12 +35987,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "the-mad-dog-of-the-dukes-estate",
+      "source_url": "https://s1.shinigami.mx/series/d09ef88a-65c5-461c-9c73-84d3c16231b9",
+      "status": "Ongoing",
+      "latest_chapter": 85,
+      "updated_at": "2026-12-26T14:30:33Z",
+      "cover_url": "api/komik/The Mad Dog Of The Duke’s Estate/Label/cover.jpg",
+      "description": "“Aku hidup seperti anjing dengan kalung. Tapi di kehidupan ini, aku akan hidup sebagai anjing gila.” Demi raja yang diliputi kegilaan, aku menghunus pedang. Dan pada akhirnya mati di tangan sahabatku sendiri. Lalu ketika membuka mata.. Aku "
     },
     {
       "title": "The World’s Best Sect of Dependency",
@@ -53214,5 +53283,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T14:27:57Z"
+  "updated_at": "2026-12-26T14:30:43Z"
 }
