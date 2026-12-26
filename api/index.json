@@ -19364,16 +19364,27 @@
       "folder": "My Healing Skill Can Copy Anything, so I Conquered the Abyss",
       "source": "shinigami",
       "manga_id": "8a049260-17f3-41a4-b7a6-9168084a5ed5",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789212856188_jck9mq.webp",
+      "cover": "api/komik/My Healing Skill Can Copy Anything, so I Conquered the Abyss/kode/cover.jpg",
       "total_chapters": 39,
-      "updated_at": "2026-12-26T06:08:48Z",
+      "updated_at": "2026-12-26T15:18:01Z",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "country_id": "CN",
       "rating": "7",
       "kind": "Manhua",
-      "latest_chapter": 38
+      "latest_chapter": 38,
+      "slug": "my-healing-skill-can-copy-anything-so-i-conquered-the-abyss",
+      "source_url": "https://s1.shinigami.mx/series/8a049260-17f3-41a4-b7a6-9168084a5ed5",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen"
+      ],
+      "cover_url": "api/komik/My Healing Skill Can Copy Anything, so I Conquered the Abyss/kode/cover.jpg",
+      "description": "Di dunia tempat orang-orang membangkitkan kelas profesional demi melawan invasi monster dan menjelajahi The Abyss yang berbahaya, Lin Ye diberi kesempatan kedua setelah kehidupan sebelumnya yang dipenuhi penyesalan. Bertekad untuk tidak men"
     },
     {
       "title": "Wall Street Genius’s Time-Limited Investment Method",
@@ -20920,7 +20931,7 @@
       "folder": "This Assassin is a Son-in-Law",
       "source": "shinigami",
       "manga_id": "17d2e230-e887-481a-8cdd-16e2904702a1",
-      "cover": "https://assets.shngm.id/thumbnail/cover/banner_1778653739316_4rmykl.webp",
+      "cover": "api/Komik1/This Assassin is a Son-in-Law/kode/cover.jpg",
       "total_chapters": 38,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -20929,7 +20940,17 @@
       "country_id": "CN",
       "rating": "7",
       "kind": "Manhua",
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T15:18:48Z",
+      "slug": "this-assassin-is-a-son-in-law",
+      "source_url": "https://s1.shinigami.mx/series/17d2e230-e887-481a-8cdd-16e2904702a1",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Drama",
+        "Shounen"
+      ],
+      "cover_url": "api/Komik1/This Assassin is a Son-in-Law/kode/cover.jpg",
+      "description": "Di dunia gelap, dia adalah Assassin King — pemimpin dari organisasi wolf, dikenal sebagai “Wolf King.” karena gagal dalam sebuah misi, dia terluka parah dan kembali ke Huaxia. Demi mengungkap kebenaran di balik masa lalu orang tuanya serta "
     },
     {
       "manga_id": "1bbc48a8-27b9-4389-be1c-30399d666003",
@@ -23369,11 +23390,11 @@
     {
       "title": "The Lord Who Levels Up By Devouring",
       "folder": "The Lord Who Levels Up By Devouring",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "476ddad8-17b1-45de-bd80-2ff491e96e3e",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795923323146_yt87js.jpg",
+      "cover": "api/Komik1/The Lord Who Levels Up By Devouring/Kode/cover.jpg",
       "total_chapters": 37,
-      "updated_at": "2026-12-21T17:17:21Z",
+      "updated_at": "2026-12-26T15:19:33Z",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -23381,13 +23402,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama"
       ],
-      "latest_chapter": 37
+      "latest_chapter": 37,
+      "slug": "the-lord-who-levels-up-by-devouring",
+      "source_url": "https://s1.shinigami.mx/series/476ddad8-17b1-45de-bd80-2ff491e96e3e",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Lord Who Levels Up By Devouring/Kode/cover.jpg",
+      "description": "Disaat keputusasaan : benua itu telah dihancurkan oleh sang Kaisar, bahkan Pasukan Sekutu sebagai harapan terakhir telah menderita kekalahan telak. \"Ad, ini perintah. Serap jantungku.\" \\[Predation] sebuah kemampuan yang melahap bakat dan ke"
     },
     {
       "title": "The Third Generation Of Chaebols That Dominate",
@@ -23534,11 +23560,11 @@
     {
       "title": "Fight Delivery",
       "folder": "Fight Delivery",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "c3a139bc-1391-4c90-8332-95be32f6ce47",
       "cover": "api/komik/Fight Delivery/Label/cover.jpg",
       "total_chapters": 37,
-      "updated_at": "2026-12-19T15:15:48Z",
+      "updated_at": "2026-12-26T15:19:22Z",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -23546,10 +23572,16 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "school life",
-        "shounen"
-      ]
+        "Action",
+        "School Life",
+        "Shounen"
+      ],
+      "slug": "fight-delivery",
+      "source_url": "https://s1.shinigami.mx/series/c3a139bc-1391-4c90-8332-95be32f6ce47",
+      "status": "Ongoing",
+      "latest_chapter": 37,
+      "cover_url": "api/komik/Fight Delivery/Label/cover.jpg",
+      "description": "“Permisi, paket datang\\~” Lee Sang, seorang siswa SMA yang sudah dua tahun menjadi kurir sekaligus ahli dalam “pengantaran bertarung”. Suatu hari, ia menerima tawaran pekerjaan dengan bayaran yang sangat besar, tapi… sosok pemiliknya (sang "
     },
     {
       "manga_id": "57c40a20-fdf0-4813-ad5b-b752e009d6c2",
@@ -45192,9 +45224,9 @@
     {
       "title": "Master Of The Martial Arts Library",
       "folder": "Master Of The Martial Arts Library",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "43c03cdf-83a1-4ac0-a991-1db52aa6b003",
-      "cover": "https://cdn.shinigami.gg/assets/cover/48b59ae9a917.jpeg",
+      "cover": "api/komik/Master Of The Martial Arts Library/Kode/cover.jpg",
       "total_chapters": 39,
       "base": "komik",
       "bucket": "komik",
@@ -45204,12 +45236,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "historical"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Historical"
+      ],
+      "slug": "master-of-the-martial-arts-library",
+      "source_url": "https://s1.shinigami.mx/series/43c03cdf-83a1-4ac0-a991-1db52aa6b003",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:17:49Z",
+      "cover_url": "api/komik/Master Of The Martial Arts Library/Kode/cover.jpg",
+      "description": "Ha Sochan bajingan dari keluarga Ha menjalani kehidupan yang penuh keputusasaan Meskipun dia mendedikasikan hidupnya untuk pelatihan satusatunya hal yang dia terima adalah tawa dan dantian yang hancur Lalu datanglah keajaiban Selamat telah "
     },
     {
       "manga_id": "c1893af2-6179-4a76-9633-38dd1555f556",
@@ -46744,9 +46782,9 @@
     {
       "title": "Sword God Dragon",
       "folder": "Sword God Dragon",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "098688e5-69a7-4e7a-ba7e-b44ef6eaab89",
-      "cover": "https://cdn.shinigami.gg/assets/image/16fdc015-4860-4f97-848f-a978930b5b82.jpg",
+      "cover": "api/komik/Sword God Dragon/Label/cover.jpg",
       "total_chapters": 39,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -46755,13 +46793,20 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "seinen",
-        "historical"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Seinen",
+        "Historical"
+      ],
+      "slug": "sword-god-dragon",
+      "source_url": "https://s1.shinigami.mx/series/098688e5-69a7-4e7a-ba7e-b44ef6eaab89",
+      "status": "Ongoing",
+      "latest_chapter": 39,
+      "updated_at": "2026-12-26T15:18:12Z",
+      "cover_url": "api/komik/Sword God Dragon/Label/cover.jpg",
+      "description": "Bagi seniman bela diri, dia dikenal sebagai Sword Calamity atau Sword Monster, tapi bagi rakyat biasa, dia adalah pahlawan. Sekitar tiga puluh tahun yang lalu, Junghyun, monster terkuat dan paling ditakuti dalam sejarah Sekte Wudang, tiba-t"
     },
     {
       "title": "The Chosen SSS-Rank",
@@ -46786,9 +46831,9 @@
     {
       "title": "The Immortal Genius Spearman",
       "folder": "The Immortal Genius Spearman",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "59a06700-0107-41b3-84d7-d158e91c91fa",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795908578744_mojvmx.jpg",
+      "cover": "api/Komik1/The Immortal Genius Spearman/Kode/cover.jpg",
       "total_chapters": 39,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -46798,10 +46843,16 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "slug": "the-immortal-genius-spearman",
+      "source_url": "https://s1.shinigami.mx/series/59a06700-0107-41b3-84d7-d158e91c91fa",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:18:23Z",
+      "cover_url": "api/Komik1/The Immortal Genius Spearman/Kode/cover.jpg",
+      "description": "\"Dalam hidup ini, aku akan mendominasi medan perang.\" Damian, seorang centurion dari Unit Hukuman Kerajaan Barok. \"Sialan.\" Hanya sekali saja. Seandainya aku diberi satu kesempatan lagi... \"Aku benar-benar akan mendominasi medan perang bers"
     },
     {
       "title": "The Top Healer of the Offensive Magic Academy",
@@ -46885,19 +46936,32 @@
       "manga_id": "742d9721-7cb4-4cce-8aac-83e1ef3c9ab9",
       "title": "Zodiac Girl",
       "folder": "Zodiac Girl",
-      "cover": "https://cdn.shinigami.gg/assets/image/ba368de1-e495-4747-b66f-424cb74fafdc.jpg",
+      "cover": "api/komik/Zodiac Girl/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Supernatural"
       ],
       "rating": "7.5",
       "total_chapters": 38,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "zodiac-girl",
+      "source_url": "https://s1.shinigami.mx/series/742d9721-7cb4-4cce-8aac-83e1ef3c9ab9",
+      "status": "Ongoing",
+      "latest_chapter": 36,
+      "updated_at": "2026-12-26T15:19:12Z",
+      "cover_url": "api/komik/Zodiac Girl/Label/cover.jpg",
+      "description": "ee Wuju tidak pernah menyangka hidupnya akan berubah secepat ini. Awalnya hanya siswa SMA biasa, kini ia ditunjuk menjadi wasit dalam turnamen rahasia para Dewa Zodiak. Gara-gara seekor kucing aneh, dua belas gadis berkekuatan dewa turun ke"
     },
     {
       "manga_id": "361235a6-c79e-4b28-9675-786b10887be9",
@@ -47001,9 +47065,9 @@
     {
       "title": "The Heavenly Demon’s Descendant",
       "folder": "The Heavenly Demon’s Descendant",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "1a4d487b-b668-4243-bbc7-cde04ca526e3",
-      "cover": "https://cdn.shinigami.gg/assets/cover/184bfea49797.jpeg",
+      "cover": "api/komik/The Heavenly Demon’s Descendant/Label/cover.jpg",
       "total_chapters": 38,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -47012,20 +47076,27 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "wuxia"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Wuxia"
+      ],
+      "slug": "the-heavenly-demons-descendant",
+      "source_url": "https://s1.shinigami.mx/series/1a4d487b-b668-4243-bbc7-cde04ca526e3",
+      "status": "Ongoing",
+      "latest_chapter": 38,
+      "updated_at": "2026-12-26T15:18:36Z",
+      "cover_url": "api/komik/The Heavenly Demon’s Descendant/Label/cover.jpg",
+      "description": "Dari Penulis dan Studio yang mengerjakan I Obtained a Mythic Item dan The TerminallyIll Genius Dark Knight Jin Suho kehilangan ibunya saat masih kecil dan memutuskan untuk menjadi hunter sembari membalaskan dendam ibunya Dia mempertaruhkan "
     },
     {
       "title": "World's Strongest Survivor",
       "folder": "World's Strongest Survivor",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "983d3738-d8a1-45d0-987d-0f2458036193",
-      "cover": "https://cdn.shinigami.gg/assets/image/ec94a7d3-2bf5-4019-b4c6-423d118f3ece.jpg",
+      "cover": "api/Komik1/World's Strongest Survivor/Kode/cover.jpg",
       "total_chapters": 38,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -47034,15 +47105,21 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "supernatural",
-        "sci-fi"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Sci-Fi"
       ],
-      "latest_chapter": 38
+      "latest_chapter": 38,
+      "slug": "worlds-strongest-survivor",
+      "source_url": "https://s1.shinigami.mx/series/983d3738-d8a1-45d0-987d-0f2458036193",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:18:59Z",
+      "cover_url": "api/Komik1/World's Strongest Survivor/Kode/cover.jpg",
+      "description": "Dari Studio yang membawakan <Talent-Swallowing Magician> \"Yang bertahan hidup bukanlah yang terkuat. Yang bertahan hidup adalah yang terkuat.\" Setelah keluar dari militer, Jin Seowoon tidak melakukan apa-apa selain bermain game seperti pecu"
     },
     {
       "folder": "The Villainess Wants to Enjoy a Carefree Married Life in a Former Enemy Country in Her Seventh Loop!",
@@ -55297,5 +55374,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:17:39Z"
+  "updated_at": "2026-12-26T15:19:46Z"
 }
