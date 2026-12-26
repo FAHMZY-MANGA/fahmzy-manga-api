@@ -255,6 +255,16 @@ def extract_shini_cover(item):
             return v
     return ""
 
+
+# --- LUACOMIC.ORG AUTO-SYNC INTEGRATION ---
+LUACOMIC_SLUGS = [
+    "dreaming-freedom",
+]
+try:
+    from luacomic_scraper import fetch_series_latest_chapters as _lc_chapters, fetch_chapter_pages as _lc_pages
+except Exception:
+    _lc_chapters = _lc_pages = None
+
 def search_shinigami_manga(title):
     t_clean = clean_title(title)
     t_slug = slugify(t_clean)
@@ -728,6 +738,19 @@ def main():
 
     # === TAHAP B: Feed terbaru Komiknesia (update existing + auto-add baru) ===
     print("\n=== TAHAP B: CEK UPDATE & KOMIK BARU KOMIKNESIA ===", flush=True)
+    # --- AUTO SYNC LUACOMIC.ORG ---
+    if _lc_chapters and _lc_pages and LUACOMIC_SLUGS:
+        print(f"[luacomic] Memeriksa {len(LUACOMIC_SLUGS)} slug ...", flush=True)
+        for _lc_slug in LUACOMIC_SLUGS:
+            try:
+                _chs = _lc_chapters(_lc_slug)
+                print(f"  [luacomic] {_lc_slug}: {len(_chs)} chapter terbaru", flush=True)
+                if _chs:
+                    _p0 = _lc_pages(_chs[0]["chapter_url"], _lc_slug)
+                    print(f"    -> Ch.{_chs[0]['chapter_number']}: {len(_p0)} panel siap", flush=True)
+            except Exception as _lc_e:
+                print(f"  [luacomic] {_lc_slug} ERR: {_lc_e}", flush=True)
+
     for row in discover_latest_komiknesia():
         try:
             k = slug_map.get(row["slug"]) or slug_map.get(slugify(row["title"]))
