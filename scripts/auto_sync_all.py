@@ -257,6 +257,28 @@ def extract_shini_cover(item):
 
 
 # --- LUACOMIC.ORG AUTO-SYNC INTEGRATION ---
+
+def _pick_sharded_bucket(index_items, max_per_bucket=1000):
+    """Pilih bucket komik yang masih < 1000 judul; kalau penuh lanjut ke komik1, komik2, komik3, dst."""
+    counts = {}
+    for it in (index_items or []):
+        if not isinstance(it, dict):
+            continue
+        b = str(it.get("bucket") or it.get("base") or "komik").strip()
+        if b:
+            counts[b.lower()] = counts.get(b.lower(), 0) + 1
+    if counts.get("komik", 0) < max_per_bucket:
+        return "komik"
+    n = 1
+    while True:
+        cand = f"komik{n}"
+        if counts.get(cand, 0) < max_per_bucket:
+            return cand
+        n += 1
+
+def _lc_norm_key(s):
+    return re.sub(r"[^a-z0-9]+", "", str(s or "").lower())
+
 LUACOMIC_SLUGS = [
     "dreaming-freedom",
 ]
@@ -741,31 +763,75 @@ def main():
     # --- AUTO SYNC LUACOMIC.ORG ---
     if _lc_chapters and _lc_pages and LUACOMIC_SLUGS:
         print(f"[luacomic] Memeriksa {len(LUACOMIC_SLUGS)} slug ...", flush=True)
-        # Kumpulkan slug/judul yang sudah ada di api/index.json agar tidak duplikat
-        _lc_existing = set()
-        try:
-            _lc_items = (index_data.get('items') if isinstance(index_data, dict) else index_data) if 'index_data' in locals() else []
-            for _it in (_lc_items or []):
-                if isinstance(_it, dict):
-                    for _k in ('slug', 'folder', 'title'):
-                        _v = str(_it.get(_k) or '').strip()
-                        if _v:
-                            _lc_existing.add(slugify(_v) if 'slugify' in globals() else _v.lower())
-        except Exception:
-            pass
+        _lc_index_obj = locals().get("index_data")
+        if _lc_index_obj is None and "items" in locals() and isinstance(locals().get("items"), list):
+            _lc_index_obj = locals().get("items")
+        if _lc_index_obj is None and "Path" in globals() and Path("api/index.json").exists():
+            try:
+                _lc_index_obj = json.loads(Path("api/index.json").read_text(encoding="utf-8"))
+            except Exception:
+                _lc_index_obj = []
+        _lc_items = _lc_index_obj.get("items") if isinstance(_lc_index_obj, dict) else (_lc_index_obj or [])
+        _lc_by_key = {}
+        for _it in (_lc_items or []):
+            if isinstance(_it, dict):
+                for _k in ("slug", "folder", "title"):
+                    _nk = _lc_norm_key(_it.get(_k))
+                    if _nk and _nk not in _lc_by_key:
+                        _lc_by_key[_nk] = _it
         for _lc_slug in LUACOMIC_SLUGS:
-            if _lc_slug.lower() in _lc_existing or _lc_slug.replace('-', ' ').lower() in _lc_existing:
-                print(f'  [luacomic] {_lc_slug}: skip (sudah ada di index.json)', flush=True)
+            _nk_slug = _lc_norm_key(_lc_slug)
+            _hit = _lc_by_key.get(_nk_slug)
+            if _hit and str(_hit.get("source") or "").lower() != "luacomic":
+                print(f"  [luacomic] {_lc_slug}: skip (sudah ada dari sumber={_hit.get('source')})", flush=True)
                 continue
             try:
                 _chs = _lc_chapters(_lc_slug)
-                print(f"  [luacomic] {_lc_slug}: {len(_chs)} chapter terbaru", flush=True)
-                if _chs:
-                    _p0 = _lc_pages(_chs[0]["chapter_url"], _lc_slug)
-                    print(f"    -> Ch.{_chs[0]['chapter_number']}: {len(_p0)} panel siap", flush=True)
+                if not _chs:
+                    print(f"  [luacomic] {_lc_slug}: 0 chapter terbaca", flush=True)
+                    continue
+                if _hit:
+                    _bkt = str(_hit.get("bucket") or _hit.get("base") or "komik").strip()
+                    _fld = str(_hit.get("folder") or _hit.get("title") or _lc_slug).strip()
+                    _kd = str(_hit.get("kode_dir") or "kode").strip()
+                else:
+                    _bkt = _pick_sharded_bucket(_lc_items, max_per_bucket=1000)
+                    _fld = _lc_slug.replace("-", " ").title()
+                    _kd = "kode"
+                _p0 = _lc_pages(_chs[0]["chapter_url"], _lc_slug)
+                print(f"  [luacomic] {_lc_slug} -> bucket={_bkt} | {len(_chs)} ch | Ch.{_chs[0]['chapter_number']}={len(_p0)} panel", flush=True)
+                _base_dir = Path("api") / _bkt / _fld / _kd if "Path" in globals() else None
+                if _base_dir is not None and _p0:
+                    _base_dir.mkdir(parents=True, exist_ok=True)
+                    _inf_p = _base_dir / "info.json"
+                    _pc_p = _base_dir / "pages_cache.json"
+                    _inf = json.loads(_inf_p.read_text(encoding="utf-8")) if _inf_p.exists() else {
+                        "title": _fld, "folder": _fld, "source": "luacomic",
+                        "source_url": f"https://luacomic.org/series/{_lc_slug}",
+                        "bucket": _bkt, "base": _bkt, "kode_dir": _kd,
+                        "country_id": "KR", "kind": "Manhwa", "status": "Ongoing", "chapters": [],
+                    }
+                    _old_nums = {str(c.get("chapter_number")) for c in (_inf.get("chapters") or []) if isinstance(c, dict)}
+                    for _c in _chs:
+                        if str(_c["chapter_number"]) not in _old_nums:
+                            _inf.setdefault("chapters", []).append(_c)
+                            _old_nums.add(str(_c["chapter_number"]))
+                    _inf["chapters"].sort(key=lambda x: float(x.get("chapter_number") or 0))
+                    _inf["total_chapters"] = len(_inf["chapters"])
+                    _pc = json.loads(_pc_p.read_text(encoding="utf-8")) if _pc_p.exists() else {}
+                    _pc[_chs[0]["chapter_url"]] = _p0
+                    _inf_p.write_text(json.dumps(_inf, ensure_ascii=False, indent=2), encoding="utf-8")
+                    _pc_p.write_text(json.dumps(_pc, ensure_ascii=False, indent=2), encoding="utf-8")
+                    if not _hit and isinstance(_lc_items, list):
+                        _lc_items.append({
+                            "title": _fld, "folder": _fld, "slug": _lc_slug,
+                            "source": "luacomic", "source_url": f"https://luacomic.org/series/{_lc_slug}",
+                            "bucket": _bkt, "base": _bkt, "kode_dir": _kd,
+                            "country_id": "KR", "kind": "Manhwa", "total_chapters": _inf["total_chapters"],
+                        })
+                        _lc_by_key[_nk_slug] = _lc_items[-1]
             except Exception as _lc_e:
                 print(f"  [luacomic] {_lc_slug} ERR: {_lc_e}", flush=True)
-
     for row in discover_latest_komiknesia():
         try:
             k = slug_map.get(row["slug"]) or slug_map.get(slugify(row["title"]))
