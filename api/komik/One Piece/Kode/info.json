@@ -2,7 +2,7 @@
   "manga_id": "48270276-bd79-4a46-b15e-fdd2cf5655b1",
   "title": "One Piece",
   "folder": "One Piece",
-  "cover": "api/komik/One Piece/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/f9325dbc0a80.jpeg",
   "country_id": "JP",
   "genres": [
     "comedy",
@@ -15,7 +15,7 @@
   ],
   "rating": "9",
   "description": "Bercerita tentang seorang lakilaki bernama Monkey D Luffy yang menentang arti dari gelar bajak laut Daripada kesannama besar kejahatan kekerasan dia lebih terlihat seperti bajak laut rendahan yang suka bersenangsenang alasanLuffy menjadi bajak laut adalah tekadnya untuk berpetualang di lautan yang menyenangkan dan bertemu orangorangbaru dan menarik sertabersamasama mencari One Piece",
-  "total_chapters": 1225,
+  "total_chapters": 1227,
   "chapters": [
     {
       "chapter_id": "70536df2-28a6-48fc-b43c-90e25f73b774",
@@ -8591,6 +8591,22 @@
       "label": "Chapter 1201",
       "folder": "cp1201",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "10bb248d-0263-42eb-92d8-f2e0cdc90e37",
+      "chapter_number": 1202,
+      "label": "Chapter 1202",
+      "folder": "cp1202",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c8a26d5b-98d0-42e3-a872-a325c9c66dc3",
+      "chapter_number": 1203,
+      "label": "Chapter 1203",
+      "folder": "cp1203",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T10:49:49Z"
 }
