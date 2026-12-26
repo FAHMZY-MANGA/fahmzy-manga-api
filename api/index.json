@@ -21380,7 +21380,7 @@
       "folder": "I Will Remarry the Ex-Husband I Killed",
       "source": "shinigami",
       "manga_id": "f195d5a5-0949-4327-91db-c76ad90fc92d",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780386235096_i18bn3.jpg",
+      "cover": "api/komik/I Will Remarry the Ex-Husband I Killed/Kode/cover.jpg",
       "total_chapters": 9,
       "base": "komik",
       "bucket": "komik",
@@ -21389,14 +21389,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "romance",
-        "comedy",
-        "fantasy",
-        "supernatural",
-        "josei"
+        "Romance",
+        "Comedy",
+        "Fantasy",
+        "Supernatural",
+        "Josei"
       ],
       "latest_chapter": 9,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T15:30:56Z",
+      "slug": "i-will-remarry-the-ex-husband-i-killed",
+      "source_url": "https://s1.shinigami.mx/series/f195d5a5-0949-4327-91db-c76ad90fc92d",
+      "status": "Ongoing",
+      "cover_url": "api/komik/I Will Remarry the Ex-Husband I Killed/Kode/cover.jpg",
+      "description": "“Akulah yang membunuhmu di kehidupan kita sebelumnya. Dan akulah juga yang menyelamatkanmu di kehidupan ini.” Seorang suami yang membantai seluruh keluarga istrinya. Seorang istri yang membalas dendam dengan membunuhnya. Dua musuh yang sali"
     },
     {
       "title": "The Ten Thousandth Rebirth",
@@ -23414,11 +23419,11 @@
     {
       "title": "MEMORY DIVER",
       "folder": "MEMORY DIVER",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "0781b5fd-0fc4-4aed-b135-0ec00c9d48bb",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795607594280_wb5djy.png",
+      "cover": "api/komik/MEMORY DIVER/Kode/cover.jpg",
       "total_chapters": 9,
-      "updated_at": "2026-12-23T07:53:20Z",
+      "updated_at": "2026-12-26T15:31:04Z",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 9,
@@ -23427,8 +23432,13 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "fantasy"
-      ]
+        "Fantasy"
+      ],
+      "slug": "memory-diver",
+      "source_url": "https://s1.shinigami.mx/series/0781b5fd-0fc4-4aed-b135-0ec00c9d48bb",
+      "status": "Ongoing",
+      "cover_url": "api/komik/MEMORY DIVER/Kode/cover.jpg",
+      "description": "Setiap orang mulai melahirkan monster bernama Memorian setelah ditelan oleh trauma yang mereka miliki, hingga akhirnya dunia pun hancur. Suatu hari, tokoh utama bernama Hae-on berjuang mati-matian untuk menyelamatkan ibunya yang telah menja"
     },
     {
       "title": "9th Class Sword Master",
@@ -53996,11 +54006,11 @@
       ]
     },
     {
-      "title": "The Beginning After The End – Side Story Jasmine Wind-Borne",
+      "title": "The Beginning After The End – Side Story Jasmine  Wind-Borne",
       "folder": "The Beginning After The End – Side Story Jasmine  Wind-Borne",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "71d754a9-c28b-4da9-bfc6-5a7bac9cba57",
-      "cover": "https://cdn.shinigami.gg/assets/cover/aac6b97138ae.jpeg",
+      "cover": "api/komik/The Beginning After The End – Side Story Jasmine  Wind-Borne/Label/cover.jpg",
       "total_chapters": 11,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -54009,17 +54019,24 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "slug": "the-beginning-after-the-end-side-story-jasmine-wind-borne",
+      "source_url": "https://s1.shinigami.mx/series/71d754a9-c28b-4da9-bfc6-5a7bac9cba57",
+      "status": "Ongoing",
+      "latest_chapter": 10,
+      "updated_at": "2026-12-26T15:31:12Z",
+      "cover_url": "api/komik/The Beginning After The End – Side Story Jasmine  Wind-Borne/Label/cover.jpg",
+      "description": "Side story tentang Jasmine Flamesworth sebelum dia bergabung dengan Twin Horns"
     },
     {
       "title": "The Hero Directed by The Demon King",
       "folder": "The Hero Directed by The Demon King",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "9b9a542a-f3ef-480c-b707-f29a914ac3f9",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1772787951273_n8hi7d.webp",
+      "cover": "api/komik/The Hero Directed by The Demon King/Label/cover.jpg",
       "total_chapters": 11,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -54028,10 +54045,17 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "fantasy",
-        "shounen"
-      ]
+        "Comedy",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "the-hero-directed-by-the-demon-king",
+      "source_url": "https://s1.shinigami.mx/series/9b9a542a-f3ef-480c-b707-f29a914ac3f9",
+      "status": "Ongoing",
+      "latest_chapter": 10,
+      "updated_at": "2026-12-26T15:31:18Z",
+      "cover_url": "api/komik/The Hero Directed by The Demon King/Label/cover.jpg",
+      "description": "Krad, Raja Iblis yang mengancam Benua Dominion, duduk tanpa henti di kastil iblisnya, memimpikan pertempuran klimaks melawan saingan yang sepadan—menunggu, menunggu para pahlawan tiba. Setelah ribuan tahun menunggu lawan yang ditakdirkan, K"
     },
     {
       "title": "The Strongest Priest There’s Nothing Wrong with Wielding a Hammer, Right",
@@ -54119,20 +54143,27 @@
       "manga_id": "f940ee67-bcb3-4466-9087-ab158335981b",
       "title": "I’m a Condemned Witch, but I’m Being Loved After My Regression!",
       "folder": "I’m a Condemned Witch, but I’m Being Loved After My Regression!",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1783754731813_j63x1g.webp",
+      "cover": "api/komik/I’m a Condemned Witch, but I’m Being Loved After My Regression!/kode/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Drama"
       ],
       "rating": "7",
       "total_chapters": 10,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 10,
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "im-a-condemned-witch-but-im-being-loved-after-my-regression",
+      "source_url": "https://s1.shinigami.mx/series/f940ee67-bcb3-4466-9087-ab158335981b",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:31:26Z",
+      "cover_url": "api/komik/I’m a Condemned Witch, but I’m Being Loved After My Regression!/kode/cover.jpg",
+      "description": "Protagonis Ruby adalah penyihir hitam, langka di negaranya. Di dunia di mana penyihir kulit putih—suci—dihargai, ilmu hitam diperlakukan sebagai orang yang tidak dikenal, biadab, dan dijauhi oleh masyarakat. Bahkan di lingkungan yang keras "
     },
     {
       "manga_id": "65613ac7-5dc1-40f4-985a-bb22678cc021",
@@ -54288,9 +54319,9 @@
     {
       "title": "Stone Age",
       "folder": "Stone Age",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "cd265582-e1fc-44c7-b798-384f19214ee9",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1778755309820_vjikvs.jpg",
+      "cover": "api/Komik1/Stone Age/Kode/cover.jpg",
       "total_chapters": 10,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -54300,11 +54331,17 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "supernatural"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "stone-age",
+      "source_url": "https://s1.shinigami.mx/series/cd265582-e1fc-44c7-b798-384f19214ee9",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:30:49Z",
+      "cover_url": "api/Komik1/Stone Age/Kode/cover.jpg",
+      "description": "Kapan tepatnya aku terseret ke dalam permainan yang memicu kejatuhan ini? Kepada sang pemuda jenius yang tak tertandingi, berbagai kejanggalan pun mulai menghampiri."
     },
     {
       "title": "My Twin Stole My Place as His Wife",
@@ -54329,9 +54366,9 @@
     {
       "title": "The Twin Swords Of The Sima",
       "folder": "The Twin Swords Of The Sima",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ef1c4d29-39c8-4c8a-8f77-dd09e04a8f8a",
-      "cover": "https://cdn.shinigami.gg/assets/cover/e83119c4b42e.png",
+      "cover": "api/komik/The Twin Swords Of The Sima/Label/cover.jpg",
       "total_chapters": 9,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -54340,13 +54377,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "historical"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Historical"
+      ],
+      "slug": "the-twin-swords-of-the-sima",
+      "source_url": "https://s1.shinigami.mx/series/ef1c4d29-39c8-4c8a-8f77-dd09e04a8f8a",
+      "status": "Ongoing",
+      "latest_chapter": 8,
+      "updated_at": "2026-12-26T15:30:15Z",
+      "cover_url": "api/komik/The Twin Swords Of The Sima/Label/cover.jpg",
+      "description": "Jawunyeop adalah seorang pelayan dari sebuah keluarga yang kaya Dia memiliki master bodoh yang taat pada selingkuhannya Chang Sanmi dan penerusnya Seol SuBeom yang memiliki kepribadian yang lurus Setelah tertuduh mencuri dia menghadapi berb"
     },
     {
       "manga_id": "bed07aec-1c34-4c9c-9879-a844f515b16d",
@@ -54410,9 +54454,9 @@
     {
       "title": "S-Rank Butler",
       "folder": "S-Rank Butler",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "aac0cf59-513f-47c7-9865-ce013c4f03cb",
-      "cover": "https://cdn.shinigami.gg/assets/image/a6c5624e-1f53-44ed-875f-367660b098f4.jpg",
+      "cover": "api/Komik1/S-Rank Butler/Kode/cover.jpg",
       "total_chapters": 8,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -54422,18 +54466,24 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "s-rank-butler",
+      "source_url": "https://s1.shinigami.mx/series/aac0cf59-513f-47c7-9865-ce013c4f03cb",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:30:22Z",
+      "cover_url": "api/Komik1/S-Rank Butler/Kode/cover.jpg",
+      "description": "Butler Kim adalah pemimpin raid dalam game VR Metaria dan di dunia nyata merupakan buda- pemilik dua ekor kucing. Suatu hari, sebuah bos misterius memaksanya masuk ke dalam class yang tidak diinginkan, yaitu Butler, di mana ia harus melayan"
     },
     {
       "title": "The Beginner, Formerly Ranked Number One in the World",
       "folder": "The Beginner, Formerly Ranked Number One in the World",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "88c33e25-da25-43ba-9d40-363494d0ccd9",
-      "cover": "https://cdn.shinigami.gg/assets/cover/190aea91aecc.jpeg",
+      "cover": "api/komik/The Beginner, Formerly Ranked Number One in the World/Label/cover.jpg",
       "total_chapters": 8,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -54442,24 +54492,44 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "the-beginner-formerly-ranked-number-one-in-the-world",
+      "source_url": "https://s1.shinigami.mx/series/88c33e25-da25-43ba-9d40-363494d0ccd9",
+      "status": "Ongoing",
+      "latest_chapter": 8,
+      "updated_at": "2026-12-26T15:30:31Z",
+      "cover_url": "api/komik/The Beginner, Formerly Ranked Number One in the World/Label/cover.jpg",
+      "description": "Seorang pemula yang pernah menduduki peringkat nomor satu di dunia Prophecy Online dikenal sebagai permainan tipuan Dikatakan bahwa mereka yang berhasil menyelesaikannya akan memperoleh kekayaan tanpa batas dan protagonisnya Endou Rei mempe"
     },
     {
       "title": "The Three Genius Siblings Of Wudang",
       "folder": "The Three Genius Siblings Of Wudang",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "0c6da8c0-b182-4658-851d-a4f5ae2f0df6",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1796947308024_3tn37g.png",
+      "cover": "api/Komik1/The Three Genius Siblings Of Wudang/kode/cover.jpg",
       "total_chapters": 8,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "country_id": "KR",
       "rating": "8.5",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-three-genius-siblings-of-wudang",
+      "source_url": "https://s1.shinigami.mx/series/0c6da8c0-b182-4658-851d-a4f5ae2f0df6",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Murim"
+      ],
+      "latest_chapter": 8,
+      "updated_at": "2026-12-26T15:30:38Z",
+      "cover_url": "api/Komik1/The Three Genius Siblings Of Wudang/kode/cover.jpg",
+      "description": "Dari studio yang mengerjakan Regressor of the Fallen Family dan dari author Mount Hua Sect's Genius Phantom Swordsman Jang Jeon-il lahir di bawah bintang pembawa sial, ditakdirkan untuk mendatangkan bencana ke dunia. Hanya dengan mengandalk"
     },
     {
       "manga_id": "1a959c1f-aaa0-494f-9563-acc9526af6a4",
@@ -55792,5 +55862,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:30:06Z"
+  "updated_at": "2026-12-26T15:31:35Z"
 }
