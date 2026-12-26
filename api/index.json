@@ -22482,11 +22482,22 @@
       "manga_id": "d318686b-44be-430f-a853-0b3cc8bda228",
       "title": "The Yellow-haired Villain in Female Main Character’s Novel wants Happiness",
       "folder": "The Yellow-haired Villain in Female Main Character’s Novel wants Happiness",
-      "cover": "https://cdn.shinigami.gg/assets/image/b714c6ec-2b40-4a66-bcfb-de0eadd2c55c.jpg",
+      "cover": "api/Komik1/The Yellow-haired Villain in Female Main Character’s Novel wants Happiness/kode/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Horror",
+        "School Life",
+        "Supernatural",
+        "Shounen",
+        "Isekai",
+        "Psychological"
       ],
       "rating": "7.5",
       "total_chapters": 101,
@@ -22494,41 +22505,58 @@
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 101,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T14:16:58Z",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "the-yellow-haired-villain-in-female-main-characters-novel-wants-happiness",
+      "source_url": "https://s1.shinigami.mx/series/d318686b-44be-430f-a853-0b3cc8bda228",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Yellow-haired Villain in Female Main Character’s Novel wants Happiness/kode/cover.jpg",
+      "description": "Setelah melakukan perjalanan melalui ruang dan waktu dan menjadi penjahat berambut kuning pada tahap awal novel protagonis wanita tertentu, Moon mengatakan bahwa ia hanya ingin hidup dengan baik. Tapi, perkembangan cerita sepertinya sedikit"
     },
     {
       "title": "Return of the High-Ranking Civil Servant",
       "folder": "Return of the High-Ranking Civil Servant",
       "source": "shinigami",
       "manga_id": "25d94d9c-3f7d-4e94-bab3-1130945d0d2e",
-      "cover": "https://cdn.shinigami.gg/assets/image/300a8d38-119b-42c7-b0bf-39fa448dd0c5.jpg",
+      "cover": "api/Komik1/Return of the High-Ranking Civil Servant/Kode/cover.jpg",
       "total_chapters": 101,
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 101,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T14:15:50Z",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "return-of-the-high-ranking-civil-servant",
+      "source_url": "https://s1.shinigami.mx/series/25d94d9c-3f7d-4e94-bab3-1130945d0d2e",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Return of the High-Ranking Civil Servant/Kode/cover.jpg",
+      "description": "Dewa Pedang, Ahn Su-ho. Anehnya, pemain pendekar pedang terhebat umat manusia adalah seorang pemburu pegawai negeri yang berafiliasi dengan Asosiasi Pemburu Korea. Su-ho memilih jalur pegawai negeri semata-mata untuk mengakhiri gerbang. Mun"
     },
     {
       "manga_id": "90c7bae3-19ea-4817-b417-37e7bdbef6f6",
       "title": "My Death Flags Show No Sign of Ending",
       "folder": "My Death Flags Show No Sign of Ending",
-      "cover": "https://cdn.shinigami.gg/assets/cover/8a99e39d9283.jpeg",
+      "cover": "api/komik/My Death Flags Show No Sign of Ending/kode/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Game",
+        "Shounen",
+        "Isekai",
+        "Mystery"
       ],
       "rating": "8.3",
       "total_chapters": 101,
@@ -22536,9 +22564,14 @@
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 92,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T14:15:19Z",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "my-death-flags-show-no-sign-of-ending",
+      "source_url": "https://s1.shinigami.mx/series/90c7bae3-19ea-4817-b417-37e7bdbef6f6",
+      "status": "Ongoing",
+      "cover_url": "api/komik/My Death Flags Show No Sign of Ending/kode/cover.jpg",
+      "description": "Ketika dia sadar Hirasawa Kazuki seorang mahasiswa biasa mengetahui dirinya dalam tubuh dari karakter game Selain itu tubuh yang ia tempati adalah tubuh Harold Stokes karakter cerita yang paling dibenci yang bahkan dijuluki King of tr sh ol"
     },
     {
       "title": "Dark And Light Martial Emperor",
@@ -33581,9 +33614,9 @@
     {
       "title": "Youngest Son of the NamGung Clan",
       "folder": "Youngest Son of the NamGung Clan",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "e7e7aa5f-73e8-4a47-8eda-a93a749efe25",
-      "cover": "https://cdn.shinigami.gg/assets/cover/1b91af2da630.jpeg",
+      "cover": "api/Komik1/Youngest Son of the NamGung Clan/Kode/cover.jpg",
       "total_chapters": 102,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -33593,51 +33626,83 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "historical"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Historical"
+      ],
+      "slug": "youngest-son-of-the-namgung-clan",
+      "source_url": "https://s1.shinigami.mx/series/e7e7aa5f-73e8-4a47-8eda-a93a749efe25",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:15:02Z",
+      "cover_url": "api/Komik1/Youngest Son of the NamGung Clan/Kode/cover.jpg",
+      "description": "Ini adalah kisah NamGung DeSo putra bungsu dari Klan NamGung Setelah kehilangan dantiannya dalam kompetisi untuk mendapatkan posisi wakil patriark dia tibatiba harus mati dan kembalir ke masa lalu Putra bungsu dari klan terkuat Judul sepert"
     },
     {
       "manga_id": "eac3bd03-52aa-4093-8192-f39876bf3406",
       "title": "Reborn in the Water Margin World as the Strongest Wu Dalang",
       "folder": "Reborn in the Water Margin World as the Strongest Wu Dalang",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1772874223316_i32oro.jpg",
+      "cover": "api/Komik1/Reborn in the Water Margin World as the Strongest Wu Dalang/kode/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Shounen",
+        "Mystery"
       ],
       "rating": "7",
       "total_chapters": 101,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Manhua",
-      "latest_chapter": 102
+      "latest_chapter": 102,
+      "slug": "reborn-in-the-water-margin-world-as-the-strongest-wu-dalang",
+      "source_url": "https://s1.shinigami.mx/series/eac3bd03-52aa-4093-8192-f39876bf3406",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:15:36Z",
+      "cover_url": "api/Komik1/Reborn in the Water Margin World as the Strongest Wu Dalang/kode/cover.jpg",
+      "description": "Pemuda modern Wu Zhi menjelajahi dunia Water Margin dan bertukar tubuh dengan Wu Dalang, berduel dengan Ximen Qing menggunakan kecerdikan, dan memenangkan hati semua pahlawan dengan kemampuannya yang memprediksi masa depan."
     },
     {
       "manga_id": "0699b49e-e432-4592-992e-c19d2be3990c",
       "title": "Rooftop Sword Master",
       "folder": "Rooftop Sword Master",
-      "cover": "https://cdn.shinigami.gg/assets/cover/3a6db24ef459.jpeg",
+      "cover": "api/komik/Rooftop Sword Master/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Psychological",
+        "Thriller",
+        "Crime"
       ],
       "rating": "8.8",
       "total_chapters": 101,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "rooftop-sword-master",
+      "source_url": "https://s1.shinigami.mx/series/0699b49e-e432-4592-992e-c19d2be3990c",
+      "status": "Ongoing",
+      "latest_chapter": 101,
+      "updated_at": "2026-12-26T14:16:22Z",
+      "cover_url": "api/komik/Rooftop Sword Master/Label/cover.jpg",
+      "description": "Lakilaki yang selalu terbuli lalu dia mendapatkan pedang yang jatuh dari langit"
     },
     {
       "title": "Dragon-Devouring Mage",
@@ -33662,9 +33727,9 @@
     {
       "title": "Return of the Runebound Professor",
       "folder": "Return of the Runebound Professor",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "bc1c87e8-1cc1-412c-9eeb-b74c86fd1fd0",
-      "cover": "https://cdn.shinigami.gg/assets/image/d5c6dc15-8e9b-4c24-96de-eacb23edd024.jpg",
+      "cover": "api/komik/Return of the Runebound Professor/Label/cover.jpg",
       "total_chapters": 101,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -33673,18 +33738,25 @@
       "rating": "7.5",
       "kind": "Manga",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai"
+      ],
+      "slug": "return-of-the-runebound-professor",
+      "source_url": "https://s1.shinigami.mx/series/bc1c87e8-1cc1-412c-9eeb-b74c86fd1fd0",
+      "status": "Ongoing",
+      "latest_chapter": 101,
+      "updated_at": "2026-12-26T14:16:07Z",
+      "cover_url": "api/komik/Return of the Runebound Professor/Label/cover.jpg",
+      "description": "Magus Vermil was a scumbag — the most hated professor at a magic academy. Then someone murdered him. He never would have been heard from again if not for a lost soul from Earth by the name of Noah Vines. Transmigrated into Vermil’s body, No"
     },
     {
       "title": "Solo Resurrection",
       "folder": "Solo Resurrection",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d96283e4-aa36-448a-8177-98df15937dc8",
-      "cover": "https://cdn.shinigami.gg/assets/cover/c235ab94cba7.webp",
+      "cover": "api/komik/Solo Resurrection/Label/cover.jpg",
       "total_chapters": 101,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -33693,20 +33765,27 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "seinen"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Seinen"
+      ],
+      "slug": "solo-resurrection",
+      "source_url": "https://s1.shinigami.mx/series/d96283e4-aa36-448a-8177-98df15937dc8",
+      "status": "Ongoing",
+      "latest_chapter": 100,
+      "updated_at": "2026-12-26T14:16:38Z",
+      "cover_url": "api/komik/Solo Resurrection/Label/cover.jpg",
+      "description": "Apa Ada apa dengan skill cheat yang super OP ini Namun Kang Hyun tidak tahu Apa artinya mati ingin mati dan tidak bisa mati Pria yang menjadi pemburu paling terkenal di Bumi dengan tubuh abadi Sebagai bencana bagi manusiaTidak sebagai seseo"
     },
     {
       "title": "Voice Phishing Turns Your Life Around",
       "folder": "Voice Phishing Turns Your Life Around",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "7dfedc0a-ca93-4b8f-ac7e-fe67de461243",
-      "cover": "https://cdn.shinigami.gg/assets/image/99c82bf0-127e-4aa9-b174-9058acd88809.jpg",
+      "cover": "api/komik/Voice Phishing Turns Your Life Around/Label/cover.jpg",
       "total_chapters": 101,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -33715,11 +33794,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "drama",
-        "seinen",
-        "mystery"
-      ]
+        "Action",
+        "Drama",
+        "Seinen",
+        "Mystery"
+      ],
+      "slug": "voice-phishing-turns-your-life-around",
+      "source_url": "https://s1.shinigami.mx/series/7dfedc0a-ca93-4b8f-ac7e-fe67de461243",
+      "status": "Ongoing",
+      "latest_chapter": 101,
+      "updated_at": "2026-12-26T14:17:16Z",
+      "cover_url": "api/komik/Voice Phishing Turns Your Life Around/Label/cover.jpg",
+      "description": "“Kami akan mengubah masa depan Anda!” Phishing suara yang menjanjikan kesempatan untuk mengubah hidup Anda dan layanan yang dapat diandalkan! Kang Joo-hyuk, mantan aktor nasional yang jatuh ke jurang dalam semalam, tinggal di sebuah kamar g"
     },
     {
       "title": "Return Of The Apocalypse-Class Death Knight",
@@ -34018,7 +34104,7 @@
     {
       "title": "Insector",
       "folder": "Insector",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "1a1e6ad1-f25a-4c68-a09e-6d88e13ca665",
       "cover": "api/komik/Insector/Label/cover.jpg",
       "total_chapters": 100,
@@ -34029,11 +34115,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "supernatural",
-        "mystery"
-      ]
+        "Action",
+        "Fantasy",
+        "Supernatural",
+        "Mystery"
+      ],
+      "slug": "insector",
+      "source_url": "https://s1.shinigami.mx/series/1a1e6ad1-f25a-4c68-a09e-6d88e13ca665",
+      "status": "Ongoing",
+      "latest_chapter": 100,
+      "updated_at": "2026-12-26T14:17:35Z",
+      "cover_url": "api/komik/Insector/Label/cover.jpg",
+      "description": "Suatu hari, di sekolah, seorang guru wali kelas menjadi dan tanpa pandang bulu membunuh anak-anak di kelasnya. Semut hitam yang muncul kemudian menyelamatkan teman-teman sekelasnya, dan insiden ini menyebar melalui media dan media sosial, d"
     },
     {
       "title": "Monster Eater Adventurer",
@@ -52896,5 +52989,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T14:14:48Z"
+  "updated_at": "2026-12-26T14:17:49Z"
 }
