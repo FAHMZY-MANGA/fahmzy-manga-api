@@ -2,11 +2,11 @@
   "manga_id": "8a049260-17f3-41a4-b7a6-9168084a5ed5",
   "title": "My Healing Skill Can Copy Anything, so I Conquered the Abyss",
   "folder": "My Healing Skill Can Copy Anything, so I Conquered the Abyss",
-  "cover": "api/komik/My Healing Skill Can Copy Anything, so I Conquered the Abyss/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789212856188_jck9mq.webp",
   "country_id": "CN",
   "rating": "7",
   "description": "Di dunia tempat orang-orang membangkitkan kelas profesional demi melawan invasi monster dan menjelajahi The Abyss yang berbahaya, Lin Ye diberi kesempatan kedua setelah kehidupan sebelumnya yang dipenuhi penyesalan. Bertekad untuk tidak mengulangi kesalahan masa lalu, dia berakhir mengambil peran sebagai seorang healer—hanya untuk menyadari bahwa bakat uniknya mengubah kelas yang seharusnya menjadi pendukung ini menjadi sesuatu yang jauh lebih dahsyat. Dengan memulihkan orang lain, dia dapat menyalin kemampuan, atribut, hingga bakat mereka, memungkinkannya tumbuh menjadi lebih kuat melalui cara-cara yang tak terduga seraya ia menantang kedalaman The Abyss.",
-  "total_chapters": 37,
+  "total_chapters": 39,
   "chapters": [
     {
       "chapter_id": "aaa0e13a-c3ef-4d09-aad4-e656fd094d85",
@@ -266,7 +266,22 @@
       "label": "Chapter 36",
       "folder": "cp36",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "af183062-2c37-4a79-ac87-652dc8e96aaa",
+      "chapter_number": 37,
+      "label": "Chapter 37",
+      "folder": "cp37",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f1c4a10b-3499-4fe4-8996-bfc70d5a4f91",
+      "chapter_number": 38,
+      "label": "Chapter 38",
+      "folder": "cp38",
+      "total_pages": 0
     }
   ],
-  "updated_at": "2026-12-19T15:15:48Z"
+  "updated_at": "2026-12-26T06:08:48Z",
+  "source": "shinigami"
 }
