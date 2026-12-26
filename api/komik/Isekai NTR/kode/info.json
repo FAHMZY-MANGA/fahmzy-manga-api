@@ -2,7 +2,7 @@
   "manga_id": "isekai-ntr",
   "title": "Isekai NTR",
   "folder": "Isekai NTR",
-  "cover": "api/komik/Isekai NTR/kode/cover.jpg",
+  "cover": "https://i0.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-17712-1797503462.jpg",
   "country_id": "JP",
   "genres": [
     "Action",
@@ -13,8 +13,17 @@
   ],
   "rating": "8.5",
   "description": "Cerita ini mengisahkan seorang pria muda yang tiba-tiba terjebak di dunia lain setelah mengalami pengkhianatan dari orang terdekatnya. Di dunia baru yang penuh misteri dan bahaya, ia harus berjuang untuk bertahan hidup sekaligus mencari cara untuk kembali ke dunia asalnya. Namun, konflik batin muncul saat ia menghadapi hubungan rumit dengan karakter lain di dunia tersebut.",
-  "total_chapters": 68,
+  "total_chapters": 69,
   "chapters": [
+    {
+      "chapter_id": "https://komiknesia.web.id/isekai-ntr-chapter-1-1/",
+      "chapter_url": "https://komiknesia.web.id/isekai-ntr-chapter-1-1/",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "source": "komiknesia",
+      "total_pages": 0
+    },
     {
       "chapter_id": "https://komiknesia.web.id/isekai-ntr-chapter-1-1/",
       "chapter_number": 1.1,
@@ -503,6 +512,6 @@
   "kode_dir": "kode",
   "kind": "Manga",
   "synopsis": "Cerita ini mengisahkan seorang pria muda yang tiba-tiba terjebak di dunia lain setelah mengalami pengkhianatan dari orang terdekatnya. Di dunia baru yang penuh misteri dan bahaya, ia harus berjuang untuk bertahan hidup sekaligus mencari cara untuk kembali ke dunia asalnya. Namun, konflik batin muncul saat ia menghadapi hubungan rumit dengan karakter lain di dunia tersebut.",
-  "updated_at": "2026-12-26T09:16:49Z",
+  "updated_at": "2026-12-26T17:23:36Z",
   "cover_url": "api/komik/Isekai NTR/kode/cover.jpg"
 }
