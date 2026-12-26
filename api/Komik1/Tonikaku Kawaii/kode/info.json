@@ -1,880 +1,2266 @@
 {
   "title": "Tonikaku Kawaii",
-  "cover": "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/1.webp",
-  "source": "komiknesia.web.id",
+  "cover": "api/Komik1/Tonikaku Kawaii/kode/cover.jpg",
+  "source": "komiknesia",
   "chapters": [
     {
-      "id": "cp289",
-      "no": 289,
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-1/",
+      "date": "Januari 19, 2019"
+    },
+    {
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-2/",
+      "date": "Juli 3, 2019"
+    },
+    {
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-3/",
+      "date": "Maret 12, 2019"
+    },
+    {
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-4/",
+      "date": "Februari 26, 2019"
+    },
+    {
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-5/",
+      "date": "Juni 30, 2019"
+    },
+    {
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-6/",
+      "date": "Maret 6, 2019"
+    },
+    {
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-7/",
+      "date": "Januari 23, 2020"
+    },
+    {
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-8/",
+      "date": "Januari 4, 2020"
+    },
+    {
+      "chapter_number": 8.5,
+      "label": "Chapter 8.5",
+      "folder": "cp8_5",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-8-5/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-9/",
+      "date": "Maret 12, 2019"
+    },
+    {
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-10/",
+      "date": "Juli 23, 2019"
+    },
+    {
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-11/",
+      "date": "September 5, 2019"
+    },
+    {
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-12/",
+      "date": "Januari 20, 2019"
+    },
+    {
+      "chapter_number": 13,
+      "label": "Chapter 13",
+      "folder": "cp13",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-13/",
+      "date": "Maret 6, 2019"
+    },
+    {
+      "chapter_number": 14,
+      "label": "Chapter 14",
+      "folder": "cp14",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-14/",
+      "date": "April 9, 2019"
+    },
+    {
+      "chapter_number": 15,
+      "label": "Chapter 15",
+      "folder": "cp15",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-15/",
+      "date": "Juni 28, 2019"
+    },
+    {
+      "chapter_number": 16,
+      "label": "Chapter 16",
+      "folder": "cp16",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-16/",
+      "date": "April 25, 2019"
+    },
+    {
+      "chapter_number": 17,
+      "label": "Chapter 17",
+      "folder": "cp17",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-17/",
+      "date": "Februari 11, 2019"
+    },
+    {
+      "chapter_number": 18,
+      "label": "Chapter 18",
+      "folder": "cp18",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-18/",
+      "date": "Oktober 15, 2019"
+    },
+    {
+      "chapter_number": 18.5,
+      "label": "Chapter 18.5",
+      "folder": "cp18_5",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-18-5/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 19,
+      "label": "Chapter 19",
+      "folder": "cp19",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-19/",
+      "date": "Oktober 26, 2019"
+    },
+    {
+      "chapter_number": 20,
+      "label": "Chapter 20",
+      "folder": "cp20",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-20/",
+      "date": "Oktober 30, 2019"
+    },
+    {
+      "chapter_number": 21,
+      "label": "Chapter 21",
+      "folder": "cp21",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-21/",
+      "date": "Januari 9, 2020"
+    },
+    {
+      "chapter_number": 22,
+      "label": "Chapter 22",
+      "folder": "cp22",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-22/",
+      "date": "Agustus 19, 2019"
+    },
+    {
+      "chapter_number": 23,
+      "label": "Chapter 23",
+      "folder": "cp23",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-23/",
+      "date": "Agustus 30, 2019"
+    },
+    {
+      "chapter_number": 24,
+      "label": "Chapter 24",
+      "folder": "cp24",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-24/",
+      "date": "Maret 15, 2019"
+    },
+    {
+      "chapter_number": 25,
+      "label": "Chapter 25",
+      "folder": "cp25",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-25/",
+      "date": "Februari 6, 2019"
+    },
+    {
+      "chapter_number": 26,
+      "label": "Chapter 26",
+      "folder": "cp26",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-26/",
+      "date": "Desember 25, 2019"
+    },
+    {
+      "chapter_number": 27,
+      "label": "Chapter 27",
+      "folder": "cp27",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-27/",
+      "date": "Februari 28, 2019"
+    },
+    {
+      "chapter_number": 28,
+      "label": "Chapter 28",
+      "folder": "cp28",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-28/",
+      "date": "September 28, 2019"
+    },
+    {
+      "chapter_number": 29,
+      "label": "Chapter 29",
+      "folder": "cp29",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-29/",
+      "date": "Juli 15, 2019"
+    },
+    {
+      "chapter_number": 30,
+      "label": "Chapter 30",
+      "folder": "cp30",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-30/",
+      "date": "Mei 4, 2019"
+    },
+    {
+      "chapter_number": 31,
+      "label": "Chapter 31",
+      "folder": "cp31",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-31/",
+      "date": "November 3, 2019"
+    },
+    {
+      "chapter_number": 32,
+      "label": "Chapter 32",
+      "folder": "cp32",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-32/",
+      "date": "November 7, 2019"
+    },
+    {
+      "chapter_number": 33,
+      "label": "Chapter 33",
+      "folder": "cp33",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-33/",
+      "date": "Oktober 30, 2019"
+    },
+    {
+      "chapter_number": 34,
+      "label": "Chapter 34",
+      "folder": "cp34",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-34/",
+      "date": "Mei 31, 2019"
+    },
+    {
+      "chapter_number": 35,
+      "label": "Chapter 35",
+      "folder": "cp35",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-35/",
+      "date": "Februari 2, 2019"
+    },
+    {
+      "chapter_number": 36,
+      "label": "Chapter 36",
+      "folder": "cp36",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-36/",
+      "date": "Maret 14, 2019"
+    },
+    {
+      "chapter_number": 37,
+      "label": "Chapter 37",
+      "folder": "cp37",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-37/",
+      "date": "Juni 29, 2019"
+    },
+    {
+      "chapter_number": 38,
+      "label": "Chapter 38",
+      "folder": "cp38",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-38/",
+      "date": "Juni 18, 2019"
+    },
+    {
+      "chapter_number": 39,
+      "label": "Chapter 39",
+      "folder": "cp39",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-39/",
+      "date": "Februari 7, 2019"
+    },
+    {
+      "chapter_number": 40,
+      "label": "Chapter 40",
+      "folder": "cp40",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-40/",
+      "date": "Juli 28, 2019"
+    },
+    {
+      "chapter_number": 41,
+      "label": "Chapter 41",
+      "folder": "cp41",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-41/",
+      "date": "Juli 18, 2019"
+    },
+    {
+      "chapter_number": 42,
+      "label": "Chapter 42",
+      "folder": "cp42",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-42/",
+      "date": "Maret 28, 2019"
+    },
+    {
+      "chapter_number": 43,
+      "label": "Chapter 43",
+      "folder": "cp43",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-43/",
+      "date": "April 30, 2019"
+    },
+    {
+      "chapter_number": 44,
+      "label": "Chapter 44",
+      "folder": "cp44",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-44/",
+      "date": "November 12, 2019"
+    },
+    {
+      "chapter_number": 45,
+      "label": "Chapter 45",
+      "folder": "cp45",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-45/",
+      "date": "April 6, 2019"
+    },
+    {
+      "chapter_number": 46,
+      "label": "Chapter 46",
+      "folder": "cp46",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-46/",
+      "date": "Maret 30, 2019"
+    },
+    {
+      "chapter_number": 47,
+      "label": "Chapter 47",
+      "folder": "cp47",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-47/",
+      "date": "November 23, 2019"
+    },
+    {
+      "chapter_number": 48,
+      "label": "Chapter 48",
+      "folder": "cp48",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-48/",
+      "date": "Januari 19, 2019"
+    },
+    {
+      "chapter_number": 49,
+      "label": "Chapter 49",
+      "folder": "cp49",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-49/",
+      "date": "November 29, 2019"
+    },
+    {
+      "chapter_number": 50,
+      "label": "Chapter 50",
+      "folder": "cp50",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-50/",
+      "date": "Agustus 10, 2019"
+    },
+    {
+      "chapter_number": 51,
+      "label": "Chapter 51",
+      "folder": "cp51",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-51/",
+      "date": "Juni 5, 2019"
+    },
+    {
+      "chapter_number": 52,
+      "label": "Chapter 52",
+      "folder": "cp52",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-52/",
+      "date": "September 16, 2019"
+    },
+    {
+      "chapter_number": 53,
+      "label": "Chapter 53",
+      "folder": "cp53",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-53/",
+      "date": "Januari 30, 2020"
+    },
+    {
+      "chapter_number": 54,
+      "label": "Chapter 54",
+      "folder": "cp54",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-54/",
+      "date": "Juli 24, 2019"
+    },
+    {
+      "chapter_number": 54.5,
+      "label": "Chapter 54.5",
+      "folder": "cp54_5",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-54-5/",
+      "date": "November 11, 2019"
+    },
+    {
+      "chapter_number": 55,
+      "label": "Chapter 55",
+      "folder": "cp55",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-55/",
+      "date": "April 26, 2019"
+    },
+    {
+      "chapter_number": 56,
+      "label": "Chapter 56",
+      "folder": "cp56",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-56/",
+      "date": "Januari 24, 2019"
+    },
+    {
+      "chapter_number": 57,
+      "label": "Chapter 57",
+      "folder": "cp57",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-57/",
+      "date": "Desember 13, 2019"
+    },
+    {
+      "chapter_number": 58,
+      "label": "Chapter 58",
+      "folder": "cp58",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-58/",
+      "date": "Mei 19, 2019"
+    },
+    {
+      "chapter_number": 59,
+      "label": "Chapter 59",
+      "folder": "cp59",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-59/",
+      "date": "Oktober 11, 2019"
+    },
+    {
+      "chapter_number": 60,
+      "label": "Chapter 60",
+      "folder": "cp60",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-60/",
+      "date": "Maret 1, 2019"
+    },
+    {
+      "chapter_number": 61,
+      "label": "Chapter 61",
+      "folder": "cp61",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-61/",
+      "date": "Desember 23, 2019"
+    },
+    {
+      "chapter_number": 62,
+      "label": "Chapter 62",
+      "folder": "cp62",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-62/",
+      "date": "Mei 18, 2019"
+    },
+    {
+      "chapter_number": 63,
+      "label": "Chapter 63",
+      "folder": "cp63",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-63/",
+      "date": "November 14, 2019"
+    },
+    {
+      "chapter_number": 64,
+      "label": "Chapter 64",
+      "folder": "cp64",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-64/",
+      "date": "Februari 4, 2019"
+    },
+    {
+      "chapter_number": 65,
+      "label": "Chapter 65",
+      "folder": "cp65",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-65/",
+      "date": "September 16, 2019"
+    },
+    {
+      "chapter_number": 66,
+      "label": "Chapter 66",
+      "folder": "cp66",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-66/",
+      "date": "Februari 13, 2020"
+    },
+    {
+      "chapter_number": 67,
+      "label": "Chapter 67",
+      "folder": "cp67",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-67/",
+      "date": "Maret 4, 2020"
+    },
+    {
+      "chapter_number": 68,
+      "label": "Chapter 68",
+      "folder": "cp68",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-68/",
+      "date": "Maret 20, 2020"
+    },
+    {
+      "chapter_number": 69,
+      "label": "Chapter 69",
+      "folder": "cp69",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-69/",
+      "date": "Maret 31, 2020"
+    },
+    {
+      "chapter_number": 69.5,
+      "label": "Chapter 69.5",
+      "folder": "cp69_5",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-69-5/",
+      "date": "April 9, 2020"
+    },
+    {
+      "chapter_number": 70,
+      "label": "Chapter 70",
+      "folder": "cp70",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-70/",
+      "date": "Mei 11, 2020"
+    },
+    {
+      "chapter_number": 71,
+      "label": "Chapter 71",
+      "folder": "cp71",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-71/",
+      "date": "Mei 11, 2020"
+    },
+    {
+      "chapter_number": 72,
+      "label": "Chapter 72",
+      "folder": "cp72",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-72/",
+      "date": "Mei 13, 2020"
+    },
+    {
+      "chapter_number": 73,
+      "label": "Chapter 73",
+      "folder": "cp73",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-73/",
+      "date": "Mei 15, 2020"
+    },
+    {
+      "chapter_number": 74,
+      "label": "Chapter 74",
+      "folder": "cp74",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-74/",
+      "date": "Mei 17, 2020"
+    },
+    {
+      "chapter_number": 75,
+      "label": "Chapter 75",
+      "folder": "cp75",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-75/",
+      "date": "Mei 20, 2020"
+    },
+    {
+      "chapter_number": 76,
+      "label": "Chapter 76",
+      "folder": "cp76",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-76/",
+      "date": "Mei 27, 2020"
+    },
+    {
+      "chapter_number": 77,
+      "label": "Chapter 77",
+      "folder": "cp77",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-77/",
+      "date": "Mei 27, 2020"
+    },
+    {
+      "chapter_number": 78,
+      "label": "Chapter 78",
+      "folder": "cp78",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-78/",
+      "date": "Juni 8, 2020"
+    },
+    {
+      "chapter_number": 79,
+      "label": "Chapter 79",
+      "folder": "cp79",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-79/",
+      "date": "Juni 10, 2020"
+    },
+    {
+      "chapter_number": 80,
+      "label": "Chapter 80",
+      "folder": "cp80",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-80/",
+      "date": "Juni 17, 2020"
+    },
+    {
+      "chapter_number": 81,
+      "label": "Chapter 81",
+      "folder": "cp81",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-81/",
+      "date": "Juni 21, 2020"
+    },
+    {
+      "chapter_number": 82,
+      "label": "Chapter 82",
+      "folder": "cp82",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-82/",
+      "date": "Juli 4, 2020"
+    },
+    {
+      "chapter_number": 83,
+      "label": "Chapter 83",
+      "folder": "cp83",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-83/",
+      "date": "Juli 4, 2020"
+    },
+    {
+      "chapter_number": 84,
+      "label": "Chapter 84",
+      "folder": "cp84",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-84/",
+      "date": "Juli 25, 2020"
+    },
+    {
+      "chapter_number": 85,
+      "label": "Chapter 85",
+      "folder": "cp85",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-85/",
+      "date": "Juli 25, 2020"
+    },
+    {
+      "chapter_number": 86,
+      "label": "Chapter 86",
+      "folder": "cp86",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-86/",
+      "date": "Agustus 7, 2020"
+    },
+    {
+      "chapter_number": 87,
+      "label": "Chapter 87",
+      "folder": "cp87",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-87/",
+      "date": "Agustus 23, 2020"
+    },
+    {
+      "chapter_number": 88,
+      "label": "Chapter 88",
+      "folder": "cp88",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-88/",
+      "date": "Agustus 23, 2020"
+    },
+    {
+      "chapter_number": 89,
+      "label": "Chapter 89",
+      "folder": "cp89",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-89/",
+      "date": "Agustus 23, 2020"
+    },
+    {
+      "chapter_number": 90,
+      "label": "Chapter 90",
+      "folder": "cp90",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-90/",
+      "date": "Agustus 23, 2020"
+    },
+    {
+      "chapter_number": 91,
+      "label": "Chapter 91",
+      "folder": "cp91",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-91/",
+      "date": "Agustus 23, 2020"
+    },
+    {
+      "chapter_number": 92,
+      "label": "Chapter 92",
+      "folder": "cp92",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-92/",
+      "date": "Agustus 23, 2020"
+    },
+    {
+      "chapter_number": 93,
+      "label": "Chapter 93",
+      "folder": "cp93",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-93/",
+      "date": "Agustus 23, 2020"
+    },
+    {
+      "chapter_number": 94,
+      "label": "Chapter 94",
+      "folder": "cp94",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-94/",
+      "date": "Agustus 23, 2020"
+    },
+    {
+      "chapter_number": 95,
+      "label": "Chapter 95",
+      "folder": "cp95",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-95/",
+      "date": "Agustus 23, 2020"
+    },
+    {
+      "chapter_number": 96,
+      "label": "Chapter 96",
+      "folder": "cp96",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-96/",
+      "date": "Agustus 23, 2020"
+    },
+    {
+      "chapter_number": 97,
+      "label": "Chapter 97",
+      "folder": "cp97",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-97/",
+      "date": "Agustus 23, 2020"
+    },
+    {
+      "chapter_number": 99,
+      "label": "Chapter 99",
+      "folder": "cp99",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-99/",
+      "date": "Agustus 24, 2020"
+    },
+    {
+      "chapter_number": 100,
+      "label": "Chapter 100",
+      "folder": "cp100",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-100/",
+      "date": "September 23, 2020"
+    },
+    {
+      "chapter_number": 101,
+      "label": "Chapter 101",
+      "folder": "cp101",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-101/",
+      "date": "September 23, 2020"
+    },
+    {
+      "chapter_number": 102,
+      "label": "Chapter 102",
+      "folder": "cp102",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-102/",
+      "date": "September 24, 2020"
+    },
+    {
+      "chapter_number": 103,
+      "label": "Chapter 103",
+      "folder": "cp103",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-103/",
+      "date": "September 24, 2020"
+    },
+    {
+      "chapter_number": 104,
+      "label": "Chapter 104",
+      "folder": "cp104",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-104/",
+      "date": "September 25, 2020"
+    },
+    {
+      "chapter_number": 105,
+      "label": "Chapter 105",
+      "folder": "cp105",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-105/",
+      "date": "September 25, 2020"
+    },
+    {
+      "chapter_number": 106,
+      "label": "Chapter 106",
+      "folder": "cp106",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-106/",
+      "date": "September 26, 2020"
+    },
+    {
+      "chapter_number": 107,
+      "label": "Chapter 107",
+      "folder": "cp107",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-107/",
+      "date": "September 26, 2020"
+    },
+    {
+      "chapter_number": 108,
+      "label": "Chapter 108",
+      "folder": "cp108",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-108/",
+      "date": "September 27, 2020"
+    },
+    {
+      "chapter_number": 109,
+      "label": "Chapter 109",
+      "folder": "cp109",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-109/",
+      "date": "September 27, 2020"
+    },
+    {
+      "chapter_number": 110,
+      "label": "Chapter 110",
+      "folder": "cp110",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-110/",
+      "date": "September 27, 2020"
+    },
+    {
+      "chapter_number": 111,
+      "label": "Chapter 111",
+      "folder": "cp111",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-111/",
+      "date": "September 28, 2020"
+    },
+    {
+      "chapter_number": 112,
+      "label": "Chapter 112",
+      "folder": "cp112",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-112/",
+      "date": "September 28, 2020"
+    },
+    {
+      "chapter_number": 113,
+      "label": "Chapter 113",
+      "folder": "cp113",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-113/",
+      "date": "Oktober 6, 2020"
+    },
+    {
+      "chapter_number": 114,
+      "label": "Chapter 114",
+      "folder": "cp114",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-114/",
+      "date": "Oktober 6, 2020"
+    },
+    {
+      "chapter_number": 115,
+      "label": "Chapter 115",
+      "folder": "cp115",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-115/",
+      "date": "Oktober 6, 2020"
+    },
+    {
+      "chapter_number": 116,
+      "label": "Chapter 116",
+      "folder": "cp116",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-116/",
+      "date": "Oktober 6, 2020"
+    },
+    {
+      "chapter_number": 117,
+      "label": "Chapter 117",
+      "folder": "cp117",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-117/",
+      "date": "Oktober 6, 2020"
+    },
+    {
+      "chapter_number": 118,
+      "label": "Chapter 118",
+      "folder": "cp118",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-118/",
+      "date": "Oktober 6, 2020"
+    },
+    {
+      "chapter_number": 119,
+      "label": "Chapter 119",
+      "folder": "cp119",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-119/",
+      "date": "Oktober 6, 2020"
+    },
+    {
+      "chapter_number": 120,
+      "label": "Chapter 120",
+      "folder": "cp120",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-120/",
+      "date": "Oktober 6, 2020"
+    },
+    {
+      "chapter_number": 121,
+      "label": "Chapter 121",
+      "folder": "cp121",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-121/",
+      "date": "Oktober 6, 2020"
+    },
+    {
+      "chapter_number": 122,
+      "label": "Chapter 122",
+      "folder": "cp122",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-122/",
+      "date": "Oktober 6, 2020"
+    },
+    {
+      "chapter_number": 123,
+      "label": "Chapter 123",
+      "folder": "cp123",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-123/",
+      "date": "Oktober 6, 2020"
+    },
+    {
+      "chapter_number": 124,
+      "label": "Chapter 124",
+      "folder": "cp124",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-124/",
+      "date": "Oktober 6, 2020"
+    },
+    {
+      "chapter_number": 125,
+      "label": "Chapter 125",
+      "folder": "cp125",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-125/",
+      "date": "Oktober 6, 2020"
+    },
+    {
+      "chapter_number": 126,
+      "label": "Chapter 126",
+      "folder": "cp126",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-126/",
+      "date": "Oktober 6, 2020"
+    },
+    {
+      "chapter_number": 127,
+      "label": "Chapter 127",
+      "folder": "cp127",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-127/",
+      "date": "Oktober 6, 2020"
+    },
+    {
+      "chapter_number": 127.5,
+      "label": "Chapter 127.5",
+      "folder": "cp127_5",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-127-5/",
+      "date": "Oktober 7, 2020"
+    },
+    {
+      "chapter_number": 128,
+      "label": "Chapter 128",
+      "folder": "cp128",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-128/",
+      "date": "Oktober 25, 2020"
+    },
+    {
+      "chapter_number": 129,
+      "label": "Chapter 129",
+      "folder": "cp129",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-129/",
+      "date": "Oktober 25, 2020"
+    },
+    {
+      "chapter_number": 130,
+      "label": "Chapter 130",
+      "folder": "cp130",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-130/",
+      "date": "Oktober 26, 2020"
+    },
+    {
+      "chapter_number": 131,
+      "label": "Chapter 131",
+      "folder": "cp131",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-131/",
+      "date": "November 3, 2020"
+    },
+    {
+      "chapter_number": 132,
+      "label": "Chapter 132",
+      "folder": "cp132",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-132/",
+      "date": "November 12, 2020"
+    },
+    {
+      "chapter_number": 133,
+      "label": "Chapter 133",
+      "folder": "cp133",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-133/",
+      "date": "November 13, 2020"
+    },
+    {
+      "chapter_number": 134,
+      "label": "Chapter 134",
+      "folder": "cp134",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-134/",
+      "date": "November 22, 2020"
+    },
+    {
+      "chapter_number": 135,
+      "label": "Chapter 135",
+      "folder": "cp135",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-135/",
+      "date": "November 28, 2020"
+    },
+    {
+      "chapter_number": 136,
+      "label": "Chapter 136",
+      "folder": "cp136",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-136/",
+      "date": "Desember 5, 2020"
+    },
+    {
+      "chapter_number": 137,
+      "label": "Chapter 137",
+      "folder": "cp137",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-137/",
+      "date": "Desember 13, 2020"
+    },
+    {
+      "chapter_number": 138,
+      "label": "Chapter 138",
+      "folder": "cp138",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-138/",
+      "date": "Desember 28, 2020"
+    },
+    {
+      "chapter_number": 139,
+      "label": "Chapter 139",
+      "folder": "cp139",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-139/",
+      "date": "Januari 20, 2021"
+    },
+    {
+      "chapter_number": 140,
+      "label": "Chapter 140",
+      "folder": "cp140",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-140/",
+      "date": "Januari 28, 2021"
+    },
+    {
+      "chapter_number": 140.5,
+      "label": "Chapter 140.5",
+      "folder": "cp140_5",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-140-5/",
+      "date": "Februari 1, 2021"
+    },
+    {
+      "chapter_number": 141,
+      "label": "Chapter 141",
+      "folder": "cp141",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-141/",
+      "date": "Februari 16, 2021"
+    },
+    {
+      "chapter_number": 142,
+      "label": "Chapter 142",
+      "folder": "cp142",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-142/",
+      "date": "Februari 17, 2021"
+    },
+    {
+      "chapter_number": 143,
+      "label": "Chapter 143",
+      "folder": "cp143",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-143/",
+      "date": "Maret 1, 2021"
+    },
+    {
+      "chapter_number": 144,
+      "label": "Chapter 144",
+      "folder": "cp144",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-144/",
+      "date": "Maret 3, 2021"
+    },
+    {
+      "chapter_number": 145,
+      "label": "Chapter 145",
+      "folder": "cp145",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-145/",
+      "date": "Maret 10, 2021"
+    },
+    {
+      "chapter_number": 146,
+      "label": "Chapter 146",
+      "folder": "cp146",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-146/",
+      "date": "Maret 17, 2021"
+    },
+    {
+      "chapter_number": 147,
+      "label": "Chapter 147",
+      "folder": "cp147",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-147/",
+      "date": "Maret 24, 2021"
+    },
+    {
+      "chapter_number": 147.1,
+      "label": "Chapter 147.1",
+      "folder": "cp147_1",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-147-1/",
+      "date": "Mei 15, 2021"
+    },
+    {
+      "chapter_number": 147.2,
+      "label": "Chapter 147.2",
+      "folder": "cp147_2",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-147-2/",
+      "date": "Mei 15, 2021"
+    },
+    {
+      "chapter_number": 147.3,
+      "label": "Chapter 147.3",
+      "folder": "cp147_3",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-147-3/",
+      "date": "Mei 15, 2021"
+    },
+    {
+      "chapter_number": 147.4,
+      "label": "Chapter 147.4",
+      "folder": "cp147_4",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-147-4/",
+      "date": "Mei 15, 2021"
+    },
+    {
+      "chapter_number": 148,
+      "label": "Chapter 148",
+      "folder": "cp148",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-148/",
+      "date": "Mei 15, 2021"
+    },
+    {
+      "chapter_number": 149,
+      "label": "Chapter 149",
+      "folder": "cp149",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-149/",
+      "date": "Mei 20, 2021"
+    },
+    {
+      "chapter_number": 150,
+      "label": "Chapter 150",
+      "folder": "cp150",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-150/",
+      "date": "Mei 29, 2021"
+    },
+    {
+      "chapter_number": 151,
+      "label": "Chapter 151",
+      "folder": "cp151",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-151/",
+      "date": "Juni 3, 2021"
+    },
+    {
+      "chapter_number": 152,
+      "label": "Chapter 152",
+      "folder": "cp152",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-152/",
+      "date": "Juni 14, 2021"
+    },
+    {
+      "chapter_number": 153,
+      "label": "Chapter 153",
+      "folder": "cp153",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-153/",
+      "date": "Juni 19, 2021"
+    },
+    {
+      "chapter_number": 154,
+      "label": "Chapter 154",
+      "folder": "cp154",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-154/",
+      "date": "Juli 1, 2021"
+    },
+    {
+      "chapter_number": 155,
+      "label": "Chapter 155",
+      "folder": "cp155",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-155/",
+      "date": "Juli 15, 2021"
+    },
+    {
+      "chapter_number": 156,
+      "label": "Chapter 156",
+      "folder": "cp156",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-156/",
+      "date": "Agustus 17, 2021"
+    },
+    {
+      "chapter_number": 157,
+      "label": "Chapter 157",
+      "folder": "cp157",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-157/",
+      "date": "September 3, 2021"
+    },
+    {
+      "chapter_number": 158.1,
+      "label": "Chapter 158.1",
+      "folder": "cp158_1",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-158-1/",
+      "date": "September 29, 2021"
+    },
+    {
+      "chapter_number": 158.2,
+      "label": "Chapter 158.2",
+      "folder": "cp158_2",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-158-2/",
+      "date": "November 5, 2021"
+    },
+    {
+      "chapter_number": 159,
+      "label": "Chapter 159",
+      "folder": "cp159",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-159/",
+      "date": "November 13, 2021"
+    },
+    {
+      "chapter_number": 160,
+      "label": "Chapter 160",
+      "folder": "cp160",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-160/",
+      "date": "November 29, 2021"
+    },
+    {
+      "chapter_number": 161,
+      "label": "Chapter 161",
+      "folder": "cp161",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-161/",
+      "date": "Desember 1, 2021"
+    },
+    {
+      "chapter_number": 162,
+      "label": "Chapter 162",
+      "folder": "cp162",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-162/",
+      "date": "Desember 4, 2021"
+    },
+    {
+      "chapter_number": 163,
+      "label": "Chapter 163",
+      "folder": "cp163",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-163/",
+      "date": "Desember 4, 2021"
+    },
+    {
+      "chapter_number": 164,
+      "label": "Chapter 164",
+      "folder": "cp164",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-164/",
+      "date": "Desember 4, 2021"
+    },
+    {
+      "chapter_number": 165,
+      "label": "Chapter 165",
+      "folder": "cp165",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-165/",
+      "date": "Desember 17, 2021"
+    },
+    {
+      "chapter_number": 166,
+      "label": "Chapter 166",
+      "folder": "cp166",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-166/",
+      "date": "Maret 27, 2022"
+    },
+    {
+      "chapter_number": 167,
+      "label": "Chapter 167",
+      "folder": "cp167",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-167/",
+      "date": "Maret 27, 2022"
+    },
+    {
+      "chapter_number": 167.5,
+      "label": "Chapter 167.5",
+      "folder": "cp167_5",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-167-5/",
+      "date": "Maret 27, 2022"
+    },
+    {
+      "chapter_number": 168,
+      "label": "Chapter 168",
+      "folder": "cp168",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-168/",
+      "date": "April 18, 2022"
+    },
+    {
+      "chapter_number": 169,
+      "label": "Chapter 169",
+      "folder": "cp169",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-169/",
+      "date": "Juni 15, 2022"
+    },
+    {
+      "chapter_number": 170,
+      "label": "Chapter 170",
+      "folder": "cp170",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-170/",
+      "date": "Juni 23, 2022"
+    },
+    {
+      "chapter_number": 171,
+      "label": "Chapter 171",
+      "folder": "cp171",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-171/",
+      "date": "Agustus 4, 2022"
+    },
+    {
+      "chapter_number": 172,
+      "label": "Chapter 172",
+      "folder": "cp172",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-172/",
+      "date": "November 3, 2022"
+    },
+    {
+      "chapter_number": 173,
+      "label": "Chapter 173",
+      "folder": "cp173",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-173/",
+      "date": "November 17, 2022"
+    },
+    {
+      "chapter_number": 174,
+      "label": "Chapter 174",
+      "folder": "cp174",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-174/",
+      "date": "Desember 10, 2022"
+    },
+    {
+      "chapter_number": 175,
+      "label": "Chapter 175",
+      "folder": "cp175",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-175/",
+      "date": "Mei 7, 2023"
+    },
+    {
+      "chapter_number": 176,
+      "label": "Chapter 176",
+      "folder": "cp176",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-176/",
+      "date": "April 30, 2025"
+    },
+    {
+      "chapter_number": 177,
+      "label": "Chapter 177",
+      "folder": "cp177",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-177/",
+      "date": "Juli 8, 2023"
+    },
+    {
+      "chapter_number": 178,
+      "label": "Chapter 178",
+      "folder": "cp178",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-178/",
+      "date": "Juli 11, 2023"
+    },
+    {
+      "chapter_number": 179,
+      "label": "Chapter 179",
+      "folder": "cp179",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-179/",
+      "date": "Juli 13, 2023"
+    },
+    {
+      "chapter_number": 180,
+      "label": "Chapter 180",
+      "folder": "cp180",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-180/",
+      "date": "Juli 26, 2023"
+    },
+    {
+      "chapter_number": 181,
+      "label": "Chapter 181",
+      "folder": "cp181",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-181/",
+      "date": "Agustus 2, 2023"
+    },
+    {
+      "chapter_number": 182,
+      "label": "Chapter 182",
+      "folder": "cp182",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-182/",
+      "date": "Februari 8, 2024"
+    },
+    {
+      "chapter_number": 183,
+      "label": "Chapter 183",
+      "folder": "cp183",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-183/",
+      "date": "Februari 8, 2024"
+    },
+    {
+      "chapter_number": 184,
+      "label": "Chapter 184",
+      "folder": "cp184",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-184/",
+      "date": "Februari 8, 2024"
+    },
+    {
+      "chapter_number": 185,
+      "label": "Chapter 185",
+      "folder": "cp185",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-185/",
+      "date": "Maret 9, 2024"
+    },
+    {
+      "chapter_number": 186,
+      "label": "Chapter 186",
+      "folder": "cp186",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-186/",
+      "date": "Maret 9, 2024"
+    },
+    {
+      "chapter_number": 187,
+      "label": "Chapter 187",
+      "folder": "cp187",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-187/",
+      "date": "Agustus 7, 2024"
+    },
+    {
+      "chapter_number": 187.5,
+      "label": "Chapter 187.5",
+      "folder": "cp187_5",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-187-5/",
+      "date": "Agustus 7, 2024"
+    },
+    {
+      "chapter_number": 188,
+      "label": "Chapter 188",
+      "folder": "cp188",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-188/",
+      "date": "Agustus 7, 2024"
+    },
+    {
+      "chapter_number": 189,
+      "label": "Chapter 189",
+      "folder": "cp189",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-189/",
+      "date": "Agustus 7, 2024"
+    },
+    {
+      "chapter_number": 190,
+      "label": "Chapter 190",
+      "folder": "cp190",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-190/",
+      "date": "Agustus 7, 2024"
+    },
+    {
+      "chapter_number": 191,
+      "label": "Chapter 191",
+      "folder": "cp191",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-191/",
+      "date": "Agustus 7, 2024"
+    },
+    {
+      "chapter_number": 192,
+      "label": "Chapter 192",
+      "folder": "cp192",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-192/",
+      "date": "September 23, 2024"
+    },
+    {
+      "chapter_number": 193,
+      "label": "Chapter 193",
+      "folder": "cp193",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-193/",
+      "date": "September 23, 2024"
+    },
+    {
+      "chapter_number": 194,
+      "label": "Chapter 194",
+      "folder": "cp194",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-194/",
+      "date": "September 23, 2024"
+    },
+    {
+      "chapter_number": 195,
+      "label": "Chapter 195",
+      "folder": "cp195",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-195/",
+      "date": "Mei 13, 2025"
+    },
+    {
+      "chapter_number": 196,
+      "label": "Chapter 196",
+      "folder": "cp196",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-196/",
+      "date": "Mei 13, 2025"
+    },
+    {
+      "chapter_number": 197,
+      "label": "Chapter 197",
+      "folder": "cp197",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-197/",
+      "date": "Mei 13, 2025"
+    },
+    {
+      "chapter_number": 198,
+      "label": "Chapter 198",
+      "folder": "cp198",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-198/",
+      "date": "Mei 13, 2025"
+    },
+    {
+      "chapter_number": 199,
+      "label": "Chapter 199",
+      "folder": "cp199",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-199/",
+      "date": "Mei 13, 2025"
+    },
+    {
+      "chapter_number": 200,
+      "label": "Chapter 200",
+      "folder": "cp200",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-200/",
+      "date": "Mei 13, 2025"
+    },
+    {
+      "chapter_number": 201,
+      "label": "Chapter 201",
+      "folder": "cp201",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-201/",
+      "date": "Mei 13, 2025"
+    },
+    {
+      "chapter_number": 202,
+      "label": "Chapter 202",
+      "folder": "cp202",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-202/",
+      "date": "Mei 13, 2025"
+    },
+    {
+      "chapter_number": 203,
+      "label": "Chapter 203",
+      "folder": "cp203",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-203/",
+      "date": "Mei 13, 2025"
+    },
+    {
+      "chapter_number": 204,
+      "label": "Chapter 204",
+      "folder": "cp204",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-204/",
+      "date": "Mei 13, 2025"
+    },
+    {
+      "chapter_number": 205,
+      "label": "Chapter 205",
+      "folder": "cp205",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-205/",
+      "date": "Mei 13, 2025"
+    },
+    {
+      "chapter_number": 206,
+      "label": "Chapter 206",
+      "folder": "cp206",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-206/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 207,
+      "label": "Chapter 207",
+      "folder": "cp207",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-207/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 208,
+      "label": "Chapter 208",
+      "folder": "cp208",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-208/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 209,
+      "label": "Chapter 209",
+      "folder": "cp209",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-209/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 210,
+      "label": "Chapter 210",
+      "folder": "cp210",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-210/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 211,
+      "label": "Chapter 211",
+      "folder": "cp211",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-211/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 212,
+      "label": "Chapter 212",
+      "folder": "cp212",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-212/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 213,
+      "label": "Chapter 213",
+      "folder": "cp213",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-213/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 214,
+      "label": "Chapter 214",
+      "folder": "cp214",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-214/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 215,
+      "label": "Chapter 215",
+      "folder": "cp215",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-215/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 216,
+      "label": "Chapter 216",
+      "folder": "cp216",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-216/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 217,
+      "label": "Chapter 217",
+      "folder": "cp217",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-217/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 218,
+      "label": "Chapter 218",
+      "folder": "cp218",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-218/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 219,
+      "label": "Chapter 219",
+      "folder": "cp219",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-219/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 220,
+      "label": "Chapter 220",
+      "folder": "cp220",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-220/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 221,
+      "label": "Chapter 221",
+      "folder": "cp221",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-221/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 222,
+      "label": "Chapter 222",
+      "folder": "cp222",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-222/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 223,
+      "label": "Chapter 223",
+      "folder": "cp223",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-223/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 224,
+      "label": "Chapter 224",
+      "folder": "cp224",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-224/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 225,
+      "label": "Chapter 225",
+      "folder": "cp225",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-225/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 226,
+      "label": "Chapter 226",
+      "folder": "cp226",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-226/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 227,
+      "label": "Chapter 227",
+      "folder": "cp227",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-227/",
+      "date": "Juni 14, 2026"
+    },
+    {
+      "chapter_number": 228,
+      "label": "Chapter 228",
+      "folder": "cp228",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-228/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 229,
+      "label": "Chapter 229",
+      "folder": "cp229",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-229/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 230,
+      "label": "Chapter 230",
+      "folder": "cp230",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-230/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 231,
+      "label": "Chapter 231",
+      "folder": "cp231",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-231/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 232,
+      "label": "Chapter 232",
+      "folder": "cp232",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-232/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 233,
+      "label": "Chapter 233",
+      "folder": "cp233",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-233/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 234,
+      "label": "Chapter 234",
+      "folder": "cp234",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-234/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 235,
+      "label": "Chapter 235",
+      "folder": "cp235",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-235/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 236,
+      "label": "Chapter 236",
+      "folder": "cp236",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-236/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 237,
+      "label": "Chapter 237",
+      "folder": "cp237",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-237/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 238,
+      "label": "Chapter 238",
+      "folder": "cp238",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-238/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 239,
+      "label": "Chapter 239",
+      "folder": "cp239",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-239/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 240,
+      "label": "Chapter 240",
+      "folder": "cp240",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-240/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 241,
+      "label": "Chapter 241",
+      "folder": "cp241",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-241/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 242,
+      "label": "Chapter 242",
+      "folder": "cp242",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-242/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 243,
+      "label": "Chapter 243",
+      "folder": "cp243",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-243/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 244,
+      "label": "Chapter 244",
+      "folder": "cp244",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-244/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 245,
+      "label": "Chapter 245",
+      "folder": "cp245",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-245/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 246,
+      "label": "Chapter 246",
+      "folder": "cp246",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-246/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 247,
+      "label": "Chapter 247",
+      "folder": "cp247",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-247/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 248,
+      "label": "Chapter 248",
+      "folder": "cp248",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-248/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 249,
+      "label": "Chapter 249",
+      "folder": "cp249",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-249/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 250,
+      "label": "Chapter 250",
+      "folder": "cp250",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-250/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 251,
+      "label": "Chapter 251",
+      "folder": "cp251",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-251/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 252,
+      "label": "Chapter 252",
+      "folder": "cp252",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-252/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 253,
+      "label": "Chapter 253",
+      "folder": "cp253",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-253/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 254,
+      "label": "Chapter 254",
+      "folder": "cp254",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-254/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 255,
+      "label": "Chapter 255",
+      "folder": "cp255",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-255/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 256,
+      "label": "Chapter 256",
+      "folder": "cp256",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-256/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 257,
+      "label": "Chapter 257",
+      "folder": "cp257",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-257/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 258,
+      "label": "Chapter 258",
+      "folder": "cp258",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-258/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 259,
+      "label": "Chapter 259",
+      "folder": "cp259",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-259/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 260,
+      "label": "Chapter 260",
+      "folder": "cp260",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-260/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 261,
+      "label": "Chapter 261",
+      "folder": "cp261",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-261/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 262,
+      "label": "Chapter 262",
+      "folder": "cp262",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-262/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 263,
+      "label": "Chapter 263",
+      "folder": "cp263",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-263/",
+      "date": "April 11, 2026"
+    },
+    {
+      "chapter_number": 264,
+      "label": "Chapter 264",
+      "folder": "cp264",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-264/",
+      "date": "April 18, 2026"
+    },
+    {
+      "chapter_number": 265,
+      "label": "Chapter 265",
+      "folder": "cp265",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-265/",
+      "date": "April 18, 2026"
+    },
+    {
+      "chapter_number": 266,
+      "label": "Chapter 266",
+      "folder": "cp266",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-266/",
+      "date": "April 18, 2026"
+    },
+    {
+      "chapter_number": 267,
+      "label": "Chapter 267",
+      "folder": "cp267",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-267/",
+      "date": "April 18, 2026"
+    },
+    {
+      "chapter_number": 268,
+      "label": "Chapter 268",
+      "folder": "cp268",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-268/",
+      "date": "April 18, 2026"
+    },
+    {
+      "chapter_number": 269,
+      "label": "Chapter 269",
+      "folder": "cp269",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-269/",
+      "date": "April 22, 2026"
+    },
+    {
+      "chapter_number": 269.5,
+      "label": "Chapter 269.5",
+      "folder": "cp269_5",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-269-5/",
+      "date": "Mei 3, 2026"
+    },
+    {
+      "chapter_number": 270,
+      "label": "Chapter 270",
+      "folder": "cp270",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-270/",
+      "date": "Juni 6, 2026"
+    },
+    {
+      "chapter_number": 271,
+      "label": "Chapter 271",
+      "folder": "cp271",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-271/",
+      "date": "Juni 6, 2026"
+    },
+    {
+      "chapter_number": 272,
+      "label": "Chapter 272",
+      "folder": "cp272",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-272/",
+      "date": "Juni 6, 2026"
+    },
+    {
+      "chapter_number": 273,
+      "label": "Chapter 273",
+      "folder": "cp273",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-273/",
+      "date": "Juni 6, 2026"
+    },
+    {
+      "chapter_number": 274,
+      "label": "Chapter 274",
+      "folder": "cp274",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-274/",
+      "date": "Oktober 29, 2026"
+    },
+    {
+      "chapter_number": 275,
+      "label": "Chapter 275",
+      "folder": "cp275",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-275/",
+      "date": "Oktober 29, 2026"
+    },
+    {
+      "chapter_number": 276,
+      "label": "Chapter 276",
+      "folder": "cp276",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-276/",
+      "date": "Oktober 29, 2026"
+    },
+    {
+      "chapter_number": 277,
+      "label": "Chapter 277",
+      "folder": "cp277",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-277/",
+      "date": "Oktober 29, 2026"
+    },
+    {
+      "chapter_number": 278,
+      "label": "Chapter 278",
+      "folder": "cp278",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-278/",
+      "date": "Oktober 29, 2026"
+    },
+    {
+      "chapter_number": 278.5,
+      "label": "Chapter 278.5",
+      "folder": "cp278_5",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-278-5/",
+      "date": "Oktober 29, 2026"
+    },
+    {
+      "chapter_number": 279,
+      "label": "Chapter 279",
+      "folder": "cp279",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-279/",
+      "date": "Oktober 29, 2026"
+    },
+    {
+      "chapter_number": 280,
+      "label": "Chapter 280",
+      "folder": "cp280",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-280/",
+      "date": "Oktober 29, 2026"
+    },
+    {
+      "chapter_number": 281,
+      "label": "Chapter 281",
+      "folder": "cp281",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-281/",
+      "date": "November 8, 2026"
+    },
+    {
+      "chapter_number": 282,
+      "label": "Chapter 282",
+      "folder": "cp282",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-282/",
+      "date": "November 8, 2026"
+    },
+    {
+      "chapter_number": 283,
+      "label": "Chapter 283",
+      "folder": "cp283",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-283/",
+      "date": "November 8, 2026"
+    },
+    {
+      "chapter_number": 284,
+      "label": "Chapter 284",
+      "folder": "cp284",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-284/",
+      "date": "November 8, 2026"
+    },
+    {
+      "chapter_number": 285,
+      "label": "Chapter 285",
+      "folder": "cp285",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-285/",
+      "date": "November 8, 2026"
+    },
+    {
+      "chapter_number": 285.5,
+      "label": "Chapter 285.5",
+      "folder": "cp285_5",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-285-5/",
+      "date": "November 21, 2026"
+    },
+    {
+      "chapter_number": 286,
+      "label": "Chapter 286",
+      "folder": "cp286",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-286/",
+      "date": "November 21, 2026"
+    },
+    {
+      "chapter_number": 287,
+      "label": "Chapter 287",
+      "folder": "cp287",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-287/",
+      "date": "Desember 6, 2026"
+    },
+    {
+      "chapter_number": 288,
+      "label": "Chapter 288",
+      "folder": "cp288",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-288/",
+      "date": "Desember 6, 2026"
+    },
+    {
       "chapter_number": 289,
-      "title": "Chapter 289",
-      "date": "2026-12-08",
-      "thumb": "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/20.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/289/2026-12-08/20.webp"
-      ]
+      "label": "Chapter 289",
+      "folder": "cp289",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-289/",
+      "date": "Desember 8, 2026"
     },
     {
-      "id": "cp290",
-      "no": 290,
       "chapter_number": 290,
-      "title": "Chapter 290",
-      "date": "2026-12-08",
-      "thumb": "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/18.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/290/2026-12-08/18.webp"
-      ]
+      "label": "Chapter 290",
+      "folder": "cp290",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-290/",
+      "date": "Desember 8, 2026"
     },
     {
-      "id": "cp291",
-      "no": 291,
       "chapter_number": 291,
-      "title": "Chapter 291",
-      "date": "2026-12-15",
-      "thumb": "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/20.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/21.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/20.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/291/2026-12-14/21.webp"
-      ]
+      "label": "Chapter 291",
+      "folder": "cp291",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-291/",
+      "date": "Desember 15, 2026"
     },
     {
-      "id": "cp292",
-      "no": 292,
       "chapter_number": 292,
-      "title": "Chapter 292",
-      "date": "2026-12-15",
-      "thumb": "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/20.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/21.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/20.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/292/2026-12-14/21.webp"
-      ]
+      "label": "Chapter 292",
+      "folder": "cp292",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-292/",
+      "date": "Desember 15, 2026"
     },
     {
-      "id": "cp293",
-      "no": 293,
       "chapter_number": 293,
-      "title": "Chapter 293",
-      "date": "2026-12-15",
-      "thumb": "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/20.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/21.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/20.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/293/2026-12-14/21.webp"
-      ]
+      "label": "Chapter 293",
+      "folder": "cp293",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-293/",
+      "date": "Desember 15, 2026"
     },
     {
-      "id": "cp294",
-      "no": 294,
       "chapter_number": 294,
-      "title": "Chapter 294",
-      "date": "2026-12-15",
-      "thumb": "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/20.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/21.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/20.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/294/2026-12-14/21.webp"
-      ]
+      "label": "Chapter 294",
+      "folder": "cp294",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-294/",
+      "date": "Desember 15, 2026"
     },
     {
-      "id": "cp295",
-      "no": 295,
       "chapter_number": 295,
-      "title": "Chapter 295",
-      "date": "2026-12-15",
-      "thumb": "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/20.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/21.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/20.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/295/2026-12-14/21.webp"
-      ]
+      "label": "Chapter 295",
+      "folder": "cp295",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-295/",
+      "date": "Desember 15, 2026"
     },
     {
-      "id": "cp296",
-      "no": 296,
       "chapter_number": 296,
-      "title": "Chapter 296",
-      "date": "2026-12-15",
-      "thumb": "https://img.mangaku.top/upload5/tonikaku-kawaii/296/2026-12-14/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/296/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/296/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/296/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/296/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/296/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/296/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/296/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/296/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/296/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/296/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/296/2026-12-14/11.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/296/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/296/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/296/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/296/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/296/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/296/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/296/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/296/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/296/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/296/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/296/2026-12-14/11.webp"
-      ]
+      "label": "Chapter 296",
+      "folder": "cp296",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-296/",
+      "date": "Desember 15, 2026"
     },
     {
-      "id": "cp297",
-      "no": 297,
       "chapter_number": 297,
-      "title": "Chapter 297",
-      "date": "2026-12-15",
-      "thumb": "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/13.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/297/2026-12-14/13.webp"
-      ]
+      "label": "Chapter 297",
+      "folder": "cp297",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-297/",
+      "date": "Desember 15, 2026"
     },
     {
-      "id": "cp298",
-      "no": 298,
       "chapter_number": 298,
-      "title": "Chapter 298",
-      "date": "2026-12-15",
-      "thumb": "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/20.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/21.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/20.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/298/2026-12-14/21.webp"
-      ]
+      "label": "Chapter 298",
+      "folder": "cp298",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-298/",
+      "date": "Desember 15, 2026"
     },
     {
-      "id": "cp299",
-      "no": 299,
       "chapter_number": 299,
-      "title": "Chapter 299",
-      "date": "2026-12-15",
-      "thumb": "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/20.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/21.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/20.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/299/2026-12-14/21.webp"
-      ]
+      "label": "Chapter 299",
+      "folder": "cp299",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-299/",
+      "date": "Desember 15, 2026"
     },
     {
-      "id": "cp300",
-      "no": 300,
       "chapter_number": 300,
-      "title": "Chapter 300",
-      "date": "2026-12-15",
-      "thumb": "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/20.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/300/2026-12-15/20.webp"
-      ]
+      "label": "Chapter 300",
+      "folder": "cp300",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-300/",
+      "date": "Desember 15, 2026"
     },
     {
-      "id": "cp301",
-      "no": 301,
       "chapter_number": 301,
-      "title": "Chapter 301",
-      "date": "2026-12-16",
-      "thumb": "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/20.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/301/2026-12-16/20.webp"
-      ]
+      "label": "Chapter 301",
+      "folder": "cp301",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-301/",
+      "date": "Desember 16, 2026"
     },
     {
-      "id": "cp302",
-      "no": 302,
       "chapter_number": 302,
-      "title": "Chapter 302",
-      "date": "2026-12-16",
-      "thumb": "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/20.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/21_part1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/21_part2.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/20.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/21_part1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/302/2026-12-16/21_part2.webp"
-      ]
+      "label": "Chapter 302",
+      "folder": "cp302",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-302/",
+      "date": "Desember 16, 2026"
     },
     {
-      "id": "cp303",
-      "no": 303,
       "chapter_number": 303,
-      "title": "Chapter 303",
-      "date": "2026-12-16",
-      "thumb": "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/20.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/21_part1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/21_part2.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/20.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/21_part1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/303/2026-12-16/21_part2.webp"
-      ]
+      "label": "Chapter 303",
+      "folder": "cp303",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-303/",
+      "date": "Desember 16, 2026"
     },
     {
-      "id": "cp304",
-      "no": 304,
       "chapter_number": 304,
-      "title": "Chapter 304",
-      "date": "2026-12-16",
-      "thumb": "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/20.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/304/2026-12-16/20.webp"
-      ]
+      "label": "Chapter 304",
+      "folder": "cp304",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-304/",
+      "date": "Desember 16, 2026"
     },
     {
-      "id": "cp305",
-      "no": 305,
       "chapter_number": 305,
-      "title": "Chapter 305",
-      "date": "2026-12-16",
-      "thumb": "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/20_part1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/20_part2.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/2.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/3.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/4.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/5.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/6.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/7.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/8.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/9.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/10.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/11.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/12.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/13.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/14.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/15.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/16.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/17.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/18.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/19.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/20_part1.webp",
-        "https://img.mangaku.top/upload5/tonikaku-kawaii/305/2026-12-16/20_part2.webp"
-      ]
+      "label": "Chapter 305",
+      "folder": "cp305",
+      "chapter_url": "https://komiknesia.web.id/tonikaku-kawaii-chapter-305/",
+      "date": "Desember 16, 2026"
     }
   ],
-  "total_chapters": 17
+  "total_chapters": 320,
+  "folder": "Tonikaku Kawaii",
+  "slug": "tonikaku-kawaii",
+  "source_url": "https://komiknesia.web.id/manga/tonikaku-kawaii/",
+  "bucket": "Komik1",
+  "base": "Komik1",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Comedy",
+    "Romance",
+    "Shounen",
+    "Slice Of Life"
+  ],
+  "description": "Tonikaku Kawaii mengisahkan tentang Nasa Yuzaki yang kehidupan sekolah dan akademiknya biasa saja hingga sebuah pertemuan dengan seorang gadis misterius mengubah seluruh pandangannya tentang cinta. Setelah sebuah insiden kecelakaan, gadis tersebut meminta Nasa untuk menikahinya, dan kisah mereka berlanjut dalam perjalanan membangun rumah tangga di usia muda.",
+  "synopsis": "Tonikaku Kawaii mengisahkan tentang Nasa Yuzaki yang kehidupan sekolah dan akademiknya biasa saja hingga sebuah pertemuan dengan seorang gadis misterius mengubah seluruh pandangannya tentang cinta. Setelah sebuah insiden kecelakaan, gadis tersebut meminta Nasa untuk menikahinya, dan kisah mereka berlanjut dalam perjalanan membangun rumah tangga di usia muda.",
+  "updated_at": "2026-12-26T09:06:26Z",
+  "cover_url": "api/Komik1/Tonikaku Kawaii/kode/cover.jpg"
 }
