@@ -8685,11 +8685,14 @@
       "manga_id": "d406a040-8b67-4daa-aa5e-e8bd24302094",
       "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai",
       "folder": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai",
-      "cover": "https://cdn.shinigami.gg/assets/image/c0e98460-5e08-4db7-b514-f73595beccd4.jpg",
+      "cover": "api/komik/Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "School Life",
+        "Shounen"
       ],
       "rating": "8.8",
       "total_chapters": 249,
@@ -8699,7 +8702,12 @@
       "kode_dir": "kode",
       "kind": "Manga",
       "latest_chapter": 248,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T10:29:50Z",
+      "slug": "kuroiwa-medaka-ni-watashi-no-kawaii-ga-tsuujinai",
+      "source_url": "https://s1.shinigami.mx/series/d406a040-8b67-4daa-aa5e-e8bd24302094",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai/Label/cover.jpg",
+      "description": "Kuroiwa lahir di sebuah kuil dan saat ini menjalani pelatihan biksu Karena aturan kuilnya dia tidak bisa berinteraksi dengan gadis dan lebih dari itu dia bahkan tidak tahu bagaimana melakukan itu Mona sang ratu di sekolah terus menerus menc"
     },
     {
       "manga_id": "5458871a-88ca-4197-8b21-756b199d8b0a",
@@ -15126,16 +15134,32 @@
     {
       "title": "My Disciples Are All Big Villains",
       "folder": "My Disciples Are All Big Villains",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "db3daa3b-3799-40c4-b4b7-fc06b0cbba8d",
       "cover": "api/komik/My Disciples Are All Big Villains/Label/cover.jpg",
-      "total_chapters": 596,
+      "total_chapters": 603,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "country_id": "CN",
       "rating": "8.8",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "my-disciples-are-all-big-villains",
+      "source_url": "https://s1.shinigami.mx/series/db3daa3b-3799-40c4-b4b7-fc06b0cbba8d",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Isekai",
+        "Wuxia"
+      ],
+      "latest_chapter": 599,
+      "updated_at": "2026-12-26T10:28:24Z",
+      "cover_url": "api/komik/My Disciples Are All Big Villains/Label/cover.jpg",
+      "description": "Lu Zhou bangun untuk menjadi Patriark jahat paling kuat dan tertua di dunia dan menemukan bahwa dia memiliki sembilan murid terkenal yang penuh dengan kejahatan Murid tertuanya adalah pemimpin Sekte Nether dengan ribuan antekantek dan murid"
     },
     {
       "manga_id": "f3d40191-a9f5-4dfc-b12e-c7a60d7a0a15",
@@ -16873,10 +16897,10 @@
     {
       "title": "My Gift LVL 9999 Unlimited Gacha",
       "folder": "My Gift LVL 9999 Unlimited Gacha",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "6c60bd94-a37f-4cd2-bc2a-b6073c16fac1",
       "cover": "api/komik/My Gift LVL 9999 Unlimited Gacha/Label/cover.jpg",
-      "total_chapters": 222,
+      "total_chapters": 224,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -16884,12 +16908,19 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "tragedy"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Tragedy"
+      ],
+      "slug": "my-gift-lvl-9999-unlimited-gacha",
+      "source_url": "https://s1.shinigami.mx/series/6c60bd94-a37f-4cd2-bc2a-b6073c16fac1",
+      "status": "Ongoing",
+      "latest_chapter": 233,
+      "updated_at": "2026-12-26T10:27:31Z",
+      "cover_url": "api/komik/My Gift LVL 9999 Unlimited Gacha/Label/cover.jpg",
+      "description": "sang MC kita kali ini diawal dia di toloang di baikin stelah sudah gak guna dia ditendang oleh teman temannya yang dia percaya stelah itu Jika mendengar kata di tendang duh mimin tamvan suka gak tegak sumveh v bagaimana kabar jonesmania kit"
     },
     {
       "title": "Records Of The Swordsman Scholar",
@@ -20645,10 +20676,10 @@
     {
       "title": "Zombie Apocalypse 82-08",
       "folder": "Zombie Apocalypse 82-08",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "e88efbcd-9d40-4f1e-94ec-6b677ce05474",
-      "cover": "https://cdn.shinigami.gg/assets/image/c44d3f13-86e3-43ec-b930-3b1e8cbea92c.jpg",
-      "total_chapters": 136,
+      "cover": "api/komik/Zombie Apocalypse 82-08/Label/cover.jpg",
+      "total_chapters": 141,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -20656,15 +20687,22 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "drama",
-        "seinen",
-        "horror",
-        "supernatural",
-        "mature",
-        "crime"
-      ]
+        "Action",
+        "Adventure",
+        "Drama",
+        "Seinen",
+        "Horror",
+        "Supernatural",
+        "Mature",
+        "Crime"
+      ],
+      "slug": "zombie-apocalypse-82-08",
+      "source_url": "https://s1.shinigami.mx/series/e88efbcd-9d40-4f1e-94ec-6b677ce05474",
+      "status": "Ongoing",
+      "latest_chapter": 138,
+      "updated_at": "2026-12-26T10:29:13Z",
+      "cover_url": "api/komik/Zombie Apocalypse 82-08/Label/cover.jpg",
+      "description": "Virus mematikan yang dimulai dengan ‘itu’ dan datang dari dalam kapal misterius… telah mengubah Seoul menjadi kota kematian. Dengan munculnya virus tak terduga ini, seluruh tatanan planet ini diatur ulang. Pertarungan Proyek [Zombie Apocaly"
     },
     {
       "title": "Weak Teacher",
@@ -25022,10 +25060,10 @@
     {
       "title": "The Necromancer Family’s Young Heir",
       "folder": "The Necromancer Family’s Young Heir",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "3624550e-80d1-4d82-8842-81bcc60bc7fb",
-      "cover": "https://cdn.shinigami.gg/assets/image/b3a145f1-7461-4b7e-99b1-afc9f18a8777.jpg",
-      "total_chapters": 93,
+      "cover": "api/komik/The Necromancer Family’s Young Heir/Label/cover.jpg",
+      "total_chapters": 97,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -25033,12 +25071,19 @@
       "rating": "8.6",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "tragedy"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Tragedy"
+      ],
+      "slug": "the-necromancer-familys-young-heir",
+      "source_url": "https://s1.shinigami.mx/series/3624550e-80d1-4d82-8842-81bcc60bc7fb",
+      "status": "Ongoing",
+      "latest_chapter": 96,
+      "updated_at": "2026-12-26T10:30:05Z",
+      "cover_url": "api/komik/The Necromancer Family’s Young Heir/Label/cover.jpg",
+      "description": "[Dari author yang sama dengan I Obtained a Mythic Item & Terminally-Ill Genius Dark Knight] “Kematian hanyalah permulaan.” Itulah kata-kata paling tepat yang baru terucap oleh Leon von Marbas muda, pewaris dari keluarga bangsawan yang perna"
     },
     {
       "manga_id": "7d8b15ae-2a31-460f-9931-c9040b852e52",
@@ -45231,6 +45276,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T10:28:30Z",
+  "updated_at": "2026-12-26T10:30:16Z",
   "home_new_highlight": true
 }
