@@ -4392,11 +4392,22 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/hito-no-kokoro-ga-yomeru-kanojo-no-hanashi/",
-      "cover": "https://komiknesia.web.id/wp-content/uploads/2026/12/cover-28742-1798220216.webp",
-      "total_chapters": 11,
+      "cover": "api/Komik1/Hito no Kokoro ga Yomeru Kanojo no Hanashi/Kode/cover.jpg",
+      "total_chapters": 12,
       "latest_chapter": 11,
-      "updated_at": "2026-12-26T05:07:12Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T09:01:57Z",
+      "kode_dir": "Kode",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Romance",
+        "Slice Of Life",
+        "Supernatural"
+      ],
+      "cover_url": "api/Komik1/Hito no Kokoro ga Yomeru Kanojo no Hanashi/Kode/cover.jpg",
+      "description": "Seorang cowok biasa tiba-tiba jadian dengan cewek yang bisa membaca isi hati orang. Awalnya terasa praktis karena tidak ada rahasia, tetapi cepat berubah rumit saat pikiran spontan yang belum sempat disaring ikut terdengar. Mereka belajar b"
     },
     {
       "title": "A Former Pastor In Another World",
@@ -5374,11 +5385,20 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/hitojichi-zuma-ha-rikon-shitai/",
-      "cover": "https://komiknesia.web.id/wp-content/uploads/2026/11/cover-1557-1795941777.webp",
+      "cover": "api/Komik1/Hitojichi Zuma ha Rikon Shitai/Kode/cover.jpg",
       "total_chapters": 10,
       "latest_chapter": 16,
-      "updated_at": "2026-12-25T21:08:09Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T09:01:33Z",
+      "kode_dir": "Kode",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Fantasy",
+        "Josei",
+        "Romance"
+      ],
+      "cover_url": "api/Komik1/Hitojichi Zuma ha Rikon Shitai/Kode/cover.jpg",
+      "description": "Seorang perempuan mendapati dirinya terjebak dalam pernikahan yang tidak pernah benar-benar ia inginkan. Karena keadaan tertentu, ia menjadi seperti sandera dalam hubungan tersebut dan harus menghadapi tekanan, rahasia, serta batasan yang m"
     },
     {
       "folder": "Sumisaka-san Mousouchu!",
@@ -6455,11 +6475,22 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/kawaii-wa-kimi-no-mono/",
-      "cover": "https://i0.wp.com/komiknesia.web.id/wp-content/uploads/2026/11/1795850341-6399-430d988e-8de9-4d02-a19c-8142e956000b-720x1024.jpg",
+      "cover": "api/komik/“Kawaii” wa Kimi no mono/Kode/cover.jpg",
       "total_chapters": 10,
       "latest_chapter": 10,
-      "updated_at": "2026-12-25T15:29:31Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T09:01:50Z",
+      "kode_dir": "Kode",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "School Life",
+        "Seinen",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/komik/“Kawaii” wa Kimi no mono/Kode/cover.jpg",
+      "description": "Cerita ini mengikuti kehidupan seorang siswa SMA yang pemalu namun memiliki sisi manis yang tersembunyi. Dia mulai menemukan keberanian dan kepercayaan diri melalui interaksinya dengan teman-teman sekelas yang penuh warna dan cerita unik me"
     },
     {
       "folder": "Hitoribocchi no Isekai Kouryaku",
@@ -6545,15 +6576,27 @@
     {
       "title": "Watashi no Otto wa Reitouko ni Nemutte Iru",
       "folder": "Watashi no Otto wa Reitouko ni Nemutte Iru",
-      "cover": "https://img.mangaku.top/upload5/watashi-no-otto-wa-reitouko-ni-nemu/9/2026-12-13/1_part1.webp",
+      "cover": "api/Komik1/Watashi no Otto wa Reitouko ni Nemutte Iru/kode/cover.jpg",
       "total_chapters": 10,
       "source": "komiknesia",
-      "updated_at": "2026-12-25T07:28:58Z",
+      "updated_at": "2026-12-26T09:01:42Z",
       "base": "Komik1",
       "bucket": "Komik1",
       "manga_id": "",
       "latest_chapter": 10,
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/watashi-no-otto-wa-reitouko-ni-nemutte-iru/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Drama",
+        "Josei",
+        "Mystery",
+        "Psychological",
+        "Romance"
+      ],
+      "cover_url": "api/Komik1/Watashi no Otto wa Reitouko ni Nemutte Iru/kode/cover.jpg",
+      "description": "Nana hidup dalam pernikahan yang penuh tekanan bersama suaminya, Ryoichi, seorang pria yang kasar dan manipulatif. Setelah mengalami perlakuan yang semakin tidak tertahankan, Nana mengambil keputusan ekstrem untuk membunuhnya. Ia kemudian m"
     },
     {
       "folder": "-Aoppella! - Hajimari no Playlist",
@@ -36606,12 +36649,24 @@
     {
       "title": "Ore dake Fuguu Skill no Isekai Shoukan Hangyakuki",
       "folder": "Ore dake Fuguu Skill no Isekai Shoukan Hangyakuki",
-      "cover": "https://img.mangaku.top/upload5/ore-dake-fuguu-skill-no-isekai-shou/127/2026-12-16/1.webp",
-      "total_chapters": 9,
-      "source": "komiknesia.web.id",
+      "cover": "api/komik/Ore dake Fuguu Skill no Isekai Shoukan Hangyakuki/kode/cover.jpg",
+      "total_chapters": 126,
+      "source": "komiknesia",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Seinen"
+      ],
+      "updated_at": "2026-12-26T09:01:23Z",
+      "cover_url": "api/komik/Ore dake Fuguu Skill no Isekai Shoukan Hangyakuki/kode/cover.jpg",
+      "description": "Cerita ini mengikuti petualangan pria bernama Kaito yang tiba-tiba dipanggil ke dunia lain dengan kemampuan yang dianggap paling tidak berguna oleh banyak orang, yaitu skill pemalas. Namun, di balik kemampuannya itu, Kaito menemukan cara un"
     },
     {
       "title": "My Twin Stole My Place as His Wife",
@@ -38045,6 +38100,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T09:01:08Z",
+  "updated_at": "2026-12-26T09:02:06Z",
   "home_new_highlight": true
 }
