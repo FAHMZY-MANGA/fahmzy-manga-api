@@ -12515,8 +12515,8 @@
       "title": "This Marriage Will Surely Succeed",
       "folder": "This Marriage Will Surely Succeed",
       "slug": "this-marriage-will-surely-succeed",
-      "source": "luacomic",
-      "source_url": "https://luacomic.org/series/this-marriage-will-surely-succeed",
+      "source": "komiku",
+      "source_url": "https://komiku.org/manga/this-marriage-will-surely-succeed/",
       "bucket": "Komik1",
       "base": "Komik1",
       "kode_dir": "kode",
@@ -12527,8 +12527,10 @@
       "cover": "api/Komik1/This Marriage Will Surely Succeed/kode/cover.jpg",
       "cover_url": "api/Komik1/This Marriage Will Surely Succeed/kode/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T09:12:41Z",
-      "added_at": "2026-12-26T09:12:41Z"
+      "updated_at": "2026-12-26T13:53:24Z",
+      "added_at": "2026-12-26T09:12:41Z",
+      "lang": "id",
+      "latest_chapter": 81
     },
     {
       "title": "The Secretly Strong Child is Looking for Her Dad",
@@ -15959,8 +15961,8 @@
       "title": "A Strange But Effective Villainess Life",
       "folder": "A Strange But Effective Villainess Life",
       "slug": "a-strange-but-effective-villainess-life",
-      "source": "luacomic",
-      "source_url": "https://luacomic.org/series/a-strange-but-effective-villainess-life",
+      "source": "komiku",
+      "source_url": "https://komiku.org/manga/a-strange-but-effective-villainess-life/",
       "bucket": "Komik1",
       "base": "Komik1",
       "kode_dir": "kode",
@@ -15971,8 +15973,10 @@
       "cover": "api/Komik1/A Strange But Effective Villainess Life/kode/cover.jpg",
       "cover_url": "api/Komik1/A Strange But Effective Villainess Life/kode/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T08:42:53Z",
-      "added_at": "2026-12-26T08:42:53Z"
+      "updated_at": "2026-12-26T13:53:59Z",
+      "added_at": "2026-12-26T08:42:53Z",
+      "lang": "id",
+      "latest_chapter": 72
     },
     {
       "title": "The Ugly Wife of the Shady Duke",
@@ -16550,8 +16554,8 @@
       "title": "The Male Leads Trapped in My House",
       "folder": "The Male Leads Trapped in My House",
       "slug": "the-male-leads-trapped-in-my-house",
-      "source": "luacomic",
-      "source_url": "https://luacomic.org/series/the-male-leads-trapped-in-my-house",
+      "source": "komiku",
+      "source_url": "https://komiku.org/manga/the-male-leads-are-trapped-in-my-house/",
       "bucket": "Komik1",
       "base": "Komik1",
       "kode_dir": "kode",
@@ -16562,8 +16566,10 @@
       "cover": "api/Komik1/The Male Leads Trapped in My House/kode/cover.jpg",
       "cover_url": "api/Komik1/The Male Leads Trapped in My House/kode/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T08:33:09Z",
-      "added_at": "2026-12-26T08:33:09Z"
+      "updated_at": "2026-12-26T13:53:45Z",
+      "added_at": "2026-12-26T08:33:09Z",
+      "lang": "id",
+      "latest_chapter": 78
     },
     {
       "title": "I Only Want Your Child",
@@ -17065,8 +17071,8 @@
       "title": "The Male Lead's Little Lion Daughter",
       "folder": "The Male Lead's Little Lion Daughter",
       "slug": "the-male-leads-little-lion-daughter",
-      "source": "luacomic",
-      "source_url": "https://luacomic.org/series/the-male-leads-little-lion-daughter",
+      "source": "komiku",
+      "source_url": "https://komiku.org/manga/the-male-leads-little-lion-daughter/",
       "bucket": "Komik1",
       "base": "Komik1",
       "kode_dir": "kode",
@@ -17077,8 +17083,10 @@
       "cover": "api/Komik1/The Male Lead's Little Lion Daughter/kode/cover.jpg",
       "cover_url": "api/Komik1/The Male Lead's Little Lion Daughter/kode/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T08:25:46Z",
-      "added_at": "2026-12-26T08:25:46Z"
+      "updated_at": "2026-12-26T13:53:10Z",
+      "added_at": "2026-12-26T08:25:46Z",
+      "lang": "id",
+      "latest_chapter": 175
     },
     {
       "title": "How to Hide the Emperor's Child",
@@ -17555,17 +17563,19 @@
       ],
       "rating": "8.8",
       "total_chapters": 68,
-      "source": "luacomic",
+      "source": "komiku",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Comic",
       "slug": "the-terminally-ill-baby-healer-doesnt-hide-her-genius",
-      "source_url": "https://luacomic.org/series/the-terminally-ill-baby-healer-doesnt-hide-her-genius",
+      "source_url": "https://komiku.org/manga/the-terminally-ill-baby-healer-doesnt-hide-her-genius/",
       "status": "Ongoing",
       "cover_url": "api/komik/The Terminally Ill Baby Healer Doesn’t Hide Her Genius/Label/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T08:21:58Z"
+      "updated_at": "2026-12-26T13:54:19Z",
+      "lang": "id",
+      "latest_chapter": 68.5
     },
     {
       "title": "I May Be a Sickly Mom, but I’ll Raise My Fallen Son!",
@@ -52570,5 +52580,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T13:52:31Z"
+  "updated_at": "2026-12-26T13:54:48Z"
 }
