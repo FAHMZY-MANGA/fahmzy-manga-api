@@ -23398,9 +23398,9 @@
       "folder": "Winning With Drawings",
       "source": "shinigami",
       "manga_id": "7eb42ad4-35d8-4eaf-8c9a-fb0901ebd760",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1797327235452_usrnxm.webp",
+      "cover": "api/Komik1/Winning With Drawings/Kode/cover.jpg",
       "total_chapters": 18,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T15:37:53Z",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 18,
@@ -23409,10 +23409,15 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "winning-with-drawings",
+      "source_url": "https://s1.shinigami.mx/series/7eb42ad4-35d8-4eaf-8c9a-fb0901ebd760",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Winning With Drawings/Kode/cover.jpg",
+      "description": "Di tengah dunia yang diserbu oleh dimensi lain dan dipertahankan oleh para pahlawan, Kim yang lemah dan hanya pandai menggambar berhasil memanggil “Martin”, sosok pahlawan imajiner gambarannya sejak kecil, ke dunia nyata. Kisah aksi fantasi"
     },
     {
       "title": "Pick Up a Grimoire, Become a Mage",
@@ -52022,9 +52027,9 @@
     {
       "title": "Mount Hua Wind Sword",
       "folder": "Mount Hua Wind Sword",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "afb7a5f4-3e30-4703-afa3-602aa61c16d7",
-      "cover": "https://cdn.shinigami.gg/assets/cover/af1a8195ad03.jpeg",
+      "cover": "api/komik/Mount Hua Wind Sword/Kode/cover.jpg",
       "total_chapters": 20,
       "base": "komik",
       "bucket": "komik",
@@ -52034,12 +52039,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "historical"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Historical"
+      ],
+      "slug": "mount-hua-wind-sword",
+      "source_url": "https://s1.shinigami.mx/series/afb7a5f4-3e30-4703-afa3-602aa61c16d7",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:38:48Z",
+      "cover_url": "api/komik/Mount Hua Wind Sword/Kode/cover.jpg",
+      "description": "Seberkas angin biru bertiup di Gunung Hua dikenal sebagai Chung Pung Chung Pung seorang murid dari faksi Gunung Hua mengalami kesedihan yang luar biasa setelah kehilangan gurunya Shun Hyun Namun selama misi untuk mengambil Empat Pedang Ilah"
     },
     {
       "title": "Survival Supremacy",
@@ -52074,9 +52085,9 @@
     {
       "title": "The Bathroom Ghost",
       "folder": "The Bathroom Ghost",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "80790150-7deb-4b57-9fa4-94814a91794f",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771065410530_cif3oi.webp",
+      "cover": "api/Komik1/The Bathroom Ghost/Kode/cover.jpg",
       "total_chapters": 20,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -52086,9 +52097,15 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "horror"
-      ]
+        "Comedy",
+        "Horror"
+      ],
+      "slug": "the-bathroom-ghost",
+      "source_url": "https://s1.shinigami.mx/series/80790150-7deb-4b57-9fa4-94814a91794f",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:38:59Z",
+      "cover_url": "api/Komik1/The Bathroom Ghost/Kode/cover.jpg",
+      "description": "Kamar mandi umum di mal itu berhantu… tapi tidak ada yang menyadarinya?! Mudah teralihkan perhatiannya tetapi bertekad untuk mencapai tujuannya, gadis hantu ini harus bekerja keras untuk menakut-nakuti orang!"
     },
     {
       "title": "The Hero Cannot Rest",
@@ -52151,9 +52168,9 @@
     {
       "title": "The Postman Walking Through the Apocalypse",
       "folder": "The Postman Walking Through the Apocalypse",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ff3a4df6-53fd-44b5-89cc-aa66a3846dda",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1771066134011_1ka2sb.jpg",
+      "cover": "api/komik/The Postman Walking Through the Apocalypse/Label/cover.jpg",
       "total_chapters": 20,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -52162,20 +52179,27 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "tragedy",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Tragedy",
+        "Shounen"
+      ],
+      "slug": "the-postman-walking-through-the-apocalypse",
+      "source_url": "https://s1.shinigami.mx/series/ff3a4df6-53fd-44b5-89cc-aa66a3846dda",
+      "status": "Ongoing",
+      "latest_chapter": 20,
+      "updated_at": "2026-12-26T15:39:07Z",
+      "cover_url": "api/komik/The Postman Walking Through the Apocalypse/Label/cover.jpg",
+      "description": "Kehancuran telah menjadi hal yang biasa. Hari-hari kacau dan penuh pembantaian setelah kiamat telah lama berlalu. Bukan berarti pembantaian telah berhenti. Mayat masih bertebaran, tetapi tidak ada lagi yang menganggap dunia seperti itu kaca"
     },
     {
       "title": "The Prodigal Taoist Son",
       "folder": "The Prodigal Taoist Son",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "f34bbade-228f-4f56-8f20-30d0a7b5e018",
-      "cover": "https://cdn.shinigami.gg/assets/cover/e386244e1567.jpeg",
+      "cover": "api/komik/The Prodigal Taoist Son/Label/cover.jpg",
       "total_chapters": 20,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -52184,14 +52208,21 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen",
-        "wuxia"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen",
+        "Wuxia"
+      ],
+      "slug": "the-prodigal-taoist-son",
+      "source_url": "https://s1.shinigami.mx/series/f34bbade-228f-4f56-8f20-30d0a7b5e018",
+      "status": "Ongoing",
+      "latest_chapter": 20,
+      "updated_at": "2026-12-26T15:39:16Z",
+      "cover_url": "api/komik/The Prodigal Taoist Son/Label/cover.jpg",
+      "description": "Ini adalah kisah tentang seorang anak hilang yang sambil menghamburhamburkan uangnya dengan berbagai cara memukuli sekelompok orang yang ditakdirkan"
     },
     {
       "title": "Transcendence Due To A System Error",
@@ -52341,9 +52372,9 @@
     {
       "title": "The Demon in Human Form",
       "folder": "The Demon in Human Form",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "0769f34b-9fb5-4f0e-b1a6-a8e917f0a03f",
-      "cover": "https://cdn.shinigami.gg/assets/image/c2937eeb-d703-45a2-9c14-b4af657a908c.jpg",
+      "cover": "api/Komik1/The Demon in Human Form/Kode/cover.jpg",
       "total_chapters": 20,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -52353,29 +52384,44 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "seinen",
-        "mystery"
-      ]
+        "Action",
+        "Fantasy",
+        "Seinen",
+        "Mystery"
+      ],
+      "slug": "the-demon-in-human-form",
+      "source_url": "https://s1.shinigami.mx/series/0769f34b-9fb5-4f0e-b1a6-a8e917f0a03f",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:38:14Z",
+      "cover_url": "api/Komik1/The Demon in Human Form/Kode/cover.jpg",
+      "description": "Hong Dojin, seorang gangster. Dia menggunakan kekuatan iblis untuk membalas dendam."
     },
     {
       "manga_id": "b0723e3e-f259-4c4a-b343-2bc1eb9953d3",
       "title": "The Duke of Hermont’s Male Mistress",
       "folder": "The Duke of Hermont’s Male Mistress",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789726579845_ykw5ty.jpg",
+      "cover": "api/komik/The Duke of Hermont’s Male Mistress/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Fantasy",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 19,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-duke-of-hermonts-male-mistress",
+      "source_url": "https://s1.shinigami.mx/series/b0723e3e-f259-4c4a-b343-2bc1eb9953d3",
+      "status": "Ongoing",
+      "latest_chapter": 19,
+      "updated_at": "2026-12-26T15:38:27Z",
+      "cover_url": "api/komik/The Duke of Hermont’s Male Mistress/Label/cover.jpg",
+      "description": "Vitor Hermont, kepala keluarga bangsawan Hermont yang terpandang sekaligus laksamana muda penjaga lautan Lostria, menjadi tuan baru di kediaman Elysia. Roy, yang selama ini menyamar sebagai pria dan bekerja sebagai penjaga hutan di kediaman"
     },
     {
       "title": "Country of The Crimson Moon",
@@ -52509,9 +52555,9 @@
     {
       "title": "The Level 9999 Underachiever Dominates in a Woman-Ruled World",
       "folder": "The Level 9999 Underachiever Dominates in a Woman-Ruled World",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "9c8d62a1-faf7-4d5d-a323-22f1a9439721",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785597861234_izg1kg.jpg",
+      "cover": "api/komik/The Level 9999 Underachiever Dominates in a Woman-Ruled World/Label/cover.jpg",
       "total_chapters": 19,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -52520,10 +52566,17 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "action",
-        "fantasy",
-        "seinen"
-      ]
+        "Action",
+        "Fantasy",
+        "Seinen"
+      ],
+      "slug": "the-level-9999-underachiever-dominates-in-a-woman-ruled-world",
+      "source_url": "https://s1.shinigami.mx/series/9c8d62a1-faf7-4d5d-a323-22f1a9439721",
+      "status": "Ongoing",
+      "latest_chapter": 19,
+      "updated_at": "2026-12-26T15:38:40Z",
+      "cover_url": "api/komik/The Level 9999 Underachiever Dominates in a Woman-Ruled World/Label/cover.jpg",
+      "description": "Dalam masyarakat di mana hanya wanita yang berani menjelajahi ruang bawah tanah demi kekayaan dan kejayaan, pria diharapkan untuk tetap berada di pinggir lapangan. Haruhito Ayukawa mencoba menentang keadaan, tetapi tanpa ampun diintimidasi "
     },
     {
       "manga_id": "87b55afe-d249-4375-a4b5-0914707e35d8",
@@ -52569,19 +52622,29 @@
       "manga_id": "e4039b43-57ac-4342-b1f9-e81feb138477",
       "title": "Yaksha",
       "folder": "Yaksha",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1775469918908_hq3j6i.jpg",
+      "cover": "api/komik/Yaksha/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Action",
+        "Adventure",
+        "Drama",
+        "Seinen",
+        "Thriller"
       ],
       "rating": "7",
       "total_chapters": 18,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "yaksha",
+      "source_url": "https://s1.shinigami.mx/series/e4039b43-57ac-4342-b1f9-e81feb138477",
+      "status": "Ongoing",
+      "latest_chapter": 18,
+      "updated_at": "2026-12-26T15:38:03Z",
+      "cover_url": "api/komik/Yaksha/Label/cover.jpg",
+      "description": "Sepuluh tahun yang lalu, sebuah kudeta pecah di dalam Fraksi Haegang, dan sang protagonis, Kang Min, kehilangan kakak laki-lakinya—sosok yang sudah dianggapnya seperti ayah sendiri. Terbakar oleh amarah, Kang Min memburu dan menghukum para "
     },
     {
       "manga_id": "17bf4405-fc8e-4573-8140-c708f3d1937b",
@@ -52752,9 +52815,9 @@
     {
       "title": "Underboxer",
       "folder": "Underboxer",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "8bde63ae-a826-4bf8-a1c4-8bfed7f9b281",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1776840597205_711usg.jpg",
+      "cover": "api/komik/Underboxer/Label/cover.jpg",
       "total_chapters": 18,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -52763,13 +52826,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "sports",
-        "action",
-        "adventure",
-        "drama",
-        "shounen"
-      ]
+        "Comedy",
+        "Sports",
+        "Action",
+        "Adventure",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "underboxer",
+      "source_url": "https://s1.shinigami.mx/series/8bde63ae-a826-4bf8-a1c4-8bfed7f9b281",
+      "status": "Ongoing",
+      "latest_chapter": 18,
+      "updated_at": "2026-12-26T15:37:43Z",
+      "cover_url": "api/komik/Underboxer/Label/cover.jpg",
+      "description": "Lee Ki-joo menyadari bahwa untuk keluar dari kehidupan menyedihkannya sebagai orang buangan, ia membutuhkan seorang pacar. Namun, gadis yang ia sukai pada pandangan pertama ternyata adalah putri pemilik sasana tinju. Saat mencoba mengubah h"
     },
     {
       "manga_id": "5aa6919c-c563-40cc-9bbc-7656a935d1bb",
@@ -88245,5 +88315,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:37:35Z"
+  "updated_at": "2026-12-26T15:39:25Z"
 }
