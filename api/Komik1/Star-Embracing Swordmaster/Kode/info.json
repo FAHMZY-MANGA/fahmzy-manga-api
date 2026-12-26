@@ -2,7 +2,7 @@
   "manga_id": "4bf6c017-842e-48a1-8a2a-f6160c1d8d44",
   "title": "Star-Embracing Swordmaster",
   "folder": "Star-Embracing Swordmaster",
-  "cover": "api/komik/Star-Embracing Swordmaster/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795921078125_v03xf4.jpg",
   "country_id": "KR",
   "genres": [
     "action",
@@ -14,7 +14,7 @@
   ],
   "rating": "8.5",
   "description": "Vlad adalah anak gelandangan dari daerah kumuh yang selalu mengagumi kesatria Setelah sebuah insiden di mana dia tersambar petir hitam dia mulai mendengar suara Suatu hari mendadak kesatria blue moonlight muncul dan kehidupan Vlad di daerah kumuh itu berubah drastis Bahkan sebuah bintang yang redup yang tidak bersinar di puncak langit malam masih sebuah bintang jika ia ingin bersinar",
-  "total_chapters": 151,
+  "total_chapters": 153,
   "chapters": [
     {
       "chapter_id": "da970441-6886-4ef6-8a8a-dfda484a2e42",
@@ -1072,6 +1072,22 @@
       "label": "Chapter 149",
       "folder": "cp149",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "37bc24c9-aea1-494b-ba53-5d92d0b030c6",
+      "chapter_number": 150,
+      "label": "Chapter 150",
+      "folder": "cp150",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a5f7c2f8-9488-48f8-979d-ee53a84238f1",
+      "chapter_number": 151,
+      "label": "Chapter 151",
+      "folder": "cp151",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T10:49:49Z"
 }
