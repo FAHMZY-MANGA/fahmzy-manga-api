@@ -20771,7 +20771,7 @@
       "folder": "The Cold-Blooded Warrior",
       "source": "shinigami",
       "manga_id": "082813df-a431-4b76-8dc6-78897e5104e8",
-      "cover": "https://cdn.shinigami.gg/assets/image/fa791e3f-fca7-4448-a2d6-160f9c5199b4.jpg",
+      "cover": "api/Komik1/The Cold-Blooded Warrior/Kode/cover.jpg",
       "total_chapters": 47,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -20781,13 +20781,18 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "seinen"
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Seinen"
       ],
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T15:12:40Z",
+      "slug": "the-cold-blooded-warrior",
+      "source_url": "https://s1.shinigami.mx/series/082813df-a431-4b76-8dc6-78897e5104e8",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Cold-Blooded Warrior/Kode/cover.jpg",
+      "description": "[Oleh Redice Studio, yang mengerjakan <Solo Leveling>, <Omniscient Reader's Viewpoint>, <Revenge of the Iron-Blooded Sword Hound>, dan masih banyak lagi!]  Han Jaewoo adalah seorang pemain yang sangat serius di game terkenal dunia \"Savior o"
     },
     {
       "title": "Doomed Character Of A Dark Fantasy World",
@@ -22968,11 +22973,12 @@
       "manga_id": "df5cbdc7-5417-4a3f-922b-1be98b91e366",
       "title": "My Academic System Is Making Me Date!",
       "folder": "My Academic System Is Making Me Date!",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785514516641_fv2pci.jpg",
+      "cover": "api/komik/My Academic System Is Making Me Date!/kode/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life"
       ],
       "rating": "7",
       "total_chapters": 45,
@@ -22980,9 +22986,14 @@
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 43,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T15:13:03Z",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhwa",
+      "slug": "my-academic-system-is-making-me-date",
+      "source_url": "https://s1.shinigami.mx/series/df5cbdc7-5417-4a3f-922b-1be98b91e366",
+      "status": "Ongoing",
+      "cover_url": "api/komik/My Academic System Is Making Me Date!/kode/cover.jpg",
+      "description": "Chu Xun, siswa berprestasi yang keras kepala dan sangat kompetitif, yang harus menjadi yang terbaik sepanjang hidupnya, secara kebetulan bertemu dengan Su Muqing, seorang gadis jenius yang bisa membaca pikiran. Dia bertekad untuk menjadi si"
     },
     {
       "title": "I Alone Am the True Chaebol",
@@ -44023,9 +44034,9 @@
     {
       "title": "The Saint Levels up Through Necromancy",
       "folder": "The Saint Levels up Through Necromancy",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "d463b6b3-c484-4bbe-855a-edcfddc9d177",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1774682904312_3qg9c9.webp",
+      "cover": "api/komik/The Saint Levels up Through Necromancy/Label/cover.jpg",
       "total_chapters": 48,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -44034,12 +44045,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Shounen"
+      ],
+      "slug": "the-saint-levels-up-through-necromancy",
+      "source_url": "https://s1.shinigami.mx/series/d463b6b3-c484-4bbe-855a-edcfddc9d177",
+      "status": "Ongoing",
+      "latest_chapter": 48,
+      "updated_at": "2026-12-26T15:11:36Z",
+      "cover_url": "api/komik/The Saint Levels up Through Necromancy/Label/cover.jpg",
+      "description": "Dicemooh sebagai “ahli nujum yang menyeramkan,” dan bahkan tanpa menerima perlindungan ilahi (bintang penjaga), Chinen Ryoga mencapai peringkat tertinggi, “Bintang 9,” dalam kesendirian. Khawatir akan kekuatannya, dia dijebak oleh makhluk t"
     },
     {
       "title": "The Wicked Prosecutor Has Changed",
@@ -44268,7 +44286,7 @@
     {
       "title": "Monsters Fight Monsters",
       "folder": "Monsters Fight Monsters",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "70165794-5028-487b-a00e-020e5dbedb93",
       "cover": "api/komik/Monsters Fight Monsters/Label/cover.jpg",
       "total_chapters": 47,
@@ -44279,17 +44297,24 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "monsters-fight-monsters",
+      "source_url": "https://s1.shinigami.mx/series/70165794-5028-487b-a00e-020e5dbedb93",
+      "status": "Ongoing",
+      "latest_chapter": 47,
+      "updated_at": "2026-12-26T15:12:04Z",
+      "cover_url": "api/komik/Monsters Fight Monsters/Label/cover.jpg",
+      "description": "Kim Han-ul bermimpi menjadi Hunter terhebat di dunia. Namun terhalang oleh tembok bakat yang tak tertembus, ia terjebak sebagai Hunter peringkat E yang rendah, hanya mampu bertahan hidup sebagai streamer game. Suatu hari, game tower defense"
     },
     {
       "title": "Secret Family",
       "folder": "Secret Family",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "129602df-f69d-4903-ad9b-f1e92a4feaba",
-      "cover": "https://cdn.shinigami.gg/assets/image/b6474bcc-945c-494a-860d-e73f67c0fac8.jpg",
+      "cover": "api/komik/Secret Family/Label/cover.jpg",
       "total_chapters": 47,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -44298,19 +44323,26 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "martial arts",
-        "drama",
-        "school life"
-      ]
+        "Action",
+        "Adventure",
+        "Martial Arts",
+        "Drama",
+        "School Life"
+      ],
+      "slug": "secret-family",
+      "source_url": "https://s1.shinigami.mx/series/129602df-f69d-4903-ad9b-f1e92a4feaba",
+      "status": "Ongoing",
+      "latest_chapter": 47,
+      "updated_at": "2026-12-26T15:12:15Z",
+      "cover_url": "api/komik/Secret Family/Label/cover.jpg",
+      "description": "Kang Geon, 17 tahun. Pindah ke sekolah bergengsi yang hanya dimasuki oleh 0,1% teratas di Korea Selatan. Sejak usia lima tahun, ia telah dibesarkan di Korea Utara sebagai agen rahasia. Senjata manusia sekaligus jenius dan mendapat tugas unt"
     },
     {
       "title": "Surviving the Apocalypse",
       "folder": "Surviving the Apocalypse",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "87365770-319e-4849-96a9-afd029b79581",
-      "cover": "https://cdn.shinigami.gg/assets/image/fee333f5-3d86-4a60-8440-416c9dbc7dad.jpg",
+      "cover": "api/Komik1/Surviving the Apocalypse/Kode/cover.jpg",
       "total_chapters": 47,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -44320,33 +44352,47 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "seinen",
-        "mature"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Seinen",
+        "Mature"
+      ],
+      "slug": "surviving-the-apocalypse",
+      "source_url": "https://s1.shinigami.mx/series/87365770-319e-4849-96a9-afd029b79581",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:12:27Z",
+      "cover_url": "api/Komik1/Surviving the Apocalypse/Kode/cover.jpg",
+      "description": "Seorang anak laki-laki yang telah dipenjara dan dilatih di ruang bawah tanah seumur hidup. dengan semua yang dilakukan ayah maniak yang mengurungnya “Akhirnya akan datang.” Dengan pelatihan dan pengetahuan bertahan hidup yang telah diulang "
     },
     {
       "manga_id": "fe622ba7-780a-4ad7-9a7a-e997479aa740",
       "title": "John X Killer",
       "folder": "John X Killer",
-      "cover": "https://cdn.shinigami.gg/assets/image/3b5767d0-b235-4ba0-862c-7a7a32ca9df9.jpg",
+      "cover": "api/komik/John X Killer/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Comedy",
+        "Action",
+        "Drama",
+        "Thriller"
       ],
       "rating": "7.5",
       "total_chapters": 47,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
       "kind": "Manhwa",
-      "latest_chapter": 47
+      "latest_chapter": 47,
+      "slug": "john-x-killer",
+      "source_url": "https://s1.shinigami.mx/series/fe622ba7-780a-4ad7-9a7a-e997479aa740",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:11:47Z",
+      "cover_url": "api/komik/John X Killer/kode/cover.jpg",
+      "description": "Jin, pembunuh paling sempurna di dunia dengan tingkat keberhasilan misi 100%! Tapi dia punya satu kelemahan fatal: yaitu… wajahnya yang begitu jelek sampai-sampai akan tercatat dalam sejarah!!!"
     },
     {
       "manga_id": "f2cc3307-bd5e-4b82-9786-dd42b3d5e714",
@@ -44764,7 +44810,7 @@
     {
       "title": "Master of All Skills",
       "folder": "Master of All Skills",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "b5e637da-4b8e-4e13-867f-deeed7dbe27a",
       "cover": "api/komik/Master of All Skills/Label/cover.jpg",
       "total_chapters": 45,
@@ -44775,9 +44821,16 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy"
-      ]
+        "Action",
+        "Fantasy"
+      ],
+      "slug": "master-of-all-skills",
+      "source_url": "https://s1.shinigami.mx/series/b5e637da-4b8e-4e13-867f-deeed7dbe27a",
+      "status": "Ongoing",
+      "latest_chapter": 45,
+      "updated_at": "2026-12-26T15:12:52Z",
+      "cover_url": "api/komik/Master of All Skills/Label/cover.jpg",
+      "description": "[Unique Trait ‘Skill Master (EX)’ telah diaktifkan.] ▶ ‘Skill Copy (EX)’ telah tersedia. Mulai sekarang, tidak ada skill yang tidak bisa dia miliki. Milikmu adalah milikku. Milikku? Masih milikku. Dengan kekuatan untuk menyalin skill apa pu"
     },
     {
       "title": "Return of the Genius Player",
@@ -44849,9 +44902,9 @@
     {
       "title": "The Player Of The Fallen Family",
       "folder": "The Player Of The Fallen Family",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "76093a05-907f-4067-a09f-664d18b28af4",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1770949378321_tovqh5.jpg",
+      "cover": "api/komik/The Player Of The Fallen Family/Label/cover.jpg",
       "total_chapters": 45,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -44860,18 +44913,25 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "supernatural"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "the-player-of-the-fallen-family",
+      "source_url": "https://s1.shinigami.mx/series/76093a05-907f-4067-a09f-664d18b28af4",
+      "status": "Ongoing",
+      "latest_chapter": 44,
+      "updated_at": "2026-12-26T15:13:15Z",
+      "cover_url": "api/komik/The Player Of The Fallen Family/Label/cover.jpg",
+      "description": "Riyun, putra bungsu dari keluarga terhormat Sermin di Benua Dreia. Keluarga yang dulunya damai dan makmur itu mulai hancur setelah ayah dan saudara-saudaranya menghilang. Dan ketika segalanya runtuh, Riyun ditangkap oleh Keluarga Phaton dan"
     },
     {
       "title": "Warrior High School – Dungeon Raid Department",
       "folder": "Warrior High School – Dungeon Raid Department",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "36cd1d67-8dad-4f3c-8c0c-2786b13ddcf5",
-      "cover": "https://cdn.shinigami.gg/assets/cover/a3d9878a01c4.jpeg",
+      "cover": "api/komik/Warrior High School – Dungeon Raid Department/Label/cover.jpg",
       "total_chapters": 45,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -44880,12 +44940,19 @@
       "rating": "8.8",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "warrior-high-school-dungeon-raid-department",
+      "source_url": "https://s1.shinigami.mx/series/36cd1d67-8dad-4f3c-8c0c-2786b13ddcf5",
+      "status": "Ongoing",
+      "latest_chapter": 45,
+      "updated_at": "2026-12-26T15:13:25Z",
+      "cover_url": "api/komik/Warrior High School – Dungeon Raid Department/Label/cover.jpg",
+      "description": "Dengan Setting Dungeon dan Monster yang turun Ke bumi Serta WArrior High School Tempat Menciptakan Calon Adventurer untuk menyelamatkan Dunia MC Kita Cuman Orang kuat yang kurang beruntung secara keluarga dan ekonomi Kisah tentang seorang L"
     },
     {
       "title": "The Bullied One Is Too Good at Fighting",
@@ -55088,5 +55155,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:11:26Z"
+  "updated_at": "2026-12-26T15:13:37Z"
 }
