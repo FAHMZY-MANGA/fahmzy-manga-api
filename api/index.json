@@ -5365,11 +5365,22 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/issho-ni-netaindesu-yo-ne-senpai-to-amaku-sasayakarete-konya-mo-nemurenai/",
-      "cover": "https://i2.wp.com/komiknesia.web.id/wp-content/uploads/2026/11/1795910203-8861-65d09808-9097-4a33-8996-9291e3df64b9-719x1024.jpg",
+      "cover": "api/Komik1/“Issho ni Netaindesu yo Ne, Senpai ” to Amaku Sasayakarete Kon’ya mo Nemurenai/Kode/cover.jpg",
       "total_chapters": 4,
       "latest_chapter": 4,
-      "updated_at": "2026-12-25T21:08:09Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T08:58:20Z",
+      "kode_dir": "Kode",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "School Life",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/Komik1/“Issho ni Netaindesu yo Ne, Senpai ” to Amaku Sasayakarete Kon’ya mo Nemurenai/Kode/cover.jpg",
+      "description": "Cerita ini mengikuti kehidupan seorang siswa yang secara perlahan mulai merasakan ketertarikan mendalam kepada senpai-nya yang selalu bisa membuat hari-harinya menjadi lebih berwarna. Setiap malam, mereka berbicara dengan intim dan berbagi "
     },
     {
       "manga_id": "684788e1-8835-43aa-b134-de23e196b6f6",
@@ -7795,13 +7806,25 @@
     {
       "title": "Dungeon Ni Sunde ita Ossan, Saikyou Haishin-sha Ni Naru Shokugyou tekisei thief SSS No Sei De Tsuihou sareta Ore, Musou Suru Tokoro ga Yatara Bazutte Densetsu Ni Naru",
       "folder": "Dungeon Ni Sunde ita Ossan, Saikyou Haishin-sha Ni Naru Shokugyou tekisei thief SSS No Sei De Tsuihou sareta Ore, Musou Suru Tokoro ga Yatara Bazutte Densetsu Ni Naru",
-      "source": "komik",
-      "cover": "https://img.mangaku.top/upload5/dungeon-ni-sunde-ita-ossan-saikyou-/4/2026-12-11/1.webp",
+      "source": "komiknesia",
+      "cover": "api/komik/Dungeon Ni Sunde ita Ossan, Saikyou Haishin-sha Ni Naru Shokugyou tekisei thief SSS No Sei De Tsuihou sareta Ore, Musou Suru Tokoro ga Yatara Bazutte Densetsu Ni Naru/kode/cover.jpg",
       "total_chapters": 4,
-      "updated_at": "2026-12-17T17:35:29Z",
+      "updated_at": "2026-12-26T08:58:05Z",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/dungeon-ni-sunde-ita-ossan-saikyou-haishin-sha-ni-naru-shokugyou-tekisei-thief-sss-no-sei-de-tsuihou-sareta-ore-musou-suru-tokoro-ga-yatara-bazutte-densetsu-ni-naru/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Shounen",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/komik/Dungeon Ni Sunde ita Ossan, Saikyou Haishin-sha Ni Naru Shokugyou tekisei thief SSS No Sei De Tsuihou sareta Ore, Musou Suru Tokoro ga Yatara Bazutte Densetsu Ni Naru/kode/cover.jpg",
+      "description": "Seorang pria paruh baya terusir dari kelompok petualang karena dianggap tidak berguna akibat kecocokan profesinya sebagai Pencuri kelas SSS. Alih-alih menyerah, ia memilih tinggal di dalam dungeon yang sudah dikenalnya selama bertahun-tahun"
     },
     {
       "title": "Yuuri-chan no Chuuken-kun",
@@ -25946,14 +25969,25 @@
       "base": "komik2",
       "bucket": "komik2",
       "manga_id": "dungeon-ni-sunde-ita-ossan-saikyou-haishin-sha-ni-naru-shokugyou-tekisei-thief-sss-no-sei-de-tsuihou-sareta-ore-musou-suru-tokoro-ga-yatara-bazutte-densetsu-ni-naru",
-      "source": "komik2",
-      "cover": "api/komik2/Dungeon Ni Sunde ita Ossan, Saikyou Haishin-sha Ni Naru Shokugyou tekisei &quot;thief SSS&quot; No Sei De Tsuihou sareta Ore, Musou Suru Tokoro ga Yatara Bazutte Densetsu Ni Naru/Label/cover.jpg",
-      "total_chapters": 48,
+      "source": "komiknesia",
+      "cover": "api/komik/Dungeon Ni Sunde ita Ossan, Saikyou Haishin-sha Ni Naru Shokugyou tekisei thief SSS No Sei De Tsuihou sareta Ore, Musou Suru Tokoro ga Yatara Bazutte Densetsu Ni Naru/kode/cover.jpg",
+      "total_chapters": 4,
       "kode_dir": "kode",
       "country_id": "JP",
       "rating": "8.5",
       "status": "Ongoing",
-      "kind": "Manga"
+      "kind": "Manga",
+      "source_url": "https://komiknesia.web.id/manga/dungeon-ni-sunde-ita-ossan-saikyou-haishin-sha-ni-naru-shokugyou-tekisei-thief-sss-no-sei-de-tsuihou-sareta-ore-musou-suru-tokoro-ga-yatara-bazutte-densetsu-ni-naru/",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Shounen",
+        "Slice Of Life"
+      ],
+      "updated_at": "2026-12-26T08:58:05Z",
+      "cover_url": "api/komik/Dungeon Ni Sunde ita Ossan, Saikyou Haishin-sha Ni Naru Shokugyou tekisei thief SSS No Sei De Tsuihou sareta Ore, Musou Suru Tokoro ga Yatara Bazutte Densetsu Ni Naru/kode/cover.jpg",
+      "description": "Seorang pria paruh baya terusir dari kelompok petualang karena dianggap tidak berguna akibat kecocokan profesinya sebagai Pencuri kelas SSS. Alih-alih menyerah, ia memilih tinggal di dalam dungeon yang sudah dikenalnya selama bertahun-tahun"
     },
     {
       "manga_id": "8a41d7aa-b84b-4ebf-8d6d-691ba7caad10",
@@ -37002,12 +37036,24 @@
     {
       "title": "Kamoku dakedo Mechakucha Norinoii Kuroneko-chan",
       "folder": "Kamoku dakedo Mechakucha Norinoii Kuroneko-chan",
-      "cover": "https://img.mangaku.top/upload5/kamoku-dakedo-mechakucha-norinoii-k/7/2026-12-13/1.webp",
-      "total_chapters": 5,
-      "source": "komiknesia.web.id",
+      "cover": "api/komik/Kamoku dakedo Mechakucha Norinoii Kuroneko-chan/kode/cover.jpg",
+      "total_chapters": 7,
+      "source": "komiknesia",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/kamoku-dakedo-mechakucha-norinoii-kuroneko-chan/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "School Life",
+        "Supernatural"
+      ],
+      "updated_at": "2026-12-26T08:58:29Z",
+      "cover_url": "api/komik/Kamoku dakedo Mechakucha Norinoii Kuroneko-chan/kode/cover.jpg",
+      "description": "Di sekolah, Kuroneko-chan dikenal sebagai gadis pendiam dengan tatapan kalem dan aura misterius. Semua orang mengira ia tipe yang cool dan sulit didekati. Namun, saat bersama seorang teman sekelas yang kebetulan sering segrup tugas denganny"
     },
     {
       "title": "Dark Moon Two Moons",
@@ -37098,22 +37144,54 @@
     {
       "title": "Isekai Gourmet de Nariagari Musou",
       "folder": "Isekai Gourmet de Nariagari Musou",
-      "cover": "https://img.mangaku.top/upload5/isekai-gourmet-de-nariagari-musou/16/2026-12-13/1.webp",
-      "total_chapters": 4,
-      "source": "komiknesia.web.id",
+      "cover": "api/komik/Isekai Gourmet de Nariagari Musou/kode/cover.jpg",
+      "total_chapters": 16,
+      "source": "komiknesia",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/isekai-gourmet-de-nariagari-musou/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Cooking",
+        "Demons",
+        "Fantasy",
+        "Isekai",
+        "Magic",
+        "Monster Girls",
+        "Monsters",
+        "Reincarnation",
+        "Shounen"
+      ],
+      "updated_at": "2026-12-26T08:58:13Z",
+      "cover_url": "api/komik/Isekai Gourmet de Nariagari Musou/kode/cover.jpg",
+      "description": "Setelah berpindah ke dunia lain, seorang pemuda mendapati bahwa keahliannya bukanlah sihir tempur atau ilmu pedang, melainkan kemampuan memasak yang dianggap sepele. Namun, berkat pengetahuan kuliner dari dunia asalnya, ia mampu mengolah ba"
     },
     {
       "title": "Deliheal Yondara Moto Doukyuusei ga Kita",
       "folder": "Deliheal Yondara Moto Doukyuusei ga Kita",
-      "cover": "https://img.mangaku.top/upload5/deliheal-yondara-moto-doukyuusei-ga/12/2026-12-13/1_e531df.webp",
-      "total_chapters": 4,
-      "source": "komiknesia.web.id",
+      "cover": "api/komik/Deliheal Yondara Moto Doukyuusei ga Kita/kode/cover.jpg",
+      "total_chapters": 13,
+      "source": "komiknesia",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/deliheal-yondara-moto-doukyuusei-ga-kita/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Romance",
+        "Slice Of Life"
+      ],
+      "updated_at": "2026-12-26T08:57:55Z",
+      "cover_url": "api/komik/Deliheal Yondara Moto Doukyuusei ga Kita/kode/cover.jpg",
+      "description": "Seorang pegawai kantoran yang kesepian memesan layanan deliheal demi mengusir penat. Saat pintu terbuka, ia terkejut karena yang datang adalah mantan teman sekelas yang dulu sempat ia kagumi. Kejutannya berubah jadi kecanggungan manis. Alih"
     },
     {
       "title": "Dangerous Dungeon Escape",
@@ -37800,6 +37878,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T08:57:48Z",
+  "updated_at": "2026-12-26T08:58:36Z",
   "home_new_highlight": true
 }
