@@ -10377,7 +10377,7 @@
       "folder": "Scoring the Sacred Body of the Ancients from the Get-go",
       "source": "shinigami",
       "manga_id": "97a574aa-5746-4353-ab94-9e5ca22b9346",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1772267561639_0c0ewr.webp",
+      "cover": "api/komik/Scoring the Sacred Body of the Ancients from the Get-go/Label/cover.jpg",
       "total_chapters": 182,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -10386,7 +10386,22 @@
       "rating": "7",
       "kind": "Manhua",
       "latest_chapter": 183,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T10:46:57Z",
+      "slug": "scoring-the-sacred-body-of-the-ancients-from-the-get-go",
+      "source_url": "https://s1.shinigami.mx/series/97a574aa-5746-4353-ab94-9e5ca22b9346",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Shounen",
+        "Isekai",
+        "Wuxia"
+      ],
+      "cover_url": "api/komik/Scoring the Sacred Body of the Ancients from the Get-go/Label/cover.jpg",
+      "description": "Jun Xiaoyao dipindahkan ke dunia mistis dan menjadi Divine Child dari Klan Kuno. Dia memiliki latar belakang yang tak terkalahkan, bakat yang tak tertandingi, dan bahkan sistem check-in, yang memungkinkan dia memperoleh Tubuh Suci Kuno yang"
     },
     {
       "title": "Hero Killer",
@@ -18967,10 +18982,10 @@
     {
       "title": "Ticket Hero S2",
       "folder": "Ticket Hero S2",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "881d1199-d03a-4536-8a5c-6afb7056e608",
-      "cover": "https://cdn.shinigami.gg/assets/cover/0213647912d3.webp",
-      "total_chapters": 212,
+      "cover": "api/komik/Ticket Hero S2/Label/cover.jpg",
+      "total_chapters": 214,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -18978,27 +18993,48 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "school life",
-        "shounen",
-        "psychological",
-        "shoujo"
-      ]
+        "Action",
+        "Fantasy",
+        "School Life",
+        "Shounen",
+        "Psychological",
+        "Shoujo"
+      ],
+      "slug": "ticket-hero-s2",
+      "source_url": "https://s1.shinigami.mx/series/881d1199-d03a-4536-8a5c-6afb7056e608",
+      "status": "Ongoing",
+      "latest_chapter": 214,
+      "updated_at": "2026-12-26T10:44:17Z",
+      "cover_url": "api/komik/Ticket Hero S2/Label/cover.jpg",
+      "description": "Ticket Hero S2 Siswa yang lemah ini berubah menjadi kuat dengan cara meminjamkan kekuatan dari para arwah orang kuat yang sudah mati"
     },
     {
       "manga_id": "66c09939-2ad6-4d9f-860e-5917af28ed8a",
       "title": "The Bully In-Charge",
       "folder": "The Bully In-Charge",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795919931176_ahc7o8.jpg",
+      "cover": "api/komik/The Bully In-Charge/Label/cover.jpg",
       "country_id": "KR",
       "rating": "8.4",
-      "total_chapters": 211,
-      "source": "Komik1",
+      "total_chapters": 213,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-bully-in-charge",
+      "source_url": "https://s1.shinigami.mx/series/66c09939-2ad6-4d9f-860e-5917af28ed8a",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Martial Arts",
+        "Drama",
+        "Seinen",
+        "School Life"
+      ],
+      "latest_chapter": 212,
+      "updated_at": "2026-12-26T10:45:24Z",
+      "cover_url": "api/komik/The Bully In-Charge/Label/cover.jpg",
+      "description": "Setelah putus sekolah Kwon Daegun sedang mempersiapkan ujian kualifikasinya Saat dia sedang bekerja paruh waktu di sebuah toko serba ada dia berkelahi dengan beberapa preman Daegun yang dengan mudah mengalahkan mereka ditawari sebuah proyek"
     },
     {
       "title": "Escort Warrior",
@@ -19279,15 +19315,32 @@
       "manga_id": "fc727dec-d1f5-43e8-a77d-37382f636659",
       "title": "The Return of The Disaster Class Hero",
       "folder": "The Return of The Disaster Class Hero",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795919384401_xthf8j.jpg",
+      "cover": "api/Komik1/The Return of The Disaster Class Hero/kode/cover.jpg",
       "country_id": "KR",
       "rating": "9.5",
-      "total_chapters": 201,
-      "source": "Komik1",
+      "total_chapters": 203,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-return-of-the-disaster-class-hero",
+      "source_url": "https://s1.shinigami.mx/series/fc727dec-d1f5-43e8-a77d-37382f636659",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Shounen",
+        "Isekai"
+      ],
+      "latest_chapter": 202,
+      "updated_at": "2026-12-26T10:45:58Z",
+      "cover_url": "api/Komik1/The Return of The Disaster Class Hero/kode/cover.jpg",
+      "description": "Manhwa Action Baru Pernah ada seorang pahlawan yang dianggap terkuat di Bumi Tapi dia sudah mati Bagaimana mungkin seseorang yang kita bunuh bisa hidup kembali Ya aku juga ingin melihatnya jika dia bisa hidup kembali Namun 20 tahun kemudian"
     },
     {
       "title": "Ha Buk Paeng’s Youngest Son",
@@ -19454,10 +19507,10 @@
     {
       "title": "Past Life Regressor",
       "folder": "Past Life Regressor",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "4deb245f-b6c1-496d-afef-6a255fd6f545",
       "cover": "api/komik/Past Life Regressor/Label/cover.jpg",
-      "total_chapters": 199,
+      "total_chapters": 201,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -19465,13 +19518,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "tragedy"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Tragedy"
+      ],
+      "slug": "past-life-regressor",
+      "source_url": "https://s1.shinigami.mx/series/4deb245f-b6c1-496d-afef-6a255fd6f545",
+      "status": "Ongoing",
+      "latest_chapter": 201,
+      "updated_at": "2026-12-26T10:46:34Z",
+      "cover_url": "api/komik/Past Life Regressor/Label/cover.jpg",
+      "description": "Apakah Anda ingin membalikkan waktu Semua kemampuanmu akan diatur ulang Harap pilih tanggal 28 Februari 1985 Hari kelahiranku Kekuatan finansial Aku akan mengumpulkan semua kekayaan dunia dan menciptakan monopoli Saya akan memonopoli semua "
     },
     {
       "manga_id": "31a469c7-f11e-47a0-ad1f-76a8e33339b2",
@@ -47030,6 +47090,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T10:48:33Z",
+  "updated_at": "2026-12-26T10:48:59Z",
   "home_new_highlight": true
 }
