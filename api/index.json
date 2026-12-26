@@ -6943,16 +6943,29 @@
     {
       "title": "Watashi no Koto Suki ja Nakatta no ka yo!?",
       "folder": "Watashi no Koto Suki ja Nakatta no ka yo!",
-      "cover": "https://img.mangaku.top/upload5/watashi-no-koto-suki-ja-nakatta-no-/39/2026-12-10/1.webp",
+      "cover": "api/Komik1/Watashi no Koto Suki ja Nakatta no ka yo!/kode/cover.jpg",
       "total_chapters": 41,
       "source": "komiknesia",
-      "updated_at": "2026-12-25T07:28:58Z",
+      "updated_at": "2026-12-26T09:12:27Z",
       "base": "Komik1",
       "bucket": "Komik1",
       "manga_id": "",
       "latest_chapter": 41,
       "source_url": "https://komiknesia.web.id/manga/watashi-no-koto-suki-ja-nakatta-no-ka-yo/",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Adult",
+        "Comedy",
+        "Ecchi",
+        "Harem",
+        "Romance",
+        "School Life",
+        "Seinen"
+      ],
+      "cover_url": "api/Komik1/Watashi no Koto Suki ja Nakatta no ka yo!/kode/cover.jpg",
+      "description": "Cerita ini mengikuti perjalanan emosional seorang gadis yang mulai mempertanyakan perasaannya setelah menyadari bahwa orang yang selama ini ia kagumi mungkin tidak pernah membalas cintanya. Konflik batin dan kebingungan mengiringi bagaimana"
     },
     {
       "title": "Kajidaikou no Arbeit wo Hajimetara Gakuen Ichi no Bishoujo no Kazoku ni Kiniirarechaimashita",
@@ -7533,9 +7546,9 @@
       "source": "komiknesia",
       "total_chapter": 48,
       "latest_chapter": 219,
-      "cover": "api/komik/Nakama ni Uragirare Shokei Sareta Shireijutsushi, Undead-ka Shiteita Eiyuu 10000-nin o Sosei Shi Saikyou no Oukoku o Tsukuri Fukushuu o Kaishi Suru An’ei no Gyokuza ni Eirei wa Tsudou/Label/cover.jpg",
-      "total_chapters": 48,
-      "updated_at": "2026-12-19T02:41:19Z",
+      "cover": "api/komik/Nakama ni Uragirare Shokei Sareta Shireijutsushi, Undead-ka Shiteita Eiyuu 10000-nin o Sosei Shi Saikyou no Oukoku o Tsukuri Fukushuu o Kaishi Suru An’ei no Gyokuza ni Eirei wa Tsudou/kode/cover.jpg",
+      "total_chapters": 55,
+      "updated_at": "2026-12-26T09:13:29Z",
       "base": "komik",
       "bucket": "komik",
       "manga_id": "nakama-ni-uragirare-shokei-sareta-shireijutsushi-undead-ka-shiteita-eiyuu-10000-nin-o-sosei-shi-saikyou-no-oukoku-o-tsukuri-fukushuu-o-kaishi-suru-an-ei-no-gyokuza-ni-eirei-wa-tsudou",
@@ -7543,7 +7556,16 @@
       "country_id": "JP",
       "rating": "8.5",
       "status": "Ongoing",
-      "kind": "Manga"
+      "kind": "Manga",
+      "source_url": "https://komiknesia.web.id/manga/nakama-ni-uragirare-shokei-sareta-shireijutsushi-undead-ka-shiteita-eiyuu-10000-nin-o-sosei-shi-saikyou-no-oukoku-o-tsukuri-fukushuu-o-kaishi-suru-anei-no-gyokuza-ni-eirei-wa-tsudou/",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Seinen"
+      ],
+      "cover_url": "api/komik/Nakama ni Uragirare Shokei Sareta Shireijutsushi, Undead-ka Shiteita Eiyuu 10000-nin o Sosei Shi Saikyou no Oukoku o Tsukuri Fukushuu o Kaishi Suru An’ei no Gyokuza ni Eirei wa Tsudou/kode/cover.jpg",
+      "description": "Seorang ahli sihir roh dikhianati oleh rekan-rekannya sendiri dan dijatuhi hukuman mati. Namun, kematiannya bukanlah akhir. Setelah kembali sebagai sosok undead, ia menemukan cara untuk membangkitkan 10.000 pahlawan legendaris yang telah la"
     },
     {
       "title": "Batsu Harem",
@@ -7652,9 +7674,9 @@
       "source": "komiknesia",
       "total_chapter": 47,
       "latest_chapter": 44,
-      "cover": "api/komik/Mairimashita! Iruma-kun if – Episode of Mafia/Label/cover.jpg",
+      "cover": "api/komik/Mairimashita! Iruma-kun if – Episode of Mafia/kode/cover.jpg",
       "total_chapters": 47,
-      "updated_at": "2026-12-19T02:41:19Z",
+      "updated_at": "2026-12-26T09:12:50Z",
       "base": "komik",
       "bucket": "komik",
       "manga_id": "mairimashita-iruma-kun-if-episode-of-mafia",
@@ -7662,7 +7684,19 @@
       "country_id": "JP",
       "rating": "8.5",
       "status": "Ongoing",
-      "kind": "Manga"
+      "kind": "Manga",
+      "source_url": "https://komiknesia.web.id/manga/mairimashita-iruma-kun-if-episode-of-mafia/",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime",
+        "Demons",
+        "Police",
+        "Shounen",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/komik/Mairimashita! Iruma-kun if – Episode of Mafia/kode/cover.jpg",
+      "description": "Cerita ini mengikuti Iruma Suzuki yang secara tak terduga masuk ke dunia mafia setelah kejadian misterius menimpanya. Dalam dunia yang gelap dan penuh intrik ini, Iruma harus belajar menghadapi konflik kekuasaan serta memutuskan siapa yang "
     },
     {
       "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to naru",
@@ -8070,10 +8104,10 @@
     {
       "title": "Kuzulesse Oblige – 18-kin Game Sekai no Kuzu Akuyaku ni Tensei Shiteshimatta Ore wa, Gensaku Chishiki no Chikara de Doushite mo Mob Jinsei wo Tsukami Toritai",
       "folder": "Kuzulesse Oblige &#8211; 18-kin Game Sekai no Kuzu Akuyaku ni Tensei Shiteshimatta Ore wa, Gensaku Chishiki no Chikara de Doushite mo Mob Jinsei wo Tsukami Toritai",
-      "cover": "api/komik2/Kuzulesse Oblige &#8211; 18-kin Game Sekai no Kuzu Akuyaku ni Tensei Shiteshimatta Ore wa, Gensaku Chishiki no Chikara de Doushite mo Mob Jinsei wo Tsukami Toritai/Label/cover.jpg",
-      "total_chapters": 48,
-      "source": "komiknesia.web.id",
-      "updated_at": "2026-12-17T17:35:29Z",
+      "cover": "api/komik2/Kuzulesse Oblige &#8211; 18-kin Game Sekai no Kuzu Akuyaku ni Tensei Shiteshimatta Ore wa, Gensaku Chishiki no Chikara de Doushite mo Mob Jinsei wo Tsukami Toritai/kode/cover.jpg",
+      "total_chapters": 52,
+      "source": "komiknesia",
+      "updated_at": "2026-12-26T09:13:19Z",
       "base": "komik2",
       "bucket": "komik2",
       "manga_id": "kuzulesse-oblige-18-kin-game-sekai-no-kuzu-akuyaku-ni-tensei-shiteshimatta-ore-wa-gensaku-chishiki-no-chikara-de-doushite-mo-mob-jinsei-wo-tsukami-toritai",
@@ -8082,7 +8116,23 @@
       "country_id": "JP",
       "rating": "8.5",
       "status": "Ongoing",
-      "kind": "Manga"
+      "kind": "Manga",
+      "source_url": "https://komiknesia.web.id/manga/kuzulesse-oblige-18-kin-game-sekai-no-kuzu-akuyaku-ni-tensei-shiteshimatta-ore-wa-gensaku-chishiki-no-chikara-de-doushite-mo-mob-jinsei-wo-tsukami-toritai/",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Harem",
+        "Isekai",
+        "Magic",
+        "Reincarnation",
+        "Romance",
+        "School Life",
+        "Seinen"
+      ],
+      "cover_url": "api/komik2/Kuzulesse Oblige &#8211; 18-kin Game Sekai no Kuzu Akuyaku ni Tensei Shiteshimatta Ore wa, Gensaku Chishiki no Chikara de Doushite mo Mob Jinsei wo Tsukami Toritai/kode/cover.jpg",
+      "description": "Seorang gamer tiba-tiba terbangun sebagai penjahat paling busuk di dunia gim 18+ yang dulu ia tamatkan berkali-kali. Alih-alih mengejar kejayaan, ia menargetkan hidup damai sebagai figur latar, menghindari semua heroine dan karakter penaklu"
     },
     {
       "title": "Mato Seihei no Slave",
@@ -8164,13 +8214,25 @@
     {
       "title": "Tanbo de Hirotta Onna Kishi, Inaka de Ore no Yome da to Omowareteiru",
       "folder": "Tanbo de Hirotta Onna Kishi, Inaka de Ore no Yome da to Omowareteiru",
-      "cover": "https://img.mangaku.top/upload5/tanbo-de-hirotta-onna-kishi-inaka-d/47/2026-12-12/1.webp",
+      "cover": "api/Komik1/Tanbo de Hirotta Onna Kishi, Inaka de Ore no Yome da to Omowareteiru/kode/cover.jpg",
       "total_chapters": 47,
-      "source": "komiknesia.web.id",
-      "updated_at": "2026-12-17T17:35:29Z",
+      "source": "komiknesia",
+      "updated_at": "2026-12-26T09:13:01Z",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/tanbo-de-hirotta-onna-kishi-inaka-de-ore-no-yome-da-to-omowareteiru/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Fantasy",
+        "Isekai",
+        "Romance",
+        "Shounen",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/Komik1/Tanbo de Hirotta Onna Kishi, Inaka de Ore no Yome da to Omowareteiru/kode/cover.jpg",
+      "description": "Cerita ini mengisahkan seorang pria yang tinggal di sebuah desa kecil dan secara tak terduga menemukan seorang wanita misterius yang ternyata adalah seorang kesatria. Wanita ini ditemukan dekat area persawahan, dan sejak saat itu, penduduk "
     },
     {
       "title": "Osoraku Kanojo wa Ore no Aniki wo Neratteru",
@@ -38882,6 +38944,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T09:12:19Z",
+  "updated_at": "2026-12-26T09:13:37Z",
   "home_new_highlight": true
 }
