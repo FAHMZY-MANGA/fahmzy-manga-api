@@ -5,17 +5,31 @@
   "folder_chapter": "cp10",
   "chapter_number": 10,
   "label": "Chapter 10",
+  "chapter_label_image": "",
+  "images": [
+    "https://cdn.shinigami.gg/chapter/manga_f96af365-8bf3-4b23-ab53-7bb6994a375d/chapter_028f629c-7131-4a4e-a800-c301359c678f/1-cf972f4c547e.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f96af365-8bf3-4b23-ab53-7bb6994a375d/chapter_028f629c-7131-4a4e-a800-c301359c678f/2-729701d639c1.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f96af365-8bf3-4b23-ab53-7bb6994a375d/chapter_028f629c-7131-4a4e-a800-c301359c678f/3-046aea666ff8.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f96af365-8bf3-4b23-ab53-7bb6994a375d/chapter_028f629c-7131-4a4e-a800-c301359c678f/4-1999ddeaa7e4.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f96af365-8bf3-4b23-ab53-7bb6994a375d/chapter_028f629c-7131-4a4e-a800-c301359c678f/5-305ccda35e52.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f96af365-8bf3-4b23-ab53-7bb6994a375d/chapter_028f629c-7131-4a4e-a800-c301359c678f/6-fadcaafede56.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f96af365-8bf3-4b23-ab53-7bb6994a375d/chapter_028f629c-7131-4a4e-a800-c301359c678f/7-799942df23cc.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f96af365-8bf3-4b23-ab53-7bb6994a375d/chapter_028f629c-7131-4a4e-a800-c301359c678f/8-a57493ac89f3.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f96af365-8bf3-4b23-ab53-7bb6994a375d/chapter_028f629c-7131-4a4e-a800-c301359c678f/9-5c30cb46c840.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f96af365-8bf3-4b23-ab53-7bb6994a375d/chapter_028f629c-7131-4a4e-a800-c301359c678f/10-c687e46aaac8.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f96af365-8bf3-4b23-ab53-7bb6994a375d/chapter_028f629c-7131-4a4e-a800-c301359c678f/11-e360658e41b6.jpg"
+  ],
   "pages": [
-    "api/komik/Pick Me Up/Chapter/cp10/001.jpg",
-    "api/komik/Pick Me Up/Chapter/cp10/002.jpg",
-    "api/komik/Pick Me Up/Chapter/cp10/003.jpg",
-    "api/komik/Pick Me Up/Chapter/cp10/004.jpg",
-    "api/komik/Pick Me Up/Chapter/cp10/005.jpg",
-    "api/komik/Pick Me Up/Chapter/cp10/006.jpg",
-    "api/komik/Pick Me Up/Chapter/cp10/007.jpg",
-    "api/komik/Pick Me Up/Chapter/cp10/008.jpg",
-    "api/komik/Pick Me Up/Chapter/cp10/009.jpg",
-    "api/komik/Pick Me Up/Chapter/cp10/010.jpg",
-    "api/komik/Pick Me Up/Chapter/cp10/011.jpg"
+    "https://cdn.shinigami.gg/chapter/manga_f96af365-8bf3-4b23-ab53-7bb6994a375d/chapter_028f629c-7131-4a4e-a800-c301359c678f/1-cf972f4c547e.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f96af365-8bf3-4b23-ab53-7bb6994a375d/chapter_028f629c-7131-4a4e-a800-c301359c678f/2-729701d639c1.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f96af365-8bf3-4b23-ab53-7bb6994a375d/chapter_028f629c-7131-4a4e-a800-c301359c678f/3-046aea666ff8.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f96af365-8bf3-4b23-ab53-7bb6994a375d/chapter_028f629c-7131-4a4e-a800-c301359c678f/4-1999ddeaa7e4.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f96af365-8bf3-4b23-ab53-7bb6994a375d/chapter_028f629c-7131-4a4e-a800-c301359c678f/5-305ccda35e52.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f96af365-8bf3-4b23-ab53-7bb6994a375d/chapter_028f629c-7131-4a4e-a800-c301359c678f/6-fadcaafede56.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f96af365-8bf3-4b23-ab53-7bb6994a375d/chapter_028f629c-7131-4a4e-a800-c301359c678f/7-799942df23cc.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f96af365-8bf3-4b23-ab53-7bb6994a375d/chapter_028f629c-7131-4a4e-a800-c301359c678f/8-a57493ac89f3.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f96af365-8bf3-4b23-ab53-7bb6994a375d/chapter_028f629c-7131-4a4e-a800-c301359c678f/9-5c30cb46c840.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f96af365-8bf3-4b23-ab53-7bb6994a375d/chapter_028f629c-7131-4a4e-a800-c301359c678f/10-c687e46aaac8.jpg",
+    "https://cdn.shinigami.gg/chapter/manga_f96af365-8bf3-4b23-ab53-7bb6994a375d/chapter_028f629c-7131-4a4e-a800-c301359c678f/11-e360658e41b6.jpg"
   ]
 }
