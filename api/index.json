@@ -20114,7 +20114,7 @@
       "folder": "Kalli The Champion",
       "source": "shinigami",
       "manga_id": "ac818e20-a537-4eee-9b17-aa238d6fdf2e",
-      "cover": "https://cdn.shinigami.gg/assets/cover/46494b3f0aca.jpeg",
+      "cover": "api/komik/Kalli The Champion/Kode/cover.jpg",
       "total_chapters": 81,
       "base": "komik",
       "bucket": "komik",
@@ -20123,16 +20123,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "sports",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "isekai"
+        "Sports",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Isekai"
       ],
       "latest_chapter": 81,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T14:33:55Z",
+      "slug": "kalli-the-champion",
+      "source_url": "https://s1.shinigami.mx/series/ac818e20-a537-4eee-9b17-aa238d6fdf2e",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Kalli The Champion/Kode/cover.jpg",
+      "description": "Setelah merelakan mimpinya menjadi seorang boxer Park Kangtae bergabung dengan sebuah geng Dia terkenal baik di geng itu tapi pada akhirnya dibunuh Dia hanya nemiliki satu penyesalan ketika dia matiMerelakan mimpinya menjadi boxer Apa Tuhan"
     },
     {
       "manga_id": "f546fb19-b56a-4cee-b046-78808d799641",
@@ -20159,7 +20164,7 @@
       "folder": "My Avatar Is Becoming the Final Boss (Remake)",
       "source": "shinigami",
       "manga_id": "92fd3c22-d61d-4192-a38e-651fb35bb69f",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1779617068707_wbcqpo.jpg",
+      "cover": "api/komik/My Avatar Is Becoming the Final Boss (Remake)/Kode/cover.jpg",
       "total_chapters": 80,
       "base": "komik",
       "bucket": "komik",
@@ -20168,14 +20173,19 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "psychological"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Psychological"
       ],
       "latest_chapter": 80,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T14:35:41Z",
+      "slug": "my-avatar-is-becoming-the-final-boss-remake",
+      "source_url": "https://s1.shinigami.mx/series/92fd3c22-d61d-4192-a38e-651fb35bb69f",
+      "status": "Ongoing",
+      "cover_url": "api/komik/My Avatar Is Becoming the Final Boss (Remake)/Kode/cover.jpg",
+      "description": "Setelah menjalani kehidupan biasa selama lebih dari sepuluh tahun, suatu malam Ji Minghuan tiba-tiba membangkitkan kekuatan super aneh — kemampuan untuk menciptakan karakter game ke dunia nyata. Setiap karakter yang ia buat memiliki alur ce"
     },
     {
       "title": "Boruto Naruto Next Generations",
@@ -22603,22 +22613,27 @@
       "folder": "Dark And Light Martial Emperor",
       "source": "shinigami",
       "manga_id": "8ac46849-b4e0-4d3f-9e7e-f9a291502252",
-      "cover": "https://cdn.shinigami.gg/assets/cover/16654ad926eb.webp",
+      "cover": "api/komik/Dark And Light Martial Emperor/Kode/cover.jpg",
       "total_chapters": 81,
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 81,
-      "updated_at": "2026-12-25T15:29:31Z",
+      "updated_at": "2026-12-26T14:33:40Z",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts"
+      ],
+      "slug": "dark-and-light-martial-emperor",
+      "source_url": "https://s1.shinigami.mx/series/8ac46849-b4e0-4d3f-9e7e-f9a291502252",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Dark And Light Martial Emperor/Kode/cover.jpg",
+      "description": "Yeon Hojeong orang pertama yang menyatukan Faksi Dark sebagai pemimpin fraksi Unortodoks bekerja sama dengan Fraksi Ortodoks untuk melewati kekacauan Tiga Kultus Namun dia mati lebih cepat dari yang seharusnya karena terjebak rencana busuk "
     },
     {
       "title": "Barbarian’s Adventure In A Fantasy World",
@@ -36505,20 +36520,34 @@
       "manga_id": "bbac53f5-fe33-4e28-a0dd-bebebf98bc41",
       "title": "Reincarnation Of The Fist King",
       "folder": "Reincarnation Of The Fist King",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795922898327_jiss9d.jpg",
+      "cover": "api/komik/Reincarnation Of The Fist King/Label/cover.jpg",
       "country_id": "KR",
       "rating": "8.5",
       "total_chapters": 81,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "reincarnation-of-the-fist-king",
+      "source_url": "https://s1.shinigami.mx/series/bbac53f5-fe33-4e28-a0dd-bebebf98bc41",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Murim"
+      ],
+      "latest_chapter": 81,
+      "updated_at": "2026-12-26T14:34:26Z",
+      "cover_url": "api/komik/Reincarnation Of The Fist King/Label/cover.jpg",
+      "description": "[ Dari penulis yang menghadirkanmu The Return of the Crazy Demon! ] Dan Woosung, seorang pria yang pernah menjelajahi dunia murim hanya mengandalkan tinjunya, menemui ajal mendadak di tangan faksi iblis. Namun, ia terbangun kembali dalam tu"
     },
     {
       "title": "Max Talent Player",
       "folder": "Max Talent Player",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "f5eef728-df1a-475b-a1f4-0d140298ad8e",
       "cover": "api/komik/Max Talent Player/Label/cover.jpg",
       "total_chapters": 81,
@@ -36529,18 +36558,25 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "max-talent-player",
+      "source_url": "https://s1.shinigami.mx/series/f5eef728-df1a-475b-a1f4-0d140298ad8e",
+      "status": "Ongoing",
+      "latest_chapter": 81,
+      "updated_at": "2026-12-26T14:34:11Z",
+      "cover_url": "api/komik/Max Talent Player/Label/cover.jpg",
+      "description": "bu dan kakak perempuan saya dilanda kemiskinan dan penyakit Saya sendiri Tidak ada bakat tidak ada uang tidak ada dukungan Saya hanyalah seorang calon pegawai negeri yang pergi tidur mengenang 10 tahun terakhir Namun suatu malam saat aku te"
     },
     {
       "title": "Return of the 8th Class Magician",
       "folder": "Return of the 8th Class Magician",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "96edf2fd-ad16-4ac7-afd0-062f0b15e581",
-      "cover": "https://cdn.shinigami.gg/assets/cover/a7633b0ab6de.jpeg",
+      "cover": "api/Komik1/Return of the 8th Class Magician/Kode/cover.jpg",
       "total_chapters": 81,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -36550,18 +36586,24 @@
       "rating": "8",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "return-of-the-8th-class-magician",
+      "source_url": "https://s1.shinigami.mx/series/96edf2fd-ad16-4ac7-afd0-062f0b15e581",
+      "status": "Completed",
+      "updated_at": "2026-12-26T14:34:40Z",
+      "cover_url": "api/Komik1/Return of the 8th Class Magician/Kode/cover.jpg",
+      "description": "Sudah bertahuntahun sejak aku membuat tanganku penuh darah untuk kesatuan kerajaan United Empire dan kaisarnya Emperor Ragnar Aku ingin kembali ke kampung halamanku dan hidup dengan tenang untuk menebus dosadosaku Akan tetapi Kau adalah pen"
     },
     {
       "title": "The Demon Prince Goes To the Academy",
       "folder": "The Demon Prince Goes To the Academy",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "2081d56d-72ee-464b-aa17-81657f6c5df4",
-      "cover": "https://cdn.shinigami.gg/assets/cover/a01e134734b3.jpeg",
+      "cover": "api/komik/The Demon Prince Goes To the Academy/Label/cover.jpg",
       "total_chapters": 81,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -36570,22 +36612,29 @@
       "rating": "8.2",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "school life",
-        "isekai"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Isekai"
+      ],
+      "slug": "the-demon-prince-goes-to-the-academy",
+      "source_url": "https://s1.shinigami.mx/series/2081d56d-72ee-464b-aa17-81657f6c5df4",
+      "status": "Completed",
+      "latest_chapter": 80,
+      "updated_at": "2026-12-26T14:34:56Z",
+      "cover_url": "api/komik/The Demon Prince Goes To the Academy/Label/cover.jpg",
+      "description": "Seorang Penulis Novel mati serangan jantung setelah membaca hate Comment pada karyanya lantas dia didatangi oleh Grim Reaper dari neraka dan disuruh memilih novel buatannya yang mana yang ingin dia masuki sebagai penebusan dosanya karena te"
     },
     {
       "title": "The Divine Path in Eternal Darkness",
       "folder": "The Divine Path in Eternal Darkness",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "f82f2bbd-a219-468a-8d5b-0ccdce062d9e",
-      "cover": "https://cdn.shinigami.gg/assets/image/6eebe067-685f-4023-ab65-035fb71d182e.jpg",
+      "cover": "api/komik/The Divine Path in Eternal Darkness/Label/cover.jpg",
       "total_chapters": 81,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -36594,24 +36643,31 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "seinen",
-        "horror",
-        "supernatural",
-        "ecchi",
-        "mature",
-        "wuxia"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Seinen",
+        "Horror",
+        "Supernatural",
+        "Ecchi",
+        "Mature",
+        "Wuxia"
+      ],
+      "slug": "the-divine-path-in-eternal-darkness",
+      "source_url": "https://s1.shinigami.mx/series/f82f2bbd-a219-468a-8d5b-0ccdce062d9e",
+      "status": "Ongoing",
+      "latest_chapter": 80,
+      "updated_at": "2026-12-26T14:35:10Z",
+      "cover_url": "api/komik/The Divine Path in Eternal Darkness/Label/cover.jpg",
+      "description": "“Zhang Yuan” naik ke alam dewa melalui kultivasi, namun malah terdampar di dunia yang aneh. Di langit sana bercokol para dewa dan Buddha yang mengerikan, sementara manusia di dunia fana hanya bagaikan hewan ternak. Di mana-mana penuh dengan"
     },
     {
       "title": "The Regressed Doctor Just Wanted to Live Quietly",
       "folder": "The Regressed Doctor Just Wanted to Live Quietly",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "4a1da253-ebc2-4377-bd99-13993ad7fb17",
-      "cover": "https://cdn.shinigami.gg/assets/image/81b3e0a7-db21-46a6-a437-9266ad223e39.jpg",
+      "cover": "api/Komik1/The Regressed Doctor Just Wanted to Live Quietly/Kode/cover.jpg",
       "total_chapters": 81,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -36621,12 +36677,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "slice of life",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "medical"
-      ]
+        "Slice Of Life",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Medical"
+      ],
+      "slug": "the-regressed-doctor-just-wanted-to-live-quietly",
+      "source_url": "https://s1.shinigami.mx/series/4a1da253-ebc2-4377-bd99-13993ad7fb17",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:35:25Z",
+      "cover_url": "api/Komik1/The Regressed Doctor Just Wanted to Live Quietly/Kode/cover.jpg",
+      "description": "Dokter bedah toraks, Lee Jinhyuk, telah mendedikasikan puluhan tahun hidupnya hanya untuk pasiennya. Namun, dia tidak bisa berada di sana untuk saat-saat terakhir ibunya sendiri, menghabiskan malam-malam tanpa tidur yang penuh dengan penyes"
     },
     {
       "manga_id": "19cfcf9a-1cb8-46d9-a4aa-4d95fb937247",
@@ -36776,9 +36838,9 @@
     {
       "title": "Reincarnation of The Swordmaster",
       "folder": "Reincarnation of The Swordmaster",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "1bc447f1-ac1e-4a0b-95e1-d7b04330bf89",
-      "cover": "https://cdn.shinigami.gg/assets/cover/2b69caaeea91.jpeg",
+      "cover": "api/Komik1/Reincarnation of The Swordmaster/Kode/cover.jpg",
       "total_chapters": 80,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -36787,12 +36849,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
       ],
-      "latest_chapter": 80
+      "latest_chapter": 80,
+      "slug": "reincarnation-of-the-swordmaster",
+      "source_url": "https://s1.shinigami.mx/series/1bc447f1-ac1e-4a0b-95e1-d7b04330bf89",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:35:56Z",
+      "cover_url": "api/Komik1/Reincarnation of The Swordmaster/Kode/cover.jpg",
+      "description": "Di ambang kehidupan muncul aura putih yang bersinar Dan kematian Namun dalam tikungan takdir pria itu sekali lagi diberi kehidupan baru Dengan tujuan baru dia memulai untuk menyelesaikan eksistensinya sebagai Swordmaster yang belum selesai "
     },
     {
       "title": "Second Fight Against the Heavens",
@@ -53347,5 +53415,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T14:33:27Z"
+  "updated_at": "2026-12-26T14:36:08Z"
 }
