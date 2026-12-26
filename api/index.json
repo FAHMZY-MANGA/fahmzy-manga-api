@@ -20483,11 +20483,13 @@
       "manga_id": "977280a5-eb42-474f-86f3-e63e07e468f6",
       "title": "Job Change Log",
       "folder": "Job Change Log",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1797775596425_euvg1x.jpg",
+      "cover": "api/komik/Job Change Log/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Drama"
       ],
       "rating": "8.5",
       "total_chapters": 60,
@@ -20497,7 +20499,12 @@
       "kode_dir": "kode",
       "kind": "Manhwa",
       "latest_chapter": 60,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T14:55:15Z",
+      "slug": "job-change-log",
+      "source_url": "https://s1.shinigami.mx/series/977280a5-eb42-474f-86f3-e63e07e468f6",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Job Change Log/kode/cover.jpg",
+      "description": "Joy dan Max adalah rekan kerja pada suatu perusahaan Start-Up. Joy memiliki kepribadian yang atraktif, senang bersosialisasi dan hebat dalam pekerjaannya, sedangkan Max hampir tidak terlihat, memiliki kecemasan sosial, dan sangat terbiasa m"
     },
     {
       "title": "Foresighting Politician The Politician Who Can See the Future",
@@ -23451,20 +23458,28 @@
       "manga_id": "57c40a20-fdf0-4813-ad5b-b752e009d6c2",
       "title": "The Crown I Will Take From You",
       "folder": "The Crown I Will Take From You",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785250420085_4lru88.png",
+      "cover": "api/komik/The Crown I Will Take From You/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Drama",
+        "Josei"
       ],
       "rating": "7",
       "total_chapters": 61,
-      "source": "Komik1",
-      "updated_at": "2026-12-19T09:13:22Z",
+      "source": "shinigami",
+      "updated_at": "2026-12-26T14:54:28Z",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-crown-i-will-take-from-you",
+      "source_url": "https://s1.shinigami.mx/series/57c40a20-fdf0-4813-ad5b-b752e009d6c2",
+      "status": "Ongoing",
+      "latest_chapter": 61,
+      "cover_url": "api/komik/The Crown I Will Take From You/Label/cover.jpg",
+      "description": "Orang yang kucintai sepenuh hati. Namun, apa yang kukira sebagai cinta ternyata adalah pengkhianatan. Kakakku, sang raja, meninggal karena kebodohanku, dan negaraku runtuh dengan diam-diam dan menyedihkan. “Aku kembali lagi.” Tapi hidup ini"
     },
     {
       "title": "10,000-Fold Amplification All My Skills Are Forbidden Spells",
@@ -23582,11 +23597,11 @@
     {
       "title": "The Demon King Overrun By Heroes",
       "folder": "The Demon King Overrun By Heroes",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "4df769c3-3209-4745-a2c2-e547d44e080a",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795912879746_ci19st.jpg",
+      "cover": "api/komik/The Demon King Overrun By Heroes/Label/cover.jpg",
       "total_chapters": 61,
-      "updated_at": "2026-12-18T19:21:01Z",
+      "updated_at": "2026-12-26T14:54:38Z",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -23594,12 +23609,18 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "drama",
-        "supernatural"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "the-demon-king-overrun-by-heroes",
+      "source_url": "https://s1.shinigami.mx/series/4df769c3-3209-4745-a2c2-e547d44e080a",
+      "status": "Ongoing",
+      "latest_chapter": 61,
+      "cover_url": "api/komik/The Demon King Overrun By Heroes/Label/cover.jpg",
+      "description": "Setelah dengan patuh mengikuti “Demon King’s Standards,” aku malah dibunuh oleh para pahlawan. Apa-apaan ini, tower dan aku sekarang jadi tempat berburu khusus untuk para pahlawan?! Kini dengan kesempatan hidup kedua berkat regresi, perseta"
     },
     {
       "title": "High Martial Arts My Cells Can Evolve Infinitely",
@@ -40436,19 +40457,31 @@
       "manga_id": "51553cec-af3a-4238-a802-5c0dda995d68",
       "title": "The Classmate",
       "folder": "The Classmate",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1782209559314_6o0qsw.jpg",
+      "cover": "api/komik/The Classmate/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Drama",
+        "Horror",
+        "School Life",
+        "Supernatural",
+        "Mystery",
+        "Thriller"
       ],
       "rating": "7",
       "total_chapters": 61,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-classmate",
+      "source_url": "https://s1.shinigami.mx/series/51553cec-af3a-4238-a802-5c0dda995d68",
+      "status": "Ongoing",
+      "latest_chapter": 61,
+      "updated_at": "2026-12-26T14:54:07Z",
+      "cover_url": "api/komik/The Classmate/Label/cover.jpg",
+      "description": "Kehidupan SMA Eunha berubah drastis ketika para pengganggu memaksanya melakukan ritual pemanggilan hantu yang membawa Haesu, roh yang menawan namun menyeramkan, ke dalam hidupnya. Mengaku sebagai temannya, Haesu mulai membalas dendam kepada"
     },
     {
       "manga_id": "b06a5d18-a991-4867-8af8-eae43a9312ba",
@@ -40508,9 +40541,9 @@
     {
       "title": "Regression Of The Yong Clan Heir",
       "folder": "Regression Of The Yong Clan Heir",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "5ee05be8-de4d-4bfd-bd12-e2777ed7301d",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1790993210540_3xy21x.jpg",
+      "cover": "api/komik/Regression Of The Yong Clan Heir/Label/cover.jpg",
       "total_chapters": 61,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -40519,21 +40552,28 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "murim",
-        "drama",
-        "wuxia"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Murim",
+        "Drama",
+        "Wuxia"
+      ],
+      "slug": "regression-of-the-yong-clan-heir",
+      "source_url": "https://s1.shinigami.mx/series/5ee05be8-de4d-4bfd-bd12-e2777ed7301d",
+      "status": "Ongoing",
+      "latest_chapter": 61,
+      "updated_at": "2026-12-26T14:53:55Z",
+      "cover_url": "api/komik/Regression Of The Yong Clan Heir/Label/cover.jpg",
+      "description": "Yong Hwarin, seorang pewaris Klan Tianzhong yang memiliki penyakit, akhirnya menyerah pada jalan seni bela diri dan hidup sebagai pedagang setelah menikah dengan keluarga lain. Membawa penyesalan hingga saat-saat terakhirnya, secara tak ter"
     },
     {
       "title": "Weapon Maker",
       "folder": "Weapon Maker",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "f6bce1bd-6ffa-49bd-b1cb-320333012f3d",
-      "cover": "https://cdn.shinigami.gg/assets/cover/b31f3b08daaf.jpeg",
+      "cover": "api/komik/Weapon Maker/Label/cover.jpg",
       "total_chapters": 61,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -40542,18 +40582,25 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama"
+      ],
+      "slug": "weapon-maker",
+      "source_url": "https://s1.shinigami.mx/series/f6bce1bd-6ffa-49bd-b1cb-320333012f3d",
+      "status": "Ongoing",
+      "latest_chapter": 60,
+      "updated_at": "2026-12-26T14:54:51Z",
+      "cover_url": "api/komik/Weapon Maker/Label/cover.jpg",
+      "description": "Dari studio yang menggarap Warrior High School Dungeon Raid Department Shin Joonseoh adalah seorang DRank support yang selalu diperlakukan seperti seorang pekerja kasar karena mana yang sangat sedikit meski dia telah membangkitkan kemampuan"
     },
     {
       "title": "What’s Our Hero Doing",
       "folder": "What’s Our Hero Doing",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "5b66f4de-6d0e-4e75-b9d4-84030db3ad71",
-      "cover": "https://cdn.shinigami.gg/assets/cover/518e90d73578.png",
+      "cover": "api/komik/What’s Our Hero Doing/Label/cover.jpg",
       "total_chapters": 61,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -40562,12 +40609,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "whats-our-hero-doing",
+      "source_url": "https://s1.shinigami.mx/series/5b66f4de-6d0e-4e75-b9d4-84030db3ad71",
+      "status": "Ongoing",
+      "latest_chapter": 60,
+      "updated_at": "2026-12-26T14:55:04Z",
+      "cover_url": "api/komik/What’s Our Hero Doing/Label/cover.jpg",
+      "description": "Karakter utama kita telah menyelesaikan Banta Black Ring yang sangat sulit ribuan kali Dia terbangun dalam tubuh penduduk desa biasa A Hans di area tutorial Banta Black Ring Desa ini diserang oleh monster ketika diancam akan dibunuh dia mem"
     },
     {
       "manga_id": "c2049160-e927-4b28-9f4f-9a7ba6aaa5c3",
@@ -40653,7 +40707,7 @@
     {
       "title": "Limitless",
       "folder": "Limitless",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "ead88b4d-756d-48b1-9c8d-93663c0f24b8",
       "cover": "api/komik/Limitless/Label/cover.jpg",
       "total_chapters": 60,
@@ -40664,18 +40718,25 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "drama",
-        "psychological"
-      ]
+        "Action",
+        "Adventure",
+        "Drama",
+        "Psychological"
+      ],
+      "slug": "limitless",
+      "source_url": "https://s1.shinigami.mx/series/ead88b4d-756d-48b1-9c8d-93663c0f24b8",
+      "status": "Ongoing",
+      "latest_chapter": 60,
+      "updated_at": "2026-12-26T14:55:28Z",
+      "cover_url": "api/komik/Limitless/Label/cover.jpg",
+      "description": "Lee Seonho dituduh melakukan pembunuhan atas Ayahnya sendiri dan menjalani hari penuh penderitaan di penjara hingga akhirnya seorang Pak Tua datang mendekatinya dan menawarkan sebuah kesepakatan yang tak dapat dia tolak"
     },
     {
       "title": "My System Is Very Serious",
       "folder": "My System Is Very Serious",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "035344e8-752f-4b37-92f2-761c9a47badc",
-      "cover": "https://cdn.shinigami.gg/assets/image/da38ace7-ef53-4985-bf81-f9e59c1892a2.jpg",
+      "cover": "api/komik/My System Is Very Serious/Kode/cover.jpg",
       "total_chapters": 60,
       "base": "komik",
       "bucket": "komik",
@@ -40684,24 +40745,30 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "comedy",
-        "slice of life",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "horror",
-        "supernatural",
-        "ecchi",
-        "shounen",
-        "isekai"
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Horror",
+        "Supernatural",
+        "Ecchi",
+        "Shounen",
+        "Isekai"
       ],
-      "latest_chapter": 60
+      "latest_chapter": 60,
+      "slug": "my-system-is-very-serious",
+      "source_url": "https://s1.shinigami.mx/series/035344e8-752f-4b37-92f2-761c9a47badc",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:55:40Z",
+      "cover_url": "api/komik/My System Is Very Serious/Kode/cover.jpg",
+      "description": "aku akan terus berjuang untuk melindungi umat manusia, dan demi kesejahteraan semua orang! Terus-menerus mengaktifkan sistem gelisah – jelas karena musuh yang terkunci adalah ‘Gadis berpakaian Hitam’. Agitasi adalah perasaan gelisah, jengke"
     },
     {
       "title": "Never Die Extra",
       "folder": "Never Die Extra",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "569329d4-1894-48f3-90b8-8964c8b811a7",
       "cover": "api/komik/Never Die Extra/Label/cover.jpg",
       "total_chapters": 60,
@@ -40712,11 +40779,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "never-die-extra",
+      "source_url": "https://s1.shinigami.mx/series/569329d4-1894-48f3-90b8-8964c8b811a7",
+      "status": "Ongoing",
+      "latest_chapter": 60,
+      "updated_at": "2026-12-26T14:55:53Z",
+      "cover_url": "api/komik/Never Die Extra/Label/cover.jpg",
+      "description": "Dalam game hit Great Demon War 3 ada seorang figuran Extra yang selalu mati dengan berbagai cara apapun yang terjadi Meskipun menjadi karakter yang tidak terlalu penting ia memiliki animasi kematian untuk setiap skenario yang mungkin terjad"
     },
     {
       "title": "The Fox-Eyed Villain Of The Demon Academy",
@@ -54686,12 +54760,12 @@
       "is_new": true
     }
   ],
-  "total": 2421,
+  "total": 2459,
   "total_komik": 2293,
   "buckets": [
     "komik",
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T14:53:43Z"
+  "updated_at": "2026-12-26T14:56:01Z"
 }
