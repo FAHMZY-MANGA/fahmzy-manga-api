@@ -4008,11 +4008,21 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/futago-matomete-kanojo-ni-shinai/",
-      "cover": "https://komiknesia.web.id/wp-content/uploads/2026/12/cover-24486-1798025210.webp",
-      "total_chapters": 26,
+      "cover": "api/Komik1/Futago Matomete Kanojo Ni Shinai/Kode/cover.jpg",
+      "total_chapters": 66,
       "latest_chapter": 37,
-      "updated_at": "2026-12-26T05:07:12Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T09:09:54Z",
+      "kode_dir": "Kode",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "School Life"
+      ],
+      "cover_url": "api/Komik1/Futago Matomete Kanojo Ni Shinai/Kode/cover.jpg",
+      "description": "Awal semester yang harusnya santai berubah total ketika seorang siswa SMA biasa terseret salah paham yang melibatkan dua siswi kembar. Satu berwibawa dan tenang, satunya ceria dan spontan. Keduanya menunjukkan rasa suka dengan cara yang ber"
     },
     {
       "folder": "“It’s too precious and hard to read !!” 4P Short Stories",
@@ -4867,11 +4877,25 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/honyaku-no-sainou-de-ore-dake-ga-sekai-wo-kaihen-dekiru-ken/",
-      "cover": "https://i2.wp.com/komiknesia.web.id/wp-content/uploads/2026/11/cover-71-1795872089.jpg",
-      "total_chapters": 26,
+      "cover": "api/Komik1/“Honyaku” no Sainou de Ore Dake ga Sekai wo Kaihen Dekiru Ken/Kode/cover.jpg",
+      "total_chapters": 61,
       "latest_chapter": 26,
-      "updated_at": "2026-12-26T02:03:36Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T09:10:05Z",
+      "kode_dir": "Kode",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Harem",
+        "Romance",
+        "Seinen"
+      ],
+      "cover_url": "api/Komik1/“Honyaku” no Sainou de Ore Dake ga Sekai wo Kaihen Dekiru Ken/Kode/cover.jpg",
+      "description": "Cerita ini mengikuti seorang pemuda yang memiliki kemampuan luar biasa dalam menerjemahkan bahasa asing secara instan dan akurat. Dengan bakat uniknya ini, ia mulai membantu berbagai pihak untuk menyelesaikan konflik dan masalah yang meliba"
     },
     {
       "folder": "Dokushin Kizoku Danjohi 1 99 Sekai no Akuyaku Reisoku",
@@ -6527,11 +6551,20 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/the-weakest-awakened-rises-through-slime-synthesis/",
-      "cover": "https://komiknesia.web.id/wp-content/uploads/2026/12/cover-19743-1797821885.webp",
+      "cover": "api/Komik1/The Weakest Awakened Rises Through Slime Synthesis/Kode/cover.jpg",
       "total_chapters": 25,
       "latest_chapter": 25,
-      "updated_at": "2026-12-25T15:29:31Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T09:09:42Z",
+      "kode_dir": "Kode",
+      "kind": "Manhwa",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Shounen"
+      ],
+      "cover_url": "api/Komik1/The Weakest Awakened Rises Through Slime Synthesis/Kode/cover.jpg",
+      "description": "Di dunia tempat para manusia terbangun dengan kemampuan khusus, seorang pemuda mendapatkan status yang dianggap paling tidak berguna. Ia hanya mampu melakukan sintesis slime, kemampuan yang diremehkan karena makhluk tersebut dikenal lemah d"
     },
     {
       "folder": "Dore dake Doryoku Shite mo Mannen Level 0 no Ore wa Tsuihou Sareta",
@@ -7557,9 +7590,9 @@
       "source": "komiknesia",
       "total_chapter": 33,
       "latest_chapter": 15.2,
-      "cover": "api/komik/Netorare Tsuihousareta Saikyou Kishi Danchou No Ossan, Katainaka De Eiyuu Ni Matsuriagerareru/Label/cover.jpg",
+      "cover": "api/komik/Netorare Tsuihousareta Saikyou Kishi Danchou No Ossan, Katainaka De Eiyuu Ni Matsuriagerareru/kode/cover.jpg",
       "total_chapters": 33,
-      "updated_at": "2026-12-19T02:41:19Z",
+      "updated_at": "2026-12-26T09:10:20Z",
       "base": "komik",
       "bucket": "komik",
       "manga_id": "netorare-tsuihousareta-saikyou-kishi-danchou-no-ossan-katainaka-de-eiyuu-ni-matsuriagerareru",
@@ -7567,7 +7600,16 @@
       "country_id": "JP",
       "rating": "8.5",
       "status": "Ongoing",
-      "kind": "Manga"
+      "kind": "Manga",
+      "source_url": "https://komiknesia.web.id/manga/netorare-tsuihousareta-saikyou-kishi-danchou-no-ossan-katainaka-de-eiyuu-ni-matsuriagerareru/",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Isekai",
+        "Magic"
+      ],
+      "cover_url": "api/komik/Netorare Tsuihousareta Saikyou Kishi Danchou No Ossan, Katainaka De Eiyuu Ni Matsuriagerareru/kode/cover.jpg",
+      "description": "Cerita ini mengikuti seorang pria paruh baya yang pernah menjadi pemimpin ksatria paling kuat. Setelah dikhianati dan diusir dari tempat asalnya, ia memutuskan untuk memulai kehidupan baru di sebuah desa pedesaan yang jauh dari hiruk pikuk "
     },
     {
       "title": "Morino-san Darugaramu",
@@ -8009,13 +8051,26 @@
     {
       "title": "ATM Ojisan Isekai de Mote-ki ga Tomaranai!",
       "folder": "ATM Ojisan Isekai de Mote-ki ga Tomaranai!",
-      "source": "komik",
-      "cover": "https://images.komiknesia.biz.id/komiku/upload5/atm-ojisan-isekai-de-mote-ki-ga-tom/30/2026-12-08/1.webp",
-      "total_chapters": 30,
-      "updated_at": "2026-12-17T17:35:29Z",
+      "source": "komiknesia",
+      "cover": "api/komik/ATM Ojisan Isekai de Mote-ki ga Tomaranai!/kode/cover.jpg",
+      "total_chapters": 31,
+      "updated_at": "2026-12-26T09:10:13Z",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/atm-ojisan-isekai-de-mote-ki-ga-tomaranai/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Adventure",
+        "Ecchi",
+        "Fantasy",
+        "Harem",
+        "Romance",
+        "Shounen"
+      ],
+      "cover_url": "api/komik/ATM Ojisan Isekai de Mote-ki ga Tomaranai!/kode/cover.jpg",
+      "description": "Seorang teknisi ATM paruh baya mendadak terpental ke dunia fantasi saat lembur. Alih-alih pedang atau sihir api, ia diberi skill unik bernama Arcane Transaction Magic, alias A.T.M., yang bisa mengonversi energi monster menjadi koin, voucher"
     },
     {
       "title": "Shihai Shoujo Kubaru-chan",
@@ -38575,6 +38630,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T09:09:34Z",
+  "updated_at": "2026-12-26T09:10:29Z",
   "home_new_highlight": true
 }
