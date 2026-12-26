@@ -1,6 +1,6 @@
 {
   "title": "A Court Magician",
-  "cover": "api/komik/A Court Magician/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/c0863c0c967d.jpeg",
   "sinopsis": "Baca A Court Magician terbaru di FAHMZY.",
   "status": "Ongoing",
   "type": "Manhwa",
@@ -1571,7 +1571,16 @@
       "label": "Chapter 221",
       "folder": "cp221",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "615f3797-c9e3-4ab5-9e88-f94e8eefe37a",
+      "chapter_number": 222,
+      "label": "Chapter 222",
+      "folder": "cp222",
+      "total_pages": 0
     }
   ],
-  "total_chapters": 223
+  "total_chapters": 224,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T17:23:36Z"
 }
