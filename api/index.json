@@ -19614,7 +19614,7 @@
       "folder": "The Old Man Vows Revenge Against His Demon Wife",
       "source": "shinigami",
       "manga_id": "81125d34-f024-47ea-998f-4f151356dcad",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1786378041121_m2pys9.png",
+      "cover": "api/Komik1/The Old Man Vows Revenge Against His Demon Wife/Kode/cover.jpg",
       "total_chapters": 19,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -19623,12 +19623,17 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "fantasy",
-        "drama",
-        "seinen"
+        "Fantasy",
+        "Drama",
+        "Seinen"
       ],
       "latest_chapter": 20,
-      "updated_at": "2026-12-26T06:08:48Z"
+      "updated_at": "2026-12-26T15:40:10Z",
+      "slug": "the-old-man-vows-revenge-against-his-demon-wife",
+      "source_url": "https://s1.shinigami.mx/series/81125d34-f024-47ea-998f-4f151356dcad",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Old Man Vows Revenge Against His Demon Wife/Kode/cover.jpg",
+      "description": "Tujuh puluh tahun yang lalu, berbagai \\*dungeon\\* tiba-tiba muncul di seluruh dunia. Di dalamnya, ditemukanlah \\[Mana]—sebuah zat yang secara drastis mempercepat evolusi manusia. Suatu hari, sang protagonis, Seishirou, menyelamatkan seorang"
     },
     {
       "title": "The World's Greatest Jegal Academy",
@@ -21419,7 +21424,7 @@
       "folder": "Ninja Royale The Legendary Ninja Reborn After 500 Years",
       "source": "shinigami",
       "manga_id": "ffff4ba1-4f4e-4ee9-9295-461f3eb2f84e",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1780568009410_0rkxje.jpg",
+      "cover": "api/komik/Ninja Royale The Legendary Ninja Reborn After 500 Years/Kode/cover.jpg",
       "total_chapters": 20,
       "base": "komik",
       "bucket": "komik",
@@ -21428,13 +21433,18 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "shounen"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen"
       ],
       "latest_chapter": 21,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T15:41:01Z",
+      "slug": "ninja-royale-the-legendary-ninja-reborn-after-500-years",
+      "source_url": "https://s1.shinigami.mx/series/ffff4ba1-4f4e-4ee9-9295-461f3eb2f84e",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Ninja Royale The Legendary Ninja Reborn After 500 Years/Kode/cover.jpg",
+      "description": "Ninja — para manusia super yang menguasai kemampuan bertarung khusus bernama ninjutsu dan hidup dalam bayang-bayang sejarah. Di era Perang Saudara Jepang, Gokō dikenal sebagai ninja terkuat yang tak terkalahkan.  Setelah 500 tahun berlalu, "
     },
     {
       "manga_id": "e81358e5-8b24-425a-803b-ace1e023df0e",
@@ -51342,19 +51352,31 @@
       "manga_id": "1abd9bc6-afc5-40ea-bd21-13f27d535575",
       "title": "The Profound Mirror Immortal Clan",
       "folder": "The Profound Mirror Immortal Clan",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1773049064354_h9srln.webp",
+      "cover": "api/komik/The Profound Mirror Immortal Clan/Label/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Action",
+        "Adventure",
+        "Martial Arts",
+        "Seinen",
+        "Supernatural",
+        "Mystery",
+        "Thriller"
       ],
       "rating": "7",
       "total_chapters": 22,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "the-profound-mirror-immortal-clan",
+      "source_url": "https://s1.shinigami.mx/series/1abd9bc6-afc5-40ea-bd21-13f27d535575",
+      "status": "Ongoing",
+      "latest_chapter": 21,
+      "updated_at": "2026-12-26T15:40:22Z",
+      "cover_url": "api/komik/The Profound Mirror Immortal Clan/Label/cover.jpg",
+      "description": "Lu Jiangxian, yang tiba-tiba meninggal setelah begadang semalaman, mendapati sisa jiwanya menempel pada sebuah cermin perunggu abu-abu kebiruan yang dipenuhi retakan. Cermin itu hanyut turun ke dalam dunia luas dan tak terbatas dari kultiva"
     },
     {
       "title": "A Barbarian From the Medieval Era",
@@ -51725,9 +51747,9 @@
     {
       "title": "Legend of the Low-Level Martial Artist",
       "folder": "Legend of the Low-Level Martial Artist",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "4aacf644-c493-4e3f-bdf3-60d465c55967",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1781019923120_71y38v.jpg",
+      "cover": "api/komik/Legend of the Low-Level Martial Artist/Kode/cover.jpg",
       "total_chapters": 21,
       "base": "komik",
       "bucket": "komik",
@@ -51736,12 +51758,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "martial arts",
-        "shounen",
-        "historical"
+        "Action",
+        "Martial Arts",
+        "Shounen",
+        "Historical"
       ],
-      "latest_chapter": 21
+      "latest_chapter": 21,
+      "slug": "legend-of-the-low-level-martial-artist",
+      "source_url": "https://s1.shinigami.mx/series/4aacf644-c493-4e3f-bdf3-60d465c55967",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T15:40:29Z",
+      "cover_url": "api/komik/Legend of the Low-Level Martial Artist/Kode/cover.jpg",
+      "description": "Master terhebat di dunia? Bukan. Pahlawan besar dari sekte ortodoks ternama? Juga bukan. Eo Ja-seo hanyalah seorang pemula dunia persilatan yang biasa saja, penakut, dan tidak memiliki kemampuan istimewa. Namun karena rangkaian kebetulan, k"
     },
     {
       "title": "Reborn As The Heavenly Martial Demon",
@@ -51774,9 +51802,9 @@
     {
       "title": "Seoul Ghost Story Civil Complaints Department",
       "folder": "Seoul Ghost Story Civil Complaints Department",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "4b5220f1-95a1-4464-868a-62c7d89d9940",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1775127913475_durtfr.png",
+      "cover": "api/komik/Seoul Ghost Story Civil Complaints Department/Label/cover.jpg",
       "total_chapters": 21,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -51785,10 +51813,17 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "murim",
-        "drama",
-        "supernatural"
-      ]
+        "Murim",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "seoul-ghost-story-civil-complaints-department",
+      "source_url": "https://s1.shinigami.mx/series/4b5220f1-95a1-4464-868a-62c7d89d9940",
+      "status": "Ongoing",
+      "latest_chapter": 21,
+      "updated_at": "2026-12-26T15:40:39Z",
+      "cover_url": "api/komik/Seoul Ghost Story Civil Complaints Department/Label/cover.jpg",
+      "description": "Dari hantu di kamar mandi Sinchon Outback hingga dewa penjaga kuil lingkungan, kami menangani pengaduan sipil dari ‘segala sesuatu’ yang tinggal di Seoul. Nomor 1 dalam kepuasan warga! Jurnal pemrosesan pengaduan Jung Sol, seorang pegawai n"
     },
     {
       "title": "The Seventh Prince Wants to Bail",
@@ -51822,9 +51857,9 @@
     {
       "title": "With a No-Cooldown Cheat, I Can Transform Into an Undead Calamity!",
       "folder": "With a No-Cooldown Cheat, I Can Transform Into an Undead Calamity!",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "3b4a5787-c106-4a67-83f2-87262e40a948",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787069343611_wsf2q8.jpg",
+      "cover": "api/komik/With a No-Cooldown Cheat, I Can Transform Into an Undead Calamity!/Label/cover.jpg",
       "total_chapters": 21,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -51833,11 +51868,18 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "supernatural",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Supernatural",
+        "Shounen"
+      ],
+      "slug": "with-a-no-cooldown-cheat-i-can-transform-into-an-undead-calamity",
+      "source_url": "https://s1.shinigami.mx/series/3b4a5787-c106-4a67-83f2-87262e40a948",
+      "status": "Ongoing",
+      "latest_chapter": 21,
+      "updated_at": "2026-12-26T15:40:46Z",
+      "cover_url": "api/komik/With a No-Cooldown Cheat, I Can Transform Into an Undead Calamity!/Label/cover.jpg",
+      "description": "Setelah terbangun di dunia yang dipenuhi monster, ia memperoleh kemampuan curang yang luar biasa: Tanpa \\*Cooldown\\*. Berbekal kemampuan untuk menggunakan jurus-jurusnya tanpa jeda waktu, ia dengan cepat menjadi kekuatan yang tak terbendung"
     },
     {
       "title": "World Extinction War",
@@ -51891,19 +51933,27 @@
       "manga_id": "ec550474-f569-4b80-82bd-7014fe4deedb",
       "title": "Too Much To Call Us Friends",
       "folder": "Too Much To Call Us Friends",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1786605236867_nfwia3.webp",
+      "cover": "api/komik/Too Much To Call Us Friends/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "School Life",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 20,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "too-much-to-call-us-friends",
+      "source_url": "https://s1.shinigami.mx/series/ec550474-f569-4b80-82bd-7014fe4deedb",
+      "status": "Ongoing",
+      "latest_chapter": 20,
+      "updated_at": "2026-12-26T15:39:35Z",
+      "cover_url": "api/komik/Too Much To Call Us Friends/Label/cover.jpg",
+      "description": "Baek Ji-young mendaftar di SMA yang baru didirikan untuk mengatur ulang lingkaran sosialnya. Namun, rumor dari SMP tentang dirinya sebagai putri manja dan suka bermain-main terus menghantuinya, membuatnya tidak bisa berteman sama sekali bah"
     },
     {
       "title": "Bijutsubu Girl",
@@ -52227,9 +52277,9 @@
     {
       "title": "Transcendence Due To A System Error",
       "folder": "Transcendence Due To A System Error",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "077e6226-a4b5-434d-a6fc-e39e4cdd3eb1",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785766295687_e0f3g5.jpg",
+      "cover": "api/komik/Transcendence Due To A System Error/Label/cover.jpg",
       "total_chapters": 20,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -52238,12 +52288,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "shounen"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "transcendence-due-to-a-system-error",
+      "source_url": "https://s1.shinigami.mx/series/077e6226-a4b5-434d-a6fc-e39e4cdd3eb1",
+      "status": "Ongoing",
+      "latest_chapter": 20,
+      "updated_at": "2026-12-26T15:39:43Z",
+      "cover_url": "api/komik/Transcendence Due To A System Error/Label/cover.jpg",
+      "description": "Aku menjadi Kang Seo-yul, protagonis yang memiliki kekuatan luar biasa dalam novel yang sedang kubaca. Ini adalah kehidupan keduaku, dan aku memulainya dengan pengetahuan penuh mengenai masa depan cerita aslinya. “Tapi kenapa cuma aku yang "
     },
     {
       "title": "Underworld Monarch I Am the Abyss",
@@ -52269,9 +52326,9 @@
     {
       "title": "Voidman",
       "folder": "Voidman",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "16185744-8239-4bbb-a3aa-287ae461be74",
-      "cover": "https://cdn.shinigami.gg/assets/cover/ea5120a5b245.webp",
+      "cover": "api/komik/Voidman/Label/cover.jpg",
       "total_chapters": 20,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -52280,18 +52337,25 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "supernatural"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "voidman",
+      "source_url": "https://s1.shinigami.mx/series/16185744-8239-4bbb-a3aa-287ae461be74",
+      "status": "Ongoing",
+      "latest_chapter": 20,
+      "updated_at": "2026-12-26T15:39:53Z",
+      "cover_url": "api/komik/Voidman/Label/cover.jpg",
+      "description": "Dunia pascaapokaliptik yang diperintah oleh para dewa Didorong oleh keinginan untuk membalaskan dendam keluarganya yang dibunuh oleh Dewa dia terjerumus ke dalam jurang kematian O Void pinjamkan aku kekuatanmu Kekuatan untuk membunuh para d"
     },
     {
       "title": "What Was Meant to Be a Contract Marriage Turned Into the Duke’s Obsession",
       "folder": "What Was Meant to Be a Contract Marriage Turned Into the Duke’s Obsession",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "8d22d315-c74b-45a4-8dd4-0e1eaf97ecd9",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1782556569250_offpbq.jpg",
+      "cover": "api/komik/What Was Meant to Be a Contract Marriage Turned Into the Duke’s Obsession/Label/cover.jpg",
       "total_chapters": 20,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -52300,11 +52364,18 @@
       "rating": "7",
       "kind": "Manga",
       "genres": [
-        "romance",
-        "fantasy",
-        "drama",
-        "josei"
-      ]
+        "Romance",
+        "Fantasy",
+        "Drama",
+        "Josei"
+      ],
+      "slug": "what-was-meant-to-be-a-contract-marriage-turned-into-the-dukes-obsession",
+      "source_url": "https://s1.shinigami.mx/series/8d22d315-c74b-45a4-8dd4-0e1eaf97ecd9",
+      "status": "Ongoing",
+      "latest_chapter": 20,
+      "updated_at": "2026-12-26T15:40:03Z",
+      "cover_url": "api/komik/What Was Meant to Be a Contract Marriage Turned Into the Duke’s Obsession/Label/cover.jpg",
+      "description": "Setelah kehilangan orang tuanya bertahun-tahun yang lalu, putri Marquis, Rashel, mendedikasikan seluruh hidupnya untuk melindungi adik laki-lakinya yang menderita penyakit mematikan. Namun semuanya hancur ketika ia menemukan kebenaran yang "
     },
     {
       "title": "Ghost Story Club",
@@ -88315,5 +88386,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T15:39:25Z"
+  "updated_at": "2026-12-26T15:41:11Z"
 }
