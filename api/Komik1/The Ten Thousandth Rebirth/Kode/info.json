@@ -1,18 +1,7 @@
 {
-  "manga_id": "c12501d2-5563-49ad-af10-b43172b397c5",
   "title": "The Ten Thousandth Rebirth",
   "folder": "The Ten Thousandth Rebirth",
-  "cover": "https://assets.shngm.id/thumbnail/cover/banner_1773049407818_m3sioj.png",
-  "country_id": "CN",
-  "genres": [
-    "action",
-    "fantasy",
-    "drama",
-    "shounen"
-  ],
-  "rating": "7",
-  "description": "Chen Luo, seorang pria yang dikutuk untuk mengulang siklus kehidupan tiga bulan yang sama selama sepuluh ribu kali, memberinya pengetahuan luas tentang masa depan dan berbagai keterampilan. Dalam siklus terbarunya, alih-alih terlahir kembali di rumah sakit, ia kembali ke masa kuliahnya di tahun 2008 untuk mencegah bunuh diri satu-satunya temannya, Gu Qinghuan. Berbekal pengetahuannya, Chen Luo dengan cepat mengonfrontasi dan memeras guru korup, Wang Aihua, yang menerima suap dan terlibat dalam kejahatan, sebagai langkah awal untuk membersihkan masa lalunya dan, yang paling penting, menyelamatkan Gu Qinghuan.",
-  "total_chapters": 6,
+  "manga_id": "c12501d2-5563-49ad-af10-b43172b397c5",
   "chapters": [
     {
       "chapter_id": "51009ba7-a671-43ea-8bc5-627e15b50f6a",
@@ -56,5 +45,8 @@
       "folder": "cp6",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 6,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
