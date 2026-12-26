@@ -1,19 +1,7 @@
 {
-  "manga_id": "4aec64ad-9e98-4596-86e3-439a61bdc63e",
   "title": "King Of Snow",
   "folder": "King Of Snow",
-  "cover": "api/komik/King Of Snow/Label/cover.jpg",
-  "country_id": "CN",
-  "genres": [
-    "action",
-    "fantasy",
-    "drama",
-    "ecchi",
-    "shounen"
-  ],
-  "rating": "7.5",
-  "description": "Perubahan bintang, badai salju tak berhenti, hari kiamat es akan tiba besok, makanan! Suhu! Kekerasan! Ketergantungan! Dalam situasi sulit ini, keinginan melahirkan monster di bawah distorsi manusia? Bagaimana cara keluar dari keterpurukan ini dan mencari jalan bertahan hidup!",
-  "total_chapters": 72,
+  "manga_id": "4aec64ad-9e98-4596-86e3-439a61bdc63e",
   "chapters": [
     {
       "chapter_id": "13a6f7b2-d1fe-427e-99b0-07d1a1dfa85a",
@@ -519,5 +507,9 @@
       "folder": "cp72",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 72,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/image/96f6c084-4e27-480a-a101-855b317a60ff.jpg"
 }
