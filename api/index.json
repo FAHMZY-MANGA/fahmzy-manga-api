@@ -28216,9 +28216,9 @@
     {
       "title": "Second Life Produser",
       "folder": "Second Life Produser",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "3fd0732c-0f66-4508-8521-e5601916ed8a",
-      "cover": "https://cdn.shinigami.gg/assets/cover/a65f24cd57fb.jpeg",
+      "cover": "api/Komik1/Second Life Produser/Kode/cover.jpg",
       "total_chapters": 153,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -28228,10 +28228,16 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "drama",
-        "supernatural",
-        "shounen"
-      ]
+        "Drama",
+        "Supernatural",
+        "Shounen"
+      ],
+      "slug": "second-life-produser",
+      "source_url": "https://s1.shinigami.mx/series/3fd0732c-0f66-4508-8521-e5601916ed8a",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:25:57Z",
+      "cover_url": "api/Komik1/Second Life Produser/Kode/cover.jpg",
+      "description": "Whoops maaf Tapi yang pertama datang adalah yang pertama kali dilayani kan Begitulah kehidupan di industri penyiaran Joon Soo bergabung ke dalam sebuah perusahaan penyiaran dengan membawa sebuah mimpi Tapi selama 10 tahun dia bekerja dia ke"
     },
     {
       "manga_id": "c96d8977-b202-4bc1-8855-5d39d60b6402",
@@ -28318,15 +28324,29 @@
       "manga_id": "eea477df-e92a-46e3-9cb0-d846ce7c158a",
       "title": "The Unbeatable Dungeon’s Lazy Boss Monster",
       "folder": "The Unbeatable Dungeon’s Lazy Boss Monster",
-      "cover": "https://cdn.shinigami.gg/assets/image/c907e066-9355-461b-83e6-77de1d244cf2.jpg",
+      "cover": "api/komik/The Unbeatable Dungeon’s Lazy Boss Monster/Label/cover.jpg",
       "country_id": "KR",
       "rating": "7.9",
       "total_chapters": 152,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-unbeatable-dungeons-lazy-boss-monster",
+      "source_url": "https://s1.shinigami.mx/series/eea477df-e92a-46e3-9cb0-d846ce7c158a",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "latest_chapter": 150,
+      "updated_at": "2026-12-26T13:26:13Z",
+      "cover_url": "api/komik/The Unbeatable Dungeon’s Lazy Boss Monster/Label/cover.jpg",
+      "description": "Era penaklukan Dungeon telah tiba Tujuh Malevolent Dungeon adalah Dungeon yang dianggap mustahil untuk ditaklukan Di dalam dungeon yang paling disegani Primordial Core hiduplah Swallow yang terkuat di antara mereka semua Bagaimana bisa sese"
     },
     {
       "title": "Build Up",
@@ -28355,9 +28375,9 @@
     {
       "title": "Losing Money to Be a Tycoon",
       "folder": "Losing Money to Be a Tycoon",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "92365f30-8dc9-4be0-a9e1-a6f0aaa89b3a",
-      "cover": "https://cdn.shinigami.gg/assets/cover/37a398cf976d.jpeg",
+      "cover": "api/komik/Losing Money to Be a Tycoon/Kode/cover.jpg",
       "total_chapters": 151,
       "base": "komik",
       "bucket": "komik",
@@ -28367,20 +28387,26 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "comedy",
-        "slice of life",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "shounen"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Shounen"
+      ],
+      "slug": "losing-money-to-be-a-tycoon",
+      "source_url": "https://s1.shinigami.mx/series/92365f30-8dc9-4be0-a9e1-a6f0aaa89b3a",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:26:33Z",
+      "cover_url": "api/komik/Losing Money to Be a Tycoon/Kode/cover.jpg",
+      "description": "Menemukan dirinya kembali ke masa 10 tahun yang lalu meskipun secara teknis dunia yang hampir paralel pada tahun 2009 Pei Qian mendapatkan sistem di mana dia mendapatkan uang untuk menjalankan bisnisnya Dana untuk keperluan bisnis dan priba"
     },
     {
       "title": "Maxed Strength Necromancer",
       "folder": "Maxed Strength Necromancer",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "e9f8b5dd-8558-4e9d-9fe9-e2bf2fe6f165",
       "cover": "api/komik/Maxed Strength Necromancer/Label/cover.jpg",
       "total_chapters": 151,
@@ -28391,13 +28417,20 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Isekai"
+      ],
+      "slug": "maxed-strength-necromancer",
+      "source_url": "https://s1.shinigami.mx/series/e9f8b5dd-8558-4e9d-9fe9-e2bf2fe6f165",
+      "status": "Ongoing",
+      "latest_chapter": 151,
+      "updated_at": "2026-12-26T13:26:53Z",
+      "cover_url": "api/komik/Maxed Strength Necromancer/Label/cover.jpg",
+      "description": "Qiao Yu memasuki Inner World dan mendapatkan kelas tersembunyi sebagai Necromancer Sayangnya saat memulai atribut kecerdasan dan spiritualitasnya nol dan dia mendapatkan talent yang sangat aneh Karena kesal Qiao Yu meningkatkan semua poin a"
     },
     {
       "title": "Reborn as The Heavenly Demon",
@@ -28434,9 +28467,9 @@
     {
       "title": "Reincarnated Escort Warrior",
       "folder": "Reincarnated Escort Warrior",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "896d44a4-fec7-4e42-b7d5-3716deb794eb",
-      "cover": "https://cdn.shinigami.gg/assets/cover/d70e219f9405.jpeg",
+      "cover": "api/komik/Reincarnated Escort Warrior/Label/cover.jpg",
       "total_chapters": 151,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -28445,22 +28478,29 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "murim",
-        "drama",
-        "shounen",
-        "historical"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Murim",
+        "Drama",
+        "Shounen",
+        "Historical"
+      ],
+      "slug": "reincarnated-escort-warrior",
+      "source_url": "https://s1.shinigami.mx/series/896d44a4-fec7-4e42-b7d5-3716deb794eb",
+      "status": "Ongoing",
+      "latest_chapter": 151,
+      "updated_at": "2026-12-26T13:27:12Z",
+      "cover_url": "api/komik/Reincarnated Escort Warrior/Label/cover.jpg",
+      "description": "Impianku adalah menjadi seorang prajurit pengawal yang mengendarai kuda keren dan mengangkut barang Tapi aku punya kaki pincang dan aku tidak bisa belajar seni bela diri yang kuat Aku hidup sebagai kuli angkut barang yang bekerja serabutan "
     },
     {
       "title": "Return Of The Bloodthirsty Police",
       "folder": "Return Of The Bloodthirsty Police",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "b5ab41d1-6107-400b-bbf7-f270429eda71",
-      "cover": "https://cdn.shinigami.gg/assets/cover/cf78b17f1dac.jpeg",
+      "cover": "api/komik/Return Of The Bloodthirsty Police/Label/cover.jpg",
       "total_chapters": 151,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -28469,47 +28509,85 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "drama",
-        "psychological",
-        "crime"
-      ]
+        "Action",
+        "Drama",
+        "Psychological",
+        "Crime"
+      ],
+      "slug": "return-of-the-bloodthirsty-police",
+      "source_url": "https://s1.shinigami.mx/series/b5ab41d1-6107-400b-bbf7-f270429eda71",
+      "status": "Ongoing",
+      "latest_chapter": 151,
+      "updated_at": "2026-12-26T13:27:31Z",
+      "cover_url": "api/komik/Return Of The Bloodthirsty Police/Label/cover.jpg",
+      "description": "Setelah dikhianati dan dibunuh oleh organisasi tempat dia bekerja pembunuh terkenal BiGwang bereinkarnasi sebagai Kim Gyeongsoo seorang petugas polisi Dia bersumpah untuk membalas dendam pada Hwaguksa organisasi pembunuh yang telah mengkhia"
     },
     {
       "manga_id": "2d31d5d6-ff85-4fc2-8d69-04d63fedf89c",
       "title": "Superhuman Battlefield",
       "folder": "Superhuman Battlefield",
-      "cover": "https://cdn.shinigami.gg/assets/image/da8bcce9-0533-4a79-ad84-6e5db1b11065.jpg",
+      "cover": "api/Komik1/Superhuman Battlefield/kode/cover.jpg",
       "country_id": "KR",
       "rating": "8.5",
       "total_chapters": 151,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 151,
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "superhuman-battlefield",
+      "source_url": "https://s1.shinigami.mx/series/2d31d5d6-ff85-4fc2-8d69-04d63fedf89c",
+      "status": "Completed",
+      "genres": [
+        "Comedy",
+        "Sports",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Seinen",
+        "Supernatural",
+        "Sci-Fi"
+      ],
+      "updated_at": "2026-12-26T13:27:49Z",
+      "cover_url": "api/Komik1/Superhuman Battlefield/kode/cover.jpg",
+      "description": "Seo Moonyeob pahlawan yang menyelamatkan umat manusia denga mengorbankan dirinya superhuman terkuat Saat dia tibatiba kembali ke dunia yang damai 17 tahun kemudian yang telah menganggapnya mati dunia sudah berubah dan sekarang orangorang be"
     },
     {
       "manga_id": "f9b2bafd-64d6-4eb7-86df-0cc9684ffc56",
       "title": "The Player Hides His Past",
       "folder": "The Player Hides His Past",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795908794924_1ukogq.jpg",
+      "cover": "api/komik/The Player Hides His Past/Label/cover.jpg",
       "country_id": "KR",
       "rating": "8.6",
       "total_chapters": 151,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-player-hides-his-past",
+      "source_url": "https://s1.shinigami.mx/series/f9b2bafd-64d6-4eb7-86df-0cc9684ffc56",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
+      ],
+      "latest_chapter": 151,
+      "updated_at": "2026-12-26T13:28:30Z",
+      "cover_url": "api/komik/The Player Hides His Past/Label/cover.jpg",
+      "description": "Oleh studio yang membawakan Regressor Instruction Manualand Surviving The Game as a Barbarian Game realitas virtual Sejarah Benua Archana menjadi bagian dari kenyataan dan pemain yang disinkronkan dengan manusia muncul untuk melindungi duni"
     },
     {
       "title": "The Great Master",
       "folder": "The Great Master",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "57a7c362-f6f0-43f6-9189-fc43a0ee8ed8",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1775831788655_jn410r.webp",
+      "cover": "api/Komik1/The Great Master/Kode/cover.jpg",
       "total_chapters": 151,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -28519,14 +28597,20 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "tragedy",
-        "shounen",
-        "historical"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Tragedy",
+        "Shounen",
+        "Historical"
+      ],
+      "slug": "the-great-master",
+      "source_url": "https://s1.shinigami.mx/series/57a7c362-f6f0-43f6-9189-fc43a0ee8ed8",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:28:12Z",
+      "cover_url": "api/Komik1/The Great Master/Kode/cover.jpg",
+      "description": "대사형 선유, Master manhwa yang hebat Dari penulis Peerless dad Some children are raised in the hands of Kwak No, Setelah menjalin hubungan Murid-Guru, anak-anak memimpikan impian mereka sendiri dengan berlatih seni bela diri dan berjalan di jal"
     },
     {
       "title": "1st Year Max Level Manager",
@@ -28576,7 +28660,7 @@
     {
       "title": "Player From Today Onwards",
       "folder": "Player From Today Onwards",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "e84ea12f-9649-4968-ab09-5f51364d7c0d",
       "cover": "api/komik/Player From Today Onwards/Label/cover.jpg",
       "total_chapters": 150,
@@ -28587,12 +28671,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "player-from-today-onwards",
+      "source_url": "https://s1.shinigami.mx/series/e84ea12f-9649-4968-ab09-5f51364d7c0d",
+      "status": "Ongoing",
+      "latest_chapter": 150,
+      "updated_at": "2026-12-26T13:28:52Z",
+      "cover_url": "api/komik/Player From Today Onwards/Label/cover.jpg",
+      "description": "Pemburu lahir dari dukungan Sponsor Di antara para pemburu itu dua belas pahlawan paling cerdas menyatakan diri mereka sebagai dewa mendirikan Eden Dan Eden mendominasi dunia Itu adalah era yang aku Lee JoonGyung jalani Saya adalah orang no"
     },
     {
       "title": "Seoul Station Necromancer",
@@ -51890,5 +51981,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T13:25:40Z"
+  "updated_at": "2026-12-26T13:29:04Z"
 }
