@@ -28806,7 +28806,7 @@
       "folder": "High Class",
       "source": "shinigami",
       "manga_id": "20d6509c-dc24-4b8d-ae70-d04fdf9e6de5",
-      "cover": "https://cdn.shinigami.gg/assets/image/58fde98c-770f-4182-aa2e-18bf90abe722.jpg",
+      "cover": "api/komik/High Class/Kode/cover.jpg",
       "total_chapters": 102,
       "base": "komik",
       "bucket": "komik",
@@ -28815,13 +28815,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "drama",
-        "seinen",
-        "school life"
+        "Action",
+        "Drama",
+        "Seinen",
+        "School Life"
       ],
       "latest_chapter": 100,
-      "updated_at": "2026-12-26T10:49:49Z"
+      "updated_at": "2026-12-26T17:38:17Z",
+      "slug": "high-class",
+      "source_url": "https://s1.shinigami.mx/series/20d6509c-dc24-4b8d-ae70-d04fdf9e6de5",
+      "status": "Ongoing",
+      "cover_url": "api/komik/High Class/Kode/cover.jpg",
+      "description": "Wang Dam adalah putra Wang Dokpil, bos Jeolhwa, yaitu organisasi terbesar di Chungcheong. Setelah kematian ayahnya, Wang Dam memiliki impian yang berbeda dari mewarisi organisasi ayahnya dan memutuskan untuk pergi ke Seoul karena sebuah kei"
     },
     {
       "title": "I Owe A Billion Dollars And I am Forced to Become A Worker For An Evil God",
@@ -44305,17 +44310,33 @@
       "cover": "api/komik/All Hail the Sect Leaders/Label/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Supernatural",
+        "Shounen",
+        "Isekai",
+        "Psychological",
+        "Historical",
+        "Wuxia"
       ],
       "rating": "7.5",
-      "total_chapters": 577,
-      "source": "komik",
-      "updated_at": "2026-12-21T07:15:23Z",
+      "total_chapters": 578,
+      "source": "shinigami",
+      "updated_at": "2026-12-26T17:35:23Z",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "all-hail-the-sect-leaders",
+      "source_url": "https://s1.shinigami.mx/series/a2ba8fcf-f554-4568-95ea-f0cc997ab394",
+      "status": "Ongoing",
+      "latest_chapter": 578,
+      "cover_url": "api/komik/All Hail the Sect Leaders/Label/cover.jpg",
+      "description": "Kepala sekte terakhir selalu tertawa, tetapi dia tidak pernah menyangka: Murid wanita dingin yang direkrut dengan santai menyembunyikan kengeriannya, dan murid pria yang menutup matanya di jalan untuk menyelamatkan sebenarnya adalah jenius "
     },
     {
       "title": "King MU",
@@ -47396,10 +47417,10 @@
     {
       "title": "Becoming a Legendary Ace Employee",
       "folder": "Becoming a Legendary Ace Employee",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "db6ffd58-4485-44cd-a9af-587fc7840f94",
       "cover": "api/komik/Becoming a Legendary Ace Employee/Label/cover.jpg",
-      "total_chapters": 167,
+      "total_chapters": 169,
       "status": "Ongoing",
       "type": "Manhwa",
       "base": "komik",
@@ -47409,14 +47430,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen",
-        "sci-fi"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen",
+        "Sci-Fi"
+      ],
+      "slug": "becoming-a-legendary-ace-employee",
+      "source_url": "https://s1.shinigami.mx/series/db6ffd58-4485-44cd-a9af-587fc7840f94",
+      "latest_chapter": 169,
+      "updated_at": "2026-12-26T17:36:52Z",
+      "cover_url": "api/komik/Becoming a Legendary Ace Employee/Label/cover.jpg",
+      "description": "Kim Taeseok yang bekerja di lokasi konstruksi menerima pemberitahuan lulus pemeriksaan dokumen untuk perusahaan besar El Sung Pada saat yang sama sebuah pesan muncul di depannya Anda telah memasuki jalur untuk menjadi seorang tutorial karya"
     },
     {
       "title": "Philia Rosé: The Prophecy of the Crown of Thorns",
@@ -50281,10 +50308,10 @@
     {
       "title": "I Am the Virus Monarch",
       "folder": "I Am the Virus Monarch",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "3b1cbf24-4648-4b1d-9f5b-c92238e701a7",
       "cover": "api/komik/I Am the Virus Monarch/Label/cover.jpg",
-      "total_chapters": 115,
+      "total_chapters": 117,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -50292,14 +50319,21 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "martial arts",
-        "drama",
-        "horror",
-        "supernatural",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Martial Arts",
+        "Drama",
+        "Horror",
+        "Supernatural",
+        "Shounen"
+      ],
+      "slug": "i-am-the-virus-monarch",
+      "source_url": "https://s1.shinigami.mx/series/3b1cbf24-4648-4b1d-9f5b-c92238e701a7",
+      "status": "Ongoing",
+      "latest_chapter": 117,
+      "updated_at": "2026-12-26T17:37:13Z",
+      "cover_url": "api/komik/I Am the Virus Monarch/Label/cover.jpg",
+      "description": "Dunia telah kiamat Seluruh dunia kiamat telah berubah menjadi permainan evolusi yang kejam Ini adalah kesempatan dan tempat pengujian terbesar bagi umat manusia dan juga merupakan taman bermain bagi para dewa dan iblis"
     },
     {
       "title": "Undercover at Chaebol High",
@@ -51233,10 +51267,10 @@
     {
       "title": "Akari the Final Boss Girl",
       "folder": "Akari the Final Boss Girl",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "b7578f88-5c42-48ec-9ecd-729699d08ff0",
       "cover": "api/komik/Akari the Final Boss Girl/Label/cover.jpg",
-      "total_chapters": 105,
+      "total_chapters": 107,
       "status": "Ongoing",
       "type": "Manhwa",
       "base": "komik",
@@ -51244,14 +51278,20 @@
       "kode_dir": "Kode",
       "country_id": "JP",
       "rating": "7",
-      "kind": "Manhwa",
+      "kind": "Manga",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "shounen",
-        "isekai"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Shounen",
+        "Isekai"
+      ],
+      "slug": "akari-the-final-boss-girl",
+      "source_url": "https://s1.shinigami.mx/series/b7578f88-5c42-48ec-9ecd-729699d08ff0",
+      "latest_chapter": 109,
+      "updated_at": "2026-12-26T17:37:38Z",
+      "cover_url": "api/komik/Akari the Final Boss Girl/Label/cover.jpg",
+      "description": "Bos terakhir terkuat dari dunia lain, yang tidak dapat dikalahkan oleh siapa pun, bertransmigrasi ke tubuh seorang gadis SMA yang diganggu di zaman modern!? Kehidupan sekolah yang tak tertandingi dari raja iblis dari dunia lain!!"
     },
     {
       "title": "All Football Talents Are Mine",
@@ -51402,10 +51442,10 @@
     {
       "title": "I Created an Urban Legend!",
       "folder": "I Created an Urban Legend!",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "112bb558-235e-4603-b3fa-b52a28dbe1da",
       "cover": "api/komik/I Created an Urban Legend!/Label/cover.jpg",
-      "total_chapters": 103,
+      "total_chapters": 105,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -51413,16 +51453,23 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "horror",
-        "supernatural",
-        "tragedy",
-        "isekai",
-        "mystery"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Horror",
+        "Supernatural",
+        "Tragedy",
+        "Isekai",
+        "Mystery"
+      ],
+      "slug": "i-created-an-urban-legend",
+      "source_url": "https://s1.shinigami.mx/series/112bb558-235e-4603-b3fa-b52a28dbe1da",
+      "status": "Ongoing",
+      "latest_chapter": 103,
+      "updated_at": "2026-12-26T17:38:00Z",
+      "cover_url": "api/komik/I Created an Urban Legend!/Label/cover.jpg",
+      "description": "Yuan Zhenshi tiba-tiba terlempar ke dunia paralel kota Jiangshi. Di dunia ini, berbagai jenis ketakutan dan hal aneh mengintai, dan orang biasa rentan dihadapannya. Namun, Yuan Zhenshi memiliki keistimewaan, yaitu sebuah buku catatan bernam"
     },
     {
       "title": "Terlalu Tampan",
@@ -52867,10 +52914,10 @@
     {
       "title": "Divine Beast Kindergarten",
       "folder": "Divine Beast Kindergarten",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "dc9f2eef-92a8-4143-b2fe-8be1a4d897b4",
       "cover": "api/komik/Divine Beast Kindergarten/Label/cover.jpg",
-      "total_chapters": 92,
+      "total_chapters": 94,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -52878,12 +52925,19 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "slug": "divine-beast-kindergarten",
+      "source_url": "https://s1.shinigami.mx/series/dc9f2eef-92a8-4143-b2fe-8be1a4d897b4",
+      "status": "Ongoing",
+      "latest_chapter": 95,
+      "updated_at": "2026-12-26T17:38:34Z",
+      "cover_url": "api/komik/Divine Beast Kindergarten/Label/cover.jpg",
+      "description": "“Seo Min-Woo,” seorang warga biasa yang berjuang untuk bertahan hidup dari hari ke hari. Tiba-tiba, dia mewarisi warisan dari ibu yang meninggalkannya sebagai seorang anak."
     },
     {
       "title": "Perhaps Mine",
@@ -53937,10 +53991,10 @@
     {
       "title": "Face Genius, 0 Year-Old Top Star",
       "folder": "Face Genius, 0 Year-Old Top Star",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "d4e9983e-69eb-4370-b93a-f310b6e81faa",
       "cover": "api/komik/Face Genius, 0 Year-Old Top Star/Label/cover.jpg",
-      "total_chapters": 82,
+      "total_chapters": 84,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -53948,11 +54002,18 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Comedy",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "face-genius-0-year-old-top-star",
+      "source_url": "https://s1.shinigami.mx/series/d4e9983e-69eb-4370-b93a-f310b6e81faa",
+      "status": "Ongoing",
+      "latest_chapter": 84,
+      "updated_at": "2026-12-26T17:38:49Z",
+      "cover_url": "api/komik/Face Genius, 0 Year-Old Top Star/Label/cover.jpg",
+      "description": "Aktor figuran Lee Hanjo, yang sepanjang hidupnya hanya bermimpi bisa hidup sehari saja sebagai pria tampan, akhirnya mendapatkan kesempatan itu. Sebagai hadiah atas kehidupannya yang selalu dijalani dengan tulus, ia terlahir kembali dengan "
     },
     {
       "title": "THE STAR SEEKERS (Webnovel)",
@@ -56977,10 +57038,10 @@
     {
       "title": "City of Sin",
       "folder": "City of Sin",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "0f4ce522-fe81-4ff5-9104-cca8131b3b94",
       "cover": "api/komik/City of Sin/Label/cover.jpg",
-      "total_chapters": 56,
+      "total_chapters": 59,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -56988,11 +57049,18 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "city-of-sin",
+      "source_url": "https://s1.shinigami.mx/series/0f4ce522-fe81-4ff5-9104-cca8131b3b94",
+      "status": "Ongoing",
+      "latest_chapter": 59,
+      "updated_at": "2026-12-26T17:34:12Z",
+      "cover_url": "api/komik/City of Sin/Label/cover.jpg",
+      "description": "Lahir dari darah iblis dan elf, seorang anak yang dibebani oleh harapan luar biasa melangkah berani ke medan perang yang dipenuhi kehancuran dan kebangkitan. Didorong oleh obsesi yang tak tergoyahkan, ia menembus sungai lava yang mendidih, "
     },
     {
       "title": "Doomsday Game Rise of the Villain",
@@ -57462,10 +57530,10 @@
     {
       "title": "Absolute Domination at Level 0 with My Analysis Skill",
       "folder": "Absolute Domination at Level 0 with My Analysis Skill",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "97777beb-5ced-43c5-a977-8f810b3698a4",
       "cover": "api/komik/Absolute Domination at Level 0 with My Analysis Skill/Label/cover.jpg",
-      "total_chapters": 54,
+      "total_chapters": 57,
       "status": "Ongoing",
       "type": "Manhwa",
       "base": "komik",
@@ -57473,14 +57541,20 @@
       "kode_dir": "Kode",
       "country_id": "JP",
       "rating": "7",
-      "kind": "Manhwa",
+      "kind": "Manga",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Shounen"
+      ],
+      "slug": "absolute-domination-at-level-0-with-my-analysis-skill",
+      "source_url": "https://s1.shinigami.mx/series/97777beb-5ced-43c5-a977-8f810b3698a4",
+      "latest_chapter": 57,
+      "updated_at": "2026-12-26T17:35:06Z",
+      "cover_url": "api/komik/Absolute Domination at Level 0 with My Analysis Skill/Label/cover.jpg",
+      "description": "Saikyou no Level 0 -Kaiseki Sukiru de Kanzen Musou-, Absolute Domination at Level 0 Using My Analysis Skill, The Strongest at Level 0: Absolute Domination with the Analysis Skill, The Strongest Level 0 -Unrivaled with the Analysis Skill-, T"
     },
     {
       "title": "Night of the Soulless Heathens",
@@ -80445,5 +80519,5 @@
     "komik2",
     "komik3"
   ],
-  "updated_at": "2026-12-26T17:33:58Z"
+  "updated_at": "2026-12-26T17:39:01Z"
 }
