@@ -1,82 +1,406 @@
 {
   "title": "Game Chishiki de Saikyou ni Natta Mob Heishi wa, Shin no Jitsuryoku wo Kakushitai",
-  "cover": "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/1.webp",
-  "source": "komiknesia.web.id",
+  "cover": "api/komik/Game Chishiki de Saikyou ni Natta Mob Heishi wa, Shin no Jitsuryoku wo Kakushitai/kode/cover.jpg",
+  "source": "komiknesia",
   "chapters": [
     {
-      "id": "cp19.1",
-      "no": 19.1,
-      "chapter_number": 19.1,
-      "title": "Chapter 19.1",
-      "date": "2026-12-07",
-      "thumb": "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/1.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/2.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/3.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/4.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/5.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/6.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/7.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/8.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/9.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/10.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/11.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/12.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/13_part1.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/13_part2.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/1.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/2.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/3.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/4.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/5.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/6.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/7.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/8.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/9.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/10.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/11.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/12.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/13_part1.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.1/2026-12-07/13_part2.webp"
-      ]
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-1/",
+      "date": "Mei 24, 2025"
     },
     {
-      "id": "cp19.2",
-      "no": 19.2,
+      "chapter_number": 2.1,
+      "label": "Chapter 2.1",
+      "folder": "cp2_1",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-2-1/",
+      "date": "Mei 24, 2025"
+    },
+    {
+      "chapter_number": 2.2,
+      "label": "Chapter 2.2",
+      "folder": "cp2_2",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-2-2/",
+      "date": "Mei 24, 2025"
+    },
+    {
+      "chapter_number": 2.3,
+      "label": "Chapter 2.3",
+      "folder": "cp2_3",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-2-3/",
+      "date": "Mei 24, 2025"
+    },
+    {
+      "chapter_number": 3.1,
+      "label": "Chapter 3.1",
+      "folder": "cp3_1",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-3-1/",
+      "date": "Mei 24, 2025"
+    },
+    {
+      "chapter_number": 3.2,
+      "label": "Chapter 3.2",
+      "folder": "cp3_2",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-3-2/",
+      "date": "Mei 24, 2025"
+    },
+    {
+      "chapter_number": 3.3,
+      "label": "Chapter 3.3",
+      "folder": "cp3_3",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-3-3/",
+      "date": "Juni 10, 2026"
+    },
+    {
+      "chapter_number": 4.1,
+      "label": "Chapter 4.1",
+      "folder": "cp4_1",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-4-1/",
+      "date": "Mei 24, 2025"
+    },
+    {
+      "chapter_number": 4.2,
+      "label": "Chapter 4.2",
+      "folder": "cp4_2",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-4-2/",
+      "date": "Mei 24, 2025"
+    },
+    {
+      "chapter_number": 4.3,
+      "label": "Chapter 4.3",
+      "folder": "cp4_3",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-4-3/",
+      "date": "Mei 24, 2025"
+    },
+    {
+      "chapter_number": 5.1,
+      "label": "Chapter 5.1",
+      "folder": "cp5_1",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-5-1/",
+      "date": "Mei 24, 2025"
+    },
+    {
+      "chapter_number": 5.2,
+      "label": "Chapter 5.2",
+      "folder": "cp5_2",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-5-2/",
+      "date": "September 27, 2025"
+    },
+    {
+      "chapter_number": 5.3,
+      "label": "Chapter 5.3",
+      "folder": "cp5_3",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-5-3/",
+      "date": "September 27, 2025"
+    },
+    {
+      "chapter_number": 6.1,
+      "label": "Chapter 6.1",
+      "folder": "cp6_1",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-6-1/",
+      "date": "September 28, 2025"
+    },
+    {
+      "chapter_number": 6.2,
+      "label": "Chapter 6.2",
+      "folder": "cp6_2",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-6-2/",
+      "date": "September 30, 2025"
+    },
+    {
+      "chapter_number": 6.3,
+      "label": "Chapter 6.3",
+      "folder": "cp6_3",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-6-3/",
+      "date": "September 30, 2025"
+    },
+    {
+      "chapter_number": 7.1,
+      "label": "Chapter 7.1",
+      "folder": "cp7_1",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-7-1/",
+      "date": "Oktober 2, 2025"
+    },
+    {
+      "chapter_number": 7.2,
+      "label": "Chapter 7.2",
+      "folder": "cp7_2",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-7-2/",
+      "date": "Oktober 2, 2025"
+    },
+    {
+      "chapter_number": 7.3,
+      "label": "Chapter 7.3",
+      "folder": "cp7_3",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-7-3/",
+      "date": "Oktober 2, 2025"
+    },
+    {
+      "chapter_number": 8.1,
+      "label": "Chapter 8.1",
+      "folder": "cp8_1",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-8-1/",
+      "date": "Oktober 2, 2025"
+    },
+    {
+      "chapter_number": 8.2,
+      "label": "Chapter 8.2",
+      "folder": "cp8_2",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-8-2/",
+      "date": "Oktober 3, 2025"
+    },
+    {
+      "chapter_number": 8.3,
+      "label": "Chapter 8.3",
+      "folder": "cp8_3",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-8-3/",
+      "date": "Oktober 26, 2025"
+    },
+    {
+      "chapter_number": 9.1,
+      "label": "Chapter 9.1",
+      "folder": "cp9_1",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-9-1/",
+      "date": "Oktober 27, 2025"
+    },
+    {
+      "chapter_number": 9.2,
+      "label": "Chapter 9.2",
+      "folder": "cp9_2",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-9-2/",
+      "date": "Oktober 29, 2025"
+    },
+    {
+      "chapter_number": 9.3,
+      "label": "Chapter 9.3",
+      "folder": "cp9_3",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-9-3/",
+      "date": "Juni 10, 2026"
+    },
+    {
+      "chapter_number": 10.1,
+      "label": "Chapter 10.1",
+      "folder": "cp10_1",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-10-1/",
+      "date": "November 2, 2025"
+    },
+    {
+      "chapter_number": 10.2,
+      "label": "Chapter 10.2",
+      "folder": "cp10_2",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-10-2/",
+      "date": "November 5, 2025"
+    },
+    {
+      "chapter_number": 10.3,
+      "label": "Chapter 10.3",
+      "folder": "cp10_3",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-10-3/",
+      "date": "November 14, 2025"
+    },
+    {
+      "chapter_number": 11.1,
+      "label": "Chapter 11.1",
+      "folder": "cp11_1",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-11-1/",
+      "date": "Januari 13, 2026"
+    },
+    {
+      "chapter_number": 11.2,
+      "label": "Chapter 11.2",
+      "folder": "cp11_2",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-11-2/",
+      "date": "Februari 14, 2026"
+    },
+    {
+      "chapter_number": 11.3,
+      "label": "Chapter 11.3",
+      "folder": "cp11_3",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-11-3/",
+      "date": "Februari 22, 2026"
+    },
+    {
+      "chapter_number": 12.1,
+      "label": "Chapter 12.1",
+      "folder": "cp12_1",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-12-1/",
+      "date": "Februari 27, 2026"
+    },
+    {
+      "chapter_number": 12.2,
+      "label": "Chapter 12.2",
+      "folder": "cp12_2",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-12-2/",
+      "date": "Maret 18, 2026"
+    },
+    {
+      "chapter_number": 12.3,
+      "label": "Chapter 12.3",
+      "folder": "cp12_3",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-12-3/",
+      "date": "April 8, 2026"
+    },
+    {
+      "chapter_number": 13.1,
+      "label": "Chapter 13.1",
+      "folder": "cp13_1",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-13-1/",
+      "date": "April 10, 2026"
+    },
+    {
+      "chapter_number": 13.2,
+      "label": "Chapter 13.2",
+      "folder": "cp13_2",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-13-2/",
+      "date": "April 18, 2026"
+    },
+    {
+      "chapter_number": 13.3,
+      "label": "Chapter 13.3",
+      "folder": "cp13_3",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-13-3/",
+      "date": "Juni 10, 2026"
+    },
+    {
+      "chapter_number": 14.1,
+      "label": "Chapter 14.1",
+      "folder": "cp14_1",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-14-1/",
+      "date": "Mei 7, 2026"
+    },
+    {
+      "chapter_number": 14.2,
+      "label": "Chapter 14.2",
+      "folder": "cp14_2",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-14-2/",
+      "date": "Mei 12, 2026"
+    },
+    {
+      "chapter_number": 14.3,
+      "label": "Chapter 14.3",
+      "folder": "cp14_3",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-14-3/",
+      "date": "Mei 19, 2026"
+    },
+    {
+      "chapter_number": 15.1,
+      "label": "Chapter 15.1",
+      "folder": "cp15_1",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-15-1/",
+      "date": "Juli 2, 2026"
+    },
+    {
+      "chapter_number": 15.2,
+      "label": "Chapter 15.2",
+      "folder": "cp15_2",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-15-2/",
+      "date": "Juli 14, 2026"
+    },
+    {
+      "chapter_number": 15.3,
+      "label": "Chapter 15.3",
+      "folder": "cp15_3",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-15-3/",
+      "date": "Juli 20, 2026"
+    },
+    {
+      "chapter_number": 16.1,
+      "label": "Chapter 16.1",
+      "folder": "cp16_1",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-16-1/",
+      "date": "Agustus 18, 2026"
+    },
+    {
+      "chapter_number": 16.2,
+      "label": "Chapter 16.2",
+      "folder": "cp16_2",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-16-2/",
+      "date": "September 8, 2026"
+    },
+    {
+      "chapter_number": 16.3,
+      "label": "Chapter 16.3",
+      "folder": "cp16_3",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-16-3/",
+      "date": "September 25, 2026"
+    },
+    {
+      "chapter_number": 17.1,
+      "label": "Chapter 17.1",
+      "folder": "cp17_1",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-17-1/",
+      "date": "Oktober 10, 2026"
+    },
+    {
+      "chapter_number": 17.2,
+      "label": "Chapter 17.2",
+      "folder": "cp17_2",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-17-2/",
+      "date": "Oktober 16, 2026"
+    },
+    {
+      "chapter_number": 17.3,
+      "label": "Chapter 17.3",
+      "folder": "cp17_3",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-17-3/",
+      "date": "Oktober 16, 2026"
+    },
+    {
+      "chapter_number": 18.1,
+      "label": "Chapter 18.1",
+      "folder": "cp18_1",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-18-1/",
+      "date": "November 5, 2026"
+    },
+    {
+      "chapter_number": 18.2,
+      "label": "Chapter 18.2",
+      "folder": "cp18_2",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-18-2/",
+      "date": "November 11, 2026"
+    },
+    {
+      "chapter_number": 18.3,
+      "label": "Chapter 18.3",
+      "folder": "cp18_3",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-18-3/",
+      "date": "November 27, 2026"
+    },
+    {
+      "chapter_number": 19.1,
+      "label": "Chapter 19.1",
+      "folder": "cp19_1",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-19-1/",
+      "date": "Desember 7, 2026"
+    },
+    {
       "chapter_number": 19.2,
-      "title": "Chapter 19.2",
-      "date": "2026-12-14",
-      "thumb": "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/1.webp",
-      "pages": [
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/11.webp"
-      ],
-      "images": [
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/1.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/2.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/3.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/4.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/5.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/6.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/7.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/8.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/9.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/10.webp",
-        "https://img.mangaku.top/upload5/game-chishiki-de-saikyou-ni-natta-m/19.2/2026-12-14/11.webp"
-      ]
+      "label": "Chapter 19.2",
+      "folder": "cp19_2",
+      "chapter_url": "https://komiknesia.web.id/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai-chapter-19-2/",
+      "date": "Desember 14, 2026"
     }
   ],
-  "total_chapters": 2
+  "total_chapters": 54,
+  "folder": "Game Chishiki de Saikyou ni Natta Mob Heishi wa, Shin no Jitsuryoku wo Kakushitai",
+  "slug": "game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai",
+  "source_url": "https://komiknesia.web.id/manga/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Isekai",
+    "Romance",
+    "Slice Of Life"
+  ],
+  "description": "Seorang prajurit biasa yang dikenal sebagai mob tanpa keistimewaan khusus tiba-tiba menjadi yang terkuat setelah menguasai pengetahuan strategi dan mekanisme dalam sebuah dunia yang mirip game. Dia memutuskan untuk menyembunyikan kekuatan sebenarnya agar tetap bisa menjalani hidup secara normal dan menghindari perhatian yang tidak diinginkan.\n\nNamun, perjuangannya tidak semudah itu karena berbagai ancaman dan konflik mulai mengincar dirinya dan orang-orang di sekitarnya. Dengan keterampilan dan kepintarannya, dia harus menyusun langkah dan memanfaatkan pengetahuan game untuk melindungi diri dan mengungkap rahasia di balik kekuatannya yang sebenarnya.",
+  "synopsis": "Seorang prajurit biasa yang dikenal sebagai mob tanpa keistimewaan khusus tiba-tiba menjadi yang terkuat setelah menguasai pengetahuan strategi dan mekanisme dalam sebuah dunia yang mirip game. Dia memutuskan untuk menyembunyikan kekuatan sebenarnya agar tetap bisa menjalani hidup secara normal dan menghindari perhatian yang tidak diinginkan.\n\nNamun, perjuangannya tidak semudah itu karena berbagai ancaman dan konflik mulai mengincar dirinya dan orang-orang di sekitarnya. Dengan keterampilan dan kepintarannya, dia harus menyusun langkah dan memanfaatkan pengetahuan game untuk melindungi diri dan mengungkap rahasia di balik kekuatannya yang sebenarnya.",
+  "updated_at": "2026-12-26T08:53:19Z",
+  "cover_url": "api/komik/Game Chishiki de Saikyou ni Natta Mob Heishi wa, Shin no Jitsuryoku wo Kakushitai/kode/cover.jpg"
 }
