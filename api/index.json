@@ -2662,10 +2662,20 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/a-princess-who-reads-fortune/",
-      "cover": "https://i1.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-19283-1797821300.jpg",
+      "cover": "api/Komik1/A Princess Who Reads Fortune/kode/cover.jpg",
       "total_chapters": 184,
       "latest_chapter": 184,
-      "updated_at": "2026-12-26T06:08:48Z"
+      "updated_at": "2026-12-26T09:20:53Z",
+      "kind": "Manhwa",
+      "status": "Ongoing",
+      "genres": [
+        "Fantasy",
+        "Reincarnation",
+        "Romance",
+        "Shoujo"
+      ],
+      "cover_url": "api/Komik1/A Princess Who Reads Fortune/kode/cover.jpg",
+      "description": "Putri Liora dari Kerajaan Solenne punya bakat membaca peruntungan lewat kartu dan bintang sejak kecil. Saat ia melihat bayangan tragedi di malam pesta penobatan, Liora sadar takdir perlu diutak-atik. Menyamar sebagai peramal istana, ia mene"
     },
     {
       "manga_id": "2d8fbbc5-15ec-45ad-8d32-a418db97d93d",
@@ -2748,10 +2758,20 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/mayonaka-heart-tune/",
-      "cover": "https://i0.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-5833-1796365721-685x1024.jpg",
+      "cover": "api/Komik1/Mayonaka Heart Tune/kode/cover.jpg",
       "total_chapters": 141,
       "latest_chapter": 141,
-      "updated_at": "2026-12-26T06:08:48Z"
+      "updated_at": "2026-12-26T09:20:25Z",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Harem",
+        "Romance",
+        "Shounen"
+      ],
+      "cover_url": "api/Komik1/Mayonaka Heart Tune/kode/cover.jpg",
+      "description": "Mayonaka Heart Tune mengisahkan tentang seorang remaja bernama Haru yang menemukan kekuatan khusus saat tengah malam. Dia mampu mendengar irama hati orang-orang di sekitarnya, yang membantunya memahami perasaan orang lain dengan lebih dalam"
     },
     {
       "title": "Reaper Of The Drifting Moon",
@@ -6708,11 +6728,20 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/martial-god-regressed-to-level-2/",
-      "cover": "https://i3.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-20107-1797867759.jpg",
+      "cover": "api/komik/Martial God Regressed to Level 2/Kode/cover.jpg",
       "total_chapters": 140,
       "latest_chapter": 140,
-      "updated_at": "2026-12-25T15:29:31Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T09:20:02Z",
+      "kode_dir": "Kode",
+      "kind": "Manhwa",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Martial Arts"
+      ],
+      "cover_url": "api/komik/Martial God Regressed to Level 2/Kode/cover.jpg",
+      "description": "Martial God Regressed to Level Two bercerita tentang seorang pendekar yang awalnya sangat kuat tapi tiba-tiba kehilangan kemampuannya hingga turun ke level dua. Di tengah perjuangannya untuk kembali pulih, dia menghadapi berbagai musuh dan "
     },
     {
       "title": "The Last All-Knowing Man Collected Trillions of Stuff from Day One",
@@ -7475,12 +7504,24 @@
       "bucket": "komik2",
       "manga_id": "",
       "source": "komiknesia",
-      "cover": "https://i1.wp.com/komiknesia.web.id/wp-content/uploads/2026/12/cover-23375-1797987631.jpg",
+      "cover": "api/komik2/Hitoribocchi no Isekai Kouryaku/Kode/cover.jpg",
       "total_chapters": 184,
       "latest_chapter": 185,
-      "updated_at": "2026-12-25T07:28:58Z",
+      "updated_at": "2026-12-26T09:21:24Z",
       "source_url": "https://komiknesia.web.id/manga/hitoribocchi-no-isekai-kouryaku/",
-      "kode_dir": "Kode"
+      "kode_dir": "Kode",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Harem",
+        "Isekai",
+        "Romance"
+      ],
+      "cover_url": "api/komik2/Hitoribocchi no Isekai Kouryaku/Kode/cover.jpg",
+      "description": "Cerita ini mengikuti bocchi, seorang gadis pemalu dan pendiam yang tiba-tiba terlempar ke dunia fantasi. Di sana, dia berusaha memahami lingkungan barunya sembari beradaptasi dengan berbagai situasi sulit yang menguji keberanian dan kecerda"
     },
     {
       "folder": "Worst Gaiden Mr. Zetton",
@@ -8226,9 +8267,9 @@
       "source": "komiknesia",
       "total_chapter": 104,
       "latest_chapter": 100,
-      "cover": "api/komik/Tono no Kanri o Shite Miyou/Label/cover.jpg",
+      "cover": "api/komik/Tono no Kanri o Shite Miyou/kode/cover.jpg",
       "total_chapters": 104,
-      "updated_at": "2026-12-19T02:41:19Z",
+      "updated_at": "2026-12-26T09:19:43Z",
       "base": "komik",
       "bucket": "komik",
       "manga_id": "tono-no-kanri-o-shite-miyou",
@@ -8236,7 +8277,22 @@
       "country_id": "JP",
       "rating": "8.5",
       "status": "Ongoing",
-      "kind": "Manga"
+      "kind": "Manga",
+      "source_url": "https://komiknesia.web.id/manga/tono-no-kanri-o-shite-miyou/",
+      "genres": [
+        "Action",
+        "Adult",
+        "Adventure",
+        "Drama",
+        "Ecchi",
+        "Fantasy",
+        "Harem",
+        "Isekai",
+        "Romance",
+        "Shounen"
+      ],
+      "cover_url": "api/komik/Tono no Kanri o Shite Miyou/kode/cover.jpg",
+      "description": "Komik ini mengisahkan tentang Tono, seorang pria muda yang baru mulai belajar mengatur keuangannya. Di tengah berbagai tantangan finansial sehari-hari, Tono mencoba memahami pentingnya perencanaan anggaran dan mengelola pengeluaran dengan b"
     },
     {
       "title": "Isekai NTR",
@@ -39587,6 +39643,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T09:20:49Z",
+  "updated_at": "2026-12-26T09:21:59Z",
   "home_new_highlight": true
 }
