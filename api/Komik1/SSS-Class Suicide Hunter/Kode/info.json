@@ -2,7 +2,7 @@
   "manga_id": "73a836fe-373e-4645-a5d9-a517922be4d3",
   "title": "SSS-Class Suicide Hunter",
   "folder": "SSS-Class Suicide Hunter",
-  "cover": "api/komik/SSS-Class Suicide Hunter/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795918548338_0loy37.jpg",
   "country_id": "KR",
   "genres": [
     "romance",
@@ -19,7 +19,7 @@
   ],
   "rating": "9.7",
   "description": "Di Menara misterius yang mirip dengan dungeon RPG Kim Gongja menjalani kehidupan duniawi yang membuat iri semua star hunter Suatu hari ketamakannya dikabulkan dengan legendary skill untuk menyalin kemampuan orang lain dengan mengorbankan nyawanya sendiri Sebelum dia sadar dia dibunuh oleh hunter 1 Flame Emperor Tapi hal itu mengaktifkan Skill nya dan kemampuan untuk melakukan perjalanan kembali ke masa lalu setelah kematian Bagaimana Gongja menggunakan keterampilan ini untuk mengalahkan kompetisi dan naik ke puncak",
-  "total_chapters": 163,
+  "total_chapters": 165,
   "chapters": [
     {
       "chapter_id": "d676ac4e-8f4a-4699-9e53-ea2de268c990",
@@ -1161,6 +1161,22 @@
       "label": "Chapter 162",
       "folder": "cp162",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "7ffd9221-3317-45f3-a408-ce16d87de9ef",
+      "chapter_number": 163,
+      "label": "Chapter 163",
+      "folder": "cp163",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "bb778746-eb4a-4e78-ab5d-ed10811b96cf",
+      "chapter_number": 164,
+      "label": "Chapter 164",
+      "folder": "cp164",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T06:08:48Z"
 }
