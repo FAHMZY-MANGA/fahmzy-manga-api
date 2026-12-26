@@ -1,33 +1,21 @@
 {
-  "manga_id": "6724a959-0528-47a6-8ec8-0da7fda0a99c",
   "title": "Han Dae Sung Returned From Hell",
   "folder": "Han Dae Sung Returned From Hell",
-  "cover": "api/komik/Han Dae Sung Returned From Hell/Label/cover.jpg",
-  "country_id": "KR",
-  "genres": [
-    "action",
-    "adventure",
-    "fantasy",
-    "drama",
-    "supernatural"
-  ],
-  "rating": "7",
-  "description": "Han Daesung ditarik ke Neraka tanpa peringatan saat dia menuju ke hari terakhir sekolah menengahnya Setelah berkeliaran di neraka selama beberapa hari dan putus asa dia mulai berjuang untuk bertahan hidup dan bisa kembali ke Bumi Pada saat yang sama Daesung berada dalam kondisi vegetatif di Bumi selama 10 tahun Pada saat itu dia menerima pesan di depan matanya",
-  "total_chapters": 143,
+  "manga_id": "6724a959-0528-47a6-8ec8-0da7fda0a99c",
   "chapters": [
     {
       "chapter_id": "a36a0e87-d15d-43d4-8f8c-615b61017cd4",
       "chapter_number": 1,
       "label": "Chapter 1",
       "folder": "cp1",
-      "total_pages": 25
+      "total_pages": 0
     },
     {
       "chapter_id": "0cf79524-a1cf-4f2a-9657-c124043800fa",
       "chapter_number": 2,
       "label": "Chapter 2",
       "folder": "cp2",
-      "total_pages": 20
+      "total_pages": 0
     },
     {
       "chapter_id": "b30140b2-5599-4220-9f3d-c6045001e118",
@@ -1016,5 +1004,9 @@
       "folder": "cp144",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 143,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z",
+  "cover": "https://cdn.shinigami.gg/assets/cover/cb5431234293.jpeg"
 }
