@@ -2,7 +2,7 @@
   "manga_id": "30e12cda-cbdd-4c43-8a3b-a2dc53e5953a",
   "title": "Aching",
   "folder": "Aching",
-  "cover": "api/komik/Aching/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1781019662062_vb226m.jpg",
   "country_id": "KR",
   "genres": [
     "thriller",
@@ -10,7 +10,7 @@
   ],
   "rating": "7",
   "description": "Cinta pertamaku, Joo Arin, yang kutemui kembali setelah lima tahun. Mengapa dia berubah begitu banyak?",
-  "total_chapters": 12,
+  "total_chapters": 39,
   "chapters": [
     {
       "chapter_id": "21d0125e-a568-4f0e-9a07-cd495b75ec80",
@@ -95,6 +95,197 @@
       "label": "Chapter 12",
       "folder": "cp12",
       "total_pages": 18
+    },
+    {
+      "chapter_id": "1beb7c45-a701-4d78-b6b7-b064398f2790",
+      "chapter_number": 13,
+      "label": "Chapter 13",
+      "folder": "cp13",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "87e0042b-afd0-4d97-9180-d95b54f38063",
+      "chapter_number": 14,
+      "label": "Chapter 14",
+      "folder": "cp14",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "780d6617-0e01-4414-9c65-1e4a465a5cbe",
+      "chapter_number": 15,
+      "label": "Chapter 15",
+      "folder": "cp15",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6e147fc5-a182-471a-90b0-b385e4030bf3",
+      "chapter_number": 16,
+      "label": "Chapter 16",
+      "folder": "cp16",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "bd4817ad-887c-497f-8c8f-22e9815ccf3d",
+      "chapter_number": 17,
+      "label": "Chapter 17",
+      "folder": "cp17",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "7aef71ef-c753-4015-bc2d-00e6cb9c3cef",
+      "chapter_number": 18,
+      "label": "Chapter 18",
+      "folder": "cp18",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "fe7a455b-9d6d-4c04-b953-23c153409eb7",
+      "chapter_number": 19,
+      "label": "Chapter 19",
+      "folder": "cp19",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "cb28774c-c2dd-429d-b5b3-5753c7e72e40",
+      "chapter_number": 20,
+      "label": "Chapter 20",
+      "folder": "cp20",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a69baf3c-3339-45ac-b046-5b4102370024",
+      "chapter_number": 21,
+      "label": "Chapter 21",
+      "folder": "cp21",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4e716836-6164-4516-b7b5-01e44a51c6b9",
+      "chapter_number": 22,
+      "label": "Chapter 22",
+      "folder": "cp22",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c8d772a3-ed36-4d60-aef7-cf527e59f4df",
+      "chapter_number": 23,
+      "label": "Chapter 23",
+      "folder": "cp23",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5a78a69a-9382-4c08-b1fe-14b573a9afa6",
+      "chapter_number": 24,
+      "label": "Chapter 24",
+      "folder": "cp24",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6084b7a3-a4d3-483f-afea-f63ddad74c28",
+      "chapter_number": 25,
+      "label": "Chapter 25",
+      "folder": "cp25",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "8676a8a7-3175-42c1-875e-5c31261a492b",
+      "chapter_number": 26,
+      "label": "Chapter 26",
+      "folder": "cp26",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "c52a7123-e38b-4868-a45f-e3402a6151a1",
+      "chapter_number": 27,
+      "label": "Chapter 27",
+      "folder": "cp27",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "896c7570-41f7-4cbe-8969-185563a4a613",
+      "chapter_number": 28,
+      "label": "Chapter 28",
+      "folder": "cp28",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "860264d9-8eeb-493f-899c-e8ad72680aeb",
+      "chapter_number": 29,
+      "label": "Chapter 29",
+      "folder": "cp29",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "15a0f496-3fe4-42d7-badb-806d2f645bcb",
+      "chapter_number": 30,
+      "label": "Chapter 30",
+      "folder": "cp30",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "34596bfa-ddb9-4116-93ef-a71cc5582a18",
+      "chapter_number": 31,
+      "label": "Chapter 31",
+      "folder": "cp31",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "805cabad-23b9-4d4b-9710-a9a495a838ed",
+      "chapter_number": 32,
+      "label": "Chapter 32",
+      "folder": "cp32",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "72669af1-d032-4340-a152-5e517d0c5c1f",
+      "chapter_number": 33,
+      "label": "Chapter 33",
+      "folder": "cp33",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d377a175-0c01-4321-9e7f-bfa5d979f2bd",
+      "chapter_number": 34,
+      "label": "Chapter 34",
+      "folder": "cp34",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "19821d5e-e51a-414e-824a-3f948626dc9f",
+      "chapter_number": 35,
+      "label": "Chapter 35",
+      "folder": "cp35",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "aadd0d7a-cef3-40f0-a5af-8869a21ead96",
+      "chapter_number": 36,
+      "label": "Chapter 36",
+      "folder": "cp36",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a06728e1-bc42-4766-a1b0-ebb7609efa81",
+      "chapter_number": 37,
+      "label": "Chapter 37",
+      "folder": "cp37",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "8306dbe2-cf97-477f-bc0a-55ef70b70478",
+      "chapter_number": 38,
+      "label": "Chapter 38",
+      "folder": "cp38",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "974d43a7-789c-43f8-9f2e-7bf50c51e71d",
+      "chapter_number": 39,
+      "label": "Chapter 39",
+      "folder": "cp39",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
