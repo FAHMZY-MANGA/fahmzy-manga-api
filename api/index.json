@@ -7941,7 +7941,7 @@
       "manga_id": "bd6e8536-6af4-4bf1-b159-8b79284799d0",
       "title": "The Extra’s Academy Survival Guide",
       "folder": "The Extra’s Academy Survival Guide",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795913414206_b4k6rj.jpg",
+      "cover": "api/komik/The Extra’s Academy Survival Guide/Label/cover.jpg",
       "country_id": "KR",
       "rating": "9.4",
       "total_chapters": 139,
@@ -7951,13 +7951,29 @@
       "kode_dir": "kode",
       "kind": "Manhwa",
       "latest_chapter": 137,
-      "updated_at": "2026-12-26T06:08:48Z"
+      "updated_at": "2026-12-26T10:25:00Z",
+      "slug": "the-extras-academy-survival-guide",
+      "source_url": "https://s1.shinigami.mx/series/bd6e8536-6af4-4bf1-b159-8b79284799d0",
+      "status": "Ongoing",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "School Life",
+        "Isekai"
+      ],
+      "cover_url": "api/komik/The Extra’s Academy Survival Guide/Label/cover.jpg",
+      "description": "Dari Studio yang mengerjakan I Killed An Academy Player Aku merasuki karakter villain ekstra kelas tiga dalam game kesukaanku Aku tidak memiliki ambisi dan aku hanya mau menjalani hidup yang tenang Tapi astaga dunia ini tempat yang sulit un"
     },
     {
       "manga_id": "103ec374-ff4d-411f-96f2-bbd30629e3d1",
       "title": "The Legendary Hero Is An Academy Honors Student",
       "folder": "The Legendary Hero Is An Academy Honors Student",
-      "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795909390668_smh32v.jpg",
+      "cover": "api/komik/The Legendary Hero Is An Academy Honors Student/Label/cover.jpg",
       "country_id": "KR",
       "rating": "8.6",
       "total_chapters": 119,
@@ -7967,7 +7983,17 @@
       "kode_dir": "kode",
       "kind": "Manhwa",
       "latest_chapter": 118,
-      "updated_at": "2026-12-26T06:08:48Z"
+      "updated_at": "2026-12-26T10:25:15Z",
+      "slug": "the-legendary-hero-is-an-academy-honors-student",
+      "source_url": "https://s1.shinigami.mx/series/103ec374-ff4d-411f-96f2-bbd30629e3d1",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "cover_url": "api/komik/The Legendary Hero Is An Academy Honors Student/Label/cover.jpg",
+      "description": "Aku adalah Hero yang Hebat, Tapi kenapa hanya aku saja yang tidak tercatat dalam sejarah? Saat di Age of Despair, Zaman Keputusasaan, Kyle berhasil mengalahkan Erebos, sang awal mula kejahatan. Kemudian 5000 tahun berlalu, dia bereinkarnasi"
     },
     {
       "title": "I Will Raise This Family!",
@@ -15018,16 +15044,27 @@
       "cover": "api/komik/King Account At The Start/Label/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Sci-Fi",
+        "Mystery",
+        "Thriller"
       ],
       "rating": "8.8",
-      "total_chapters": 483,
-      "source": "komik",
+      "total_chapters": 503,
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "king-account-at-the-start",
+      "source_url": "https://s1.shinigami.mx/series/f2b5a913-8ea1-4f5b-b37e-a8c4831b1222",
+      "status": "Ongoing",
+      "latest_chapter": 504,
+      "updated_at": "2026-12-26T10:26:20Z",
+      "cover_url": "api/komik/King Account At The Start/Label/cover.jpg",
+      "description": "Krisis mendadak membawa bumi langsung ke era Earth OL Age dan seluruh umat manusia direduksi menjadi tangan kekuatan yang tidak diketahui Semua manusia menjadi terompet kelas satu Di era kejam yang lemah dan kuat Ye Hao seorang siswa sekola"
     },
     {
       "manga_id": "ffad1bc2-8ecd-4736-bbae-2d3ede350f49",
@@ -17586,10 +17623,10 @@
     {
       "title": "Wind Breaker (NII Satoru)",
       "folder": "Wind Breaker (NII Satoru)",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "128487a4-b2c8-49a6-a23b-72e843d0b4ef",
-      "cover": "https://cdn.shinigami.gg/assets/image/cf4eff5a-18fd-4aef-b48a-e4d0680ffe3c.jpg",
-      "total_chapters": 197,
+      "cover": "api/komik/Wind Breaker (NII Satoru)/Label/cover.jpg",
+      "total_chapters": 241,
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "Kode",
@@ -17597,13 +17634,20 @@
       "rating": "7.5",
       "kind": "Manga",
       "genres": [
-        "comedy",
-        "slice of life",
-        "action",
-        "martial arts",
-        "drama",
-        "school life"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Martial Arts",
+        "Drama",
+        "School Life"
+      ],
+      "slug": "wind-breaker-nii-satoru",
+      "source_url": "https://s1.shinigami.mx/series/128487a4-b2c8-49a6-a23b-72e843d0b4ef",
+      "status": "Ongoing",
+      "latest_chapter": 240,
+      "updated_at": "2026-12-26T10:25:40Z",
+      "cover_url": "api/komik/Wind Breaker (NII Satoru)/Label/cover.jpg",
+      "description": "Ini adalah legenda tentang Sakura yang nakal bangkit menjadi pahlawan! SMA Fuurin dikenal memiliki nilai tes terendah, dan petarung terkuat. Musim semi ini, Sakura Haruka memutuskan untuk mencapai puncak Fuurin, dan belajar dari alias SMA F"
     },
     {
       "title": "Super God Gene",
@@ -40243,16 +40287,26 @@
       "cover": "api/komik/Kaoru Hana wa Rin to Saku/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Drama",
+        "School Life"
       ],
       "rating": "7.5",
-      "total_chapters": 21,
-      "source": "mangadex.org",
+      "total_chapters": 224,
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "kaoru-hana-wa-rin-to-saku",
+      "source_url": "https://s1.shinigami.mx/series/4cbde138-34a4-4710-b377-7a6888dc1247",
+      "status": "Ongoing",
+      "latest_chapter": 209,
+      "updated_at": "2026-12-26T10:27:00Z",
+      "cover_url": "api/komik/Kaoru Hana wa Rin to Saku/Label/cover.jpg",
+      "description": "Di suatu tempat, ada dua sekolah SMA yang bertetangga. SMA Chidori, sekolah anak laki-laki terbawah di mana para orang bodoh berkumpul, dan SMA Kikyo, sekolah perempuan yang bergengsi. Rintaro Tsumugi, seorang siswa kelas dua yang kuat dan "
     },
     {
       "title": "Another World Contractor",
@@ -44987,6 +45041,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T10:25:54Z",
+  "updated_at": "2026-12-26T10:27:10Z",
   "home_new_highlight": true
 }
