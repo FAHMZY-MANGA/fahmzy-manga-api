@@ -4705,11 +4705,20 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/dokushin-kizoku-danjohi-199-sekai-no-akuyaku-reisoku/",
-      "cover": "https://i3.wp.com/komiknesia.web.id/wp-content/uploads/2026/11/cover-207-1795862125-720x1024.jpg",
-      "total_chapters": 9,
+      "cover": "api/Komik1/Dokushin Kizoku Danjohi 1 99 Sekai no Akuyaku Reisoku/Kode/cover.jpg",
+      "total_chapters": 24,
       "latest_chapter": 9,
-      "updated_at": "2026-12-26T02:03:36Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T09:00:59Z",
+      "kode_dir": "Kode",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Ecchi"
+      ],
+      "cover_url": "api/Komik1/Dokushin Kizoku Danjohi 1 99 Sekai no Akuyaku Reisoku/Kode/cover.jpg"
     },
     {
       "folder": "hack G.U.+",
@@ -5379,11 +5388,21 @@
       "manga_id": "",
       "source": "komiknesia",
       "source_url": "https://komiknesia.web.id/manga/sumisaka-san-mousouchu/",
-      "cover": "https://komiknesia.web.id/wp-content/uploads/2026/12/cover-28503-1798212672.webp",
+      "cover": "api/Komik1/Sumisaka-san Mousouchu!/Kode/cover.jpg",
       "total_chapters": 8,
       "latest_chapter": 8,
-      "updated_at": "2026-12-25T21:08:09Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T09:00:43Z",
+      "kode_dir": "Kode",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Shounen",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/Komik1/Sumisaka-san Mousouchu!/Kode/cover.jpg",
+      "description": "Sumisaka adalah seorang gadis yang memiliki imajinasi sangat aktif. Dalam kesehariannya, hal-hal sederhana dapat berkembang menjadi berbagai skenario kocak dan dramatis di dalam pikirannya. Ia kerap membayangkan situasi romantis, percakapan"
     },
     {
       "folder": "Akuyaku Reijou tte no wa Kou Yaru no yo",
@@ -6543,11 +6562,24 @@
       "bucket": "komik2",
       "manga_id": "",
       "source": "komiknesia",
-      "cover": "https://i3.wp.com/komiknesia.web.id/wp-content/uploads/2026/11/1795910063-7721-8d82a0f6-e9a7-4302-84d7-66c4c4c06eb3.jpg",
-      "total_chapters": 9,
+      "cover": "api/komik2/-Aoppella! - Hajimari no Playlist/Kode/cover.jpg",
+      "total_chapters": 11,
       "latest_chapter": 9,
-      "updated_at": "2026-12-25T07:28:58Z",
-      "kode_dir": "Kode"
+      "updated_at": "2026-12-26T09:00:51Z",
+      "kode_dir": "Kode",
+      "source_url": "https://komiknesia.web.id/manga/aoppella-hajimari-no-playlist/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Music",
+        "School Life",
+        "Shoujo",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/komik2/-Aoppella! - Hajimari no Playlist/Kode/cover.jpg",
+      "description": "Cerita ini mengikuti perjalanan seorang remaja yang penuh semangat dalam menemukan cinta dan persahabatan melalui kelompok musik a cappella di sekolahnya. Mereka menghadapi berbagai tantangan dan belajar mengatasi perbedaan untuk menciptaka"
     },
     {
       "folder": "Shujinkou-sama no Imouto ni Aisarete Iru Kedo, Shikkari Yandere",
@@ -36686,12 +36718,22 @@
     {
       "title": "Koushaku Reijou Arialaine no Tsuihou the Banishment of Lady Arialaine",
       "folder": "Koushaku Reijou Arialaine no Tsuihou the Banishment of Lady Arialaine",
-      "cover": "https://img.mangaku.top/upload5/koushaku-reijou-arialaine-no-tsuiho/7/2026-12-13/1_part1.webp",
-      "total_chapters": 8,
-      "source": "komiknesia.web.id",
+      "cover": "api/komik/Koushaku Reijou Arialaine no Tsuihou the Banishment of Lady Arialaine/kode/cover.jpg",
+      "total_chapters": 11,
+      "source": "komiknesia",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/koushaku-reijou-arialaine-no-tsuihou-the-banishment-of-lady-arialaine/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "updated_at": "2026-12-26T09:00:20Z",
+      "cover_url": "api/komik/Koushaku Reijou Arialaine no Tsuihou the Banishment of Lady Arialaine/kode/cover.jpg",
+      "description": "Arialaine adalah seorang putri bangsawan yang hidup di tengah kemewahan, aturan ketat, dan intrik kalangan aristokrat. Namun, kehidupannya berubah drastis ketika ia dituduh melakukan kesalahan besar dan dijatuhi hukuman pengasingan. Tanpa d"
     },
     {
       "title": "Ankle Breaker",
@@ -36717,12 +36759,26 @@
     {
       "title": "R15+ ja Dame desu ka",
       "folder": "R15+ ja Dame desu ka",
-      "source": "Komik1",
-      "cover": "https://images.komiknesia.biz.id/komiku/upload5/r15-ja-dame-desu-ka/84/2026-12-08/1.webp",
-      "total_chapters": 8,
+      "source": "komiknesia",
+      "cover": "api/Komik1/R15+ ja Dame desu ka/kode/cover.jpg",
+      "total_chapters": 85,
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/r15-ja-dame-desu-ka/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Harem",
+        "Romance",
+        "School Life",
+        "Seinen",
+        "Slice Of Life"
+      ],
+      "updated_at": "2026-12-26T09:00:33Z",
+      "cover_url": "api/Komik1/R15+ ja Dame desu ka/kode/cover.jpg"
     },
     {
       "title": "S-Rank Butler",
@@ -37989,6 +38045,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T09:00:11Z",
+  "updated_at": "2026-12-26T09:01:08Z",
   "home_new_highlight": true
 }
