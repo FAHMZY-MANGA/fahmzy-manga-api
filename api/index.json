@@ -19185,7 +19185,7 @@
       "folder": "Who Let Him Cultivate Immortality!",
       "source": "shinigami",
       "manga_id": "d9b87c4f-0d94-46cb-8141-bdb15628c084",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1781074570759_32bjcu.jpg",
+      "cover": "api/Komik1/Who Let Him Cultivate Immortality!/Kode/cover.jpg",
       "total_chapters": 44,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -19194,15 +19194,20 @@
       "rating": "7",
       "kind": "Manhua",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "shounen"
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Shounen"
       ],
       "latest_chapter": 44,
-      "updated_at": "2026-12-26T06:08:48Z"
+      "updated_at": "2026-12-26T16:11:29Z",
+      "slug": "who-let-him-cultivate-immortality",
+      "source_url": "https://s1.shinigami.mx/series/d9b87c4f-0d94-46cb-8141-bdb15628c084",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Who Let Him Cultivate Immortality!/Kode/cover.jpg",
+      "description": "“Saya telah berulang kali menekankan bahwa suasana dunia kultivasi sudah bengkok – saya tidak membuatnya seperti itu,” kata Pendekar Pedang Lu Yang dalam sebuah wawancara pers, dengan penuh amarah. “Mereka bilang sejarah ditulis oleh para p"
     },
     {
       "title": "My Healing Skill Can Copy Anything, so I Conquered the Abyss",
@@ -21831,11 +21836,14 @@
       "manga_id": "1e9861a2-5ec5-45e9-a5ba-d80229b0c39e",
       "title": "Time Healer Ceres",
       "folder": "Time Healer Ceres",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787070527182_d6lfq1.jpg",
+      "cover": "api/Komik1/Time Healer Ceres/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Slice Of Life",
+        "Fantasy",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 42,
@@ -21843,9 +21851,14 @@
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 42,
-      "updated_at": "2026-12-25T21:08:09Z",
+      "updated_at": "2026-12-26T16:08:41Z",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "time-healer-ceres",
+      "source_url": "https://s1.shinigami.mx/series/1e9861a2-5ec5-45e9-a5ba-d80229b0c39e",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Time Healer Ceres/kode/cover.jpg",
+      "description": "Grace, kepala keluarga Ellisia Count, memiliki kemampuan misterius untuk memutar waktu dan dikenal sebagai santo sekaligus iblis. Meskipun ia menyelamatkan banyak nyawa di seluruh dunia, ia tidak bisa menyembuhkan penyakitnya sendiri. Karen"
     },
     {
       "manga_id": "a97b5ec1-a9ce-4ea2-aca4-b880b784fd54",
@@ -45203,19 +45216,29 @@
       "manga_id": "eb955cb5-c699-4ffc-8f39-936307166903",
       "title": "The Mansion Awaits Spring",
       "folder": "The Mansion Awaits Spring",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1782980577583_nruutm.jpg",
+      "cover": "api/komik/The Mansion Awaits Spring/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Drama",
+        "Tragedy",
+        "Josei"
       ],
       "rating": "7",
-      "total_chapters": 44,
-      "source": "Komik1",
+      "total_chapters": 47,
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-mansion-awaits-spring",
+      "source_url": "https://s1.shinigami.mx/series/eb955cb5-c699-4ffc-8f39-936307166903",
+      "status": "Ongoing",
+      "latest_chapter": 47,
+      "updated_at": "2026-12-26T16:11:16Z",
+      "cover_url": "api/komik/The Mansion Awaits Spring/Label/cover.jpg",
+      "description": "Setelah tujuh tahun dipenjara secara salah, seorang wanita akhirnya dibebaskan, bertekad untuk merebut kembali kehormatan dan nama keluarga yang diambil darinya. Namun alih-alih kebebasan, dia dijebak lagi kali ini sebagai tersangka dalam s"
     },
     {
       "manga_id": "cf23cfe6-78a4-4ed4-b6ae-abc166af03f0",
@@ -45424,19 +45447,28 @@
       "manga_id": "9e2e7b93-afb1-4ee9-ba3b-8db29f2e5991",
       "title": "The Butterfly That Swallowed the Fog",
       "folder": "The Butterfly That Swallowed the Fog",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787069865567_tq8n17.webp",
+      "cover": "api/komik/The Butterfly That Swallowed the Fog/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Historical",
+        "Josei"
       ],
       "rating": "7",
       "total_chapters": 43,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-butterfly-that-swallowed-the-fog",
+      "source_url": "https://s1.shinigami.mx/series/9e2e7b93-afb1-4ee9-ba3b-8db29f2e5991",
+      "status": "Ongoing",
+      "latest_chapter": 43,
+      "updated_at": "2026-12-26T16:10:42Z",
+      "cover_url": "api/komik/The Butterfly That Swallowed the Fog/Label/cover.jpg",
+      "description": "Aku tahu sejak awal. Bahwa kamu dan aku akan berakhir seperti ini suatu hari nanti. Putra kedua keluarga bangsawan Devenport dan siswa terbaik Akademi Kerajaan Arkansis. Serta playboy terkenal akademi tersebut, Alex Davenport. Seorang pria "
     },
     {
       "manga_id": "72018856-9f3f-4ad5-8a34-9afb559d8446",
@@ -45591,9 +45623,9 @@
     {
       "title": "Musician Genius Who Lives Twice",
       "folder": "Musician Genius Who Lives Twice",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "cbc88548-b8e3-4237-afa3-a70d3869e008",
-      "cover": "https://cdn.shinigami.gg/assets/cover/f251192d9106.jpeg",
+      "cover": "api/komik/Musician Genius Who Lives Twice/Kode/cover.jpg",
       "total_chapters": 43,
       "base": "komik",
       "bucket": "komik",
@@ -45602,10 +45634,16 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "slice of life",
-        "drama"
+        "Slice Of Life",
+        "Drama"
       ],
-      "latest_chapter": 43
+      "latest_chapter": 43,
+      "slug": "musician-genius-who-lives-twice",
+      "source_url": "https://s1.shinigami.mx/series/cbc88548-b8e3-4237-afa3-a70d3869e008",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T16:10:30Z",
+      "cover_url": "api/komik/Musician Genius Who Lives Twice/Kode/cover.jpg",
+      "description": "Musisi tidak mati bahkan jika mereka mati Itu hanya ditutupi Penyanyipenulis lagu Kim Hanseok yang menjadi legenda di Korea hanya dengan satu gitar Bangun sebagai mahasiswa di era streaming setelah 30 tahun kematian show the remaining"
     },
     {
       "title": "Ten-Thousandfold Return, Senior Sister, Please Behave",
@@ -45704,19 +45742,31 @@
       "manga_id": "6391c73f-ef92-4a6a-8997-7d609ed05939",
       "title": "The Last Master of Jongnam Sect",
       "folder": "The Last Master of Jongnam Sect",
-      "cover": "https://cdn.shinigami.gg/assets/image/cc48b08d-b93d-4b51-beb4-34973becf63a.jpg",
+      "cover": "api/komik/The Last Master of Jongnam Sect/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Action",
+        "Adventure",
+        "Martial Arts",
+        "Drama",
+        "Tragedy",
+        "Historical",
+        "Thriller"
       ],
       "rating": "7.5",
       "total_chapters": 42,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "the-last-master-of-jongnam-sect",
+      "source_url": "https://s1.shinigami.mx/series/6391c73f-ef92-4a6a-8997-7d609ed05939",
+      "status": "Ongoing",
+      "latest_chapter": 42,
+      "updated_at": "2026-12-26T16:08:32Z",
+      "cover_url": "api/komik/The Last Master of Jongnam Sect/Label/cover.jpg",
+      "description": "“Anda, dan hanya Anda, yang harus mendominasi dunia!” Hanya dengan satu kalimat itu, nasib Jin San-wol disegel. Pada usia dua puluh tiga tahun, ia menjadi kepala Sekte Jongnam. Yang tersisa hanyalah delapan murid. Dulunya merupakan sekte ya"
     },
     {
       "title": "A Regressor’s Tale of Cultivation",
@@ -45865,9 +45915,9 @@
     {
       "title": "Would You Like to Sign The Contract",
       "folder": "Would You Like to Sign The Contract",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "3a732518-7cea-4551-8cb7-ad88cf7929b7",
-      "cover": "https://cdn.shinigami.gg/assets/cover/b16055292b18.webp",
+      "cover": "api/komik/Would You Like to Sign The Contract/Label/cover.jpg",
       "total_chapters": 42,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -45876,12 +45926,19 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "slice of life",
-        "action",
-        "drama",
-        "shounen",
-        "mystery"
-      ]
+        "Slice Of Life",
+        "Action",
+        "Drama",
+        "Shounen",
+        "Mystery"
+      ],
+      "slug": "would-you-like-to-sign-the-contract",
+      "source_url": "https://s1.shinigami.mx/series/3a732518-7cea-4551-8cb7-ad88cf7929b7",
+      "status": "Ongoing",
+      "latest_chapter": 43,
+      "updated_at": "2026-12-26T16:10:53Z",
+      "cover_url": "api/komik/Would You Like to Sign The Contract/Label/cover.jpg",
+      "description": "Ini demi Presdir Apa ada masalah Katakata ini kembali bagaikan pisau dan pada hari itu aku mati Lalu aku hidup kembali Dari Yunseok yang merupakan direktur dari perusahaan investasi real estate terbaik di Korea Selatan menjadi Kim Donggyu s"
     },
     {
       "manga_id": "e206bab8-1964-4e83-b3e4-6c832b3cc301",
@@ -45906,19 +45963,27 @@
       "manga_id": "b804b871-8882-4063-aec5-9faca3d88faa",
       "title": "The Tyrant Brother is a Bonus",
       "folder": "The Tyrant Brother is a Bonus",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785513290450_f6bsfo.jpg",
+      "cover": "api/komik/The Tyrant Brother is a Bonus/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Fantasy",
+        "Shoujo"
       ],
       "rating": "7",
       "total_chapters": 41,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-tyrant-brother-is-a-bonus",
+      "source_url": "https://s1.shinigami.mx/series/b804b871-8882-4063-aec5-9faca3d88faa",
+      "status": "Ongoing",
+      "latest_chapter": 41,
+      "updated_at": "2026-12-26T16:08:21Z",
+      "cover_url": "api/komik/The Tyrant Brother is a Bonus/Label/cover.jpg",
+      "description": "Aku memenangkan jackpot. Namun, tepat saat aku bisa menikmati titik balik dalam hidup ini, aku tewas dalam kecelakaan pesawat. ‘Sialan! Ketika aku membuka mata, aku mendapati diriku berada di dalam sebuah buku. Selain itu, aku menjadi putri"
     },
     {
       "manga_id": "f74fe88a-5228-4f13-bf7d-4168d0c37a83",
@@ -47837,9 +47902,9 @@
     {
       "title": "The Wind Mage",
       "folder": "The Wind Mage",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "cae262f8-ae2c-4626-a9b3-8f2dc6b72117",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785596274188_m5kq4a.jpg",
+      "cover": "api/komik/The Wind Mage/Label/cover.jpg",
       "total_chapters": 36,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -47848,11 +47913,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "supernatural",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Supernatural",
+        "Shounen"
+      ],
+      "slug": "the-wind-mage",
+      "source_url": "https://s1.shinigami.mx/series/cae262f8-ae2c-4626-a9b3-8f2dc6b72117",
+      "status": "Ongoing",
+      "latest_chapter": 43,
+      "updated_at": "2026-12-26T16:11:04Z",
+      "cover_url": "api/komik/The Wind Mage/Label/cover.jpg",
+      "description": "Lanian, hadapi dunia sekali lagi! Hanya sihirmu yang akan mengakhiri perang ini. Sahabatku telah meninggal, dan guruku pun telah meninggal. Para penduduk desa kehilangan nyawa mereka tanpa alasan. Perang telah merenggut segalanya, tanpa men"
     },
     {
       "title": "Top 1 Fighting Tutoring",
@@ -49103,9 +49175,9 @@
     {
       "title": "State-Level Labyrinth Designer",
       "folder": "State-Level Labyrinth Designer",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "41691e41-1e64-4930-902c-f6f504946703",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1781019248806_rmz0ax.jpg",
+      "cover": "api/komik/State-Level Labyrinth Designer/Label/cover.jpg",
       "total_chapters": 31,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -49114,11 +49186,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "state-level-labyrinth-designer",
+      "source_url": "https://s1.shinigami.mx/series/41691e41-1e64-4930-902c-f6f504946703",
+      "status": "Ongoing",
+      "latest_chapter": 42,
+      "updated_at": "2026-12-26T16:10:18Z",
+      "cover_url": "api/komik/State-Level Labyrinth Designer/Label/cover.jpg",
+      "description": "Seoyul adalah kepala Divisi Penyelamatan sekaligus pengintai yang bertugas melakukan penyelamatan dan pencarian di lokasi insiden dungeon. Dalam misi penyelamatan, saat mencoba menyelamatkan rekannya, Seoyul terjebak oleh bos dungeon di mom"
     },
     {
       "title": "Temporarily Under Devil’s Protection!",
@@ -87975,5 +88054,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T16:08:11Z"
+  "updated_at": "2026-12-26T16:13:46Z"
 }
