@@ -2,7 +2,7 @@
   "manga_id": "f5f59bbb-38cd-46b2-b659-eed8d25ab71c",
   "title": "I Owe A Billion Dollars And I am Forced to Become A Worker For An Evil God",
   "folder": "I Owe A Billion Dollars And I am Forced to Become A Worker For An Evil God",
-  "cover": "api/komik/I Owe A Billion Dollars And I am Forced to Become A Worker For An Evil God/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1772179863882_w5a9z5.jpg",
   "country_id": "CN",
   "genres": [
     "action",
@@ -14,7 +14,7 @@
   ],
   "rating": "7",
   "description": "Zhou Chen, seorang pekerja kantoran yang bekerja terlalu keras, pindah ke kota metropolitan bertenaga sihir, hanya untuk mewarisi utang selangit dari seorang remaja yang sekarat: lebih dari 10 miliar bunga rentenir.",
-  "total_chapters": 70,
+  "total_chapters": 72,
   "chapters": [
     {
       "chapter_id": "9e3c97e2-6284-41ed-baff-3fd3413aa28b",
@@ -505,6 +505,22 @@
       "label": "Chapter 70",
       "folder": "cp70",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "0d4730f1-d8c4-457b-86ee-cd09f6e21f33",
+      "chapter_number": 71,
+      "label": "Chapter 71",
+      "folder": "cp71",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "58a54881-a124-488b-b710-9ff0ff6239b2",
+      "chapter_number": 72,
+      "label": "Chapter 72",
+      "folder": "cp72",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T10:49:49Z"
 }
