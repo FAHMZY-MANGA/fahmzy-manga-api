@@ -1,6 +1,25 @@
 {
   "items": [
     {
+      "title": "Forget My Husband, I’ll Go Make Money",
+      "folder": "Forget My Husband, I’ll Go Make Money",
+      "slug": "forget-my-husband-ill-go-make-money",
+      "source": "luacomic",
+      "source_url": "https://luacomic.org/series/forget-my-husband-ill-go-make-money",
+      "bucket": "Komik1",
+      "base": "Komik1",
+      "kode_dir": "kode",
+      "kind": "Comic",
+      "status": "Ongoing",
+      "genres": [],
+      "total_chapters": 139,
+      "cover": "api/Komik1/Forget My Husband, I’ll Go Make Money/kode/cover.jpg",
+      "cover_url": "api/Komik1/Forget My Husband, I’ll Go Make Money/kode/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:08:18Z",
+      "added_at": "2026-12-26T08:08:18Z"
+    },
+    {
       "title": "Overgeared",
       "folder": "Overgeared",
       "source": "shinigami",
@@ -35191,13 +35210,13 @@
       "kode_dir": "kode"
     }
   ],
-  "total": 1784,
+  "total": 1785,
   "total_komik": 1785,
   "buckets": [
     "komik",
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T06:08:48Z",
+  "updated_at": "2026-12-26T08:08:18Z",
   "home_new_highlight": true
 }
