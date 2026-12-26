@@ -2,7 +2,7 @@
   "manga_id": "999769c4-a8a0-4bdb-a6f6-52de20972740",
   "title": "Serim’s Golden Rule",
   "folder": "Serim’s Golden Rule",
-  "cover": "api/komik/Serim’s Golden Rule/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785251468884_pj5wok.jpg",
   "country_id": "KR",
   "genres": [
     "thriller",
@@ -10,7 +10,7 @@
   ],
   "rating": "7",
   "description": "Kang Seung-woo, putra sempurna Han Se-rim, yang ditakuti semua orang karena rumor sebagai seorang gangster, akhirnya mengikuti program mentor-mentee dengan Han Se-rim, dan seperti biasa, ia berusaha dekat dengannya agar program tersebut berjalan sempurna. Tapi anak seperti apa dia sebenarnya? Kisah romantis yang penuh bahaya antara Han Se-rim, yang tampaknya tidak memiliki masa depan, dan Kang Seung-woo, yang merancang hidupnya dengan sempurna.",
-  "total_chapters": 27,
+  "total_chapters": 28,
   "chapters": [
     {
       "chapter_id": "f3a4092a-4a6b-4621-bfd1-63896eda71d0",
@@ -200,6 +200,15 @@
       "label": "Chapter 27",
       "folder": "cp27",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "a59f38a4-e059-47c2-8b54-cb006bf31734",
+      "chapter_number": 28,
+      "label": "Chapter 28",
+      "folder": "cp28",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T10:49:49Z"
 }
