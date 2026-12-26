@@ -8229,8 +8229,8 @@
       "title": "Baby Lynx of the Tiger Family",
       "folder": "Baby Lynx of the Tiger Family",
       "slug": "baby-lynx-of-the-tiger-family",
-      "source": "luacomic",
-      "source_url": "https://luacomic.org/series/baby-lynx-of-the-tiger-family",
+      "source": "komiku",
+      "source_url": "https://komiku.org/manga/baby-lynx-of-the-tiger-family/",
       "bucket": "komik2",
       "base": "komik2",
       "kode_dir": "kode",
@@ -8241,8 +8241,10 @@
       "cover": "api/komik2/Baby Lynx of the Tiger Family/kode/cover.jpg",
       "cover_url": "api/komik2/Baby Lynx of the Tiger Family/kode/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T10:02:17Z",
-      "added_at": "2026-12-26T10:02:17Z"
+      "updated_at": "2026-12-26T13:57:30Z",
+      "added_at": "2026-12-26T10:02:17Z",
+      "lang": "id",
+      "latest_chapter": 28
     },
     {
       "title": "The Count's Beloved Contract Young Lady",
@@ -9654,8 +9656,8 @@
       "title": "I'm The Male Lead's Biological Daughter, But I Want To Live With The Second Male Lead!",
       "folder": "I'm The Male Lead's Biological Daughter, But I Want To Live With The Second Male Lead!",
       "slug": "im-the-male-leads-biological-daughter-but-i-want-to-live-with-the-second-male-lead",
-      "source": "luacomic",
-      "source_url": "https://luacomic.org/series/im-the-male-leads-biological-daughter-but-i-want-to-live-with-the-second-male-lead",
+      "source": "komiku",
+      "source_url": "https://komiku.org/manga/im-the-male-leads-biological-daughter-but-i-want-to-live-with-the-second-male-lead/",
       "bucket": "komik2",
       "base": "komik2",
       "kode_dir": "kode",
@@ -9666,8 +9668,10 @@
       "cover": "api/komik2/I'm The Male Lead's Biological Daughter, But I Want To Live With The Second Male Lead!/kode/cover.jpg",
       "cover_url": "api/komik2/I'm The Male Lead's Biological Daughter, But I Want To Live With The Second Male Lead!/kode/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T09:45:14Z",
-      "added_at": "2026-12-26T09:45:14Z"
+      "updated_at": "2026-12-26T13:57:21Z",
+      "added_at": "2026-12-26T09:45:14Z",
+      "lang": "id",
+      "latest_chapter": 30
     },
     {
       "title": "I Became The Tyrant's Time limited Wife",
@@ -10739,8 +10743,8 @@
       "title": "The Golden-Handed Baby Fixes Everything!",
       "folder": "The Golden-Handed Baby Fixes Everything!",
       "slug": "the-golden-handed-baby-fixes-everything",
-      "source": "luacomic",
-      "source_url": "https://luacomic.org/series/the-golden-handed-baby-fixes-everything",
+      "source": "komiku",
+      "source_url": "https://komiku.org/manga/the-golden-handed-baby-fixes-everything/",
       "bucket": "Komik1",
       "base": "Komik1",
       "kode_dir": "kode",
@@ -10751,8 +10755,10 @@
       "cover": "api/Komik1/The Golden-Handed Baby Fixes Everything!/kode/cover.jpg",
       "cover_url": "api/Komik1/The Golden-Handed Baby Fixes Everything!/kode/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T09:31:00Z",
-      "added_at": "2026-12-26T09:31:00Z"
+      "updated_at": "2026-12-26T13:57:50Z",
+      "added_at": "2026-12-26T09:31:00Z",
+      "lang": "id",
+      "latest_chapter": 24
     },
     {
       "title": "This Low-Rank Civil Servant Wants to Get Promoted",
@@ -12716,8 +12722,8 @@
       "title": "The Baby Dragon Only Wants to Live Alone With the Princess",
       "folder": "The Baby Dragon Only Wants to Live Alone With the Princess",
       "slug": "the-baby-dragon-only-wants-to-live-alone-with-the-princess",
-      "source": "luacomic",
-      "source_url": "https://luacomic.org/series/the-baby-dragon-only-wants-to-live-alone-with-the-princess",
+      "source": "komiku",
+      "source_url": "https://komiku.org/manga/the-baby-dragon-only-wants-to-live-alone-with-the-princess/",
       "bucket": "Komik1",
       "base": "Komik1",
       "kode_dir": "kode",
@@ -12728,8 +12734,10 @@
       "cover": "api/Komik1/The Baby Dragon Only Wants to Live Alone With the Princess/kode/cover.jpg",
       "cover_url": "api/Komik1/The Baby Dragon Only Wants to Live Alone With the Princess/kode/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T09:11:05Z",
-      "added_at": "2026-12-26T09:11:05Z"
+      "updated_at": "2026-12-26T13:57:40Z",
+      "added_at": "2026-12-26T09:11:05Z",
+      "lang": "id",
+      "latest_chapter": 25
     },
     {
       "title": "If the Fairy is Heartless, Then Let her Become a Furnace!",
@@ -17650,18 +17658,19 @@
       ],
       "rating": "7",
       "total_chapters": 33,
-      "source": "luacomic",
+      "source": "komiku",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
       "kind": "Comic",
       "slug": "the-calamity-prince-desires-the-fake-princess",
-      "source_url": "https://luacomic.org/series/the-calamity-prince-desires-the-fake-princess",
+      "source_url": "https://komiku.org/manga/the-calamity-prince-desires-the-fake-princess/",
       "status": "Ongoing",
       "cover_url": "api/komik/The Calamity Prince Desires the Fake Princess/Label/cover.jpg",
       "is_new": true,
-      "updated_at": "2026-12-26T08:21:33Z",
-      "latest_chapter": 33
+      "updated_at": "2026-12-26T13:57:12Z",
+      "latest_chapter": 33,
+      "lang": "id"
     },
     {
       "manga_id": "de04be31-6da1-4795-b5e7-bd580afeaad8",
@@ -52596,5 +52605,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T13:57:03Z"
+  "updated_at": "2026-12-26T13:57:58Z"
 }
