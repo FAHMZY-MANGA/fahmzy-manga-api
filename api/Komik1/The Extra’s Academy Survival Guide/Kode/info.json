@@ -2,7 +2,7 @@
   "manga_id": "bd6e8536-6af4-4bf1-b159-8b79284799d0",
   "title": "The Extra’s Academy Survival Guide",
   "folder": "The Extra’s Academy Survival Guide",
-  "cover": "api/komik/The Extra’s Academy Survival Guide/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795913414206_b4k6rj.jpg",
   "country_id": "KR",
   "genres": [
     "romance",
@@ -17,7 +17,7 @@
   ],
   "rating": "9.4",
   "description": "Dari Studio yang mengerjakan I Killed An Academy Player Aku merasuki karakter villain ekstra kelas tiga dalam game kesukaanku Aku tidak memiliki ambisi dan aku hanya mau menjalani hidup yang tenang Tapi astaga dunia ini tempat yang sulit untuk bertahan hidup Aku akan bertahan hidup sampai akhir cerita ini dengan cara yang tidak bisa dilakukan oleh sang protagonis Aku akan bertahan hidup dengan cara seorang karakter villain kelas tiga",
-  "total_chapters": 138,
+  "total_chapters": 139,
   "chapters": [
     {
       "chapter_id": "42577280-3648-4317-a758-2404e06e35da",
@@ -984,6 +984,15 @@
       "label": "Chapter 136",
       "folder": "cp136",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "f06470ef-a9ec-455f-b08e-36dd1e778755",
+      "chapter_number": 137,
+      "label": "Chapter 137",
+      "folder": "cp137",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T06:08:48Z"
 }
