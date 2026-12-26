@@ -2,7 +2,7 @@
   "manga_id": "61b5374b-10ef-4e76-ab4a-138e74082402",
   "title": "The illegitimate son became a monster summoner",
   "folder": "The illegitimate son became a monster summoner",
-  "cover": "api/Komik1/The illegitimate son became a monster summoner/Kode/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795780171622_pyyvpi.webp",
   "country_id": "CN",
   "genres": [
     "Action",
@@ -11,7 +11,7 @@
   ],
   "rating": "7.5",
   "description": "Kain, seorang anak haram yang dianggap sebagai sampah oleh keluarganya, dibuang ke dalam jurang maut oleh saudara-saudara kandungnya sendiri. Saat berada di ambang kematian, ia mendengar gema kegelapan yang berasal dari dasar jurang. Dalam situasi putus asa tersebut, Kain membangkitkan bakat ilahi 【Gema Gerhana Kegelapan】 dan berhasil hidup kembali. Bersama seekor monster panggilan yang berevolusi dari monster biasa menjadi bencana tingkat epik, Kain berhasil bertahan hidup di dalam jurang maut dan memulai perjalanan kebangkitannya yang kelam demi merebut kembali kejayaan yang pernah direnggut darinya!",
-  "total_chapters": 14,
+  "total_chapters": 15,
   "chapters": [
     {
       "chapter_id": "59d87d3b-3698-4d25-9fbb-cbf99eb0d753",
@@ -138,6 +138,13 @@
       "total_pages": 0,
       "chapter_url": "https://s1.shinigami.mx/chapter/8239d71c-9727-4813-bafb-254e69a34b3a",
       "date": "2026-12-17"
+    },
+    {
+      "chapter_id": "126a1522-d10d-478e-bb14-f0f3534d425d",
+      "chapter_number": 15,
+      "label": "Chapter 15",
+      "folder": "cp15",
+      "total_pages": 0
     }
   ],
   "slug": "the-illegitimate-son-became-a-monster-summoner",
@@ -149,6 +156,6 @@
   "kind": "Manhua",
   "status": "Ongoing",
   "synopsis": "Kain, seorang anak haram yang dianggap sebagai sampah oleh keluarganya, dibuang ke dalam jurang maut oleh saudara-saudara kandungnya sendiri. Saat berada di ambang kematian, ia mendengar gema kegelapan yang berasal dari dasar jurang. Dalam situasi putus asa tersebut, Kain membangkitkan bakat ilahi 【Gema Gerhana Kegelapan】 dan berhasil hidup kembali. Bersama seekor monster panggilan yang berevolusi dari monster biasa menjadi bencana tingkat epik, Kain berhasil bertahan hidup di dalam jurang maut dan memulai perjalanan kebangkitannya yang kelam demi merebut kembali kejayaan yang pernah direnggut darinya!",
-  "updated_at": "2026-12-26T15:34:09Z",
+  "updated_at": "2026-12-26T17:23:36Z",
   "cover_url": "api/Komik1/The illegitimate son became a monster summoner/Kode/cover.jpg"
 }
