@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "title": "Shinigami Ranking",
+      "folder": "Shinigami Ranking",
+      "slug": "shinigami-ranking",
+      "bucket": "komik",
+      "base": "komik",
+      "kode_dir": "kode",
+      "source": "shinigami",
+      "source_url": "https://s1.shinigami.mx/series/eda86a93-42fc-4442-a672-da8f1c2f5624",
+      "kind": "Manhwa",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Murim",
+        "Magic",
+        "Tragedy"
+      ],
+      "total_chapters": 51,
+      "latest_chapter": 51,
+      "updated_at": "2026-12-26T11:10:21Z",
+      "cover": "api/komik/Shinigami Ranking/kode/cover.jpg",
+      "cover_url": "api/komik/Shinigami Ranking/kode/cover.jpg",
+      "description": "Haloo gess selamat datang di Shinigami Ranking!!!&#x20;\n\nShinigami Ranking update tiap hari Minggu.  Disini buat senang-senang aja! Yang ribut langsung gw ban!!"
+    },
+    {
+      "title": "Re Life Player",
+      "folder": "Re Life Player",
+      "slug": "re-life-player",
+      "bucket": "komik",
+      "base": "komik",
+      "kode_dir": "kode",
+      "source": "shinigami",
+      "source_url": "https://s1.shinigami.mx/series/d096695f-e418-4eb3-9243-cc7e879be348",
+      "kind": "Manhwa",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "School Life",
+        "Supernatural"
+      ],
+      "total_chapters": 65,
+      "latest_chapter": 65,
+      "updated_at": "2026-12-26T11:10:09Z",
+      "cover": "api/komik/Re Life Player/kode/cover.jpg",
+      "cover_url": "api/komik/Re Life Player/kode/cover.jpg",
+      "description": "Noh Eunha hidup hanya agar dia bisa mati namun selama ini dia hidup karena dia tidak bisa mati Setelah kehilangan keluarganya dia telah menutup hatinya Dia ingin mati dipenuhi dengan kebencian pada monster Akhirnya dia menghembuskan napas t"
+    },
+    {
       "title": "Is This Romance a Sin!",
       "folder": "Is This Romance a Sin!",
       "slug": "is-this-romance-a-sin",
@@ -48753,12 +48809,12 @@
       ]
     }
   ],
-  "total": 2358,
+  "total": 2360,
   "total_komik": 2293,
   "buckets": [
     "komik",
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T11:10:29Z"
+  "updated_at": "2026-12-26T11:10:45Z"
 }
