@@ -19100,7 +19100,7 @@
       "folder": "Surviving as a PD Idol",
       "source": "shinigami",
       "manga_id": "7b00bed3-190a-49b6-bbd4-d3deda14cbb0",
-      "cover": "https://cdn.shinigami.gg/assets/image/2b41ddc1-2483-49d9-873f-a6b8aa2bb25a.jpg",
+      "cover": "api/Komik1/Surviving as a PD Idol/Kode/cover.jpg",
       "total_chapters": 72,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -19109,23 +19109,35 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "fantasy",
-        "drama"
+        "Comedy",
+        "Slice Of Life",
+        "Fantasy",
+        "Drama"
       ],
       "latest_chapter": 72,
-      "updated_at": "2026-12-26T06:08:48Z"
+      "updated_at": "2026-12-26T14:44:41Z",
+      "slug": "surviving-as-a-pd-idol",
+      "source_url": "https://s1.shinigami.mx/series/7b00bed3-190a-49b6-bbd4-d3deda14cbb0",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/Surviving as a PD Idol/Kode/cover.jpg",
+      "description": "[Seo Hoyun, selamat! Anda terpilih sebagai pemain dalam *Underrated Idol Tycoon*!] Seorang PD brengsek yang dibenci semua orang tiba-tiba menjadi idol tak dikenal di dunia paralel. Satu-satunya orang yang masih mengingatnya sepenuhnya hanya"
     },
     {
       "manga_id": "b1d8ffcb-5685-45c7-b370-fc7f01cd7568",
       "title": "The Clan’s Failure is the Former Strongest in the Continent",
       "folder": "The Clan’s Failure is the Former Strongest in the Continent",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1778322343207_hnio2r.png",
+      "cover": "api/Komik1/The Clan’s Failure is the Former Strongest in the Continent/kode/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Mature",
+        "Shounen"
       ],
       "rating": "7",
       "total_chapters": 71,
@@ -19135,7 +19147,12 @@
       "kode_dir": "kode",
       "kind": "Manhua",
       "latest_chapter": 71,
-      "updated_at": "2026-12-26T06:08:48Z"
+      "updated_at": "2026-12-26T14:44:58Z",
+      "slug": "the-clans-failure-is-the-former-strongest-in-the-continent",
+      "source_url": "https://s1.shinigami.mx/series/b1d8ffcb-5685-45c7-b370-fc7f01cd7568",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/The Clan’s Failure is the Former Strongest in the Continent/kode/cover.jpg",
+      "description": "“—Apakah ini… neraka?” Pernah menjadi yang terkuat di benua, Yaemori Bakuto dikhianati dan dibunuh oleh sekutu-sekutunya sendiri. Ia terbangun dan terlahir kembali sebagai mahasiswa ringkih dari keluarga bangsawan, sosok yang dibuang oleh k"
     },
     {
       "title": "Trauma Center Trauma Surgeon, Baek Kanghyuk",
@@ -21656,22 +21673,27 @@
       "folder": "S-Class Hunter Heals with Monsters",
       "source": "shinigami",
       "manga_id": "f8568e78-7b71-4c2b-87d9-e98e766dcf71",
-      "cover": "https://cdn.shinigami.gg/assets/image/72113f46-227e-4f4d-bc87-7878754e7ca4.jpg",
+      "cover": "api/Komik1/S-Class Hunter Heals with Monsters/Kode/cover.jpg",
       "total_chapters": 68,
       "base": "Komik1",
       "bucket": "Komik1",
       "latest_chapter": 66,
-      "updated_at": "2026-12-25T21:08:09Z",
+      "updated_at": "2026-12-26T14:46:24Z",
       "kode_dir": "Kode",
       "country_id": "KR",
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "s-class-hunter-heals-with-monsters",
+      "source_url": "https://s1.shinigami.mx/series/f8568e78-7b71-4c2b-87d9-e98e766dcf71",
+      "status": "Ongoing",
+      "cover_url": "api/Komik1/S-Class Hunter Heals with Monsters/Kode/cover.jpg",
+      "description": "Selama puluhan tahun, aku adalah Pemburu Chimera yang tak berakal—senjata yang ditempa dan dibuang. Namun setelah mati di kedalaman gate yang dipenuhi monster, aku terbangun… sebagai manusia. Sekarang, sebagai Cheon Dowoon, aku hanya mengin"
     },
     {
       "manga_id": "ca940720-93ac-4c05-97c4-93efce095fc9",
@@ -38344,9 +38366,9 @@
     {
       "title": "Revenge of the Bloom Flower",
       "folder": "Revenge of the Bloom Flower",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "ba69f3c8-e68d-4ce1-bc8c-e6eeddc8337a",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1779261411750_ko864u.webp",
+      "cover": "api/Komik1/Revenge of the Bloom Flower/Kode/cover.jpg",
       "total_chapters": 72,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -38355,12 +38377,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "martial arts",
-        "drama",
-        "shounen"
+        "Action",
+        "Martial Arts",
+        "Drama",
+        "Shounen"
       ],
-      "latest_chapter": 72
+      "latest_chapter": 72,
+      "slug": "revenge-of-the-bloom-flower",
+      "source_url": "https://s1.shinigami.mx/series/ba69f3c8-e68d-4ce1-bc8c-e6eeddc8337a",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:44:26Z",
+      "cover_url": "api/Komik1/Revenge of the Bloom Flower/Kode/cover.jpg",
+      "description": "Satu kitab legendaris pemicu badai darah. Satu malam yang merenggut segalanya. Demi membalas kematian orang-orang tercintanya akibat perebutan kitab “Wisdom of the Secret Master”, Woonseon mengubur masa lalunya yang suci. Di dunia Jianghu y"
     },
     {
       "manga_id": "96edbdba-1aa9-4c8d-b0bb-3e4100090abf",
@@ -38395,9 +38423,9 @@
     {
       "title": "Regressor’s Life After Retirement",
       "folder": "Regressor’s Life After Retirement",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "fd9c306f-3d34-4113-96c8-1c798cf4ebce",
-      "cover": "https://cdn.shinigami.gg/assets/cover/867ec9a0d020.jpeg",
+      "cover": "api/Komik1/Regressor’s Life After Retirement/Kode/cover.jpg",
       "total_chapters": 72,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -38407,11 +38435,17 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "slug": "regressors-life-after-retirement",
+      "source_url": "https://s1.shinigami.mx/series/fd9c306f-3d34-4113-96c8-1c798cf4ebce",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:44:10Z",
+      "cover_url": "api/Komik1/Regressor’s Life After Retirement/Kode/cover.jpg",
+      "description": "Dari Author yang sama yang membawakan cerita Star Instructor Master Baek Setelah Gate pertama yang muncul pada tahun 2018 Lim DeIn bertahan hidup selama 20 tahun di Bumi sambil terhubung dengan dimensi lain Satu hari setelah pesta pensiunny"
     },
     {
       "title": "A Cadet Becomes A Prophet!",
@@ -38551,9 +38585,9 @@
     {
       "title": "Tower Of God Side Story Urek Mazino",
       "folder": "Tower Of God Side Story Urek Mazino",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "7a20d073-50d9-44d1-be75-5b4c5516317e",
-      "cover": "https://cdn.shinigami.gg/assets/image/a1b48728-e6f1-4eca-a232-dc417eca5cad.jpg",
+      "cover": "api/Komik1/Tower Of God Side Story Urek Mazino/Kode/cover.jpg",
       "total_chapters": 70,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -38563,19 +38597,25 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "tower-of-god-side-story-urek-mazino",
+      "source_url": "https://s1.shinigami.mx/series/7a20d073-50d9-44d1-be75-5b4c5516317e",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:45:29Z",
+      "cover_url": "api/Komik1/Tower Of God Side Story Urek Mazino/Kode/cover.jpg",
+      "description": "Ini side story pertama dari Tower of God tentang “Urek Mazino” yang masuk ke Tower mengejar Phantaminum. Ini adalah kisah dari masanya sebagai seorang Regular."
     },
     {
       "title": "The Genius Assassin Who Takes It All",
       "folder": "The Genius Assassin Who Takes It All",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "bfe31d93-8a32-4562-bd4f-0aca27afbb25",
-      "cover": "https://cdn.shinigami.gg/assets/cover/a19177fb06f5.webp",
+      "cover": "api/Komik1/The Genius Assassin Who Takes It All/Kode/cover.jpg",
       "total_chapters": 69,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -38585,31 +38625,49 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "the-genius-assassin-who-takes-it-all",
+      "source_url": "https://s1.shinigami.mx/series/bfe31d93-8a32-4562-bd4f-0aca27afbb25",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:45:57Z",
+      "cover_url": "api/Komik1/The Genius Assassin Who Takes It All/Kode/cover.jpg",
+      "description": "Saya bertransmigrasi ke novel yang saya tulis Untuk mengubah akhir yang ditakdirkan untuk kehancuran saya harus menjadi penjahat Shin Kanghu dan menjadi lebih kuat dari pahlawan"
     },
     {
       "manga_id": "80a39a03-dc46-43d7-96c4-945fd3d952a0",
       "title": "Im the Hero but the Main Heroines Are Trying to Kill Me",
       "folder": "Im the Hero but the Main Heroines Are Trying to Kill Me",
-      "cover": "https://cdn.shinigami.gg/assets/image/c78670cc-0eed-4e5c-a4fa-52402bd971fd.jpg",
+      "cover": "api/komik/Im the Hero but the Main Heroines Are Trying to Kill Me/kode/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Tragedy",
+        "Isekai",
+        "Psychological"
       ],
       "rating": "7.5",
       "total_chapters": 70,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 70,
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "im-the-hero-but-the-main-heroines-are-trying-to-kill-me",
+      "source_url": "https://s1.shinigami.mx/series/80a39a03-dc46-43d7-96c4-945fd3d952a0",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:45:13Z",
+      "cover_url": "api/komik/Im the Hero but the Main Heroines Are Trying to Kill Me/kode/cover.jpg",
+      "description": "Frey Raon Starlight adalah pahlawan yang membunuh keluarga dan rekan-rekannya dan menghancurkan dunia. Tujuannya adalah untuk kembali ke masa lalu, membuka “rute tersembunyi” untuk benar-benar menyelamatkan dunia, dan mencapai kedamaian. Se"
     },
     {
       "manga_id": "b8b7822a-c9b7-4e13-839f-0f082d48ff8f",
@@ -38700,9 +38758,9 @@
     {
       "title": "Shamoneyism",
       "folder": "Shamoneyism",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "5d9aef2e-4f6c-48f8-a093-2906628c5b02",
-      "cover": "https://cdn.shinigami.gg/assets/image/a6745402-6b92-483d-9911-33c5ad495d0b.jpg",
+      "cover": "api/komik/Shamoneyism/Label/cover.jpg",
       "total_chapters": 69,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -38711,20 +38769,27 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "seinen",
-        "supernatural"
-      ]
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Seinen",
+        "Supernatural"
+      ],
+      "slug": "shamoneyism",
+      "source_url": "https://s1.shinigami.mx/series/5d9aef2e-4f6c-48f8-a093-2906628c5b02",
+      "status": "Ongoing",
+      "latest_chapter": 69,
+      "updated_at": "2026-12-26T14:45:44Z",
+      "cover_url": "api/komik/Shamoneyism/Label/cover.jpg",
+      "description": "Dukun pelet cinta? lihat takdir? nyembuhin orang? muehehe ini lebih dari itu cuy~ ini cerita tentang Dukun Elit yang bergerak di bidang finansial. Pasar saham menjadi medan pertempuran sengit bagi mereka. bukan hanya puluhan atau ratusan ri"
     },
     {
       "title": "The Rebellious Apostle of the Harvest Goddess",
       "folder": "The Rebellious Apostle of the Harvest Goddess",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "7d205daf-ace2-45b9-ba21-d4b252c4305c",
-      "cover": "https://cdn.shinigami.gg/assets/image/18b515c9-e060-4868-8790-20d021038237.jpg",
+      "cover": "api/komik/The Rebellious Apostle of the Harvest Goddess/Label/cover.jpg",
       "total_chapters": 69,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -38733,12 +38798,19 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "supernatural",
-        "isekai"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Supernatural",
+        "Isekai"
+      ],
+      "slug": "the-rebellious-apostle-of-the-harvest-goddess",
+      "source_url": "https://s1.shinigami.mx/series/7d205daf-ace2-45b9-ba21-d4b252c4305c",
+      "status": "Ongoing",
+      "latest_chapter": 69,
+      "updated_at": "2026-12-26T14:46:12Z",
+      "cover_url": "api/komik/The Rebellious Apostle of the Harvest Goddess/Label/cover.jpg",
+      "description": "Aku mengalahkan peluang 0,0000001% dan menjadi Rasul Dewa Kelimpahan. Kedengarannya seperti dewa pertanian, kan? …Lalu kenapa skill awalku Pemenggalan Kepala? Potong kepala—boom, pertanian selesai. Olah hasil panen—boom, beres diolah. Bagus"
     },
     {
       "title": "Top Star Sent by God",
@@ -53646,5 +53718,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T14:43:57Z"
+  "updated_at": "2026-12-26T14:46:36Z"
 }
