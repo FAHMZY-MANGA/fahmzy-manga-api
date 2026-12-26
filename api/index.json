@@ -1,6 +1,82 @@
 {
   "items": [
     {
+      "title": "An Extra Stole the Male Leads",
+      "folder": "An Extra Stole the Male Leads",
+      "slug": "an-extra-stole-the-male-leads",
+      "source": "luacomic",
+      "source_url": "https://luacomic.org/series/an-extra-stole-the-male-leads",
+      "bucket": "Komik1",
+      "base": "Komik1",
+      "kode_dir": "kode",
+      "kind": "Comic",
+      "status": "Hiatus",
+      "genres": [],
+      "total_chapters": 102,
+      "cover": "api/Komik1/An Extra Stole the Male Leads/kode/cover.jpg",
+      "cover_url": "api/Komik1/An Extra Stole the Male Leads/kode/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:51:47Z",
+      "added_at": "2026-12-26T08:51:47Z"
+    },
+    {
+      "title": "My Sworn Enemy Sister Dotes on Me",
+      "folder": "My Sworn Enemy Sister Dotes on Me",
+      "slug": "my-sworn-enemy-sister-dotes-on-me",
+      "source": "luacomic",
+      "source_url": "https://luacomic.org/series/my-sworn-enemy-sister-dotes-on-me",
+      "bucket": "Komik1",
+      "base": "Komik1",
+      "kode_dir": "kode",
+      "kind": "Comic",
+      "status": "Ongoing",
+      "genres": [],
+      "total_chapters": 62,
+      "cover": "api/Komik1/My Sworn Enemy Sister Dotes on Me/kode/cover.jpg",
+      "cover_url": "api/Komik1/My Sworn Enemy Sister Dotes on Me/kode/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:51:28Z",
+      "added_at": "2026-12-26T08:51:28Z"
+    },
+    {
+      "title": "Flirting With the Villain's Dad",
+      "folder": "Flirting With the Villain's Dad",
+      "slug": "flirting-with-the-villains-dad",
+      "source": "luacomic",
+      "source_url": "https://luacomic.org/series/flirting-with-the-villains-dad",
+      "bucket": "Komik1",
+      "base": "Komik1",
+      "kode_dir": "kode",
+      "kind": "Comic",
+      "status": "Completed",
+      "genres": [],
+      "total_chapters": 161,
+      "cover": "api/Komik1/Flirting With the Villain's Dad/kode/cover.jpg",
+      "cover_url": "api/Komik1/Flirting With the Villain's Dad/kode/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:51:10Z",
+      "added_at": "2026-12-26T08:51:10Z"
+    },
+    {
+      "title": "The Rankers Guide to Live an Ordinary Life",
+      "folder": "The Rankers Guide to Live an Ordinary Life",
+      "slug": "the-rankers-guide-to-live-an-ordinary-life",
+      "source": "luacomic",
+      "source_url": "https://luacomic.org/series/the-rankers-guide-to-live-an-ordinary-life",
+      "bucket": "Komik1",
+      "base": "Komik1",
+      "kode_dir": "kode",
+      "kind": "Comic",
+      "status": "Hiatus",
+      "genres": [],
+      "total_chapters": 103,
+      "cover": "api/Komik1/The Rankers Guide to Live an Ordinary Life/kode/cover.jpg",
+      "cover_url": "api/Komik1/The Rankers Guide to Live an Ordinary Life/kode/cover.jpg",
+      "is_new": true,
+      "updated_at": "2026-12-26T08:50:58Z",
+      "added_at": "2026-12-26T08:50:58Z"
+    },
+    {
       "title": "Mistaken for a Wicked Woman!",
       "folder": "Mistaken for a Wicked Woman!",
       "slug": "mistaken-for-a-wicked-woman",
@@ -37296,24 +37372,12 @@
     {
       "title": "Reincarnated with Divine Titles",
       "folder": "Reincarnated with Divine Titles",
-      "cover": "api/Komik1/Reincarnated with Divine Titles/kode/cover.jpg",
-      "total_chapters": 38,
-      "source": "komiknesia",
+      "cover": "https://images.komiknesia.biz.id/komiku/upload5/reincarnated-with-divine-titles/38/2026-12-07/1_part1.webp",
+      "total_chapters": 1,
+      "source": "komiknesia.web.id",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode",
-      "source_url": "https://komiknesia.web.id/manga/reincarnated-with-divine-titles/",
-      "kind": "Manhua",
-      "status": "Ongoing",
-      "genres": [
-        "Action",
-        "Drama",
-        "Fantasy",
-        "Game"
-      ],
-      "updated_at": "2026-12-26T08:51:53Z",
-      "cover_url": "api/Komik1/Reincarnated with Divine Titles/kode/cover.jpg",
-      "description": "Setelah mengalami kematian yang tidak terduga, seorang tokoh utama terlahir kembali di dunia fantasi dengan kemampuan langka. Ia tidak hanya memperoleh kesempatan kedua dalam hidup, tetapi juga menerima berbagai gelar ilahi yang memberinya "
+      "kode_dir": "kode"
     },
     {
       "title": "Assassin’s Creed",
@@ -37371,13 +37435,13 @@
       "kode_dir": "kode"
     }
   ],
-  "total": 1878,
+  "total": 1882,
   "total_komik": 1785,
   "buckets": [
     "komik",
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T08:52:13Z",
+  "updated_at": "2026-12-26T08:52:34Z",
   "home_new_highlight": true
 }
