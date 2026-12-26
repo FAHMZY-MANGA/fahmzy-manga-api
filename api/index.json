@@ -21339,11 +21339,18 @@
       "manga_id": "d424a703-e576-4c45-94cc-1bf71f4818f6",
       "title": "Overlord of Insects",
       "folder": "Overlord of Insects",
-      "cover": "https://cdn.shinigami.gg/assets/image/aac8ecca-00cc-4e21-953f-4bbede1d1ce9.jpg",
+      "cover": "api/komik/Overlord of Insects/kode/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Shounen",
+        "Sci-Fi",
+        "Thriller"
       ],
       "rating": "7.5",
       "total_chapters": 118,
@@ -21351,9 +21358,14 @@
       "base": "komik",
       "bucket": "komik",
       "latest_chapter": 118,
-      "updated_at": "2026-12-25T21:08:09Z",
+      "updated_at": "2026-12-26T13:48:26Z",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "overlord-of-insects",
+      "source_url": "https://s1.shinigami.mx/series/d424a703-e576-4c45-94cc-1bf71f4818f6",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Overlord of Insects/kode/cover.jpg",
+      "description": "Setelah diangkut ke dunia di mana setiap orang adalah Job-Changer, Jiang Chen membangkitkan Sistem Dominasi Serangga! Serangga-serangga kecil itu dapat berevolusi, menyerang, dan mengekstrak bakat! Yang paling penting, mereka dapat melahirk"
     },
     {
       "title": "My Simulated Path to Immortality",
@@ -31143,16 +31155,28 @@
       "cover": "api/komik/Necromancer’s Evolutionary Traits/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Isekai"
       ],
       "rating": "8.4",
       "total_chapters": 120,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "necromancers-evolutionary-traits",
+      "source_url": "https://s1.shinigami.mx/series/fa126b13-de0a-4cde-a325-5d4df44dc7f3",
+      "status": "Ongoing",
+      "latest_chapter": 120,
+      "updated_at": "2026-12-26T13:46:37Z",
+      "cover_url": "api/komik/Necromancer’s Evolutionary Traits/Label/cover.jpg",
+      "description": "Makoto Kaneshiro seorang mantan anggota Special Forces menghabiskan hariharinya dengan bermain video game sambil berjuang untuk kembali hidup di masyarakat Namun tibatiba dia menerima panggilan telepon dari orang tidak dikenal Makoto Kanesh"
     },
     {
       "title": "Becoming the Swordmaster Rank Young Lord of the Sichuan Tang Family",
@@ -31202,9 +31226,9 @@
     {
       "title": "Return Of The Broken Constellation",
       "folder": "Return Of The Broken Constellation",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "f6d9ca91-11eb-4a02-a44d-a7529a08db01",
-      "cover": "https://cdn.shinigami.gg/assets/cover/4020ea6d079d.jpeg",
+      "cover": "api/komik/Return Of The Broken Constellation/Label/cover.jpg",
       "total_chapters": 120,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -31213,19 +31237,26 @@
       "rating": "8",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "supernatural",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural",
+        "Isekai"
+      ],
+      "slug": "return-of-the-broken-constellation",
+      "source_url": "https://s1.shinigami.mx/series/f6d9ca91-11eb-4a02-a44d-a7529a08db01",
+      "status": "Ongoing",
+      "latest_chapter": 120,
+      "updated_at": "2026-12-26T13:46:55Z",
+      "cover_url": "api/komik/Return Of The Broken Constellation/Label/cover.jpg",
+      "description": "Kisah manusia biasa yang mampu menjadi dewa sang Twilight Of God setelah mendapatkan kekuatan dan ketenaran sebagai Dewa Kejam Tyrant dia terpaksa kehilangan segalanya kekuatan dan kekuasannya dihilangkan dengan paksa Mampukah dia membalas "
     },
     {
       "title": "Return Of The Martial Arts Genius",
       "folder": "Return Of The Martial Arts Genius",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "b6d45830-a43a-44bc-8bac-23d426938651",
-      "cover": "https://cdn.shinigami.gg/assets/cover/7a745e55edc7.jpeg",
+      "cover": "api/Komik1/Return Of The Martial Arts Genius/Kode/cover.jpg",
       "total_chapters": 120,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -31235,20 +31266,26 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "wuxia"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Wuxia"
+      ],
+      "slug": "return-of-the-martial-arts-genius",
+      "source_url": "https://s1.shinigami.mx/series/b6d45830-a43a-44bc-8bac-23d426938651",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:47:14Z",
+      "cover_url": "api/Komik1/Return Of The Martial Arts Genius/Kode/cover.jpg",
+      "description": "Tidak peduli Seberapa keras aku berlatih pedang Aku tidak berbakat dan Menjadi aib bagi keluargaku dan aku tidak pernah bisa mencapai apa pun Pada akhirnya aku mati begitu saja disaat bencana alam terbesar terjadi aku pikir aku telah mati n"
     },
     {
       "title": "Tyrant of the Otherworld My Shadow Can Evolve Infinitely",
       "folder": "Tyrant of the Otherworld My Shadow Can Evolve Infinitely",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "506e7ee5-e93c-488f-9ef5-cd711476217b",
-      "cover": "https://cdn.shinigami.gg/assets/image/effddea0-a476-457f-8653-4340fa3b3173.jpg",
+      "cover": "api/Komik1/Tyrant of the Otherworld My Shadow Can Evolve Infinitely/Kode/cover.jpg",
       "total_chapters": 120,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -31258,10 +31295,16 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Shounen"
+      ],
+      "slug": "tyrant-of-the-otherworld-my-shadow-can-evolve-infinitely",
+      "source_url": "https://s1.shinigami.mx/series/506e7ee5-e93c-488f-9ef5-cd711476217b",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:47:31Z",
+      "cover_url": "api/Komik1/Tyrant of the Otherworld My Shadow Can Evolve Infinitely/Kode/cover.jpg",
+      "description": "In the year 2035, rifts to alien realms tore through the world’s defenses. Swarms of insectoids and beastkin ravaged the land, and humanity struggled to survive through the strength of “Evolvers.” Li Yi was betrayed by his teammates during "
     },
     {
       "title": "Castle",
@@ -31323,9 +31366,9 @@
     {
       "title": "Stuck In The Tower",
       "folder": "Stuck In The Tower",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "5b11a994-e5dc-4c60-9cab-5ce4cc48bcbd",
-      "cover": "https://cdn.shinigami.gg/assets/cover/dd93da0b8f4d.jpeg",
+      "cover": "api/komik/Stuck In The Tower/Label/cover.jpg",
       "total_chapters": 119,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -31334,19 +31377,26 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "stuck-in-the-tower",
+      "source_url": "https://s1.shinigami.mx/series/5b11a994-e5dc-4c60-9cab-5ce4cc48bcbd",
+      "status": "Ongoing",
+      "latest_chapter": 119,
+      "updated_at": "2026-12-26T13:47:49Z",
+      "cover_url": "api/komik/Stuck In The Tower/Label/cover.jpg",
+      "description": "Sebuah dunia di mana Gate terbuka dan monster didalamnya Hyunsoo sangat ingin memasuki Tower dan Menjadi Hunter Namun pada kenyataannya ia malah menjadi porter dan tameng daging dari Hunter Kelas E Dia dimanfaatkan oleh para Hunter ini samp"
     },
     {
       "title": "The 31st Piece Turns the Tables",
       "folder": "The 31st Piece Turns the Tables",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "441b4cfe-62fc-4ce4-a8e7-4329235fdb76",
-      "cover": "https://cdn.shinigami.gg/assets/cover/bee543c7e4bf.webp",
+      "cover": "api/Komik1/The 31st Piece Turns the Tables/Kode/cover.jpg",
       "total_chapters": 119,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -31355,14 +31405,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "shounen",
-        "isekai"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen",
+        "Isekai"
       ],
-      "latest_chapter": 119
+      "latest_chapter": 119,
+      "slug": "the-31st-piece-turns-the-tables",
+      "source_url": "https://s1.shinigami.mx/series/441b4cfe-62fc-4ce4-a8e7-4329235fdb76",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T13:48:08Z",
+      "cover_url": "api/Komik1/The 31st Piece Turns the Tables/Kode/cover.jpg",
+      "description": "The 31st Piece Turns the Tables Dari studio yang mengerjakan Hyper Luck dan Demon Prince Goes to the Academy THE 31ST PIECE TURNS THE TABLES Sejak dia masih kecil Kang Seol memiliki mimpi yang aneh setiap malam Dalam mimpinya dia adalah seo"
     },
     {
       "title": "Storm Inn",
@@ -31439,9 +31495,9 @@
     {
       "title": "The Omni Guardian",
       "folder": "The Omni Guardian",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "b95342cd-32a7-4d3d-9cc3-9b923dd764f7",
-      "cover": "https://cdn.shinigami.gg/assets/image/3c6be40e-f428-4c58-b1f4-7b27e70833c0.jpg",
+      "cover": "api/komik/The Omni Guardian/Label/cover.jpg",
       "total_chapters": 118,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -31450,15 +31506,22 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "seinen",
-        "horror",
-        "supernatural",
-        "mystery"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Seinen",
+        "Horror",
+        "Supernatural",
+        "Mystery"
+      ],
+      "slug": "the-omni-guardian",
+      "source_url": "https://s1.shinigami.mx/series/b95342cd-32a7-4d3d-9cc3-9b923dd764f7",
+      "status": "Ongoing",
+      "latest_chapter": 118,
+      "updated_at": "2026-12-26T13:48:45Z",
+      "cover_url": "api/komik/The Omni Guardian/Label/cover.jpg",
+      "description": "“Kekacauan” dan “Bencana” menyerang dunia manusia. Di tengah zaman kegelapan, Shen Ye terlempar ke dimensi lain dan menemukan kekuatan misterius!"
     },
     {
       "manga_id": "ffe2c617-2088-40fa-b91b-2777b2c0f9ff",
@@ -31467,16 +31530,31 @@
       "cover": "api/komik/Invincible at the Start/Label/cover.jpg",
       "country_id": "CN",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Shounen",
+        "Isekai",
+        "Wuxia"
       ],
       "rating": "8.8",
       "total_chapters": 117,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manhua"
+      "kind": "Manhua",
+      "slug": "invincible-at-the-start",
+      "source_url": "https://s1.shinigami.mx/series/ffe2c617-2088-40fa-b91b-2777b2c0f9ff",
+      "status": "Ongoing",
+      "latest_chapter": 118,
+      "updated_at": "2026-12-26T13:49:17Z",
+      "cover_url": "api/komik/Invincible at the Start/Label/cover.jpg",
+      "description": "Ding tuan rumah telah membuka bidang yang tak terkalahkan Selama tuan rumah tidak terkalahkan di lapangan Sebagai seorang kutu buku Chen Changan melakukan perjalanan melalui dunia fantasi menghadapi monster dan hantu yang tak terhitung juml"
     },
     {
       "manga_id": "14af3339-8ec1-46e8-9d81-c962674c4aa6",
@@ -31565,7 +31643,7 @@
     {
       "title": "If I Don’t Die Soon, I Will Rule The Demon Realm",
       "folder": "If I Don’t Die Soon, I Will Rule The Demon Realm",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "ad121a30-678e-4df5-b71c-b6ea63d80921",
       "cover": "api/komik/If I Don’t Die Soon, I Will Rule The Demon Realm/Label/cover.jpg",
       "total_chapters": 117,
@@ -31576,13 +31654,20 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "shounen"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Shounen"
+      ],
+      "slug": "if-i-dont-die-soon-i-will-rule-the-demon-realm",
+      "source_url": "https://s1.shinigami.mx/series/ad121a30-678e-4df5-b71c-b6ea63d80921",
+      "status": "Ongoing",
+      "latest_chapter": 116,
+      "updated_at": "2026-12-26T13:49:00Z",
+      "cover_url": "api/komik/If I Don’t Die Soon, I Will Rule The Demon Realm/Label/cover.jpg",
+      "description": "Ye Ning memperoleh “jari emas” melalui perjalanan, dan selama dia masih hidup, dia akan menjadi tak terkalahkan. Jadi dia mulai bertindak gila. Tapi… Permaisuri Da Zhou: “Ketika aku melihat kehidupan Ye Ning, jika dia mati, aku akan hidup s"
     },
     {
       "title": "Steel-Eating Player",
@@ -52401,5 +52486,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T13:46:25Z"
+  "updated_at": "2026-12-26T13:49:28Z"
 }
