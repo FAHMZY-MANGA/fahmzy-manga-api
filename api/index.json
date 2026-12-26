@@ -20456,7 +20456,7 @@
       "folder": "I Regressed, but the World didn’t End",
       "source": "shinigami",
       "manga_id": "eaf2fda4-8130-4597-891e-0ebc9570e01a",
-      "cover": "https://cdn.shinigami.gg/assets/image/98c0d150-d642-4d5f-a3c5-3be777dea273.jpg",
+      "cover": "api/komik/I Regressed, but the World didn’t End/Kode/cover.jpg",
       "total_chapters": 63,
       "base": "komik",
       "bucket": "komik",
@@ -20465,14 +20465,19 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "drama"
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
       ],
       "latest_chapter": 63,
-      "updated_at": "2026-12-26T05:07:12Z"
+      "updated_at": "2026-12-26T14:52:01Z",
+      "slug": "i-regressed-but-the-world-didnt-end",
+      "source_url": "https://s1.shinigami.mx/series/eaf2fda4-8130-4597-891e-0ebc9570e01a",
+      "status": "Ongoing",
+      "cover_url": "api/komik/I Regressed, but the World didn’t End/Kode/cover.jpg",
+      "description": "Lee Do-hyeok kembali ke masa lalu untuk menyelamatkan dunia. Ia disuruh mempersiapkan diri sebaik mungkin.  Namun… dunia tidak kiamat. Kini yang tersisa bagi Do-hyeok hanyalah segunung utang.  “Aku akan membayarmu gaji, jadi bantu aku denga"
     },
     {
       "manga_id": "977280a5-eb42-474f-86f3-e63e07e468f6",
@@ -23115,20 +23120,29 @@
       "manga_id": "370e56ca-2bc3-49f5-a435-6363866c27fd",
       "title": "The Youngest Hides Way Too Much",
       "folder": "The Youngest Hides Way Too Much",
-      "cover": "https://cdn.shinigami.gg/assets/cover/banner_1770841220975_kc7ieq.webp",
+      "cover": "api/komik/The Youngest Hides Way Too Much/Label/cover.jpg",
       "country_id": "KR",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Fantasy",
+        "Isekai",
+        "Shoujo"
       ],
       "rating": "8.8",
       "total_chapters": 62,
-      "source": "Komik1",
-      "updated_at": "2026-12-23T07:53:20Z",
+      "source": "shinigami",
+      "updated_at": "2026-12-26T14:53:21Z",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manhwa"
+      "kind": "Manhwa",
+      "slug": "the-youngest-hides-way-too-much",
+      "source_url": "https://s1.shinigami.mx/series/370e56ca-2bc3-49f5-a435-6363866c27fd",
+      "status": "Ongoing",
+      "latest_chapter": 62,
+      "cover_url": "api/komik/The Youngest Hides Way Too Much/Label/cover.jpg",
+      "description": "Aku hidup sengsara di medan perang sebagai prajurit anak penyihir, sampai suatu hari ingatan kehidupan sebelumnya tiba-tiba balik. Dan parahnya lagi— ternyata dunia ini adalah novel 〈Sword on the Mount〉. Serius deh, kenapa harus masuk ke no"
     },
     {
       "title": "The Sword Saint Reincarnated Into A Noble Mage Family",
@@ -39897,9 +39911,9 @@
     {
       "title": "Tang Clan Legend",
       "folder": "Tang Clan Legend",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "4e829a65-d177-4033-a6f8-42f0a45bf505",
-      "cover": "https://cdn.shinigami.gg/assets/image/84cc35e9-475e-462b-97ff-e4faa4c58728.jpg",
+      "cover": "api/Komik1/Tang Clan Legend/Kode/cover.jpg",
       "total_chapters": 64,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -39908,14 +39922,20 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "historical"
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Historical"
       ],
-      "latest_chapter": 64
+      "latest_chapter": 64,
+      "slug": "tang-clan-legend",
+      "source_url": "https://s1.shinigami.mx/series/4e829a65-d177-4033-a6f8-42f0a45bf505",
+      "status": "Ongoing",
+      "updated_at": "2026-12-26T14:51:34Z",
+      "cover_url": "api/Komik1/Tang Clan Legend/Kode/cover.jpg",
+      "description": "Tang Mujin, seorang tabib muda dari Klinik Keluarga Tang di Sichuan, mengalami mimpi aneh… satu di mana dia menjadi pandai besi legendaris Ou Yezi dan naik ke surga."
     },
     {
       "title": "The Supreme Demon Swordmaster",
@@ -39951,9 +39971,9 @@
     {
       "title": "There Are No Bad Heroes In This World",
       "folder": "There Are No Bad Heroes In This World",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "a25378b5-a992-42f0-b975-3ffca26c41b5",
-      "cover": "https://cdn.shinigami.gg/assets/image/7b7546f6-ce83-4ba8-ad90-413e940c8a53.jpg",
+      "cover": "api/komik/There Are No Bad Heroes In This World/Label/cover.jpg",
       "total_chapters": 64,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -39962,36 +39982,55 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "fantasy",
-        "supernatural",
-        "isekai"
-      ]
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural",
+        "Isekai"
+      ],
+      "slug": "there-are-no-bad-heroes-in-this-world",
+      "source_url": "https://s1.shinigami.mx/series/a25378b5-a992-42f0-b975-3ffca26c41b5",
+      "status": "Ongoing",
+      "latest_chapter": 64,
+      "updated_at": "2026-12-26T14:51:48Z",
+      "cover_url": "api/komik/There Are No Bad Heroes In This World/Label/cover.jpg",
+      "description": "Seorang pria yang pernah menjadi petarung terkuat di dunia juara kelas berat dari liga pertarungan terbesar Choi Hyunseok memulai hidup baru sebagai pahlawan di dunia lain setelah kematiannya Seorang pahlawan yang memiliki segalanyakekayaan"
     },
     {
       "manga_id": "9ca99b94-0852-444a-916b-3e06d97ca0d3",
       "title": "Yuusha Party wo Oida Sareta Kiyou Binbou",
       "folder": "Yuusha Party wo Oida Sareta Kiyou Binbou",
-      "cover": "https://cdn.shinigami.gg/assets/cover/d11589ce3329.jpeg",
+      "cover": "api/komik/Yuusha Party wo Oida Sareta Kiyou Binbou/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Romance",
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Shounen"
       ],
       "rating": "8.8",
       "total_chapters": 63,
-      "source": "Komik1",
+      "source": "shinigami",
       "base": "Komik1",
       "bucket": "Komik1",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "yuusha-party-wo-oida-sareta-kiyou-binbou",
+      "source_url": "https://s1.shinigami.mx/series/9ca99b94-0852-444a-916b-3e06d97ca0d3",
+      "status": "Ongoing",
+      "latest_chapter": 64,
+      "updated_at": "2026-12-26T14:52:43Z",
+      "cover_url": "api/komik/Yuusha Party wo Oida Sareta Kiyou Binbou/Label/cover.jpg",
+      "description": "Orn tibatiba diusir dari party pahlawan oleh temannya sendiri Selain itu dia juga dianggap tidak kompeten oleh rekanrekannya sendiri Karena tekanan yang kuat Orn tidak punya pilihan lain selain keluar dari party itu Pada akhirnya dia memula"
     },
     {
       "title": "King Of Violence",
       "folder": "King Of Violence",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "6592d419-fa6e-432a-9d5f-aab1ca71ee4a",
       "cover": "api/komik/King Of Violence/Label/cover.jpg",
       "total_chapters": 63,
@@ -40002,12 +40041,19 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "martial arts",
-        "drama",
-        "seinen",
-        "school life"
-      ]
+        "Action",
+        "Martial Arts",
+        "Drama",
+        "Seinen",
+        "School Life"
+      ],
+      "slug": "king-of-violence",
+      "source_url": "https://s1.shinigami.mx/series/6592d419-fa6e-432a-9d5f-aab1ca71ee4a",
+      "status": "Ongoing",
+      "latest_chapter": 63,
+      "updated_at": "2026-12-26T14:52:17Z",
+      "cover_url": "api/komik/King Of Violence/Label/cover.jpg",
+      "description": "Oleh studio yang membawakan Return of the Mount Hua Sect Lee Gilsoo berpindah sekolah untuk menghindari bullying organisasi yang seperti neraka Di sekolah yang baru tidak ada pembully maupun bullying tapi ada kekerasan di sekolah Dunia yang"
     },
     {
       "title": "Roguish Guard In A Medieval Fantasy",
@@ -40042,9 +40088,9 @@
     {
       "title": "The Art Student Who Lived Twice",
       "folder": "The Art Student Who Lived Twice",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "2a1de19c-b133-4bc5-866c-32e06a1e1650",
-      "cover": "https://cdn.shinigami.gg/assets/image/51dc6089-8b96-48d0-b2ff-709f8958a198.jpg",
+      "cover": "api/komik/The Art Student Who Lived Twice/Label/cover.jpg",
       "total_chapters": 63,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -40053,9 +40099,16 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "drama",
-        "school life"
-      ]
+        "Drama",
+        "School Life"
+      ],
+      "slug": "the-art-student-who-lived-twice",
+      "source_url": "https://s1.shinigami.mx/series/2a1de19c-b133-4bc5-866c-32e06a1e1650",
+      "status": "Ongoing",
+      "latest_chapter": 63,
+      "updated_at": "2026-12-26T14:52:30Z",
+      "cover_url": "api/komik/The Art Student Who Lived Twice/Label/cover.jpg",
+      "description": "Lee Jaeha bermimpi untuk menjadi seorang desainer yang sukses namun ketika semua hal mulai terlihat baik ia dituduh melakukan plagiarisme dan dunianya seketika runtuh andai saja aku bisa memulai lagi dari awal seperti dalam komikkomik itu D"
     },
     {
       "title": "The Black-Haired American Grand Marshal",
@@ -40325,7 +40378,7 @@
     {
       "title": "Kowloon Saroka",
       "folder": "Kowloon Saroka",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "32a1e501-015e-4c4d-8d81-c477a7186d9c",
       "cover": "api/komik/Kowloon Saroka/Label/cover.jpg",
       "total_chapters": 62,
@@ -40336,18 +40389,25 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "drama",
-        "seinen",
-        "crime"
-      ]
+        "Action",
+        "Drama",
+        "Seinen",
+        "Crime"
+      ],
+      "slug": "kowloon-saroka",
+      "source_url": "https://s1.shinigami.mx/series/32a1e501-015e-4c4d-8d81-c477a7186d9c",
+      "status": "Ongoing",
+      "latest_chapter": 62,
+      "updated_at": "2026-12-26T14:52:56Z",
+      "cover_url": "api/komik/Kowloon Saroka/Label/cover.jpg",
+      "description": "Cerita Actionnya Saroka Seo JinTae Seo Jintae yang diselamatkan oleh seorang pria di akhir hidupnya kini menjadi seorang Killer Ketika mencari keberadaan adik perempuannya yang terpisah ketika mereka masih kecil dia menemukan bahwa adiknya "
     },
     {
       "title": "Raising the Princess to Overcome Death",
       "folder": "Raising the Princess to Overcome Death",
-      "source": "Komik1",
+      "source": "shinigami",
       "manga_id": "058979d6-d6b8-450c-8006-44287743dbd0",
-      "cover": "https://cdn.shinigami.gg/assets/cover/9e0e57e861b8.jpeg",
+      "cover": "api/komik/Raising the Princess to Overcome Death/Label/cover.jpg",
       "total_chapters": 62,
       "base": "Komik1",
       "bucket": "Komik1",
@@ -40356,14 +40416,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "seinen",
-        "tragedy",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Seinen",
+        "Tragedy",
+        "Isekai"
+      ],
+      "slug": "raising-the-princess-to-overcome-death",
+      "source_url": "https://s1.shinigami.mx/series/058979d6-d6b8-450c-8006-44287743dbd0",
+      "status": "Ongoing",
+      "latest_chapter": 62,
+      "updated_at": "2026-12-26T14:53:09Z",
+      "cover_url": "api/komik/Raising the Princess to Overcome Death/Label/cover.jpg",
+      "description": "Kandidat ujian pelayanan publik jangka panjang Minseo mendapati dirinya terperangkap dalam game Raising Lena saat ia mencoba melarikan diri dari kenyataan yang suram Dalam game tersebut Minseo menjadi karakter bernama Leo dan dia harus menj"
     },
     {
       "manga_id": "51553cec-af3a-4238-a802-5c0dda995d68",
@@ -40390,16 +40457,32 @@
       "cover": "api/komik/Jujutsu Kaisen/Label/cover.jpg",
       "country_id": "JP",
       "genres": [
-        "thriller",
-        "romance"
+        "Comedy",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Horror",
+        "School Life",
+        "Supernatural",
+        "Tragedy",
+        "Mystery",
+        "Thriller"
       ],
       "rating": "9",
       "total_chapters": 61,
-      "source": "komik",
+      "source": "shinigami",
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "kode",
-      "kind": "Manga"
+      "kind": "Manga",
+      "slug": "jujutsu-kaisen",
+      "source_url": "https://s1.shinigami.mx/series/b06a5d18-a991-4867-8af8-eae43a9312ba",
+      "status": "Ongoing",
+      "latest_chapter": 271,
+      "updated_at": "2026-12-26T14:53:33Z",
+      "cover_url": "api/komik/Jujutsu Kaisen/Label/cover.jpg",
+      "description": "Yuuji adalah seorang jenius di jalur dan lapangan Tapi dia memiliki minat nol dia senang sebagai clam di Klub Penelitian Ilmu Ghaib Meskipun Dia di Klub hanya untuk Iseng Halhal menjadi serius ketika semangat nyata muncul di sekolah Hidup a"
     },
     {
       "title": "A Mercenary’s Rebirth Among Nobles",
@@ -53874,5 +53957,5 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T14:51:21Z"
+  "updated_at": "2026-12-26T14:53:43Z"
 }
