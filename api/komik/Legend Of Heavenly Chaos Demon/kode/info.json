@@ -2,11 +2,11 @@
   "manga_id": "4b42395f-8cb2-4e42-bddd-662f4d6683bd",
   "title": "Legend Of Heavenly Chaos Demon",
   "folder": "Legend Of Heavenly Chaos Demon",
-  "cover": "api/komik/Legend Of Heavenly Chaos Demon/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795922377257_kwbw05.jpg",
   "country_id": "KR",
   "rating": "9.4",
   "description": "Dari studio yang banyak membawakan komik favorit kalian REDICE dan penulis yang membawakan Nano Machine dan Absolute Sword Sense Jeong sang Slaughtering Scythe Demon merasakan kesenangan dalam membunuh orang lain Dia kebetulan terlihat seperti Mok Gyeongwoon Tuan Muda Ketiga dari Mok Sword Manor Kalau kau ingin berpurapura menjadi diriku dan menjalani hidupku aku akan mengeluarkanmu dari penjara ini Apa kau sungguh akan memberikan aku kesempatan itu Ahhh Dia membunuh Tuan Muda Ketiga dan menjalani hidupnya berpurapura menjad dirinya Apakah Mok Gyeongwoon yang palsu akan bertahan di kehidupan ini Sang pembunuh berantai memulai hidupnya sebagai Tuan Muda Ketiga dari Mok Sword Manor yang hebat INPO Legend Of Heavenly Chaos Demon terjadi 800 Tahun lalu sebelum Cheon Yeo Woon Nano Machine Dan Soh Woonhwi Absolute Sword Sense terjadi 1000 Tahun lalu sebelum Cheon Yeo Woon Nano Machine",
-  "total_chapters": 130,
+  "total_chapters": 132,
   "chapters": [
     {
       "chapter_id": "29b9c8fc-ab4f-4fde-87af-49b58aa964d6",
@@ -917,6 +917,22 @@
       "label": "Chapter 128",
       "folder": "cp128",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "2e83e8a1-4f10-4441-aeb5-23c541b93e4a",
+      "chapter_number": 129,
+      "label": "Chapter 129",
+      "folder": "cp129",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "56554f1c-d275-4084-ac2f-d3e213e2791e",
+      "chapter_number": 130,
+      "label": "Chapter 130",
+      "folder": "cp130",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T10:49:49Z"
 }
