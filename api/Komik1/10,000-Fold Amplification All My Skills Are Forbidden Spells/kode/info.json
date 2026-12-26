@@ -107,8 +107,24 @@
       "label": "Chapter 15",
       "folder": "cp15",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "1924dcf9-98ab-4f55-a83f-e27bb1132226",
+      "chapter_number": 16,
+      "label": "Chapter 16",
+      "folder": "cp16",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b4d3d0db-c842-445a-8163-1f62c8680261",
+      "chapter_number": 17,
+      "label": "Chapter 17",
+      "folder": "cp17",
+      "total_pages": 0
     }
   ],
-  "total_chapters": 15,
-  "updated_at": "2026-12-19T09:13:22Z"
+  "total_chapters": 17,
+  "updated_at": "2026-12-26T21:26:46Z",
+  "source": "shinigami",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795491729750_yqq9pn.webp"
 }
