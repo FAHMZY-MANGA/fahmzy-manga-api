@@ -3,7 +3,7 @@
   "manga_id": "",
   "source": "komiknesia",
   "source_url": "https://komiknesia.web.id/manga/sumisaka-san-mousouchu/",
-  "cover": "https://komiknesia.web.id/wp-content/uploads/2026/12/cover-28503-1798212672.webp",
+  "cover": "api/Komik1/Sumisaka-san Mousouchu!/Kode/cover.jpg",
   "chapters": [
     {
       "chapter_id": "https://komiknesia.web.id/sumisaka-san-mousouchu-chapter-1/",
@@ -60,25 +60,36 @@
       "total_pages": 15
     },
     {
-      "chapter_id": "https://komiknesia.web.id/sumisaka-san-mousouchu-chapter-7/",
-      "chapter_url": "https://komiknesia.web.id/sumisaka-san-mousouchu-chapter-7/",
       "chapter_number": 7,
       "label": "Chapter 7",
       "folder": "cp7",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/sumisaka-san-mousouchu-chapter-7/",
+      "date": "Desember 22, 2026"
     },
     {
-      "chapter_id": "https://komiknesia.web.id/sumisaka-san-mousouchu-chapter-8/",
-      "chapter_url": "https://komiknesia.web.id/sumisaka-san-mousouchu-chapter-8/",
       "chapter_number": 8,
       "label": "Chapter 8",
       "folder": "cp8",
-      "source": "komiknesia",
-      "total_pages": 0
+      "chapter_url": "https://komiknesia.web.id/sumisaka-san-mousouchu-chapter-8/",
+      "date": "Desember 25, 2026"
     }
   ],
   "total_chapters": 8,
-  "updated_at": "2026-12-25T21:08:09Z",
-  "folder": "Sumisaka-san Mousouchu!"
+  "updated_at": "2026-12-26T09:00:43Z",
+  "folder": "Sumisaka-san Mousouchu!",
+  "slug": "sumisaka-san-mousouchu",
+  "bucket": "Komik1",
+  "base": "Komik1",
+  "kode_dir": "Kode",
+  "kind": "Manga",
+  "status": "Ongoing",
+  "genres": [
+    "Comedy",
+    "Romance",
+    "Shounen",
+    "Slice Of Life"
+  ],
+  "description": "Sumisaka adalah seorang gadis yang memiliki imajinasi sangat aktif. Dalam kesehariannya, hal-hal sederhana dapat berkembang menjadi berbagai skenario kocak dan dramatis di dalam pikirannya. Ia kerap membayangkan situasi romantis, percakapan ideal, hingga kemungkinan-kemungkinan absurd yang sebenarnya jauh dari kenyataan.",
+  "synopsis": "Sumisaka adalah seorang gadis yang memiliki imajinasi sangat aktif. Dalam kesehariannya, hal-hal sederhana dapat berkembang menjadi berbagai skenario kocak dan dramatis di dalam pikirannya. Ia kerap membayangkan situasi romantis, percakapan ideal, hingga kemungkinan-kemungkinan absurd yang sebenarnya jauh dari kenyataan.",
+  "cover_url": "api/Komik1/Sumisaka-san Mousouchu!/Kode/cover.jpg"
 }
