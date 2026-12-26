@@ -1,19 +1,7 @@
 {
-  "manga_id": "082813df-a431-4b76-8dc6-78897e5104e8",
   "title": "The Cold-Blooded Warrior",
   "folder": "The Cold-Blooded Warrior",
-  "cover": "https://assets.shngm.id/thumbnail/image/fa791e3f-fca7-4448-a2d6-160f9c5199b4.jpg",
-  "country_id": "KR",
-  "genres": [
-    "comedy",
-    "action",
-    "adventure",
-    "fantasy",
-    "seinen"
-  ],
-  "rating": "8.5",
-  "description": "[Oleh Redice Studio, yang mengerjakan <Solo Leveling>, <Omniscient Reader's Viewpoint>, <Revenge of the Iron-Blooded Sword Hound>, dan masih banyak lagi!] Han Jaewoo adalah seorang pemain yang sangat serius di game terkenal dunia \"Savior of Humanity.\" Dulu pemain hardcore, kini tenggelam dalam utang di kamar sempitnya. Pertarungan yang telah lama ia nantikan melawan raja iblis berakhir dengan kegagalan tak terduga. Para penagih utang semakin mendekat... dan yang tersisa hanyalah keputusasaan dan tekad keras kepalanya. Saat itulah Aquila, sang administrator, muncul dengan sebuah tawaran: \"Apakah kau tidak ingin melihatnya? Ending bahagia sejati dari game ini...\" Dengan hadiah sebesar 25 juta dolar dan jalan menuju ending sejati yang akhirnya terbuka, dia pun menerimanya. Namun, ada satu masalah: Dia dikirim kembali ke dalam dunia game dengan semua statistiknya dikurangi hingga titik terendah. \"Terima kasih atas 'realismenya', Aquila... Persetan. Aku akan menyelesaikan game sialan ini!\"",
-  "total_chapters": 47,
+  "manga_id": "082813df-a431-4b76-8dc6-78897e5104e8",
   "chapters": [
     {
       "chapter_id": "403814a0-8fb3-47c8-9916-ef9c0c63c01a",
@@ -344,5 +332,8 @@
       "folder": "cp47",
       "total_pages": 0
     }
-  ]
+  ],
+  "total_chapters": 47,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
