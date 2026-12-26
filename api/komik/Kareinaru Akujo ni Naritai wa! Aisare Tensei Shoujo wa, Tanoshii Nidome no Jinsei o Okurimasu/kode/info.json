@@ -1,12 +1,17 @@
 {
   "manga_id": "kareinaru-akujo-ni-naritai-wa-aisare-tensei-shoujo-wa-tanoshii-nidome-no-jinsei-o-okurimasu",
-  "title": "Kareinaru Akujo ni Naritai wa!: Aisare Tensei Shoujo wa, Tanoshii Nidome no Jinsei o Okurimasu",
+  "title": "Kareinaru Akujo ni Naritai wa! Aisare Tensei Shoujo wa, Tanoshii Nidome no Jinsei o Okurimasu",
   "folder": "Kareinaru Akujo ni Naritai wa! Aisare Tensei Shoujo wa, Tanoshii Nidome no Jinsei o Okurimasu",
-  "cover": "api/komik/Kareinaru Akujo ni Naritai wa! Aisare Tensei Shoujo wa, Tanoshii Nidome no Jinsei o Okurimasu/Label/cover.jpg",
+  "cover": "api/komik/Kareinaru Akujo ni Naritai wa! Aisare Tensei Shoujo wa, Tanoshii Nidome no Jinsei o Okurimasu/kode/cover.jpg",
   "country_id": "JP",
-  "genres": [],
+  "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Shoujo"
+  ],
   "rating": "8.5",
-  "description": "Baca Kareinaru Akujo ni Naritai wa!: Aisare Tensei Shoujo wa, Tanoshii Nidome no Jinsei o Okurimasu bahasa Indonesia di FAHMZY.",
+  "description": "Cerita ini mengikuti kehidupan seorang gadis yang bereinkarnasi ke dunia baru dengan memori masa lalunya. Setelah bereinkarnasi sebagai wanita yang dikenal dengan sikapnya yang jahat namun anggun, ia bertekad menjalani hidup kedua dengan cara yang berbeda dan lebih bahagia dari sebelumnya. Di dunia barunya, ia menemukan banyak hal yang sebelumnya tidak pernah ia rasakan, termasuk cinta dan persahabatan yang tulus.",
   "total_chapters": 14,
   "chapters": [
     {
@@ -110,5 +115,15 @@
   ],
   "sinopsis": "Baca Kareinaru Akujo ni Naritai wa!: Aisare Tensei Shoujo wa, Tanoshii Nidome no Jinsei o Okurimasu bahasa Indonesia di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manga"
+  "type": "Manga",
+  "slug": "kareinaru-akujo-ni-naritai-wa-aisare-tensei-shoujo-wa-tanoshii-nidome-no-jinsei-o-okurimasu",
+  "source": "komiknesia",
+  "source_url": "https://komiknesia.web.id/manga/kareinaru-akujo-ni-naritai-wa-aisare-tensei-shoujo-wa-tanoshii-nidome-no-jinsei-o-okurimasu/",
+  "bucket": "komik",
+  "base": "komik",
+  "kode_dir": "kode",
+  "kind": "Manga",
+  "synopsis": "Cerita ini mengikuti kehidupan seorang gadis yang bereinkarnasi ke dunia baru dengan memori masa lalunya. Setelah bereinkarnasi sebagai wanita yang dikenal dengan sikapnya yang jahat namun anggun, ia bertekad menjalani hidup kedua dengan cara yang berbeda dan lebih bahagia dari sebelumnya. Di dunia barunya, ia menemukan banyak hal yang sebelumnya tidak pernah ia rasakan, termasuk cinta dan persahabatan yang tulus.",
+  "updated_at": "2026-12-26T09:04:20Z",
+  "cover_url": "api/komik/Kareinaru Akujo ni Naritai wa! Aisare Tensei Shoujo wa, Tanoshii Nidome no Jinsei o Okurimasu/kode/cover.jpg"
 }
