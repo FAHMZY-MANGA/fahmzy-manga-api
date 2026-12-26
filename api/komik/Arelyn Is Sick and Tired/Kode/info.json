@@ -1,6 +1,6 @@
 {
   "title": "Arelyn Is Sick and Tired",
-  "cover": "api/komik/Arelyn Is Sick and Tired/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1785599075495_50xntc.jpg",
   "sinopsis": "Baca Arelyn Is Sick and Tired terbaru di FAHMZY.",
   "status": "Ongoing",
   "type": "Manhwa",
@@ -633,7 +633,37 @@
       "label": "Chapter 88",
       "folder": "cp88",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "4616cd58-1143-4ef8-9840-fccfe36274d0",
+      "chapter_number": 89,
+      "label": "Chapter 89",
+      "folder": "cp89",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "9be853b6-7d82-436c-8e45-9b530c61fb02",
+      "chapter_number": 90,
+      "label": "Chapter 90",
+      "folder": "cp90",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1976f425-7655-4d42-919f-71adc62e11e7",
+      "chapter_number": 91,
+      "label": "Chapter 91",
+      "folder": "cp91",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "36ec996c-efcc-4c55-9978-9a0f75e38100",
+      "chapter_number": 92,
+      "label": "Chapter 92",
+      "folder": "cp92",
+      "total_pages": 0
     }
   ],
-  "total_chapters": 89
+  "total_chapters": 93,
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
