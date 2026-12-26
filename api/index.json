@@ -8175,57 +8175,119 @@
     {
       "title": "Osoraku Kanojo wa Ore no Aniki wo Neratteru",
       "folder": "Osoraku Kanojo wa Ore no Aniki wo Neratteru",
-      "cover": "https://img.mangaku.top/upload5/osoraku-kanojo-wa-ore-no-aniki-wo-n/41.5/2026-12-16/1.webp",
-      "total_chapters": 41,
-      "source": "komiknesia.web.id",
-      "updated_at": "2026-12-17T17:35:29Z",
+      "cover": "api/komik/Osoraku Kanojo wa Ore no Aniki wo Neratteru/kode/cover.jpg",
+      "total_chapters": 79,
+      "source": "komiknesia",
+      "updated_at": "2026-12-26T09:11:48Z",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/osoraku-kanojo-wa-ore-no-aniki-wo-neratteru/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "School Life",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/komik/Osoraku Kanojo wa Ore no Aniki wo Neratteru/kode/cover.jpg",
+      "description": "Cerita ini berpusat pada hubungan rumit antara seorang pria muda dan pacar kakaknya yang diam-diam menyimpan perasaan. Ketika situasi mulai memanas, konflik dan dilema emosional membuat mereka harus menghadapi batasan antara keluarga dan ci"
     },
     {
       "title": "Yuusha ni Zenbu Ubawareta Ore wa Yuusha no Hahaoya to Party wo Kumimashita!",
       "folder": "Yuusha ni Zenbu Ubawareta Ore wa Yuusha no Hahaoya to Party wo Kumimashita!",
-      "cover": "https://img.mangaku.top/upload5/yuusha-ni-zenbu-ubawareta-ore-wa-yu/40/2026-12-12/1.webp",
-      "total_chapters": 40,
-      "source": "komiknesia.web.id",
-      "updated_at": "2026-12-17T17:35:29Z",
+      "cover": "api/Komik1/Yuusha ni Zenbu Ubawareta Ore wa Yuusha no Hahaoya to Party wo Kumimashita!/kode/cover.jpg",
+      "total_chapters": 43,
+      "source": "komiknesia",
+      "updated_at": "2026-12-26T09:11:24Z",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/yuusha-ni-zenbu-ubawareta-ore-wa-yuusha-no-hahaoya-to-party-wo-kumimashita/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Ecchi",
+        "Fantasy",
+        "Harem",
+        "Isekai",
+        "Mature",
+        "Reincarnation",
+        "Romance",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/Komik1/Yuusha ni Zenbu Ubawareta Ore wa Yuusha no Hahaoya to Party wo Kumimashita!/kode/cover.jpg",
+      "description": "Setelah kehilangan semua kekuatan dan status sebagai pahlawan yang seharusnya dimilikinya, sang protagonis memilih untuk memulai babak baru dalam hidupnya dengan bergabung bersama ibu sang pahlawan serta anggota partai lainnya. Alih-alih be"
     },
     {
       "title": "If the Fairy is Heartless, Then Let her Become a Furnace!",
       "folder": "If the Fairy is Heartless, Then Let her Become a Furnace!",
-      "source": "komik",
-      "cover": "https://images.komiknesia.biz.id/komiku/upload5/if-the-fairy-is-heartless-then-let-/40/2026-12-07/1.webp",
+      "source": "komiknesia",
+      "cover": "api/komik/If the Fairy is Heartless, Then Let her Become a Furnace!/kode/cover.jpg",
       "total_chapters": 40,
-      "updated_at": "2026-12-17T17:35:29Z",
+      "updated_at": "2026-12-26T09:11:00Z",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/if-the-fairy-is-heartless-then-let-her-become-a-furnace/",
+      "kind": "Manhua",
+      "status": "Ongoing",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Martial Arts",
+        "Seinen"
+      ],
+      "cover_url": "api/komik/If the Fairy is Heartless, Then Let her Become a Furnace!/kode/cover.jpg",
+      "description": "Di kota alkimia Aerolith, peri dianggap mesin ajaib yang mampu menelan kegelapan. Elira, peri yang kehilangan hati akibat kutukan kuno, ditangkap untuk dijadikan tungku hidup yang memurnikan eter tercemar. Setiap nyala yang ia bangkitkan me"
     },
     {
       "title": "Tonari no Neko to Koi Shirazu",
       "folder": "Tonari no Neko to Koi Shirazu",
-      "cover": "https://img.mangaku.top/upload5/tonari-no-neko-to-koi-shirazu/39/2026-12-14/1_part1.webp",
-      "total_chapters": 39,
-      "source": "komiknesia.web.id",
-      "updated_at": "2026-12-17T17:35:29Z",
+      "cover": "api/Komik1/Tonari no Neko to Koi Shirazu/kode/cover.jpg",
+      "total_chapters": 42,
+      "source": "komiknesia",
+      "updated_at": "2026-12-26T09:10:45Z",
       "base": "Komik1",
       "bucket": "Komik1",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/tonari-no-neko-to-koi-shirazu/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Romance",
+        "School Life",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/Komik1/Tonari no Neko to Koi Shirazu/kode/cover.jpg",
+      "description": "Cerita ini mengisahkan hubungan unik antara seorang gadis muda dengan tetangganya yang memiliki seekor kucing misterius. Melalui interaksi sehari-hari dengan kucing tersebut, mereka mulai menyadari perasaan yang selama ini tersembunyi dan m"
     },
     {
       "title": "Cool na Megami-sama to Issho ni Sundara, Amayakashi Sugite Ponkotsu ni shite Shimatta Ken ni Tsuite",
       "folder": "Cool na Megami-sama to Issho ni Sundara, Amayakashi Sugite Ponkotsu ni shite Shimatta Ken ni Tsuite",
-      "source": "komik",
-      "cover": "https://images.komiknesia.biz.id/komiku/upload5/cool-na-megami-sama-to-issho-ni-sun/39/2026-12-06/1.webp",
-      "total_chapters": 39,
-      "updated_at": "2026-12-17T17:35:29Z",
+      "source": "komiknesia",
+      "cover": "api/komik/Cool na Megami-sama to Issho ni Sundara, Amayakashi Sugite Ponkotsu ni shite Shimatta Ken ni Tsuite/kode/cover.jpg",
+      "total_chapters": 41,
+      "updated_at": "2026-12-26T09:10:36Z",
       "base": "komik",
       "bucket": "komik",
-      "kode_dir": "kode"
+      "kode_dir": "kode",
+      "source_url": "https://komiknesia.web.id/manga/cool-na-megami-sama-to-issho-ni-sundara-amayakashi-sugite-ponkotsu-ni-shite-shimatta-ken-ni-tsuite/",
+      "kind": "Manga",
+      "status": "Ongoing",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "School Life",
+        "Slice Of Life"
+      ],
+      "cover_url": "api/komik/Cool na Megami-sama to Issho ni Sundara, Amayakashi Sugite Ponkotsu ni shite Shimatta Ken ni Tsuite/kode/cover.jpg",
+      "description": "Komik ini mengisahkan kehidupan seorang pria yang secara tak sengaja tinggal bersama dewi yang sangat memikat dan penyayang. Kehadirannya yang manis dan lemah lembut justru mengubah hari-harinya menjadi penuh dengan kejadian lucu dan kekaca"
     },
     {
       "title": "Futoku no Guild",
@@ -38820,6 +38882,6 @@
     "Komik1",
     "komik2"
   ],
-  "updated_at": "2026-12-26T09:12:04Z",
+  "updated_at": "2026-12-26T09:12:19Z",
   "home_new_highlight": true
 }
