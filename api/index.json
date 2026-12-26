@@ -132,7 +132,7 @@
       "folder": "Ascension From Water Spirit to Deity",
       "source": "shinigami",
       "manga_id": "14371c6c-d6ba-4d6e-a48a-f8feff4bff40",
-      "cover": "https://cdn.shinigami.gg/assets/image/6f85c0fb-3678-4552-b6ba-f7fdedcf2f8b.jpg",
+      "cover": "api/komik/Ascension From Water Spirit to Deity/Kode/cover.jpg",
       "total_chapters": 90,
       "status": "Ongoing",
       "type": "Manhwa",
@@ -141,19 +141,23 @@
       "kode_dir": "Kode",
       "country_id": "CN",
       "rating": "7.5",
-      "kind": "Manhwa",
+      "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "supernatural",
-        "shounen",
-        "isekai"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Supernatural",
+        "Shounen",
+        "Isekai"
       ],
       "latest_chapter": 90,
-      "updated_at": "2026-12-26T17:23:36Z"
+      "updated_at": "2026-12-26T17:47:27Z",
+      "slug": "ascension-from-water-spirit-to-deity",
+      "source_url": "https://s1.shinigami.mx/series/14371c6c-d6ba-4d6e-a48a-f8feff4bff40",
+      "cover_url": "api/komik/Ascension From Water Spirit to Deity/Kode/cover.jpg",
+      "description": "Protagonisnya, Liang Qu, bertransmigrasi ke dunia bernama Da Shun. Ketika dia dijebak dan jatuh ke dalam krisis, dia secara ajaib membangunkan sistem yang disebut “Ze Ding”, dan segalanya berubah! Sang protagonis akan menyatu dengan garis k"
     },
     {
       "title": "The Great Heavenly Demon Sovereign",
@@ -28857,7 +28861,7 @@
       "folder": "Hu Tao Becomes a Surgeon",
       "source": "shinigami",
       "manga_id": "5cf3bd51-2966-4a61-b604-e04424db7a58",
-      "cover": "https://cdn.shinigami.gg/assets/image/f7955a3c-00f7-40c3-bd3c-2bb663418c30.jpg",
+      "cover": "api/komik/Hu Tao Becomes a Surgeon/Kode/cover.jpg",
       "total_chapters": 69,
       "base": "komik",
       "bucket": "komik",
@@ -28866,12 +28870,17 @@
       "rating": "7.5",
       "kind": "Manhwa",
       "genres": [
-        "fantasy",
-        "supernatural",
-        "isekai"
+        "Fantasy",
+        "Supernatural",
+        "Isekai"
       ],
       "latest_chapter": 69,
-      "updated_at": "2026-12-26T10:49:49Z"
+      "updated_at": "2026-12-26T17:48:50Z",
+      "slug": "hu-tao-becomes-a-surgeon",
+      "source_url": "https://s1.shinigami.mx/series/5cf3bd51-2966-4a61-b604-e04424db7a58",
+      "status": "Ongoing",
+      "cover_url": "api/komik/Hu Tao Becomes a Surgeon/Kode/cover.jpg",
+      "description": "Hua Tuo, tabib legendaris dari akhir Dinasti Han, tiba-tiba dirasuki oleh seorang dokter magang dari dunia modern! “Sombong banget.” Hua Tuo, yang dikenal sebagai Dokter Ilahi, ternyata nggak mati di penjara karena kutukan Cao Cao… “Aku… ma"
     },
     {
       "title": "Ochikobore Datta Ani Ga Jitsuha Saikyou Shijou Saikyou No Yuusha Wa Tensei-shi, Gakuen De Mujikaku Ni Musou Suru",
@@ -48588,10 +48597,10 @@
     {
       "title": "Genius Martial Arts Trainer",
       "folder": "Genius Martial Arts Trainer",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "760cf270-e37a-4ab8-9273-7430e716539d",
       "cover": "api/komik/Genius Martial Arts Trainer/Label/cover.jpg",
-      "total_chapters": 139,
+      "total_chapters": 140,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -48599,15 +48608,22 @@
       "rating": "8.4",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "isekai"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "genius-martial-arts-trainer",
+      "source_url": "https://s1.shinigami.mx/series/760cf270-e37a-4ab8-9273-7430e716539d",
+      "status": "Ongoing",
+      "latest_chapter": 140,
+      "updated_at": "2026-12-26T17:45:38Z",
+      "cover_url": "api/komik/Genius Martial Arts Trainer/Label/cover.jpg",
+      "description": "Oleh Studio yang membawakanmu Surviving The Game as a Barbarian dan The Player Hides His Past dan Heavenly Grand Archives Young Master dan masih banyak lagi Selama pandemi besar gym ku mengalami kebangkrutan Saat itu aku berusaha matimatian"
     },
     {
       "title": "She Will Choose Me Tonight",
@@ -50759,10 +50775,10 @@
     {
       "title": "Bad Born Blood",
       "folder": "Bad Born Blood",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "a6f14516-e806-4184-a823-402e6244a8ad",
       "cover": "api/komik/Bad Born Blood/Label/cover.jpg",
-      "total_chapters": 110,
+      "total_chapters": 111,
       "status": "Ongoing",
       "type": "Manhwa",
       "base": "komik",
@@ -50772,20 +50788,26 @@
       "rating": "8.3",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "sci-fi"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "slug": "bad-born-blood",
+      "source_url": "https://s1.shinigami.mx/series/a6f14516-e806-4184-a823-402e6244a8ad",
+      "latest_chapter": 111,
+      "updated_at": "2026-12-26T17:46:06Z",
+      "cover_url": "api/komik/Bad Born Blood/Label/cover.jpg",
+      "description": "Dari Redice Studio yang merngerjakan Solo Leveling and Omniscient Readers Viewpoint and Revenge of the IronBlooded Sword Hound dll Rumah umat manusia bukan lagi Bumi Perjalanan antar bintang sudah menjadi lumrah dan teknologi telah menggant"
     },
     {
       "title": "Beethoven Reborn",
       "folder": "Beethoven Reborn",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "56c16815-e8a7-4f4f-9e59-e47a9b8a3343",
       "cover": "api/komik/Beethoven Reborn/Label/cover.jpg",
-      "total_chapters": 110,
+      "total_chapters": 111,
       "status": "Ongoing",
       "type": "Manhwa",
       "base": "komik",
@@ -50795,14 +50817,20 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "slice of life",
-        "fantasy",
-        "drama",
-        "supernatural",
-        "shounen",
-        "historical"
-      ]
+        "Comedy",
+        "Slice Of Life",
+        "Fantasy",
+        "Drama",
+        "Supernatural",
+        "Shounen",
+        "Historical"
+      ],
+      "slug": "beethoven-reborn",
+      "source_url": "https://s1.shinigami.mx/series/56c16815-e8a7-4f4f-9e59-e47a9b8a3343",
+      "latest_chapter": 110,
+      "updated_at": "2026-12-26T17:46:29Z",
+      "cover_url": "api/komik/Beethoven Reborn/Label/cover.jpg",
+      "description": "Hanya musik yang menopangku dari rasa sakit yang menjengkelkan Andai saja aku bisa mendengarkan musikku dengan telingaku sendiri Bahkan ketika jiwaku sedang hancur sekalipun aku tetap akan berdoa kepada Tuhan dan berdoa lagi Ludwig van Beet"
     },
     {
       "title": "Minus Hand",
@@ -50922,10 +50950,10 @@
     {
       "title": "Bizzare Restaurant",
       "folder": "Bizzare Restaurant",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "6f446eb6-3d13-47f5-876c-a12bbbced870",
       "cover": "api/komik/Bizzare Restaurant/Label/cover.jpg",
-      "total_chapters": 109,
+      "total_chapters": 110,
       "status": "Ongoing",
       "type": "Manhwa",
       "base": "komik",
@@ -50935,12 +50963,18 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "comedy",
-        "action",
-        "fantasy",
-        "drama",
-        "isekai"
-      ]
+        "Comedy",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Isekai"
+      ],
+      "slug": "bizzare-restaurant",
+      "source_url": "https://s1.shinigami.mx/series/6f446eb6-3d13-47f5-876c-a12bbbced870",
+      "latest_chapter": 110,
+      "updated_at": "2026-12-26T17:46:51Z",
+      "cover_url": "api/komik/Bizzare Restaurant/Label/cover.jpg",
+      "description": "Tahu busuk durian era surstromming sudah berakhir pernahkah dengar kemampuan memasak yang sangat buruk hingga bisa mati di tempat saat memakannya tetapi kemampuannya meningkat tera yang masakannya menawarkan rasa terbaik di semua dimensi me"
     },
     {
       "title": "Konjiki no Moji Tsukai",
@@ -51687,10 +51721,10 @@
     {
       "title": "Dao of the Bizarre Immortal",
       "folder": "Dao of the Bizarre Immortal",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "c12165a2-68d9-4132-8200-94c6007b9f8c",
       "cover": "api/komik/Dao of the Bizarre Immortal/Label/cover.jpg",
-      "total_chapters": 102,
+      "total_chapters": 103,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -51698,20 +51732,27 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "martial arts",
-        "drama",
-        "horror",
-        "supernatural",
-        "isekai",
-        "psychological",
-        "historical",
-        "sci-fi",
-        "mystery",
-        "wuxia"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Drama",
+        "Horror",
+        "Supernatural",
+        "Isekai",
+        "Psychological",
+        "Historical",
+        "Sci-Fi",
+        "Mystery",
+        "Wuxia"
+      ],
+      "slug": "dao-of-the-bizarre-immortal",
+      "source_url": "https://s1.shinigami.mx/series/c12165a2-68d9-4132-8200-94c6007b9f8c",
+      "status": "Ongoing",
+      "latest_chapter": 102,
+      "updated_at": "2026-12-26T17:47:13Z",
+      "cover_url": "api/komik/Dao of the Bizarre Immortal/Label/cover.jpg",
+      "description": "Siswa SMA Li Huowang memiliki kemampuan: setiap kali ia menutup matanya, ia memasuki dunia kultivasi yang aneh. Di dunia aneh itu, ia ditangkap oleh seseorang yang memanggilnya “Guru” dan dijadikan obat hidup—kuali manusia yang dapat diubah"
     },
     {
       "title": "Genius Prismatic Mage",
@@ -53753,10 +53794,10 @@
     {
       "title": "Global Beast Tamer I Can See the Path of Evolution",
       "folder": "Global Beast Tamer I Can See the Path of Evolution",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "921ba3d1-7051-4c0f-85ba-a07c1635a3e3",
       "cover": "api/komik/Global Beast Tamer I Can See the Path of Evolution/Label/cover.jpg",
-      "total_chapters": 85,
+      "total_chapters": 86,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -53764,11 +53805,18 @@
       "rating": "7.5",
       "kind": "Manhua",
       "genres": [
-        "action",
-        "fantasy",
-        "drama",
-        "shounen"
-      ]
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "slug": "global-beast-tamer-i-can-see-the-path-of-evolution",
+      "source_url": "https://s1.shinigami.mx/series/921ba3d1-7051-4c0f-85ba-a07c1635a3e3",
+      "status": "Ongoing",
+      "latest_chapter": 86,
+      "updated_at": "2026-12-26T17:47:51Z",
+      "cover_url": "api/komik/Global Beast Tamer I Can See the Path of Evolution/Label/cover.jpg",
+      "description": "Setelah menjelajah waktu, aku mendapatkan bola salju kecil terlemah sebagai hewan peliharaanku, yang bahkan tidak bisa berevolusi? Apakah aku benar-benar harus menjadi sampah seumur hidupku? Ding! Sistem menyala! Apa! Aku benar-benar meliha"
     },
     {
       "title": "I Have Max Level Luck",
@@ -55187,10 +55235,10 @@
     {
       "title": "How To Live As The Vampire Lord",
       "folder": "How To Live As The Vampire Lord",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "fe8d0f33-5e33-4025-bfd6-2746f1588bb0",
       "cover": "api/komik/How To Live As The Vampire Lord/Label/cover.jpg",
-      "total_chapters": 73,
+      "total_chapters": 74,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -55198,12 +55246,19 @@
       "rating": "8.5",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "supernatural"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Supernatural"
+      ],
+      "slug": "how-to-live-as-the-vampire-lord",
+      "source_url": "https://s1.shinigami.mx/series/fe8d0f33-5e33-4025-bfd6-2746f1588bb0",
+      "status": "Ongoing",
+      "latest_chapter": 74,
+      "updated_at": "2026-12-26T17:48:10Z",
+      "cover_url": "api/komik/How To Live As The Vampire Lord/Label/cover.jpg",
+      "description": "Setelah enam bulan melarikan diri, vampir bernama Eugene akhirnya tewas. Dijadikan korban persembahan untuk meningkatkan ketenaran seorang ksatria suci. Tepat ketika hidupnya berakhir dalam penyesalan pahit, kesempatan untuk kembali datang "
     },
     {
       "manga_id": "1fec8ceb-cb84-4207-ae65-c688ce7aae9a",
@@ -55439,10 +55494,10 @@
     {
       "title": "Dukedom's Legendary Prodigy",
       "folder": "Dukedom's Legendary Prodigy",
-      "source": "komik",
+      "source": "shinigami",
       "manga_id": "2af40e7b-6b2c-4563-8a0b-e38ae119160d",
       "cover": "api/komik/Dukedom's Legendary Prodigy/Label/cover.jpg",
-      "total_chapters": 69,
+      "total_chapters": 70,
       "base": "komik",
       "bucket": "komik",
       "kode_dir": "Kode",
@@ -55450,14 +55505,21 @@
       "rating": "7",
       "kind": "Manhwa",
       "genres": [
-        "action",
-        "adventure",
-        "fantasy",
-        "drama",
-        "tragedy",
-        "shounen",
-        "isekai"
-      ]
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama",
+        "Tragedy",
+        "Shounen",
+        "Isekai"
+      ],
+      "slug": "dukedoms-legendary-prodigy",
+      "source_url": "https://s1.shinigami.mx/series/2af40e7b-6b2c-4563-8a0b-e38ae119160d",
+      "status": "Ongoing",
+      "latest_chapter": 69,
+      "updated_at": "2026-12-26T17:48:30Z",
+      "cover_url": "api/komik/Dukedom's Legendary Prodigy/Label/cover.jpg",
+      "description": "Han Sung, seorang hunter monster SSS-Class dari Bumi, dipanggil ke dunia lain dan dipaksa mengabdikan seluruh hidupnya sebagai anjing pemburu Kekaisaran. Namun setelah dikhianati dan kehilangan nyawanya, ia terlahir kembali sebagai Dale, pu"
     },
     {
       "title": "Dungeon Architect",
@@ -80617,5 +80679,5 @@
     "komik2",
     "komik3"
   ],
-  "updated_at": "2026-12-26T17:45:24Z"
+  "updated_at": "2026-12-26T17:49:08Z"
 }
