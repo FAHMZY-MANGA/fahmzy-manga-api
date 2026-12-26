@@ -2,7 +2,7 @@
   "manga_id": "ebd77a15-f154-425f-9aef-dc45512a1ba3",
   "title": "I Became the Duke’s Servant in Disguise",
   "folder": "I Became the Duke’s Servant in Disguise",
-  "cover": "api/komik/I Became the Duke’s Servant in Disguise/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1789744532296_l91fgd.jpg",
   "country_id": "KR",
   "genres": [
     "thriller",
@@ -10,7 +10,7 @@
   ],
   "rating": "7",
   "description": "Dalam cerita aslinya, Roselia adalah maid di rumah sang duke, digunakan hanya sebagai pion dalam rencananya sebelum dieksekusi oleh putra mahkota setelah dijebak sebagai pengkhianat. Tapi Roselia ini berbeda. Sang heroin, yang sekarang berada dalam tubuh pelayan terkutuk dari novel dan sepenuhnya menyadari bagaimana cerita berakhir, bertekad untuk mengubah nasib Roselia—menyamar sebagai seorang pria untuk menghindari perhatian sang duke. Tapi tunggu… kenapa dia masih dibawa?! Entah bagaimana, Roselia masih berakhir di tanah milik sang duke—bukan sebagai maid, tapi sebagai manservant!",
-  "total_chapters": 97,
+  "total_chapters": 99,
   "chapters": [
     {
       "chapter_id": "13dfd7c8-e11e-428d-8b9b-c46bc16971db",
@@ -690,6 +690,22 @@
       "label": "Chapter 97",
       "folder": "cp97",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "3d6ced0b-01e2-4b77-a9ca-de58b413d51a",
+      "chapter_number": 98,
+      "label": "Chapter 98",
+      "folder": "cp98",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "36d9505c-9680-4207-aa73-d9e8352ddf91",
+      "chapter_number": 99,
+      "label": "Chapter 99",
+      "folder": "cp99",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-26T05:07:12Z"
 }
