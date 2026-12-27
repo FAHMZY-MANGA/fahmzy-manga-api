@@ -2,7 +2,7 @@
   "manga_id": "baa363d0-5653-40dd-8de1-95770c468f38",
   "title": "The Margrave’s Worthless Mage",
   "folder": "The Margrave’s Worthless Mage",
-  "cover": "api/Komik1/The Margrave’s Worthless Mage/Kode/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1777547982174_x4i8bw.jpg",
   "country_id": "KR",
   "genres": [
     "Action",
@@ -12,7 +12,7 @@
   ],
   "rating": "7",
   "description": "Seorang penyihir tua dan lusuh berusia tujuh puluhan kembali ke masa lalu, untuk sebuah hari yang sangat dinantikan dan dirindukan sejak lama…",
-  "total_chapters": 35,
+  "total_chapters": 41,
   "chapters": [
     {
       "chapter_id": "2e80cbcb-8b5b-404f-ac50-f7ef0ae6963c",
@@ -328,6 +328,48 @@
       "total_pages": 0,
       "chapter_url": "https://s1.shinigami.mx/chapter/e0c44b2d-d23a-49bd-b139-916764858d7a",
       "date": "2026-11-10"
+    },
+    {
+      "chapter_id": "02fe2960-87d5-418a-ac14-af0a78168596",
+      "chapter_number": 36,
+      "label": "Chapter 36",
+      "folder": "cp36",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "f61b18d2-7be2-4c15-9649-76abfd09699a",
+      "chapter_number": 37,
+      "label": "Chapter 37",
+      "folder": "cp37",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5d2abac8-e45f-406d-b09a-13346ea6a673",
+      "chapter_number": 38,
+      "label": "Chapter 38",
+      "folder": "cp38",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ce252ec4-aa95-4b08-ba27-b52b5a2c635f",
+      "chapter_number": 39,
+      "label": "Chapter 39",
+      "folder": "cp39",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "0e2b87ba-3d93-4d0f-b9c3-bc5f43d565fc",
+      "chapter_number": 40,
+      "label": "Chapter 40",
+      "folder": "cp40",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "96567ba7-6e3e-4171-b69d-911c31833a71",
+      "chapter_number": 41,
+      "label": "Chapter 41",
+      "folder": "cp41",
+      "total_pages": 0
     }
   ],
   "slug": "the-margraves-worthless-mage",
@@ -339,6 +381,6 @@
   "kind": "Manhwa",
   "status": "Ongoing",
   "synopsis": "Seorang penyihir tua dan lusuh berusia tujuh puluhan kembali ke masa lalu, untuk sebuah hari yang sangat dinantikan dan dirindukan sejak lama…",
-  "updated_at": "2026-12-26T15:21:00Z",
+  "updated_at": "2026-12-27T16:48:25Z",
   "cover_url": "api/Komik1/The Margrave’s Worthless Mage/Kode/cover.jpg"
 }
