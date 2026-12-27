@@ -642,12 +642,19 @@ def main():
                 hit = search_shinigami_manga(title)
                 if hit:
                     mid = str(hit.get("manga_id") or hit.get("id") or "").strip()
-                    if is_uuid(mid):
+                    hit_title = clean_title(hit.get("title") or hit.get("name") or "")
+                    norm_t = re.sub(r"[^a-z0-9]+", "", norm_key(title))
+                    norm_h = re.sub(r"[^a-z0-9]+", "", norm_key(hit_title))
+                    same_title = bool(norm_t and norm_h and (norm_t == norm_h))
+                    used_by_other = is_uuid(mid) and (mid.lower() in uuid_map) and (uuid_map[mid.lower()] != k)
+                    if is_uuid(mid) and same_title and not used_by_other:
                         manga_id = mid
                         info["manga_id"] = manga_id
                         if not info.get("cover") and extract_shini_cover(hit):
                             info["cover"] = extract_shini_cover(hit)
                         uuid_fixed = True
+                    else:
+                        print(f"  [SKIP:MISMATCH] {folder!r} != {hit_title!r} (mid={mid[:8]}, dup={used_by_other})", flush=True)
 
         updated = uuid_fixed
         added = 0
