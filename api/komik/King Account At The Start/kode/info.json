@@ -2,11 +2,11 @@
   "manga_id": "f2b5a913-8ea1-4f5b-b37e-a8c4831b1222",
   "title": "King Account At The Start",
   "folder": "King Account At The Start",
-  "cover": "api/komik/King Account At The Start/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1786205210482_qq3nfv.jpg",
   "country_id": "CN",
   "rating": "8.8",
   "description": "Krisis mendadak membawa bumi langsung ke era Earth OL Age dan seluruh umat manusia direduksi menjadi tangan kekuatan yang tidak diketahui Semua manusia menjadi terompet kelas satu Di era kejam yang lemah dan kuat Ye Hao seorang siswa sekolah menengah hanya bisa berada di level tiga ketika dia akan mati secara tidak sengaja membuka sistem peningkatan akun raja dapatkah Ye Hao menjadi raja terkuat",
-  "total_chapters": 503,
+  "total_chapters": 507,
   "chapters": [
     {
       "chapter_id": "b5aa38df-299f-42f9-951c-c5363db70d4c",
@@ -4514,6 +4514,34 @@
       "folder": "cp504",
       "chapter_url": "https://s1.shinigami.mx/chapter/843fbb25-34a0-4fdc-ab3f-19757ff543af",
       "date": "2026-12-25"
+    },
+    {
+      "chapter_id": "a13301f7-d710-4ce8-871e-31c3ce8ca40d",
+      "chapter_number": 505,
+      "label": "Chapter 505",
+      "folder": "cp505",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "055af159-a188-4cff-8cdf-27ebcf124a35",
+      "chapter_number": 506,
+      "label": "Chapter 506",
+      "folder": "cp506",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "6ed34694-f945-434e-9ae1-b493bf4998e1",
+      "chapter_number": 507,
+      "label": "Chapter 507",
+      "folder": "cp507",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d1df9720-df72-4858-93dc-7a1dbce09ec3",
+      "chapter_number": 508,
+      "label": "Chapter 508",
+      "folder": "cp508",
+      "total_pages": 0
     }
   ],
   "slug": "king-account-at-the-start",
@@ -4533,6 +4561,6 @@
     "Thriller"
   ],
   "synopsis": "Krisis mendadak membawa bumi langsung ke era Earth OL Age dan seluruh umat manusia direduksi menjadi tangan kekuatan yang tidak diketahui Semua manusia menjadi terompet kelas satu Di era kejam yang lemah dan kuat Ye Hao seorang siswa sekolah menengah hanya bisa berada di level tiga ketika dia akan mati secara tidak sengaja membuka sistem peningkatan akun raja dapatkah Ye Hao menjadi raja terkuat",
-  "updated_at": "2026-12-26T10:26:20Z",
+  "updated_at": "2026-12-27T16:48:25Z",
   "cover_url": "api/komik/King Account At The Start/Label/cover.jpg"
 }
