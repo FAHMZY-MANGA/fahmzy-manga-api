@@ -2,11 +2,11 @@
   "manga_id": "b8326bf8-441e-4bd4-aa66-c7d588d8b57a",
   "title": "SSS-Level Paladin Who Breaks All Logic",
   "folder": "SSS-Level Paladin Who Breaks All Logic",
-  "cover": "api/Komik1/SSS-Level Paladin Who Breaks All Logic/kode/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/d37b80da55bc.jpeg",
   "country_id": "CN",
   "rating": "8.5",
   "description": "Game Menjadi kenyataan monsters Mengamuk dan bencana magic semuanya harus memilih job mengubah job dan level up untuk menjadi yang terkuat tapi Zhou Yi yang tidak menarik perhatian terbangun sebagai S talent yang disebut Holy Angels Protection dihari perubahan jobnya dan mengubah job menjadi hidden class Paladin Weapon Blessing Angel Blessing Honor Blessing dia mendapatkan berbagai macam buff yang bertumpuk dan dengan kekuatannya dia dapat menghancurkan reality siapa yang bilang Paladin hanya job biasa",
-  "total_chapters": 195,
+  "total_chapters": 196,
   "chapters": [
     {
       "chapter_id": "7715bd13-3543-42ce-b894-0d6085d72ae4",
@@ -1762,10 +1762,17 @@
       "total_pages": 0,
       "chapter_url": "https://s1.shinigami.mx/chapter/0bb98f79-c3f7-42bb-8c55-700fd0aac47c",
       "date": "2026-12-19"
+    },
+    {
+      "chapter_id": "4598f846-4bf9-42b5-b42a-116bf658774d",
+      "chapter_number": 197,
+      "label": "Chapter 197",
+      "folder": "cp197",
+      "total_pages": 0
     }
   ],
   "source": "shinigami",
-  "updated_at": "2026-12-26T13:08:14Z",
+  "updated_at": "2026-12-27T21:55:05Z",
   "slug": "sss-level-paladin-who-breaks-all-logic",
   "source_url": "https://s1.shinigami.mx/series/b8326bf8-441e-4bd4-aa66-c7d588d8b57a",
   "bucket": "Komik1",
