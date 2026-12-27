@@ -2,7 +2,7 @@
   "manga_id": "d6625b1a-661a-45a5-9398-c99d8a5e4e8b",
   "title": "The Dark Swordsman Returns",
   "folder": "The Dark Swordsman Returns",
-  "cover": "api/komik/The Dark Swordsman Returns/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/501f1965-7ec4-4605-b48a-842619ea8f90.jpg",
   "country_id": "JP",
   "genres": [
     "Action",
@@ -12,7 +12,7 @@
   ],
   "rating": "7.5",
   "description": "Di medan perang yang berada di ambang kehancuran, seorang prajurit tak dikenal bernama Gray Lee memiliki dadanya tertembus—dan ia menantikan kematian. Hanya ada empat pahlawan terkuat umat manusia—Sword Saint (Raja Pedang), Divine Archer (Pemanah Ilahi), Great Sage (Bijak Agung), dan Ultimate Shield (Perisai Terkuat)—yang punya kesempatan melawan “Liquidator,” musuh mematikan yang mampu membakar seluruh benua dalam sehari. Namun bahkan pahlawan-pahlawan itu pun tumbang satu per satu, hingga seluruh harapan punah… …Setidaknya, begitulah yang seharusnya terjadi. “Aku tertembus di jantung, tapi aku masih hidup?” Gray tidak mati. Sebaliknya, ia dipandu oleh Chronos, Sang Penguasa Waktu. Ia dianugerahi sebuah kekuatan tak dikenal, dan dengan kekuatan itu ia melancarkan serangan dahsyat kepada Liquidator, mengguncang benang-benang nasib itu sendiri. Namun tepat saat peluang kemenangan mulai terlihat, sebuah berkas cahaya lain menyambar, tubuh Gray hancur berkeping-keping… …dan suara Chronos menggelegar, “Aku akan mengirimmu ke masa lalu. Selamatkan dunia ini.” Ketika tersadar, Gray mendapati dirinya kembali di kampung halamannya, tempat yang seharusnya sudah lama hancur. Ini adalah tempat awal hidupnya sebagai seorang pecundang—dan kini menjadi panggung untuk kesempatan kedua. “Kali ini, aku akan bertahan hidup!” Dengan kekuatan untuk menembus batas waktu dan ingatannya tentang masa depan, Gray memulai perjalanannya untuk menjadi seorang pejuang yang bahkan lebih kuat dari para pahlawan.",
-  "total_chapters": 79,
+  "total_chapters": 80,
   "chapters": [
     {
       "chapter_id": "82b8b5b6-de47-440b-8db4-818d1adbe08f",
@@ -723,6 +723,13 @@
       "folder": "cp79",
       "chapter_url": "https://s1.shinigami.mx/chapter/a684e37c-ea4d-4935-bed1-bf95056e6317",
       "date": "2026-12-20"
+    },
+    {
+      "chapter_id": "f99dc55d-c312-424b-b037-0af499bc8e6a",
+      "chapter_number": 80,
+      "label": "Chapter 80",
+      "folder": "cp80",
+      "total_pages": 0
     }
   ],
   "slug": "the-dark-swordsman-returns",
@@ -734,6 +741,6 @@
   "kind": "Manga",
   "status": "Ongoing",
   "synopsis": "Di medan perang yang berada di ambang kehancuran, seorang prajurit tak dikenal bernama Gray Lee memiliki dadanya tertembus—dan ia menantikan kematian. Hanya ada empat pahlawan terkuat umat manusia—Sword Saint (Raja Pedang), Divine Archer (Pemanah Ilahi), Great Sage (Bijak Agung), dan Ultimate Shield (Perisai Terkuat)—yang punya kesempatan melawan “Liquidator,” musuh mematikan yang mampu membakar seluruh benua dalam sehari. Namun bahkan pahlawan-pahlawan itu pun tumbang satu per satu, hingga seluruh harapan punah… …Setidaknya, begitulah yang seharusnya terjadi. “Aku tertembus di jantung, tapi aku masih hidup?” Gray tidak mati. Sebaliknya, ia dipandu oleh Chronos, Sang Penguasa Waktu. Ia dianugerahi sebuah kekuatan tak dikenal, dan dengan kekuatan itu ia melancarkan serangan dahsyat kepada Liquidator, mengguncang benang-benang nasib itu sendiri. Namun tepat saat peluang kemenangan mulai terlihat, sebuah berkas cahaya lain menyambar, tubuh Gray hancur berkeping-keping… …dan suara Chronos menggelegar, “Aku akan mengirimmu ke masa lalu. Selamatkan dunia ini.” Ketika tersadar, Gray mendapati dirinya kembali di kampung halamannya, tempat yang seharusnya sudah lama hancur. Ini adalah tempat awal hidupnya sebagai seorang pecundang—dan kini menjadi panggung untuk kesempatan kedua. “Kali ini, aku akan bertahan hidup!” Dengan kekuatan untuk menembus batas waktu dan ingatannya tentang masa depan, Gray memulai perjalanannya untuk menjadi seorang pejuang yang bahkan lebih kuat dari para pahlawan.",
-  "updated_at": "2026-12-26T12:11:29Z",
+  "updated_at": "2026-12-27T16:48:25Z",
   "cover_url": "api/komik/The Dark Swordsman Returns/Label/cover.jpg"
 }
