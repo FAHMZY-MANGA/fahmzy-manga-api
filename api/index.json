@@ -79194,7 +79194,7 @@
       "folder": "How to Place My Dog on the Throne",
       "slug": "how-to-place-my-dog-on-the-throne",
       "source": "webtoon_id",
-      "source_url": "https://www.webtoons.com/id/romantic-fantasy/how-to-place-my-dog-on-the-throne/list?title_no=4620&sort=NEWEST",
+      "source_url": "https://www.webtoons.com/id/romantic-fantasy/how-to-place-my-dog-on-the-throne/list?title_no=4620",
       "bucket": "komik3",
       "base": "komik3",
       "kode_dir": "kode",
@@ -79208,7 +79208,9 @@
       "cover": "api/komik3/How to Place My Dog on the Throne/kode/cover.jpg",
       "cover_url": "api/komik3/How to Place My Dog on the Throne/kode/cover.jpg",
       "titleNo": 4620,
-      "is_new": false
+      "is_new": false,
+      "latest_chapter": 3,
+      "has_pages": true
     },
     {
       "title": "All Hail Lady Blanche!",
