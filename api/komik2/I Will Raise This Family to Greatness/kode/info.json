@@ -2,7 +2,7 @@
   "title": "I Will Raise This Family to Greatness",
   "folder": "I Will Raise This Family to Greatness",
   "slug": "i-will-raise-this-family-to-greatness",
-  "source": "luacomic",
+  "source": "shinigami",
   "source_url": "https://luacomic.org/series/i-will-raise-this-family-to-greatness",
   "bucket": "komik2",
   "base": "komik2",
@@ -376,10 +376,137 @@
       "label": "Chapter 61",
       "folder": "cp61",
       "chapter_url": "https://luacomic.org/series/i-will-raise-this-family-to-greatness/chapter-61"
+    },
+    {
+      "chapter_id": "ba99205e-ca17-485a-8cb2-e7491f428983",
+      "chapter_number": 62,
+      "label": "Chapter 62",
+      "folder": "cp62",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d8590ee6-fe08-4d90-bd67-5ff298617cbd",
+      "chapter_number": 63,
+      "label": "Chapter 63",
+      "folder": "cp63",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b4538a88-91d3-47cf-bdf6-8d0c64d4df74",
+      "chapter_number": 64,
+      "label": "Chapter 64",
+      "folder": "cp64",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e0d08887-8df2-455c-b997-70ce69c3242b",
+      "chapter_number": 65,
+      "label": "Chapter 65",
+      "folder": "cp65",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "dd1f9ce8-ace8-4e0e-84b3-3543074e569d",
+      "chapter_number": 66,
+      "label": "Chapter 66",
+      "folder": "cp66",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "a720439f-c539-4522-9eb4-31bd9f3c63d5",
+      "chapter_number": 67,
+      "label": "Chapter 67",
+      "folder": "cp67",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "d819a65a-fe82-4caf-b20a-14d1b698a43b",
+      "chapter_number": 68,
+      "label": "Chapter 68",
+      "folder": "cp68",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b2df1e14-c440-4b69-a17f-8ed1306d0e6b",
+      "chapter_number": 69,
+      "label": "Chapter 69",
+      "folder": "cp69",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "18070161-afe8-424b-afb1-64da9f1f4372",
+      "chapter_number": 70,
+      "label": "Chapter 70",
+      "folder": "cp70",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "499c8b68-6f80-40c0-898f-aac16cea811e",
+      "chapter_number": 71,
+      "label": "Chapter 71",
+      "folder": "cp71",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "8eed0f88-5302-43bc-8df7-de4b7776a400",
+      "chapter_number": 72,
+      "label": "Chapter 72",
+      "folder": "cp72",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "3c25b25e-220b-4ed0-9572-0abbcd62dda0",
+      "chapter_number": 73,
+      "label": "Chapter 73",
+      "folder": "cp73",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "b73be38e-23d3-4606-a3a8-d149d70ee005",
+      "chapter_number": 74,
+      "label": "Chapter 74",
+      "folder": "cp74",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "25d23ecd-3025-43c8-a060-f0a956638f70",
+      "chapter_number": 75,
+      "label": "Chapter 75",
+      "folder": "cp75",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "5986e739-c6a8-4572-929c-d32047223617",
+      "chapter_number": 76,
+      "label": "Chapter 76",
+      "folder": "cp76",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1b58ceea-ec03-47ff-a160-db7f494acd68",
+      "chapter_number": 77,
+      "label": "Chapter 77",
+      "folder": "cp77",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "af4e3068-e7a9-439c-b70f-8831fdc02220",
+      "chapter_number": 78,
+      "label": "Chapter 78",
+      "folder": "cp78",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "41e11262-b5a9-4786-9de0-9ba69ead9d9a",
+      "chapter_number": 79,
+      "label": "Chapter 79",
+      "folder": "cp79",
+      "total_pages": 0
     }
   ],
-  "total_chapters": 61,
-  "updated_at": "2026-12-26T10:22:23Z",
-  "cover": "api/komik2/I Will Raise This Family to Greatness/kode/cover.jpg",
-  "cover_url": "api/komik2/I Will Raise This Family to Greatness/kode/cover.jpg"
+  "total_chapters": 79,
+  "updated_at": "2026-12-27T08:17:41Z",
+  "cover": "https://assets.shngm.id/thumbnail/image/f044d1eb-7ada-49ee-8063-a8e7d241e93c.jpg",
+  "cover_url": "api/komik2/I Will Raise This Family to Greatness/kode/cover.jpg",
+  "manga_id": "b343baab-6814-417f-a27d-1338b8d77e60"
 }
