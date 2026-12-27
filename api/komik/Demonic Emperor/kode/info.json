@@ -2,11 +2,11 @@
   "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
   "title": "Demonic Emperor",
   "folder": "Demonic Emperor",
-  "cover": "api/komik/Demonic Emperor/kode/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795910351628_td9mbb.jpg",
   "country_id": "CN",
   "rating": "8.6",
   "description": "Karena dia memiliki warisan Ancient Demonic emperor Demonic Emperor Zhuo Yifan menemui nasib sial karena dikhianati dan dibunuh oleh murid kepercayaannya Setelah terlahir kembali kultivasinya kembali ke nol dan dia terjebak oleh heart demon tidak diberi pilihan selain menjadi pengurus rumah tangga dari satusatunya nona tertua Keluarga Luo Dari menjadi Demonic Emperor menjadi pengurus rumah tangga yang tidak penting bagaimana dia bisa bergaul dengan eart demon eldest miss dan kekuatan apa yang akan dia peroleh untuk memimpin dirinya sendiri dan keluarga yang menurun untuk bangkit kembali ke puncak benuaaa",
-  "total_chapters": 955,
+  "total_chapters": 956,
   "chapters": [
     {
       "chapter_id": "8b01b9ec-876c-4908-b153-97e86bc9e12f",
@@ -8603,10 +8603,17 @@
       "total_pages": 0,
       "chapter_url": "https://s1.shinigami.mx/chapter/c5dada0e-0597-4a3a-808c-91e5253469d7",
       "date": "2026-12-26"
+    },
+    {
+      "chapter_id": "5e1e6213-431b-4e56-8db2-e590b5df0e06",
+      "chapter_number": 954,
+      "label": "Chapter 954",
+      "folder": "cp954",
+      "total_pages": 0
     }
   ],
   "source": "shinigami",
-  "updated_at": "2026-12-26T12:20:00Z",
+  "updated_at": "2026-12-27T01:12:52Z",
   "slug": "demonic-emperor",
   "source_url": "https://s1.shinigami.mx/series/c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
   "bucket": "komik",
