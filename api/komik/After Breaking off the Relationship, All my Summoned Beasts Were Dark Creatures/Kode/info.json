@@ -2,7 +2,7 @@
   "manga_id": "18d51f9c-d849-4f22-9d68-ee36e3696119",
   "title": "After Breaking off the Relationship, All my Summoned Beasts Were Dark Creatures",
   "folder": "After Breaking off the Relationship, All my Summoned Beasts Were Dark Creatures",
-  "cover": "api/komik/After Breaking off the Relationship, All my Summoned Beasts Were Dark Creatures/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1786287262245_ek5m2g.jpg",
   "country_id": "CN",
   "genres": [
     "action",
@@ -14,7 +14,7 @@
   ],
   "rating": "7",
   "description": "Setelah dikhianati oleh saudara kandungnya sendiri, pendekar terhebat Gu Chen kembali ke usianya yang 18 tahun tepat sebelum kebangkitan kelasnya. Di kehidupan lampaunya, meskipun ditinggalkan di desa pertanian oleh ayahnya dan ditindas oleh ibu tiri dan saudara laki-lakinya, Gu Chen tetap memperlakukan mereka sebagai keluarga, dan kepatuhannya yang terus-menerus menyebabkan pengkhianatan terbesarnya. Berbekal kesempatan kedua dan kini menyatu dengan Darah Raja Iblis, ia memutuskan untuk menempuh jalan yang berbeda. Ia memutuskan hubungan dengan keluarganya yang beracun dan memilih untuk menjadi Pemanggil Kegelapan, memanfaatkan bakatnya yang luar biasa dan pengetahuan dari kehidupan lampaunya untuk memulai jalan peningkatan level yang tak terhentikan.",
-  "total_chapters": 22,
+  "total_chapters": 24,
   "chapters": [
     {
       "chapter_id": "e7a97ea5-7fb4-46a3-a180-a1deae200038",
@@ -169,9 +169,25 @@
       "label": "Chapter 22",
       "folder": "cp22",
       "total_pages": 25
+    },
+    {
+      "chapter_id": "ee444bfa-009c-4b12-9c9d-f9bf0a2c335a",
+      "chapter_number": 23,
+      "label": "Chapter 23",
+      "folder": "cp23",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4650f5c8-6887-4000-b4f6-05f188f7d535",
+      "chapter_number": 24,
+      "label": "Chapter 24",
+      "folder": "cp24",
+      "total_pages": 0
     }
   ],
   "sinopsis": "Baca After Breaking off the Relationship, All my Summoned Beasts Were Dark Creatures dengan update chapter terbaru di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manhwa"
+  "type": "Manhwa",
+  "source": "shinigami",
+  "updated_at": "2026-12-27T01:12:52Z"
 }
