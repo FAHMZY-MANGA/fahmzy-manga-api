@@ -2,7 +2,7 @@
   "manga_id": "a57cf303-3e35-4b31-a239-51dfab9cb7af",
   "title": "High Martial Arts My Cells Can Evolve Infinitely",
   "folder": "High Martial Arts My Cells Can Evolve Infinitely",
-  "cover": "api/komik/High Martial Arts My Cells Can Evolve Infinitely/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795779826603_ce85ju.webp",
   "country_id": "CN",
   "genres": [
     "action",
@@ -12,7 +12,7 @@
   ],
   "rating": "7.5",
   "description": "Setelah dipindahkan ke era seni bela diri tingkat tinggi, Qin Yi mendapati dirinya sakit parah dan sama sekali tidak memiliki bakat seni bela diri. Tepat ketika hidupnya hampir berakhir, ia secara tak terduga membangkitkan Cell Evolution System",
-  "total_chapters": 13,
+  "total_chapters": 14,
   "chapters": [
     {
       "chapter_id": "b229cdf6-84f5-4006-b067-ffd8013b703e",
@@ -104,7 +104,15 @@
       "label": "Chapter 13",
       "folder": "cp13",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "d371d9ee-8747-4180-8f52-15dec268c572",
+      "chapter_number": 14,
+      "label": "Chapter 14",
+      "folder": "cp14",
+      "total_pages": 0
     }
   ],
-  "updated_at": "2026-12-18T19:21:01Z"
+  "updated_at": "2026-12-27T01:12:52Z",
+  "source": "shinigami"
 }
