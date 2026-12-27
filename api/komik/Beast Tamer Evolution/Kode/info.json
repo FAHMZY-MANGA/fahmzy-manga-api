@@ -2,7 +2,7 @@
   "manga_id": "5c42cec7-2525-48d1-a748-e538dd08fbd0",
   "title": "Beast Tamer Evolution",
   "folder": "Beast Tamer Evolution",
-  "cover": "api/komik/Beast Tamer Evolution/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1778066421968_iu95u7.jpg",
   "country_id": "CN",
   "genres": [
     "action",
@@ -13,7 +13,7 @@
   ],
   "rating": "7",
   "description": "Seabad setelah Kebangkitan Qi Roh, dunia memasuki era baru. Manusia mampu menyerap qi roh dunia yang telah bangkit, memungkinkan mereka menapaki jalan baru—pekerjaan qi roh! Seiring dengan itu, tumbuhan dan hewan di planet ini juga berevolusi menuju garis keturunan mereka atau mengembangkan mutasi spiritual. Lin Yuan menyadari bahwa ia dapat membantu para peri berevolusi tanpa batas dan terus-menerus memurnikan garis keturunan mereka. Ia memulai dengan sebuah toko evolusi peri kecil di Star Web dan bangkit dari sana. Lin Yuan: “Tidak ada masalah yang tidak bisa kupecahkan untuk mengirimkan barang. Jika ada masalah, itu karena barangnya lebih baik dari yang diharapkan!”",
-  "total_chapters": 49,
+  "total_chapters": 52,
   "chapters": [
     {
       "chapter_id": "1a756b7e-1d19-457a-9c3d-005cb729c195",
@@ -357,9 +357,32 @@
       "label": "Chapter 48",
       "folder": "cp48",
       "total_pages": 8
+    },
+    {
+      "chapter_id": "adab3a86-a6cc-4614-9611-d5b679eaf89f",
+      "chapter_number": 49,
+      "label": "Chapter 49",
+      "folder": "cp49",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "28bc7a94-83ab-4967-a105-2f71722b0106",
+      "chapter_number": 50,
+      "label": "Chapter 50",
+      "folder": "cp50",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "72a6bd15-0fe6-4628-903b-1735d2491d21",
+      "chapter_number": 51,
+      "label": "Chapter 51",
+      "folder": "cp51",
+      "total_pages": 0
     }
   ],
   "sinopsis": "Baca Beast Tamer Evolution dengan update chapter terbaru di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manhwa"
+  "type": "Manhwa",
+  "source": "shinigami",
+  "updated_at": "2026-12-27T21:55:05Z"
 }
