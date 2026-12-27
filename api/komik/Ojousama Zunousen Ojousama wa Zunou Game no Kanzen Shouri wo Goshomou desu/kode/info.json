@@ -4,6 +4,15 @@
   "source": "komiknesia",
   "chapters": [
     {
+      "chapter_id": "https://komiknesia.web.id/ojousama-zunousen-ojousama-wa-zunou-game-no-kanzen-shouri-wo-goshomou-desu-chapter-1-1/",
+      "chapter_url": "https://komiknesia.web.id/ojousama-zunousen-ojousama-wa-zunou-game-no-kanzen-shouri-wo-goshomou-desu-chapter-1-1/",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "source": "komiknesia",
+      "total_pages": 0
+    },
+    {
       "chapter_number": 1.1,
       "label": "Chapter 1.1",
       "folder": "cp1_1",
@@ -25,7 +34,7 @@
       "date": "Desember 23, 2026"
     }
   ],
-  "total_chapters": 3,
+  "total_chapters": 4,
   "folder": "Ojousama Zunousen Ojousama wa Zunou Game no Kanzen Shouri wo Goshomou desu",
   "slug": "ojousama-zunousen-ojousama-wa-zunou-game-no-kanzen-shouri-wo-goshomou-desu",
   "source_url": "https://komiknesia.web.id/manga/ojousama-zunousen-ojousama-wa-zunou-game-no-kanzen-shouri-wo-goshomou-desu/",
@@ -42,6 +51,6 @@
   ],
   "description": "Seorang nona bangsawan yang selalu unggul dalam segala hal memasuki dunia permainan kecerdasan. Baginya, kemenangan biasa tidak cukup. Ia ingin menaklukkan setiap teka-teki, strategi, dan tantangan mental dengan hasil sempurna, sambil mempertahankan harga diri serta citranya sebagai perempuan aristokrat yang tak terkalahkan.",
   "synopsis": "Seorang nona bangsawan yang selalu unggul dalam segala hal memasuki dunia permainan kecerdasan. Baginya, kemenangan biasa tidak cukup. Ia ingin menaklukkan setiap teka-teki, strategi, dan tantangan mental dengan hasil sempurna, sambil mempertahankan harga diri serta citranya sebagai perempuan aristokrat yang tak terkalahkan.",
-  "updated_at": "2026-12-26T08:52:24Z",
+  "updated_at": "2026-12-27T16:48:25Z",
   "cover_url": "api/komik/Ojousama Zunousen Ojousama wa Zunou Game no Kanzen Shouri wo Goshomou desu/kode/cover.jpg"
 }
