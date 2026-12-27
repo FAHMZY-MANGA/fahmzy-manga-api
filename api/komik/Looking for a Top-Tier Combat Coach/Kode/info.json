@@ -2,7 +2,7 @@
   "manga_id": "526d4a85-0a45-4c4f-b95a-07fa533dda18",
   "title": "Looking for a Top-Tier Combat Coach",
   "folder": "Looking for a Top-Tier Combat Coach",
-  "cover": "api/komik/Looking for a Top-Tier Combat Coach/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1786206493407_fvvt90.webp",
   "country_id": "KR",
   "genres": [
     "comedy",
@@ -13,7 +13,7 @@
   ],
   "rating": "7",
   "description": "“Kalau kau berhasil masuk ke kampusku, aku akan mengabulkan permintaan apa pun darimu.” Demi memenuhi janji pada cinta pertamanya, Yong-beom—seorang berandalan yang biasanya hanya mengandalkan adu jotos—akhirnya membuka buku pelajaran untuk pertama kalinya. Tanpa tahu cara belajar yang benar, ia bertekad mencari tutor elit peringkat satu untuk setiap mata pelajaran… Maka dimulailah kisah persiapan ujian yang penuh kejutan dari petarung jalanan tangguh, Yong-beom, bersama tim instruktur ahlinya!",
-  "total_chapters": 26,
+  "total_chapters": 27,
   "chapters": [
     {
       "chapter_id": "eac18c77-9a4c-48dc-b3e5-ea7ade43264a",
@@ -196,6 +196,15 @@
       "label": "Chapter 26",
       "folder": "cp26",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "bc283cec-d897-4b0b-9e14-b550fa6983d5",
+      "chapter_number": 29,
+      "label": "Chapter 29",
+      "folder": "cp29",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-27T16:48:25Z"
 }
