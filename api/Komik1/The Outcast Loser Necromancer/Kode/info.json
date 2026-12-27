@@ -2,7 +2,7 @@
   "manga_id": "46aa9c42-8b06-46a8-986e-9d95bc903413",
   "title": "The Outcast Loser Necromancer",
   "folder": "The Outcast Loser Necromancer",
-  "cover": "api/komik/The Outcast Loser Necromancer/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1790089330264_878jvx.webp",
   "country_id": "KR",
   "genres": [
     "Action",
@@ -12,7 +12,7 @@
   ],
   "rating": "7",
   "description": "Di planet Tebé, Baek Eunha dipuja sebagai Penguasa Kematian dan Kiamat Hidup, ahli sihir necromancy terkuat dari semuanya. Setelah mendapatkan bantuan Serezia, ia akhirnya berhasil kembali ke Bumi—tetapi sebagai efek samping, ia kehilangan semua kemampuannya, berakhir dalam tubuh lemah seorang gadis muda, dan bahkan mengembangkan kecemasan sosial yang parah. Suatu hari, ia bertemu dengan Song Ha-yeon, seorang ahli sihir necromancy pemula yang melakukan siaran langsung online. Sebagai imbalan atas nasihatnya, ia menerima batu-batu ajaib yang dipenuhi energi “palsu” dan menemukan bahwa, dengan mengumpulkan energi semacam ini dari tempat lain, ia masih dapat menggunakan sihir necromancy. Tak lama kemudian, ia terlibat dengan Helena, seorang pemburu dan ahli sihir necromancy peringkat S, dan mengetahui kebenarannya: kekuatannya tidak hilang, hanya disegel oleh kekuatan yang tidak diketahui. Ketika jendela status tiba-tiba muncul di hadapannya, ia menyadari bahwa jika ia naik level sebagai pemburu, ia dapat merebut kembali kekuatannya. Jadi ia memutuskan untuk menjadi seorang pemburu. “Penguasa dunia bawah yang bahkan menaklukkan kematian akhirnya kembali ke Bumi—tetapi karena transfer dimensi yang gagal, dia sekarang menjadi pecundang yang benar-benar tertutup.”",
-  "total_chapters": 17,
+  "total_chapters": 18,
   "chapters": [
     {
       "chapter_id": "101fb603-1314-4547-bf47-bf89e8c4a0ae",
@@ -164,6 +164,13 @@
       "folder": "cp17",
       "chapter_url": "https://s1.shinigami.mx/chapter/ce71952e-e469-41af-b891-cc9fe42789e4",
       "date": "2026-12-23"
+    },
+    {
+      "chapter_id": "d3f17378-8c6e-4315-ad29-faf5cd4b1592",
+      "chapter_number": 18,
+      "label": "Chapter 18",
+      "folder": "cp18",
+      "total_pages": 0
     }
   ],
   "slug": "the-outcast-loser-necromancer",
@@ -175,6 +182,6 @@
   "kind": "Manhwa",
   "status": "Ongoing",
   "synopsis": "Di planet Tebé, Baek Eunha dipuja sebagai Penguasa Kematian dan Kiamat Hidup, ahli sihir necromancy terkuat dari semuanya. Setelah mendapatkan bantuan Serezia, ia akhirnya berhasil kembali ke Bumi—tetapi sebagai efek samping, ia kehilangan semua kemampuannya, berakhir dalam tubuh lemah seorang gadis muda, dan bahkan mengembangkan kecemasan sosial yang parah. Suatu hari, ia bertemu dengan Song Ha-yeon, seorang ahli sihir necromancy pemula yang melakukan siaran langsung online. Sebagai imbalan atas nasihatnya, ia menerima batu-batu ajaib yang dipenuhi energi “palsu” dan menemukan bahwa, dengan mengumpulkan energi semacam ini dari tempat lain, ia masih dapat menggunakan sihir necromancy. Tak lama kemudian, ia terlibat dengan Helena, seorang pemburu dan ahli sihir necromancy peringkat S, dan mengetahui kebenarannya: kekuatannya tidak hilang, hanya disegel oleh kekuatan yang tidak diketahui. Ketika jendela status tiba-tiba muncul di hadapannya, ia menyadari bahwa jika ia naik level sebagai pemburu, ia dapat merebut kembali kekuatannya. Jadi ia memutuskan untuk menjadi seorang pemburu. “Penguasa dunia bawah yang bahkan menaklukkan kematian akhirnya kembali ke Bumi—tetapi karena transfer dimensi yang gagal, dia sekarang menjadi pecundang yang benar-benar tertutup.”",
-  "updated_at": "2026-12-26T15:36:04Z",
+  "updated_at": "2026-12-27T16:48:25Z",
   "cover_url": "api/komik/The Outcast Loser Necromancer/Label/cover.jpg"
 }
