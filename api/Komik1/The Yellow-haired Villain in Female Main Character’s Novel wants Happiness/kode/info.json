@@ -2,7 +2,7 @@
   "manga_id": "d318686b-44be-430f-a853-0b3cc8bda228",
   "title": "The Yellow-haired Villain in Female Main Character’s Novel wants Happiness",
   "folder": "The Yellow-haired Villain in Female Main Character’s Novel wants Happiness",
-  "cover": "api/Komik1/The Yellow-haired Villain in Female Main Character’s Novel wants Happiness/kode/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/image/b714c6ec-2b40-4a66-bcfb-de0eadd2c55c.jpg",
   "country_id": "CN",
   "genres": [
     "Romance",
@@ -21,7 +21,7 @@
   ],
   "rating": "7.5",
   "description": "Setelah melakukan perjalanan melalui ruang dan waktu dan menjadi penjahat berambut kuning pada tahap awal novel protagonis wanita tertentu, Moon mengatakan bahwa ia hanya ingin hidup dengan baik. Tapi, perkembangan cerita sepertinya sedikit salah? Sang putri dibius dan celananya dilepas, tetapi mengapa protagonis belum tiba? Mengapa kekasih masa kecil protagonis, santa yang mulia dan suci, sering menggoda saya? Bahkan pelayan yang patuh dan berperilaku baik telah menatapku dengan tatapan berbahaya baru-baru ini! Di mana protagonisnya? Sang protagonis, tolong selamatkan dia !! “Haha, kamu harus bertanggung jawab untuk merampok wanitaku ~” Protagonis protagonis wanita berkata dengan senyum ramah, memegang kapak di tangannya.",
-  "total_chapters": 101,
+  "total_chapters": 102,
   "chapters": [
     {
       "chapter_id": "d8255153-7d47-424b-9d8e-20e28291ade7",
@@ -931,10 +931,17 @@
       "total_pages": 0,
       "chapter_url": "https://s1.shinigami.mx/chapter/3d7a8642-7f67-4350-aea0-b5aa1400b997",
       "date": "2026-12-19"
+    },
+    {
+      "chapter_id": "4af7a6ef-909d-45f6-8a8f-ed4d13378178",
+      "chapter_number": 102,
+      "label": "Chapter 102",
+      "folder": "cp102",
+      "total_pages": 0
     }
   ],
   "source": "shinigami",
-  "updated_at": "2026-12-26T14:16:58Z",
+  "updated_at": "2026-12-27T16:48:25Z",
   "slug": "the-yellow-haired-villain-in-female-main-characters-novel-wants-happiness",
   "source_url": "https://s1.shinigami.mx/series/d318686b-44be-430f-a853-0b3cc8bda228",
   "bucket": "Komik1",
