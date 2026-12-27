@@ -2,7 +2,7 @@
   "manga_id": "1ab9b3e4-bf99-4a9d-92f6-77570035d7e3",
   "title": "I Turn Skills Into Broken Ones With a Single Word",
   "folder": "I Turn Skills Into Broken Ones With a Single Word",
-  "cover": "api/komik/I Turn Skills Into Broken Ones With a Single Word/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787414031785_jtl4ry.jpg",
   "country_id": "CN",
   "genres": [
     "Action",
@@ -11,7 +11,7 @@
   ],
   "rating": "7",
   "description": "Jiang Yan, pemegang keterampilan modifikasi tingkat dewa, dieksploitasi hingga tak tersisa apa pun, hanya untuk tewas dalam serangan makhluk iblis. Dipenuhi rasa dendam, ia terlahir kembali… kembali ke masa sebelum Kebangkitan Kelasnya! Kali ini, ia akan bersikap rendah hati dan mengembangkan kekuatannya secara rahasia. Ia tidak hanya akan menentang takdirnya; ia akan menyelamatkan seluruh dunia dari invasi Abyssal yang akan datang!",
-  "total_chapters": 43,
+  "total_chapters": 44,
   "chapters": [
     {
       "chapter_id": "1eed64ec-0ccb-4673-a8c5-4d590acd5b1b",
@@ -399,6 +399,13 @@
       "total_pages": 0,
       "chapter_url": "https://s1.shinigami.mx/chapter/1f9a7a80-3d75-4208-b586-a0f81694a2b7",
       "date": "2026-12-09"
+    },
+    {
+      "chapter_id": "d72788d7-aeb5-44ec-9885-8f38c0b897f9",
+      "chapter_number": 44,
+      "label": "Chapter 44",
+      "folder": "cp44",
+      "total_pages": 0
     }
   ],
   "slug": "i-turn-skills-into-broken-ones-with-a-single-word",
@@ -410,6 +417,6 @@
   "kind": "Manhua",
   "status": "Ongoing",
   "synopsis": "Jiang Yan, pemegang keterampilan modifikasi tingkat dewa, dieksploitasi hingga tak tersisa apa pun, hanya untuk tewas dalam serangan makhluk iblis. Dipenuhi rasa dendam, ia terlahir kembali… kembali ke masa sebelum Kebangkitan Kelasnya! Kali ini, ia akan bersikap rendah hati dan mengembangkan kekuatannya secara rahasia. Ia tidak hanya akan menentang takdirnya; ia akan menyelamatkan seluruh dunia dari invasi Abyssal yang akan datang!",
-  "updated_at": "2026-12-26T15:14:30Z",
+  "updated_at": "2026-12-27T16:48:25Z",
   "cover_url": "api/komik/I Turn Skills Into Broken Ones With a Single Word/Label/cover.jpg"
 }
