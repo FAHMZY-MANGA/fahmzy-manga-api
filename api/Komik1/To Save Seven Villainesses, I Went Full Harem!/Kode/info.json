@@ -2,7 +2,7 @@
   "manga_id": "d729b3b3-4ee2-4301-b7b3-f3006db93037",
   "title": "To Save Seven Villainesses, I Went Full Harem!",
   "folder": "To Save Seven Villainesses, I Went Full Harem!",
-  "cover": "api/komik/To Save Seven Villainesses, I Went Full Harem!/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1768971815808_dhw61f.webp",
   "country_id": "CN",
   "genres": [
     "Action",
@@ -14,7 +14,7 @@
   ],
   "rating": "7.5",
   "description": "Aku dipindahkan ke dalam Dunia Buku “Heavenly Origin Continent: I Alone Am Supreme,” atau lebih dikenal sebagai “Ketujuh Istriku adalah Villainess,” sebagai penjahat yang bakalan mati dalam 3 hari…! Namun, tiba-tiba aku mendapatkan System yang memberiku – Misi: Selamatkan Dunia. Kalau ketujuh heroine berubah menjadi Villainess, dunia akan berakhir dihapus.",
-  "total_chapters": 83,
+  "total_chapters": 85,
   "chapters": [
     {
       "chapter_id": "6b4e6a36-6994-4186-9c49-5cd6a9d27707",
@@ -762,6 +762,20 @@
       "total_pages": 0,
       "chapter_url": "https://s1.shinigami.mx/chapter/09b99f14-9f48-42ee-b60c-d30c2a98cf7c",
       "date": "2026-12-02"
+    },
+    {
+      "chapter_id": "aa488bd4-12af-47c0-8dc4-1aca7b9c671d",
+      "chapter_number": 84,
+      "label": "Chapter 84",
+      "folder": "cp84",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ce2b864e-4e3d-4f6c-99f9-be7486839924",
+      "chapter_number": 85,
+      "label": "Chapter 85",
+      "folder": "cp85",
+      "total_pages": 0
     }
   ],
   "slug": "to-save-seven-villainesses-i-went-full-harem",
@@ -773,6 +787,6 @@
   "kind": "Manhua",
   "status": "Ongoing",
   "synopsis": "Aku dipindahkan ke dalam Dunia Buku “Heavenly Origin Continent: I Alone Am Supreme,” atau lebih dikenal sebagai “Ketujuh Istriku adalah Villainess,” sebagai penjahat yang bakalan mati dalam 3 hari…! Namun, tiba-tiba aku mendapatkan System yang memberiku – Misi: Selamatkan Dunia. Kalau ketujuh heroine berubah menjadi Villainess, dunia akan berakhir dihapus.",
-  "updated_at": "2026-12-26T14:32:30Z",
+  "updated_at": "2026-12-27T21:55:05Z",
   "cover_url": "api/komik/To Save Seven Villainesses, I Went Full Harem!/Label/cover.jpg"
 }
