@@ -2,7 +2,7 @@
   "manga_id": "ae79b0d9-8af2-458d-a313-0849cb4f1c54",
   "title": "A Veteran Player Is Needed In The Apocalypse",
   "folder": "A Veteran Player Is Needed In The Apocalypse",
-  "cover": "api/komik/A Veteran Player Is Needed In The Apocalypse/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1782828033600_hghhmh.png",
   "country_id": "KR",
   "genres": [
     "action",
@@ -11,7 +11,7 @@
   ],
   "rating": "7",
   "description": "Kami semua seolah-olah dibawa masuk ke dalam permainan itu. Dan AKU adalah satu-satunya pemain veteran yang telah melihat setiap akhir dari permainan itu.",
-  "total_chapters": 45,
+  "total_chapters": 47,
   "chapters": [
     {
       "chapter_id": "f5b98e67-193f-473d-a7cd-8d4ce73191b2",
@@ -327,9 +327,25 @@
       "label": "Chapter 45",
       "folder": "cp45",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "077e49d2-a34a-46f5-82d4-15ccee1fd300",
+      "chapter_number": 46,
+      "label": "Chapter 46",
+      "folder": "cp46",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ecf7147e-fbea-4a44-90bd-8abd3d77fdb8",
+      "chapter_number": 47,
+      "label": "Chapter 47",
+      "folder": "cp47",
+      "total_pages": 0
     }
   ],
   "sinopsis": "Baca A Veteran Player Is Needed In The Apocalypse dengan update chapter terbaru di FAHMZY.",
   "status": "Ongoing",
-  "type": "Manhwa"
+  "type": "Manhwa",
+  "source": "shinigami",
+  "updated_at": "2026-12-27T21:55:05Z"
 }
