@@ -2,7 +2,7 @@
   "manga_id": "a4a95120-c90d-4b53-a532-899c6c1efdbc",
   "title": "Global Game I Can Amplify Everything by a Hundred Times",
   "folder": "Global Game I Can Amplify Everything by a Hundred Times",
-  "cover": "api/komik/Global Game I Can Amplify Everything by a Hundred Times/Label/cover.jpg",
+  "cover": "https://cdn.shinigami.gg/assets/cover/banner_1787842706519_9fhoup.png",
   "country_id": "CN",
   "genres": [
     "action",
@@ -12,7 +12,7 @@
   ],
   "rating": "7",
   "description": "Dunia telah berubah layaknya sebuah permainan. Gerbang dimensi terbuka di berbagai penjuru planet, dan ras alien mulai melakukan invasi. Manusia pun bangkit sebagai sosok profesional yang memiliki kelas dan kemampuan khusus. Bai Chen, seorang yatim piatu yang sempat dipandang rendah setelah kematian orang tuanya dalam perang melawan kaum \\*beastman\\*, membangkitkan bakat langka berupa kemampuan penguatan hingga seratus kali lipat saat menjalani proses perubahan kelas; ia juga memperoleh kelas tersembunyi: \\*Demon-Slaying Swordsman\\* (Pendekar Pedang Pembasmi Iblis). Berbekal kekuatan ini, ia mampu meningkatkan kualitas buku keterampilan, peralatan, maupun berbagai benda lainnya—hampir apa saja—hingga seratus kali lipat. Sembari tetap menjaga profil rendah, ia terus bertambah kuat dengan menaklukkan berbagai tantangan yang tingkat kesulitannya jauh melampaui kemampuannya saat ini.",
-  "total_chapters": 21,
+  "total_chapters": 22,
   "chapters": [
     {
       "chapter_id": "14320f44-de27-4a93-b98f-b84a8b4bb2b1",
@@ -160,6 +160,15 @@
       "label": "Chapter 21",
       "folder": "cp21",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "fcc1b1da-e416-459e-9426-f0929f56801e",
+      "chapter_number": 22,
+      "label": "Chapter 22",
+      "folder": "cp22",
+      "total_pages": 0
     }
-  ]
+  ],
+  "source": "shinigami",
+  "updated_at": "2026-12-27T21:55:05Z"
 }
