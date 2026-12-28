@@ -65,9 +65,16 @@
       "label": "Chapter 9",
       "folder": "cp9",
       "total_pages": 0
+    },
+    {
+      "chapter_id": "59fdfa4f-2e42-44a4-98d1-9858002a2680",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
     }
   ],
-  "total_chapters": 9,
+  "total_chapters": 10,
   "source": "shinigami",
   "updated_at": "2026-12-26T05:07:12Z",
   "cover": "https://cdn.shinigami.gg/thumbnail/cover/banner_1797172771388_430nr3.jpg"
